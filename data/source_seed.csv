@@ -1,0 +1,18 @@
+source_id,title,url,fetch_method,local_path,ext
+fao_tcf,FAO Technical Conversion Factors for Agricultural Commodities,https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf,script,,pdf
+hces_report,HCES 2023-24 final report (MoSPI Report 592),https://mospi.gov.in/sites/default/files/publication_reports/Final_Report_HCES_2023-24L.pdf,script,,pdf
+hces_vol2,HCES 2023-24 Volume II (questionnaires),https://microdata.gov.in/nada/index.php/catalog/237/download/3947,author,,pdf
+hces_layout,HCES 2023-24 unit-level data layout,https://microdata.gov.in/nada/index.php/catalog/237/download/3948,author,,xlsx
+hces_readme,HCES 2023-24 readme,https://microdata.gov.in/nada/index.php/catalog/237/download/3950,author,,docx
+hces_rider,Note for users of HCES 2023-24 unit-level data,https://microdata.gov.in/nada/index.php/catalog/237/download/3951,author,,pdf
+hces_statecode,HCES tabulation state codes,https://microdata.gov.in/nada/index.php/catalog/237/download/2618,author,,xlsx
+eu_active_substances,EU Pesticides Database: active substances export (ADI; approval status; public DataLake API v3.0),https://api.datalake.sante.service.ec.europa.eu/sante/pesticides/active-substances-download?format=json&api-version=v3.0,script,,jsonl
+eu_mrls,EU Pesticides Database: English MRL bulk export (public DataLake API v3.0),https://api.datalake.sante.service.ec.europa.eu/sante/pesticides/pesticide-residues-mrls-download?language_code=EN&format=json&api-version=v3.0,script,,jsonl
+echa_annex_vi,ECHA Annex VI to CLP: table of harmonised entries (latest ATP),https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp,author,,xlsx
+echa_ed_list,ECHA endocrine disruptor assessment list,https://echa.europa.eu/ed-assessment,author,,xlsx
+iarc_list,IARC Monographs list of classifications (official CSV export),https://monographs.iarc.who.int/list-of-classifications/,author,,csv
+who_hazard_2019,WHO Recommended Classification of Pesticides by Hazard 2019,https://iris.who.int/server/api/core/bitstreams/36c193cd-2362-46d1-be00-fef570d80037/content,script,,pdf
+epa_carc,US EPA OPP Annual Cancer Report 2024 (available through July 2024; EPA-authored copy hosted by NPIC),https://npic.orst.edu/chemicals_evaluated.pdf,script,,pdf
+irac_moa,IRAC Mode of Action Classification Scheme v11.5 (February 2026),https://irac-online.org/documents/moa-classification./?ext=pdf,script,,pdf
+jmpr_db,WHO JMPR pesticide residue database (index; per-page hashes in data/jmpr_database.csv),https://apps.who.int/pesticide-residues-jmpr-database/Home/Range/All,script,,html
+jmpr_dried_chilli,JMPR 2007 evaluation of dried chilli peppers (generic drying factor 10),https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Evaluation07/Driedchilli.pdf,script,,pdf

@@ -1,0 +1,75 @@
+pesticide_key,scenario,domain,State,state_name,tmdi_mg_kg_bw_day,pct_adi,uncovered_share,adi_type,adi_source,adi_mg_kg_bw_day,n_registered_pairs,n_uncovered_pairs,n_no_diet_pairs,intake_label
+fluxapyroxad,S0_law,national,,All-India,0.020556140818002968,102.78070409001482,0.0027001155894648132,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:01,01,Jammu & Kashmir,0.027056084305021166,135.28042152510582,0.0016068219869539435,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:02,02,Himachal Pradesh,0.016545932598128584,82.72966299064291,0.0035241725191159645,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:03,03,Punjab,0.0038392831092537065,19.196415546268533,0.01716682693195748,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:04,04,Chandigarh,0.004581303257334266,22.90651628667133,0.015269136481669054,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:05,05,Uttarakhand,0.016086546237738808,80.43273118869404,0.0034607852476009615,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:06,06,Haryana,0.0036638591961073125,18.319295980536562,0.019796652272253912,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:07,07,Delhi,0.007365522712490966,36.82761356245483,0.007758154115423688,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:08,08,Rajasthan,0.0022398025845010183,11.19901292250509,0.038178669096215145,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:09,09,Uttar Pradesh,0.013883053668007964,69.41526834003983,0.004120018217149579,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:10,10,Bihar,0.023389659725024426,116.94829862512212,0.0023724120650666647,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:11,11,Sikkim,0.037308699487624365,186.54349743812182,0.0010769865224943276,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:12,12,Arunachal Pradesh,0.04151506101162899,207.57530505814495,0.0005566528124170134,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:13,13,Nagaland,0.0387559759370268,193.779879685134,0.0006013667711715076,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:14,14,Manipur,0.0470900664219479,235.45033210973952,0.0005410389569246998,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:15,15,Mizoram,0.03811171624274451,190.55858121372253,0.0010603811707605715,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:16,16,Tripura,0.04399420096145552,219.9710048072776,0.0007584482926904501,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:17,17,Meghalaya,0.035059672761220545,175.2983638061027,0.0005343622113564983,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:18,18,Assam,0.035849964448986055,179.24982224493027,0.0006084836879975963,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:19,19,West Bengal,0.033535955000922886,167.67977500461444,0.0010456504593583382,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:20,20,Jharkhand,0.027427742157175538,137.1387107858777,0.0014453940762984008,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:21,21,Odisha,0.04257120795416243,212.85603977081212,0.0009059468356323874,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:22,22,Chhattisgarh,0.04047848552210747,202.3924276105373,0.0012011742803853531,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:23,23,Madhya Pradesh,0.010271896762209808,51.359483811049046,0.007283502215885362,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:24,24,Gujarat,0.009420946166833685,47.10473083416843,0.007804654184587423,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:25,25,Dadra & Nagar Haveli and Daman & Diu,0.02368717890990471,118.43589454952354,0.002797253417962886,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:27,27,Maharashtra,0.01312457100676498,65.6228550338249,0.005115635261050189,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:28,28,Andhra Pradesh,0.03445767344950621,172.28836724753106,0.0015471277904297587,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:29,29,Karnataka,0.021787971098285196,108.93985549142597,0.002645945550499129,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:30,30,Goa,0.02766337598822578,138.3168799411289,0.0020621318646668607,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:31,31,Lakshadweep,0.02829805113323173,141.49025566615865,0.0011949913964304226,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:32,32,Kerala,0.02501162792778317,125.05813963891585,0.001405717782140714,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:33,33,Tamil Nadu,0.028623656513006315,143.1182825650316,0.0013248857312614382,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:34,34,Puducherry,0.0245782628521672,122.89131426083601,0.0020107227186757504,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:35,35,A & N Islands,0.025922843358230564,129.6142167911528,0.0016587727998252921,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:36,36,Telangana,0.03632550341156969,181.62751705784845,0.0014440173496551578,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S0_law,state:37,37,Ladakh,0.02766416021387233,138.32080106936164,0.0014956438806478234,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,national,,All-India,0.02358930902708096,117.94654513540479,0.13093525383952798,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:01,01,Jammu & Kashmir,0.02940601307416074,147.0300653708037,0.08139162130703337,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:02,02,Himachal Pradesh,0.01952740950137334,97.63704750686671,0.15566773585592308,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:03,03,Punjab,0.007132299142195792,35.66149571097896,0.4709455218653845,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:04,04,Chandigarh,0.009298521125243639,46.49260562621819,0.5148313745949673,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:05,05,Uttarakhand,0.018837632545525198,94.188162727626,0.1489974062774433,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:06,06,Haryana,0.007236224144794363,36.181120723971816,0.5037015192224212,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:07,07,Delhi,0.010845343022173812,54.22671511086906,0.32612736755264615,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:08,08,Rajasthan,0.005866603008530358,29.333015042651787,0.6327875092870521,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:09,09,Uttar Pradesh,0.016711661524412405,83.55830762206202,0.17268218879437636,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:10,10,Bihar,0.026359494424251066,131.7974721212553,0.11477172367057065,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:11,11,Sikkim,0.039765237674416185,198.82618837208094,0.06278647631265388,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:12,12,Arunachal Pradesh,0.04364111278252078,218.20556391260388,0.049246252199654394,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:13,13,Nagaland,0.04121551732747453,206.0775866373726,0.06024061100175715,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:14,14,Manipur,0.04951409808673802,247.57049043369008,0.04947094504109817,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:15,15,Mizoram,0.04111237175513398,205.5618587756699,0.07396966725226417,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:16,16,Tripura,0.047138376412102286,235.69188206051143,0.06740882947420446,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:17,17,Meghalaya,0.036573033462971596,182.86516731485798,0.04189139157867072,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:18,18,Assam,0.03783648544669461,189.18242723347305,0.05307932522222414,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:19,19,West Bengal,0.035588336712057016,177.94168356028507,0.05865541328259538,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:20,20,Jharkhand,0.029413851143355547,147.06925571677775,0.06887071238469356,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:21,21,Odisha,0.044896257367163614,224.48128683581805,0.05264618484357264,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:22,22,Chhattisgarh,0.043264831687484254,216.32415843742126,0.0655259195637874,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:23,23,Madhya Pradesh,0.013851600994361987,69.25800497180994,0.263833734199287,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:24,24,Gujarat,0.012640454638753568,63.202273193767844,0.26051560588238054,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:25,25,Dadra & Nagar Haveli and Daman & Diu,0.02747752575971171,137.38762879855855,0.14035491862332405,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:27,27,Maharashtra,0.01677703878318813,83.88519391594065,0.22170827299862017,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:28,28,Andhra Pradesh,0.03815025215200959,190.75126076004793,0.09818779471666861,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:29,29,Karnataka,0.025639883908756926,128.19941954378461,0.15247973078062138,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:30,30,Goa,0.03190550569979208,159.52752849896038,0.13474712738071093,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:31,31,Lakshadweep,0.031088956804625114,155.44478402312555,0.09085932399678043,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:32,32,Kerala,0.02817182657768992,140.8591328884496,0.11342388223330957,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:33,33,Tamil Nadu,0.0312593622387009,156.29681119350448,0.08553049737128315,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:34,34,Puducherry,0.027671199602631827,138.35599801315914,0.11356055635796114,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:35,35,A & N Islands,0.02883531179198877,144.17655895994383,0.10249476622743081,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:36,36,Telangana,0.039811285760172864,199.05642880086432,0.08887522566035988,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake
+fluxapyroxad,S1_codex_eu,state:37,37,Ladakh,0.030405730808189098,152.0286540409455,0.09152703297315201,numeric,jmpr,0.02,18,15,0,theoretical maximum (screening) intake

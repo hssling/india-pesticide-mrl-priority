@@ -1,0 +1,227 @@
+pesticide_key,clp_carc,clp_muta,clp_repr,clp_stot_re_ns,iarc_group,epa_descriptor,who_class,eu_ed,ache_inhibitor,eu_approved,n_sources_assessed,tier
+1-methylcyclopropene,,,,,,,,,,Approved,0,data_poor
+6-benzyladenine,,,,,,,,,,Approved,0,data_poor
+abamectin,,,2,yes,,,Ib,,,Approved,2,3
+acephate,,,,,,Group C--Possible Human Carcinogen.,II,,yes,Not approved,4,2
+acetamiprid,,,2,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2
+aclonifen,2,,,,,,U,,,Approved,2,2
+acynonapyr,,,,,,,,,,,0,data_poor
+afidopyropen,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Not approved,1,2
+aluminium phosphide,,,,,,,,,,Approved,1,1
+amisulbrom,2,,,,,Suggestive Evidence Of Carcinogenic Potential.,U,,,Approved,3,2
+aureofungin,,,,,,,,,,,0,data_poor
+azoxystrobin,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1
+beflubutamid,,,,,,,,,,Approved,1,1
+benalaxyl,,,,,,,III,,,Not approved,2,1
+benalaxyl-m,,,,,,Likely To Be Carcinogenic To Humans.,,,,Approved,1,3
+benzpyrimoxan,,,,,,,,,,,0,data_poor
+beta-cyfluthrin,,,,,,,Ib,,,Not approved,2,3
+bifenazate,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1
+bifenthrin,2,,,yes,,Group C--Possible Human Carcinogen.,II,,,Not approved,3,2
+bixlozone,,,,,,,,,,Approved,1,1
+boscalid,,,,,,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient To Assess Human Carcinogenic Potential.",U,,,Approved,2,2
+broflanilide,,,,,,,,,,,0,data_poor
+bromadiolone,,,1B,,,,Ia,,,Not approved,2,3
+bupirimate,2,,,,,,III,,,Approved,2,2
+captan,2,,2,,3,"Likely To Be Carcinogenic To Humans: At Prolonged, High- Level Exposures; Not Likely To Be Carcinogenic To Humans: At Doses That Do Not Cause Cytotoxicity And Regenerative Cell Hyperplasia.",U,,,Approved,4,3
+carbendazim,,1B,1B,,,Suggestive Evidence Of Carcinogenic Potential.,U,,,Not approved,3,3
+carbofuran,,,,,,Not Likely To Be Carcinogenic To Humans.,Ib,,yes,Not approved,4,3
+carbon tetrachloride,2,,,,2B,,,,,Not approved,2,2
+carbosulfan,,,,,,,II,,yes,Not approved,3,2
+carboxin,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,3,1
+cartap hydrochloride,,,,,,,,,,,1,1
+chlorantraniliprole,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,2,1
+chlorfenapyr,,,,,,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient To Assess Human Carcinogenic Potential.",II,,,Not approved,3,2
+chlorfluazuron,,,,,,,U,,,Not approved,1,1
+chlorimuron-ethyl,,,,,,,,,,,0,data_poor
+chlorothalonil,2,,,,2B,Likely To Be Carcinogenic To Humans.,U,,,Not approved,4,3
+chlorpyrifos,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,yes,Not approved,4,2
+clethodim,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,1
+clodinafop-propargyl,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Approved,2,2
+clomazone,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2
+clothianidin,,,2,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,2
+copper hydroxide,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,II,,,Approved,3,2
+copper oxychloride,,,,,,,,,,,0,data_poor
+copper sulfate,,,,,,,II,,,,2,2
+copper sulfate tribasic,,,,,,,,,,,0,data_poor
+cyanamide,,,,,,,,yes,,,1,3
+cyantraniliprole,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,2,1
+cyclanilide,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,2,1
+cyclaniliprole,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,2,1
+cyclobutrifluram,,,,,,,,,,,0,data_poor
+cyenopyrafen,,,,,,,,,,Not approved,0,data_poor
+cyflufenamid,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Approved,1,2
+cypermethrin,,,,,,Group C--Possible Human Carcinogen.,II,,,Approved,2,2
+cyproconazole,,,1B,,,Not Likely To Be Carcinogenic To Humans: At Doses That Do Not Cause A Mitogenic Response In The Liver.,II,,,Not approved,3,3
+dazomet,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,II,,,Approved,3,2
+deltamethrin,,,,,3,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,4,2
+diafenthiuron,,,,,,,III,,,Not approved,1,1
+dicamba,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2
+diclosulam,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,,2,1
+difenoconazole,2,,,,,Suggestive Evidence Of Carcinogenic Potential.,II,,,Approved,3,2
+diflovidazin,,,,,,,,,,,0,data_poor
+diflufenican,,,,,,,III,,,Approved,2,1
+dimethenamid-p,,,,,,,,,,Approved,1,1
+dimethoate,,,,,,Group C--Possible Human Carcinogen.,II,,yes,Not approved,4,2
+dimpropyridaz,,,,,,,,,,Pending,0,data_poor
+dinotefuran,,,,,,Not Likely To Be Carcinogenic To Humans.,III,no,,Not approved,4,1
+emamectin benzoate,,,,yes,,,II,,,,2,2
+epoxiconazole,2,,1B,,,Likely To Be Carcinogenic To Humans.,,,,Not approved,2,3
+ethaboxam,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Not approved,1,2
+ethalfluralin,,,,,,Group C--Possible Human Carcinogen.,U,,,Not approved,2,2
+ethephon,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,III,,,Approved,3,1
+ethiprole,,,,,,Suggestive Evidence Of Carcinogenic Potential.,U,,,Not approved,2,2
+ethoxysulfuron,,,,,,,,,,Not approved,1,1
+ethylene dichloride,,,,,,,,,,,0,data_poor
+etoxazole,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,1
+fenazaquin,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2
+fenmezoditiaz,,,,,,,,,,,0,data_poor
+fenpyroximate,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2
+fipronil,,,,,,Group C--Possible Human Carcinogen.,II,,,Not approved,3,2
+flazasulfuron,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,1
+flocoumafen,,,1B,,,,Ia,,,Not approved,2,3
+flometoquin,,,,,,,,,,,0,data_poor
+flonicamid,,,,,,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient To Assess Human Carcinogenic Potential.",II,,,Approved,3,2
+florasulam,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1
+florpyrauxifen-benzyl,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,1,1
+flubendiamide,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,2,1
+fludioxonil,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,U,,,Approved,3,1
+fluensulfone,,,,,,Suggestive Evidence Of Carcinogenic Potential.,II,,,,2,2
+fluindapyr,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Pending,1,1
+flumioxazin,,,2,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,2
+fluopicolide,,,2,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,2
+fluopyram,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,1
+fluoxapiprolin,,,,,,,,,,Pending,0,data_poor
+flupyradifurone,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2
+flupyrimin,,,,,,,,,,,0,data_poor
+fluroxypyr-meptyl,,,,,,,,,,,0,data_poor
+fluthiacet-methyl,,,,,,,,,,,0,data_poor
+flutriafol,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,2,2
+fluxametamide,,,,,,,,,,,0,data_poor
+fluxapyroxad,,,,,,Not Likely To Be Carcinogenic To Humans: Below A Defined Dose Range.,III,,,Approved,3,1
+fomesafen,,,,,,,II,,,Not approved,2,2
+forchlorfenuron,2,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,2
+gibberellic acid,,,,,,,U,,,Approved,1,1
+glufosinate-ammonium,,,1B,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,3
+glyphosate,,,,,2A,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,4,3
+halauxifen-methyl,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,1,1
+haloxyfop-p-methyl,,,,,,,,,,,0,data_poor
+hexaconazole,,,,,,Group C--Possible Human Carcinogen.,III,,,Not approved,3,2
+hexythiazox,,,,,,Likely To Be Carcinogenic To Humans.,U,,,Approved,3,3
+imazamox,,,2,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,2
+imazapic,,,,,,,III,,,Not approved,1,1
+imazapyr,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,U,,,Not approved,3,1
+imazethapyr,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Not approved,2,1
+imazosulfuron,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,1,1
+imidacloprid,,,,,,,II,,,Not approved,2,2
+indaziflam,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,1,1
+indoxacarb,,,,yes,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,2
+inpyrfluxam,,,,,,,,,,,0,data_poor
+ipconazole,,,1B,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,2,3
+ipfencarbazone,,,,,,,,,,,0,data_poor
+ipflufenoquin,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Pending,1,1
+iprobenfos,,,,,,,II,,,Not approved,2,2
+iprovalicarb,2,,,,,Likely To Be Carcinogenic To Humans.,U,,,Approved,3,3
+isocycloseram,,,,,,,,,,,0,data_poor
+isopyrazam,2,,1B,,,Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,3
+kasugamycin,,,,,,,,,,,0,data_poor
+kresoxim-methyl,2,,,,,Likely To Be Carcinogenic To Humans.,III,,,Approved,3,3
+lambda-cyhalothrin,,,,,,,II,,,Approved,2,2
+lime sulfur,,,,,,,,,,,0,data_poor
+lufenuron,,,,,,,III,,,Not approved,2,1
+mancozeb,2,,1B,yes,,Group B--Probable Human Carcinogen.,U,,,Not approved,3,3
+mandipropamid,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1
+mefentrifluconazole,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,1
+mepiquat chloride,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,,2,1
+meptyldinocap,,,,,,,,,,,0,data_poor
+mesotrione,,,2,yes,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,2
+metalaxyl,,,,,,Group E--Evidence Of Non-Carcinogenicity for Humans.,II,,,Approved,3,2
+metalaxyl-m,,,,,,,,,,Approved,1,1
+metaldehyde,,,2,,,Suggestive Evidence Of Carcinogenic Potential.,II,,,Approved,3,2
+metamifop,,,,,,,,,,Not approved,0,data_poor
+metamitron,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2
+metazosulfuron,,,,,,,,,,,0,data_poor
+methoxyfenozide,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Not approved,2,1
+methyl bromide,,2,,,3,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,3,1
+metiram,,,,,,Group B--Probable Human Carcinogen.,U,,,Not approved,2,3
+metolachlor,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,2,1
+metrafenone,,,,,,Suggestive Evidence Of Carcinogenic Potential.,U,,,Approved,2,2
+metribuzin,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,II,,,Not approved,3,2
+nitenpyram,,,,,,,II,,,Not approved,1,2
+nitrobenzene,2,,1B,,2B,,,,,,2,3
+novaluron,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Not approved,2,1
+oxadiargyl,,,2,,,,,,,Not approved,1,2
+oxathiapiprolin,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,1
+oxydemeton-methyl,,,,,,Not Likely To Be Carcinogenic To Humans.,Ib,,yes,Not approved,4,3
+oxyfluorfen,,,,,,Likely To Be Carcinogenic To Humans.,U,,,Approved,2,3
+paclobutrazol,,,2,,,Group D--Not Classifiable As To Human Carcinogenicity.,II,,,Approved,3,2
+paraquat,,,,,,,II,,,Not approved,1,2
+penconazole,,,2,,,,III,,,Approved,2,2
+pencycuron,,,,,,,U,,,Not approved,2,1
+pendimethalin,,,2,,,Group C--Possible Human Carcinogen.,II,,,Approved,3,2
+penflufen,2,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Not approved,2,2
+permethrin,,,,,3,Suggestive Evidence Of Carcinogenic Potential.,II,,,Not approved,4,2
+phenthoate,,,,,,,II,,yes,Not approved,3,2
+phosalone,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,yes,Not approved,4,2
+phosmet,,,2,,,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient",II,,yes,Not approved,4,2
+picarbutrazox,,,,,,,,,,,0,data_poor
+picoxystrobin,,,,,,Suggestive Evidence Of Carcinogenic Potential.,III,,,Not approved,2,2
+polyoxorim-zinc,,,,,,,,,,,0,data_poor
+prochloraz,,,,,,Group C--Possible Human Carcinogen.,II,,,Not approved,3,2
+profenofos,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,yes,Not approved,4,2
+propamocarb hydrochloride,,,,,,,,,,,0,data_poor
+propaquizafop,,,,,,,U,,,Approved,1,1
+propargite,2,,,,,Group B--Probable Human Carcinogen.,III,,,Not approved,3,3
+propiconazole,,,1B,,,Group C--Possible Human Carcinogen.,II,yes,,Not approved,4,3
+propineb,,,,,,,,,,,0,data_poor
+propyrisulfuron,,,,,,,,,,Not approved,0,data_poor
+pydiflumetofen,2,,2,,,Not Likely To Be Carcinogenic To Humans.,U,,,Pending,3,2
+pymetrozine,2,,2,,,Likely To Be Carcinogenic To Humans.,III,,,Not approved,3,3
+pyraclostrobin,,,2,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,2
+pyraflufen-ethyl,,,,,,Likely To Be Carcinogenic To Humans.,,,,Approved,2,3
+pyrazosulfuron-ethyl,,,,,,,,,,,0,data_poor
+pyribenzoxim,,,,,,,,,,,0,data_poor
+pyridaben,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,,Approved,3,2
+pyridalyl,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,2,1
+pyrifluquinazon,,,,,,Not Likely To Be Carcinogenic To Humans: At Levels That Do Not Alter Rodent Hormone Homeostasis.,,,,Not approved,1,1
+pyriftalid,,,,,,,,,,Not approved,0,data_poor
+pyriofenone,2,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,2
+pyriproxyfen,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,U,,,Approved,3,1
+pyroxasulfone,,,,,,Not Likely To Be Carcinogenic To Humans: At Doses That Do Not Cause Urinary Bladder Calculi Formation Resulting In Cellular Damage Of The Urinary Tract.,,,,Not approved,1,1
+quinalphos,,,,,,,II,,yes,Not approved,3,2
+quinclorac,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,III,,,Not approved,3,1
+saflufenacil,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,2,1
+sedaxane,2,,,,,Suggestive Evidence Of Carcinogenic Potential.,U,,,Approved,3,2
+spinetoram,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Not approved,2,1
+spinosad,,,,,,,,,,,0,data_poor
+spiropidion,,,,,,,,,,,0,data_poor
+spirotetramat,,,2,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,3,2
+streptomycin,,,,,,,,,,Not approved,0,data_poor
+sulfentrazone,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,,,,Not approved,1,1
+sulfur,,,,,,,III,,,,2,1
+tebuconazole,,,2,,,Group C--Possible Human Carcinogen.,II,,,Approved,3,2
+tebufenpyrad,,,,,,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient To Assess Human Carcinogenic Potential.",II,,,Approved,3,2
+tembotrione,,,2,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Approved,2,2
+tetraconazole,,,,,,Not Likely To Be Carcinogenic To Humans: At Doses That Do Not Cause A Mitogenic Response In The Liver.,II,,,Approved,3,2
+tetracycline,,,,,,,,,,,0,data_poor
+tetraniliprole,,,,,,,,,,,0,data_poor
+thiamethoxam,,,2,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,2
+thifluzamide,,,,,,,U,,,,1,1
+thiophanate-methyl,2,2,,,,Likely To Be Carcinogenic To Humans.,U,,,Not approved,3,3
+thiram,,,,,3,Not Likely To Be Carcinogenic To Humans.,II,no,,Not approved,5,2
+tolfenpyrad,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,1,1
+tolpyralate,2,,2,,,,,,,Not approved,1,2
+topramezone,,,,,,Not Likely To Be Carcinogenic To Humans: At Doses That Do Not Alter Rat Thyroid Hormone Homeostasis.,,,,Not approved,1,1
+triacontanol,,,,,,,,,,,0,data_poor
+triafamone,,,,,,,,,,,0,data_poor
+triasulfuron,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,U,,,Not approved,3,1
+tricyclazole,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,2
+trifloxystrobin,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1
+trifloxysulfuron-sodium,,,,,,,,,,,0,data_poor
+triflumezopyrim,,,,,,Not Likely To Be Carcinogenic To Humans: At Dose Levels That Do Not Cause A Significant Induction In CYP2B Enzyme Activity.,III,,,Not approved,2,1
+triflumizole,,,,,,,,,,,0,data_poor
+triticonazole,,,,,,,,,,,0,data_poor
+valifenalate,,,,,,,,,,,0,data_poor
+zineb,,,,,3,,U,,,Not approved,3,1
+ziram,,,,,3,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient To Assess Human Carcinogenic Potential.",II,,,Approved,4,2
+zoxamide,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1

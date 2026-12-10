@@ -1,0 +1,84 @@
+crop_key,hces_item_codes,raw_factor,factor_source,status,note
+acid lime,216,1,,grouped,The questionnaire's lemon item is the closest proxy for acid lime sold as nimbu. Item 228 names sweet lime instead.
+apple,236,1,,mapped,Use the named fresh apple item.
+banana,220,1,,mapped,Use the named banana item with the count-to-kg conversion in the HCES dictionary.
+barley,058;066;118,1,,mapped,Use the named PDS and free and other-source barley codes. FDQ D15 offers these codes in ten states and reports coarse grains in aggregate elsewhere. The product share is unobserved.
+bean,215,1,,grouped,The fresh beans and barbati item pools several species. Dry pulses are outside this proxy.
+ber,238,1,,grouped,Use the residual fresh-fruit item for ber (Indian jujube). HCES has no named ber item.
+betel leaf,,1,,no_diet_data,No betel leaf item is present in the HCES food dictionary.
+bitter gourd,213,1,,grouped,Use the questionnaire's gourd and pumpkin group. Bitter gourd is not separately identified.
+black gram,145,1,,mapped,Urd is black gram. Use the named pulse item.
+black pepper,255,1,,mapped,Use the named black pepper spice item in the form recorded.
+bottle gourd,213,1,,grouped,Use the questionnaire's gourd and pumpkin group. Bottle gourd is not separately identified.
+brinjal,203,1,,mapped,Use the named brinjal item.
+cabbage,212,1,,mapped,Use the named cabbage item.
+capsicum,217,1,,grouped,Use other vegetables for capsicum sold as sweet or bell pepper. Green chillies have their own item.
+cardamom,261,1,,grouped,Use other spices because the questionnaire has no separate cardamom item.
+cashew,243,1,,mapped,Use the named cashew nut item as kernels. Codex CXA 4-1989 group 022 applies its MRL to nuts after shell removal.
+cassava,139,5,FAO Technical Conversion Factors for Agricultural Commodities India p. 375. Cassava tapioca extraction 20%. https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=387,grouped,The cereal-substitute item includes tapioca and other foods. Apply the tapioca-to-root factor only to this grouped proxy.
+cauliflower,211,1,,mapped,Use the named cauliflower item.
+cherry,238,1,,grouped,Use the residual fresh-fruit item because the questionnaire has no named cherry item.
+chickpea,072;141;142;150,1;1;1;1,,mapped,"Use the named gram items for free and split and whole gram. The mixed peas and chickpeas item cannot add uniquely attributable quantities. Post-review rule correction (10 Dec 2026), applied to both builds."
+chilli,207;256,1;10,"FAO/JMPR 2007 dried chilli pepper evaluation: generic drying factor 10, https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Evaluation07/Driedchilli.pdf",mapped,"Use the fresh green-chilli item for the raw crop. HCES 256 records dry chillies in a different mass basis. Post-review rule correction (10 Dec 2026), applied to both builds."
+cluster bean,215,1,,grouped,Use the combined beans and barbati item for fresh cluster bean pods.
+coconut,224;225;240;183,1;1;4.7619047619;7.68049155146,"FAO Technical Conversion Factors, India, p. 376, https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=388: copra yield 21%; coconut-oil extraction 62% of copra (oil = 13% of coconut); FAO Technical Conversion Factors, India, p. 377, https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=389",mapped,"Use the named fresh coconut and green coconut items. Copra and oil have different commodity bases. Post-review rule correction (10 Dec 2026), applied to both builds."
+coffee,273,1.25,FAO Technical Conversion Factors for Agricultural Commodities India p. 378. Coffee roasted extraction 80%. https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=390,mapped,Use coffee powder as the recorded input and the roasted-coffee yield as a proxy for its green-bean equivalent. Instant and roasted coffee cannot be distinguished.
+coriander,253,1,,mapped,Use the named coriander spice item in the form recorded.
+cottonseed,184,7.14285714286,FAO Technical Conversion Factors for Agricultural Commodities India p. 377. Cottonseed oil extraction 14%. https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=389,grouped,HCES has no dedicated cottonseed-oil item. FSSAI requires refining before consumption so the refined vegetable oil item is the grouped proxy. Cottonseed oil's share is unavailable.
+cowpea,148;215,1,,grouped,Use other pulses for dry cowpea and the mixed beans and barbati item for fresh cowpea pods.
+cucumber,217,1,,grouped,Use other vegetables for fresh cucumbers. The questionnaire provides no named cucumber item.
+cucurbits,213;217;222;232,1,,grouped,Combine gourd and pumpkin and melon items with the residual vegetables item that can include cucumbers. The residual item also includes unrelated vegetables.
+cumin,252,1,,mapped,Jeera is cumin. Use the named spice item.
+finger millet,059;067;121,1,,mapped,Ragi is finger millet. FDQ D15 offers the named codes in ten states and reports coarse grains in aggregate elsewhere. The product share is unobserved.
+french bean,215,1,,grouped,Use the combined beans and barbati item for fresh French bean pods.
+garlic,251,1,,mapped,Use the named garlic item.
+gherkin,217,1,,grouped,Use other vegetables for fresh gherkins. The questionnaire provides no named gherkin item.
+ginger,250,1,,mapped,Use the named ginger item.
+grape,237,1,,mapped,Use the named fresh grape item. The raisin item has a different commodity basis.
+grapefruit,238,1,,grouped,Use the residual fresh-fruit item because orange and sweet lime share their own item and grapefruit has no named item.
+green gram,143,1,,mapped,Moong is green gram. Use the named pulse item.
+groundnut,241,1,,mapped,Use the named groundnut item on the kernel basis. The questionnaire also records groundnut oil separately.
+group:citrus,216;228,1,,grouped,Combine the identifiable lemon and orange or sweet lime items. Other citrus species may be recorded in the residual fruit category and cannot be isolated there.
+group:dry fruits,008;010;242;246;247,1,,grouped,Combine the dry-fruit codes for apricot and dried fig and dates and raisins and remaining dry fruits. The census has a separate nuts group.
+group:food grains,061;101;102;103;105;106;062;107;108;110;111;112;114;055;056;057;058;059;060;063;064;065;066;067;068;115;116;117;118;120;121;122;071;072;140;141;142;143;144;145;146;148;150;152;158,1.51515151515;1.51515151515;1.51515151515;1.51515151515;1.51515151515;1.51515151515;1.11111111111;1.11111111111;1.11111111111;1.11111111111;1.11111111111;1.11111111111;1.11111111111;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1,"FAO Technical Conversion Factors, India, p. 375, https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=387: rice 66%, wheat flour 90%",grouped,"Combine reported staple cereals and pulses. The questionnaire uses coarse-grain parent codes where crop-specific codes are unavailable. Separate flour and prepared products are excluded. Post-review rule correction (10 Dec 2026), applied to both builds."
+group:nuts,243;245,1,,grouped,Combine cashews with other tree nuts on the kernel basis. The groundnut and dry-fruit codes record different categories.
+group:oil seeds,241;260,1,,grouped,Use the groundnut and oilseeds items for identifiable consumption as seed. Oils have source-specific conversion factors.
+group:processed food,,1,,no_diet_data,The registration group has no single corresponding HCES item or common raw-commodity basis.
+group:spices,250;251;252;253;254;255;256;257;258;261;263,1,,grouped,Combine the spice items recorded in FDQ 6.7. The section subtotal also contains oilseeds.
+group:vegetables,200;201;202;203;204;205;206;207;208;210;211;212;213;214;215;216;217,1,,grouped,Combine non-subtotal vegetable codes in FDQ 6.2. HCES places lemon in this block.
+guava,226,1,,mapped,Use the named guava item.
+kidney bean,148,1,,grouped,Use the residual dry-pulse item for kidney beans. The fresh pod group is a different commodity basis.
+maize,057;065;117,1,,mapped,Use the named PDS and free and other-source maize codes. FDQ D15 offers these codes in ten states and reports coarse grains in aggregate elsewhere. The product share is unobserved.
+mandarin,228,1,,grouped,Use the orange and sweet lime category as a proxy for mandarins sold as oranges. HCES does not distinguish the species.
+mango,231,1,,mapped,Use the named fresh mango item.
+mint,,1,,no_diet_data,No named mint item and no single defensible group for both fresh mint and dried mint.
+mustard,181,2.77777777778,FAO Technical Conversion Factors for Agricultural Commodities India p. 376. Rapeseed oil extraction 36% used as the mustard proxy. https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=388,mapped,Use the named mustard-oil item with the India rapeseed-oil yield as a proxy for the mustard seed equivalent.
+okra,208,1,,mapped,Lady's finger is okra. Use the named vegetable item.
+onion,201,1,,mapped,Use the named onion item.
+papaya,230,1,,mapped,Use the named papaya item.
+pea,214,1,,mapped,Use the separately named vegetable pea item. HCES 146 pools dry peas and chickpeas.
+peach,238,1,,grouped,Use the residual fresh-fruit item because the questionnaire has no named peach item.
+pear,233,1,,mapped,Use the named pears or nashpati dropdown code under fresh fruits.
+pearl millet,056;064;116,1,,mapped,Bajra is pearl millet. FDQ D15 offers the named codes in ten states and reports coarse grains in aggregate elsewhere. The product share is unobserved.
+pigeon pea,140,1,,mapped,Arhar and tur are pigeon pea. Use the named pulse item.
+pineapple,223,1,,mapped,Use the named pineapple dropdown code under fresh fruits and the dictionary's count-to-kg conversion.
+plum,238,1,,grouped,Use the residual fresh-fruit item because the questionnaire has no named plum item.
+pomegranate,238,1,,grouped,Use the residual fresh-fruit item because the questionnaire has no named pomegranate item.
+poppy,263,1,,mapped,Use the named poppy seeds item.
+potato,200,1,,mapped,Use the named potato item.
+rice,061;101;102;103;105;106,1.51515151515;1.51515151515;1.51515151515;1.51515151515;1.51515151515;1.51515151515,"FAO Technical Conversion Factors, India, p. 375, https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=387: milled paddy rice 66%",mapped,"Use free and PDS and other-source milled rice as recorded. Study 24 harmonises rice labels to one crop key while MRLs may refer to rice or a different milling basis. No paddy or residue-processing adjustment is applied. Post-review rule correction (10 Dec 2026), applied to both builds."
+ridge gourd,213,1,,grouped,Use the questionnaire's gourd and pumpkin group. Ridge gourd is not separately identified.
+safflower,184,4.16666666667,FAO Technical Conversion Factors for Agricultural Commodities India p. 376. Safflower oil extraction 24%. https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=388,grouped,Use the refined vegetable oil group for safflower oil. The safflower share is unavailable.
+sesame,260,1,,grouped,Use the pooled oilseeds item for sesame consumed as seed. The sesame share is unavailable.
+sorghum,055;063;115,1,,mapped,Jowar is sorghum. FDQ D15 offers the named codes in ten states and reports coarse grains in aggregate elsewhere. The product share is unobserved.
+soybean,184,5.55555555556,FAO Technical Conversion Factors for Agricultural Commodities India p. 376. Soybean oil extraction 18%. https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=388,grouped,Soybean oil is explicitly included in refined oil. Its share of the group is unavailable.
+sugar beet,,1,,no_diet_data,HCES neither names sugar beet nor identifies the crop origin of sugar. The registered sugarcane mapping accounts for the sugar and gur items.
+sugarcane,074;171;172;173,10.8695652174,FAO Technical Conversion Factors for Agricultural Commodities India p. 376. Cane sugar 11% and noncentrifugal sugar 9.2% and refining recovery 92%. https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=388,mapped,Use free and PDS and other-source sugar plus gur. Apply the inverse gur yield as one upper conversion because the schema has one factor and refined sugar has a higher yield. The mixed juice item is excluded.
+sunflower,184,2.77777777778,FAO Technical Conversion Factors for Agricultural Commodities India p. 376. Sunflower oil extraction 36%. https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=388,grouped,Sunflower oil is explicitly included in refined oil. Its share of the group is unavailable.
+sweet orange,228,1,,grouped,Use the orange and sweet lime item. The questionnaire does not report an orange-only quantity.
+tea,271,1,,mapped,Use tea leaf as purchased. Tea cups record prepared servings on a separate basis.
+tomato,202,1,,mapped,Use the named tomato item.
+turmeric,254,1,,mapped,Use the named turmeric spice item in the form recorded.
+walnut,245,1,,grouped,The other-nuts item expressly includes walnut. The walnut share is unavailable.
+watermelon,222,1,,mapped,Use the named watermelon item.
+wheat,062;107;108;110;111;112;114,1.11111111111;1.11111111111;1.11111111111;1.11111111111;1.11111111111;1.11111111111;1.11111111111,"FAO Technical Conversion Factors, India, p. 375, https://www.fao.org/fileadmin/templates/ess/documents/methodology/tcf.pdf#page=387: wheat-flour extraction 90%",mapped,"Use the combined wheat and atta items. Applying the inverse flour yield to the whole item gives the upper grain-equivalent conversion because wheat grain and atta are recorded together. Post-review rule correction (10 Dec 2026), applied to both builds."

@@ -1,0 +1,5 @@
+alternative,speed,range,payload,cost,reliability,manoeuvrability,published_closeness
+A1,2.0,1500,20000,5.5,5,9,0.643
+A2,2.5,2700,18000,6.5,3,5,0.268
+A3,1.8,2000,21000,4.5,7,7,0.613
+A4,2.2,1800,20000,5.0,5,5,0.312

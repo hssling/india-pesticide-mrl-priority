@@ -1,0 +1,916 @@
+pesticide_key,crop_key,codex_name,cxl_level,cxl_mrl,cxl_commodity
+abamectin,apple,Abamectin (177),group,0.01,Pome fruits (group)
+abamectin,tomato,Abamectin (177),commodity,0.05,Tomato
+acephate,chilli,Acephate (95),commodity,50.0,"Peppers chili, dried"
+acephate,cardamom,Acephate (95),group,0.2,Spices
+acetamiprid,tea,Acetamiprid (246),none,,
+acetamiprid,soybean,Acetamiprid (246),commodity,0.01,Soya bean (dry)
+bifenthrin,soybean,Bifenthrin (178),group,0.3,Pulses (group)
+acynonapyr,tea,,none,,
+afidopyropen,brinjal,Afidopyropen (312),subgroup,0.15,Eggplants (subgroup)
+afidopyropen,cottonseed,Afidopyropen (312),commodity,0.08,Cotton seed
+afidopyropen,cucumber,Afidopyropen (312),commodity,0.7,Cucumber
+aluminium phosphide,group:food grains,Hydrogen Phosphide (46),group,0.1,Cereal grains (group)
+aluminium phosphide,group:dry fruits,Hydrogen Phosphide (46),commodity,0.01,Dried fruits
+aluminium phosphide,group:nuts,Hydrogen Phosphide (46),commodity,0.01,Tree nuts (group)
+aluminium phosphide,group:spices,Hydrogen Phosphide (46),commodity,0.01,Spices
+aluminium phosphide,group:oil seeds,Hydrogen Phosphide (46),none,,
+aluminium phosphide,rice,Hydrogen Phosphide (46),group,0.1,Cereal grains (group)
+aluminium phosphide,group:processed food,Hydrogen Phosphide (46),not_looked_up,,
+benzpyrimoxan,rice,,none,,
+bifenazate,grape,Bifenazate (219),commodity,0.7,Grapes
+broflanilide,chilli,Broflanilide (326),none,,
+broflanilide,brinjal,Broflanilide (326),none,,
+broflanilide,tomato,Broflanilide (326),none,,
+broflanilide,soybean,Broflanilide (326),none,,
+broflanilide,pigeon pea,Broflanilide (326),none,,
+broflanilide,cabbage,Broflanilide (326),commodity,2.0,"Cabbages, head"
+broflanilide,okra,Broflanilide (326),none,,
+broflanilide,maize,Broflanilide (326),group,0.001,Cereal grains (group)
+broflanilide,cottonseed,Broflanilide (326),none,,
+broflanilide,pomegranate,Broflanilide (326),none,,
+bromadiolone,rice,,none,,
+bromadiolone,wheat,,none,,
+bromadiolone,chickpea,,none,,
+bromadiolone,groundnut,,none,,
+bromadiolone,sugarcane,,none,,
+bromadiolone,coconut,,none,,
+carbofuran,tea,,none,,
+carbosulfan,cumin,,none,,
+carbosulfan,brinjal,,none,,
+carbosulfan,cottonseed,,none,,
+chlorantraniliprole,green gram,Chlorantraniliprole (230),subgroup,0.3,Dry beans (subgroup)
+chlorfenapyr,pigeon pea,Chlorfenapyr (254),none,,
+chlorfenapyr,cottonseed,Chlorfenapyr (254),none,,
+chlorfenapyr,chickpea,Chlorfenapyr (254),none,,
+chlorfenapyr,brinjal,Chlorfenapyr (254),none,,
+chlorfenapyr,soybean,Chlorfenapyr (254),commodity,0.08,Soya bean (dry)
+chlorfluazuron,soybean,,none,,
+chlorfluazuron,chilli,,none,,
+chlorfluazuron,tomato,,none,,
+chlorpyrifos,sugarcane,,none,,
+chlorpyrifos,groundnut,,none,,
+chlorpyrifos,mustard,,none,,
+clothianidin,okra,Clothianidin (238),group,0.05,"Fruiting vegetables, other than cucurbits (group)"
+clothianidin,grape,Clothianidin (238),commodity,0.7,Grapes
+clothianidin,groundnut,Clothianidin (238),group,0.02,Oilseeds and oilfruits (group)
+cyantraniliprole,bitter gourd,Cyantraniliprole (263),group,0.3,"Fruiting vegetables, cucurbits (group)"
+cyantraniliprole,ridge gourd,Cyantraniliprole (263),group,0.3,"Fruiting vegetables, cucurbits (group)"
+cyantraniliprole,watermelon,Cyantraniliprole (263),group,0.3,"Fruiting vegetables, cucurbits (group)"
+cyantraniliprole,potato,Cyantraniliprole (263),commodity,0.05,Potato
+cyantraniliprole,capsicum,Cyantraniliprole (263),group,0.5,"Fruiting vegetables, other than cucurbits (group)"
+cyantraniliprole,group:citrus,Cyantraniliprole (263),commodity,0.7,Citrus fruits (group)
+cyantraniliprole,cucumber,Cyantraniliprole (263),group,0.3,"Fruiting vegetables, cucurbits (group)"
+cyantraniliprole,maize,Cyantraniliprole (263),commodity,0.01,Maize
+cyclaniliprole,chickpea,Cyclaniliprole (296),none,,
+cyclaniliprole,soybean,Cyclaniliprole (296),none,,
+cyclaniliprole,maize,Cyclaniliprole (296),none,,
+cyclaniliprole,sugarcane,Cyclaniliprole (296),none,,
+cyclaniliprole,rice,Cyclaniliprole (296),none,,
+cyclobutrifluram,banana,Cyclobutrifluram (339),commodity,0.01,Banana
+cyclobutrifluram,okra,Cyclobutrifluram (339),none,,
+cyclobutrifluram,cucumber,Cyclobutrifluram (339),none,,
+cyclobutrifluram,tomato,Cyclobutrifluram (339),none,,
+cyenopyrafen,apple,,none,,
+cyenopyrafen,chilli,,none,,
+cyenopyrafen,brinjal,,none,,
+dazomet,tomato,,none,,
+deltamethrin,onion,Deltamethrin (135),commodity,0.05,"Onion, bulb"
+diafenthiuron,potato,,none,,
+diafenthiuron,soybean,,none,,
+diafenthiuron,watermelon,,none,,
+diafenthiuron,okra,,none,,
+diafenthiuron,tomato,,none,,
+dimethoate,pearl millet,Dimethoate (27),none,,
+dimethoate,cottonseed,Dimethoate (27),none,,
+dimethoate,maize,Dimethoate (27),none,,
+dimethoate,sorghum,Dimethoate (27),none,,
+dimethoate,safflower,Dimethoate (27),none,,
+dimpropyridaz,brinjal,,none,,
+dimpropyridaz,cottonseed,,none,,
+dimpropyridaz,cucumber,,none,,
+dimpropyridaz,tomato,,none,,
+dimpropyridaz,chilli,,none,,
+dinotefuran,brinjal,Dinotefuran (255),group,0.5,"Fruiting vegetables, other than cucurbits (group)"
+emamectin benzoate,cabbage,Emamectin benzoate (247),none,,
+emamectin benzoate,chilli,Emamectin benzoate (247),commodity,0.2,"Peppers chili, dried"
+emamectin benzoate,brinjal,Emamectin benzoate (247),group,0.02,"Fruiting vegetables, other than cucurbits (group)"
+emamectin benzoate,pigeon pea,Emamectin benzoate (247),none,,
+emamectin benzoate,chickpea,Emamectin benzoate (247),none,,
+emamectin benzoate,grape,Emamectin benzoate (247),commodity,0.03,Grapes
+emamectin benzoate,rice,Emamectin benzoate (247),none,,
+emamectin benzoate,soybean,Emamectin benzoate (247),commodity,0.001,Soya bean (dry)
+ethylene dichloride,group:food grains,,none,,
+carbon tetrachloride,group:food grains,,none,,
+etoxazole,apple,Etoxazole (241),group,0.07,Pome fruits (group)
+fenmezoditiaz,rice,,none,,
+fenpyroximate,cottonseed,Fenpyroximate (193),none,,
+fenpyroximate,coconut,Fenpyroximate (193),group,0.05,Tree nuts (group)
+flocoumafen,rice,,none,,
+flocoumafen,soybean,,none,,
+flocoumafen,coconut,,none,,
+flonicamid,okra,Flonicamid (282),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
+flonicamid,brinjal,Flonicamid (282),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
+flonicamid,mango,Flonicamid (282),none,,
+flonicamid,tomato,Flonicamid (282),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
+flonicamid,chilli,Flonicamid (282),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
+flonicamid,soybean,Flonicamid (282),none,,
+flonicamid,potato,Flonicamid (282),commodity,0.015,Potato
+flometoquin,cabbage,,none,,
+flometoquin,chilli,,none,,
+flubendiamide,groundnut,Flubendiamide (242),group,0.04,Oilseeds and oilfruits (group)
+flubendiamide,sugarcane,Flubendiamide (242),none,,
+flubendiamide,maize,Flubendiamide (242),commodity,0.02,Maize
+flubendiamide,okra,Flubendiamide (242),none,,
+flubendiamide,gherkin,Flubendiamide (242),group,0.2,"Fruiting vegetables, cucurbits (group)"
+flubendiamide,cardamom,Flubendiamide (242),none,,
+fluensulfone,tomato,Fluensulfone (265),group,0.7,"Fruiting vegetables, other than cucurbits (group)"
+fluensulfone,cucumber,Fluensulfone (265),commodity,0.7,Cucumber
+fluensulfone,okra,Fluensulfone (265),group,0.7,"Fruiting vegetables, other than cucurbits (group)"
+fluensulfone,pomegranate,Fluensulfone (265),none,,
+diflovidazin,brinjal,,none,,
+diflovidazin,tea,,none,,
+fluopyram,tomato,Fluopyram (243),subgroup,0.5,Tomatoes (subgroup)
+fluopyram,cucumber,Fluopyram (243),commodity,0.5,Cucumber
+flupyradifurone,tea,Flupyradifurone (285),none,,
+flupyrimin,rice,,none,,
+fluxametamide,brinjal,,none,,
+fluxametamide,cabbage,,none,,
+fluxametamide,chilli,,none,,
+fluxametamide,okra,,none,,
+fluxametamide,pigeon pea,,none,,
+fluxametamide,tomato,,none,,
+hexythiazox,grape,Hexythiazox (176),commodity,1.0,Grapes
+hexythiazox,brinjal,Hexythiazox (176),commodity,0.1,Eggplant
+hexythiazox,okra,Hexythiazox (176),none,,
+imidacloprid,potato,Imidacloprid (206),group,0.5,Root and tuber vegetables (group)
+imidacloprid,sorghum,Imidacloprid (206),group,0.05,Cereal grains (group)
+imidacloprid,pearl millet,Imidacloprid (206),group,0.05,Cereal grains (group)
+imidacloprid,maize,Imidacloprid (206),group,0.05,Cereal grains (group)
+imidacloprid,wheat,Imidacloprid (206),group,0.05,Cereal grains (group)
+imidacloprid,pea,Imidacloprid (206),commodity,5.0,Peas (pods and succulent=immature seeds)
+imidacloprid,chickpea,Imidacloprid (206),group,2.0,Pulses (group)
+imidacloprid,black gram,Imidacloprid (206),group,2.0,Pulses (group)
+imidacloprid,cumin,Imidacloprid (206),none,,
+imidacloprid,mustard,Imidacloprid (206),commodity,0.05,Rape seed
+imidacloprid,tea,Imidacloprid (206),commodity,50.0,"Tea, green, black (black, fermented and dried)"
+isocycloseram,brinjal,Isocycloseram (334),commodity,0.3,Eggplant
+isocycloseram,cabbage,Isocycloseram (334),commodity,4.0,"Cabbages, head"
+isocycloseram,chilli,Isocycloseram (334),commodity,0.6,Peppers chili
+isocycloseram,cottonseed,Isocycloseram (334),commodity,0.5,Cotton seed
+isocycloseram,pigeon pea,Isocycloseram (334),none,,
+isocycloseram,groundnut,Isocycloseram (334),none,,
+isocycloseram,soybean,Isocycloseram (334),commodity,0.15,Soya bean (dry)
+isocycloseram,rice,Isocycloseram (334),none,,
+isocycloseram,maize,Isocycloseram (334),commodity,0.01,Maize
+lambda-cyhalothrin,pomegranate,Cyhalothrin (includes lambda-cyhalothrin) (146),none,,
+lambda-cyhalothrin,cardamom,Cyhalothrin (includes lambda-cyhalothrin) (146),commodity,2.0,Cardamom
+metaldehyde,group:citrus,,none,,
+metaldehyde,rice,,none,,
+metaldehyde,tea,,none,,
+metaldehyde,group:vegetables,,none,,
+methoxyfenozide,groundnut,Methoxyfenozide (209),commodity,0.03,Peanut
+methoxyfenozide,sugarcane,Methoxyfenozide (209),commodity,0.015,Sugar cane
+methyl bromide,group:food grains,,none,,
+methyl bromide,group:dry fruits,,none,,
+methyl bromide,group:nuts,,none,,
+methyl bromide,group:spices,,none,,
+methyl bromide,group:oil seeds,,none,,
+nitenpyram,cottonseed,,none,,
+nitenpyram,rice,,none,,
+oxydemeton-methyl,groundnut,Oxydemeton-Methyl (166),none,,
+oxydemeton-methyl,mustard,Oxydemeton-Methyl (166),none,,
+oxydemeton-methyl,sesame,Oxydemeton-Methyl (166),none,,
+oxydemeton-methyl,okra,Oxydemeton-Methyl (166),none,,
+oxydemeton-methyl,onion,Oxydemeton-Methyl (166),none,,
+oxydemeton-methyl,tomato,Oxydemeton-Methyl (166),none,,
+oxydemeton-methyl,potato,Oxydemeton-Methyl (166),commodity,0.01,Potato
+oxydemeton-methyl,apple,Oxydemeton-Methyl (166),none,,
+oxydemeton-methyl,banana,Oxydemeton-Methyl (166),none,,
+oxydemeton-methyl,mango,Oxydemeton-Methyl (166),none,,
+oxydemeton-methyl,peach,Oxydemeton-Methyl (166),none,,
+oxydemeton-methyl,coffee,Oxydemeton-Methyl (166),none,,
+phosalone,barley,Phosalone (60),none,,
+phosalone,sorghum,Phosalone (60),none,,
+phosalone,tea,Phosalone (60),none,,
+phosmet,chilli,Phosmet (103),none,,
+phosmet,rice,Phosmet (103),none,,
+phosmet,cottonseed,Phosmet (103),commodity,0.05,Cotton seed
+phosmet,apple,Phosmet (103),group,3.0,Pome fruits (group)
+profenofos,chilli,Profenofos (171),commodity,3.0,Peppers chili
+profenofos,onion,Profenofos (171),none,,
+pymetrozine,mango,,none,,
+pyrifluquinazon,cottonseed,,none,,
+pyridaben,tea,,none,,
+pyridaben,cottonseed,,none,,
+pyridaben,chilli,,none,,
+pyridaben,brinjal,,none,,
+pyridaben,apple,,none,,
+pyridalyl,maize,,none,,
+quinalphos,okra,,none,,
+quinalphos,tomato,,none,,
+quinalphos,groundnut,,none,,
+quinalphos,wheat,,none,,
+quinalphos,black gram,,none,,
+quinalphos,french bean,,none,,
+quinalphos,mustard,,none,,
+quinalphos,sesame,,none,,
+quinalphos,apple,,none,,
+quinalphos,banana,,none,,
+quinalphos,pomegranate,,none,,
+quinalphos,safflower,,none,,
+spinetoram,okra,Spinetoram (233),none,,
+spinetoram,brinjal,Spinetoram (233),none,,
+spinetoram,chickpea,Spinetoram (233),none,,
+spinetoram,pigeon pea,Spinetoram (233),none,,
+spinetoram,grape,Spinetoram (233),commodity,0.3,Grapes
+spinetoram,rice,Spinetoram (233),commodity,0.02,"Rice, husked"
+spinetoram,tomato,Spinetoram (233),commodity,0.06,Tomato
+spinetoram,mango,Spinetoram (233),commodity,0.01,Mango
+spinetoram,maize,Spinetoram (233),commodity,0.01,Maize
+spinosad,brinjal,Spinosad (203),none,,
+spinosad,grape,Spinosad (203),commodity,0.5,Grapes
+spirotetramat,grape,Spirotetramat (234),commodity,2.0,Grapes
+spirotetramat,cottonseed,Spirotetramat (234),commodity,0.4,Cotton seed
+spirotetramat,group:citrus,Spirotetramat (234),commodity,0.5,Citrus fruits (group)
+spirotetramat,cabbage,Spirotetramat (234),commodity,2.0,"Cabbages, head"
+tebufenpyrad,tea,,none,,
+tebufenpyrad,tomato,,none,,
+tetraniliprole,rice,Tetraniliprole (324),commodity,0.02,"Rice, husked"
+tetraniliprole,soybean,Tetraniliprole (324),commodity,0.2,Soya bean (dry)
+tetraniliprole,tomato,Tetraniliprole (324),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
+tetraniliprole,maize,Tetraniliprole (324),subgroup,0.015,Maize cereals (subgroup)
+thiamethoxam,sorghum,Thiamethoxam (245),commodity,0.6,Sorghum grain
+thiamethoxam,sunflower,Thiamethoxam (245),group,0.02,Oilseeds and oilfruits (group)
+thiamethoxam,grape,Thiamethoxam (245),group,0.5,Berries and other small fruits
+tolfenpyrad,cottonseed,Tolfenpyrad (269),none,,
+tolfenpyrad,cumin,Tolfenpyrad (269),none,,
+tolfenpyrad,chilli,Tolfenpyrad (269),commodity,5.0,"Peppers chili, dried"
+tolfenpyrad,mango,Tolfenpyrad (269),none,,
+tolfenpyrad,onion,Tolfenpyrad (269),subgroup,0.09,Bulb onions (subgroup)
+tolfenpyrad,pomegranate,Tolfenpyrad (269),none,,
+triflumezopyrim,rice,Triflumezopyrim (303),commodity,0.2,Rice
+triflumezopyrim,mango,Triflumezopyrim (303),none,,
+acephate,maize,Acephate (95),none,,
+cypermethrin,maize,Cypermethrins (including alpha- and zeta- cypermethrin) (118),group,0.3,Cereal grains (group)
+acephate,sugarcane,Acephate (95),none,,
+acetamiprid,tomato,Acetamiprid (246),group,0.2,"Fruiting vegetables, other than cucurbits (group)"
+acetamiprid,maize,Acetamiprid (246),none,,
+azoxystrobin,okra,Azoxystrobin (229),group,3.0,"Fruiting vegetables, other than cucurbits (group)"
+tebuconazole,okra,Tebuconazole (189),none,,
+beta-cyfluthrin,chilli,Cyfluthrin/beta-cyfluthrin (157),commodity,1.0,"Peppers chili, dried"
+beta-cyfluthrin,cucumber,Cyfluthrin/beta-cyfluthrin (157),none,,
+beta-cyfluthrin,wheat,Cyfluthrin/beta-cyfluthrin (157),none,,
+beta-cyfluthrin,cashew,Cyfluthrin/beta-cyfluthrin (157),none,,
+imidacloprid,cashew,Imidacloprid (206),group,0.01,Tree nuts (group)
+beta-cyfluthrin,tea,Cyfluthrin/beta-cyfluthrin (157),none,,
+bifenthrin,groundnut,Bifenthrin (178),commodity,0.05,Peanut
+acephate,okra,Acephate (95),none,,
+cartap hydrochloride,soybean,,none,,
+fipronil,soybean,Fipronil (202),commodity,0.002,Soya bean (dry)
+emamectin benzoate,maize,Emamectin benzoate (247),none,,
+fipronil,tomato,Fipronil (202),subgroup,0.004,Tomatoes (subgroup)
+emamectin benzoate,tomato,Emamectin benzoate (247),group,0.02,"Fruiting vegetables, other than cucurbits (group)"
+lambda-cyhalothrin,cabbage,Cyhalothrin (includes lambda-cyhalothrin) (146),commodity,0.3,"Cabbages, head"
+lambda-cyhalothrin,black gram,Cyhalothrin (includes lambda-cyhalothrin) (146),group,0.05,Pulses (group)
+chlorantraniliprole,pomegranate,Chlorantraniliprole (230),commodity,0.4,Pomegranate
+chlorantraniliprole,grape,Chlorantraniliprole (230),group,1.0,Berries and other small fruits
+novaluron,maize,Novaluron (217),none,,
+novaluron,brinjal,Novaluron (217),group,0.7,"Fruiting vegetables, other than cucurbits (group)"
+clothianidin,brinjal,Clothianidin (238),group,0.05,"Fruiting vegetables, other than cucurbits (group)"
+cyantraniliprole,rice,Cyantraniliprole (263),commodity,0.01,"Rice, husked"
+lufenuron,rice,Lufenuron (286),none,,
+lufenuron,tomato,Lufenuron (286),commodity,0.4,Tomato
+lufenuron,maize,Lufenuron (286),commodity,0.01,Maize
+quinalphos,brinjal,,none,,
+bifenthrin,chilli,Bifenthrin (178),commodity,4.0,"Peppers chili, dried"
+dinotefuran,chilli,Dinotefuran (255),commodity,5.0,"Peppers chili, dried"
+emamectin benzoate,cauliflower,Emamectin benzoate (247),subgroup,0.007,Flowerhead brassicas (subgroup)
+lufenuron,tea,Lufenuron (286),none,,
+lufenuron,brinjal,Lufenuron (286),none,,
+permethrin,maize,Permethrin (120),group,2.0,Cereal grains (group)
+profenofos,maize,Profenofos (171),none,,
+emamectin benzoate,green gram,Emamectin benzoate (247),none,,
+thiamethoxam,green gram,Thiamethoxam (245),group,0.04,Pulses (group)
+cypermethrin,chilli,Cypermethrins (including alpha- and zeta- cypermethrin) (118),commodity,2.0,Peppers chili
+ethiprole,rice,Ethiprole (304),commodity,3.0,Rice
+abamectin,tea,Abamectin (177),none,,
+abamectin,brinjal,Abamectin (177),commodity,0.05,Eggplant
+bifenthrin,tomato,Bifenthrin (178),commodity,0.3,Tomato
+fenazaquin,cottonseed,Fenazaquin (297),none,,
+flubendiamide,cucumber,Flubendiamide (242),group,0.2,"Fruiting vegetables, cucurbits (group)"
+deltamethrin,cucumber,Deltamethrin (135),group,0.2,"Fruiting vegetables, cucurbits (group)"
+hexaconazole,tomato,,none,,
+kresoxim-methyl,rice,Kresoxim-Methyl (199),none,,
+kresoxim-methyl,tomato,Kresoxim-Methyl (199),none,,
+fipronil,groundnut,Fipronil (202),none,,
+fipronil,okra,Fipronil (202),none,,
+abamectin,okra,Abamectin (177),none,,
+bifenthrin,brinjal,Bifenthrin (178),subgroup,0.4,Eggplants (subgroup)
+carboxin,wheat,,none,,
+hexaconazole,wheat,,none,,
+clothianidin,chilli,Clothianidin (238),commodity,0.5,"Peppers chili, dried"
+lufenuron,soybean,Lufenuron (286),commodity,0.01,Soya bean (dry)
+methoxyfenozide,chickpea,Methoxyfenozide (209),none,,
+methoxyfenozide,chilli,Methoxyfenozide (209),commodity,20.0,"Peppers chili, dried"
+methoxyfenozide,rice,Methoxyfenozide (209),none,,
+novaluron,pigeon pea,Novaluron (217),none,,
+novaluron,rice,Novaluron (217),commodity,5.0,Rice
+novaluron,soybean,Novaluron (217),none,,
+novaluron,black gram,Novaluron (217),none,,
+indoxacarb,black gram,Indoxacarb (216),subgroup,0.09,Dry beans (subgroup)
+novaluron,groundnut,Novaluron (217),none,,
+indoxacarb,groundnut,Indoxacarb (216),commodity,0.02,Peanut
+profenofos,sugarcane,Profenofos (171),none,,
+cypermethrin,sugarcane,Cypermethrins (including alpha- and zeta- cypermethrin) (118),commodity,0.2,Sugar cane
+profenofos,rice,Profenofos (171),none,,
+phenthoate,chilli,Phenthoate (128),none,,
+profenofos,brinjal,Profenofos (171),none,,
+fenpyroximate,brinjal,Fenpyroximate (193),none,,
+propargite,okra,Propargite (113),none,,
+bifenthrin,okra,Bifenthrin (178),none,,
+propargite,tomato,Propargite (113),commodity,2.0,Tomato
+pyraclostrobin,groundnut,Pyraclostrobin (210),commodity,0.02,"Peanut, whole"
+thiram,groundnut,Dithiocarbamates (105),commodity,0.1,Peanut
+pyriproxyfen,soybean,Pyriproxyfen (200),none,,
+pyriproxyfen,green gram,Pyriproxyfen (200),none,,
+bifenthrin,green gram,Bifenthrin (178),group,0.3,Pulses (group)
+spinetoram,cabbage,Spinetoram (233),group,0.3,Brassica vegetables (except Brassica leafy vegetables) (group)
+methoxyfenozide,cabbage,Methoxyfenozide (209),commodity,7.0,"Cabbages, head"
+spinetoram,cauliflower,Spinetoram (233),group,0.3,Brassica vegetables (except Brassica leafy vegetables) (group)
+methoxyfenozide,cauliflower,Methoxyfenozide (209),none,,
+spinetoram,black gram,Spinetoram (233),none,,
+methoxyfenozide,black gram,Methoxyfenozide (209),none,,
+spirotetramat,mango,Spirotetramat (234),commodity,0.3,Mango
+spiropidion,tomato,Spiropidion (323),commodity,0.8,Tomato
+spiropidion,cottonseed,Spiropidion (323),none,,
+tetraniliprole,sugarcane,Tetraniliprole (324),none,,
+tetraniliprole,okra,Tetraniliprole (324),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
+tetraniliprole,cabbage,Tetraniliprole (324),commodity,2.0,"Cabbages, head"
+tetraniliprole,chilli,Tetraniliprole (324),commodity,4.0,"Peppers chili, dried"
+tetraniliprole,brinjal,Tetraniliprole (324),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
+spirotetramat,tomato,Spirotetramat (234),group,1.0,"Fruiting vegetables, other than cucurbits (group)"
+lambda-cyhalothrin,group:citrus,Cyhalothrin (includes lambda-cyhalothrin) (146),commodity,0.2,Citrus fruits (group)
+tolfenpyrad,rice,Tolfenpyrad (269),none,,
+tolfenpyrad,cauliflower,Tolfenpyrad (269),none,,
+tolfenpyrad,brinjal,Tolfenpyrad (269),none,,
+amisulbrom,potato,,none,,
+amisulbrom,grape,,none,,
+azoxystrobin,pomegranate,Azoxystrobin (229),none,,
+aureofungin,rice,,none,,
+aureofungin,grape,,none,,
+aureofungin,group:citrus,,none,,
+aureofungin,apple,,none,,
+aureofungin,potato,,none,,
+bupirimate,apple,,none,,
+bupirimate,grape,,none,,
+bupirimate,chilli,,none,,
+bupirimate,watermelon,,none,,
+carboxin,barley,,none,,
+carboxin,cottonseed,,none,,
+chlorothalonil,apple,Chlorothalonil (81),none,,
+chlorothalonil,grape,Chlorothalonil (81),commodity,3.0,Grapes
+chlorothalonil,chilli,Chlorothalonil (81),commodity,70.0,"Peppers chili, dried"
+chlorothalonil,cauliflower,Chlorothalonil (81),subgroup,5.0,"Flowerhead brassicas (includes Broccoli: Broccoli, Chinese and cauliflower)"
+chlorothalonil,watermelon,Chlorothalonil (81),none,,
+copper oxychloride,grape,,none,,
+copper oxychloride,mango,,none,,
+copper oxychloride,group:citrus,,none,,
+copper oxychloride,chilli,,none,,
+copper oxychloride,betel leaf,,none,,
+copper oxychloride,banana,,none,,
+copper oxychloride,coffee,,none,,
+copper oxychloride,potato,,none,,
+copper oxychloride,tomato,,none,,
+copper oxychloride,coconut,,none,,
+copper oxychloride,cardamom,,none,,
+copper hydroxide,potato,,none,,
+copper hydroxide,grape,,none,,
+copper hydroxide,chilli,,none,,
+copper hydroxide,rice,,none,,
+copper hydroxide,tomato,,none,,
+copper hydroxide,tea,,none,,
+copper hydroxide,cucumber,,none,,
+copper sulfate,tomato,,none,,
+copper sulfate,potato,,none,,
+copper sulfate,chilli,,none,,
+copper sulfate,grape,,none,,
+copper sulfate,rice,,none,,
+copper sulfate,pomegranate,,none,,
+copper sulfate,apple,,none,,
+cyflufenamid,chilli,,none,,
+cyflufenamid,grape,,none,,
+cyflufenamid,black gram,,none,,
+cyclobutrifluram,groundnut,Cyclobutrifluram (339),none,,
+cyclobutrifluram,rice,Cyclobutrifluram (339),none,,
+difenoconazole,cumin,Difenoconazole (224),none,,
+difenoconazole,onion,Difenoconazole (224),commodity,0.1,"Onion, bulb"
+difenoconazole,groundnut,Difenoconazole (224),commodity,0.01,Peanut
+ethaboxam,potato,,none,,
+ethaboxam,grape,,none,,
+fludioxonil,mango,Fludioxonil (211),commodity,7.0,Mango
+fludioxonil,group:citrus,Fludioxonil (211),commodity,10.0,Citrus fruits (group)
+fludioxonil,apple,Fludioxonil (211),group,5.0,Pome fruits (group)
+fluoxapiprolin,grape,Fluoxapiprolin (342),commodity,0.15,Grapes
+fluoxapiprolin,cucumber,Fluoxapiprolin (342),none,,
+fluoxapiprolin,tomato,Fluoxapiprolin (342),commodity,0.1,Tomato
+fluxapyroxad,sorghum,Fluxapyroxad (256),commodity,0.7,Sorghum grain
+fluxapyroxad,soybean,Fluxapyroxad (256),commodity,0.15,Soya bean (dry)
+fluxapyroxad,cottonseed,Fluxapyroxad (256),commodity,0.5,Cotton seed
+flutriafol,rice,Flutriafol (248),commodity,4.0,Rice
+hexaconazole,coffee,,none,,
+kasugamycin,cabbage,,none,,
+kasugamycin,chilli,,none,,
+kasugamycin,potato,,none,,
+iprobenfos,chilli,,none,,
+iprobenfos,tomato,,none,,
+iprobenfos,potato,,none,,
+iprobenfos,onion,,none,,
+iprobenfos,pomegranate,,none,,
+iprobenfos,grape,,none,,
+kresoxim-methyl,grape,Kresoxim-Methyl (199),commodity,1.5,Grapes
+kresoxim-methyl,tea,Kresoxim-Methyl (199),none,,
+kresoxim-methyl,apple,Kresoxim-Methyl (199),group,0.15,Pome fruits (group)
+lime sulfur,apple,,none,,
+lime sulfur,cherry,,none,,
+lime sulfur,grape,,none,,
+lime sulfur,pear,,none,,
+lime sulfur,plum,,none,,
+lime sulfur,bean,,none,,
+lime sulfur,peach,,none,,
+mancozeb,tomato,Dithiocarbamates (105),commodity,2.0,Tomato
+mandipropamid,cucumber,Mandipropamid (231),subgroup,0.2,"Fruiting vegetables, cucurbits - cucumbers and summer squashes (subgroup)"
+mandipropamid,watermelon,Mandipropamid (231),subgroup,0.4,"Fruiting vegetables, cucurbits – melons, pumpkins and winter squashes (subgroup)"
+mandipropamid,bitter gourd,Mandipropamid (231),subgroup,0.2,"Fruiting vegetables, cucurbits - cucumbers and summer squashes (subgroup)"
+meptyldinocap,grape,Meptyldinocap (244),commodity,0.2,Grapes
+meptyldinocap,chilli,Meptyldinocap (244),none,,
+meptyldinocap,mango,Meptyldinocap (244),none,,
+meptyldinocap,pea,Meptyldinocap (244),none,,
+metalaxyl-m,maize,Metalaxyl (138),none,,
+metalaxyl-m,pearl millet,Metalaxyl (138),none,,
+metalaxyl-m,sorghum,Metalaxyl (138),none,,
+metalaxyl-m,sunflower,Metalaxyl (138),commodity,0.01,Sunflower seed
+metalaxyl-m,ginger,Metalaxyl (138),none,,
+metalaxyl,sunflower,Metalaxyl (138),commodity,0.01,Sunflower seed
+metalaxyl,mustard,Metalaxyl (138),none,,
+metiram,mango,Dithiocarbamates (105),commodity,2.0,Mango
+metiram,soybean,Dithiocarbamates (105),commodity,0.3,Soya bean (dry)
+metrafenone,mango,Metrafenone (278),none,,
+metrafenone,apple,Metrafenone (278),group,1.0,Pome fruits (group)
+metrafenone,cucumber,Metrafenone (278),group,0.5,"Fruiting vegetables, cucurbits (group)"
+metrafenone,chilli,Metrafenone (278),commodity,2.0,Peppers chili
+oxathiapiprolin,potato,Oxathiapiprolin (291),subgroup,0.04,Tuberous and corm vegetables (subgroup)
+oxathiapiprolin,grape,Oxathiapiprolin (291),commodity,0.9,Grapes
+penconazole,green gram,Penconazole (182),none,,
+penflufen,potato,,none,,
+penflufen,rice,,none,,
+pencycuron,potato,,none,,
+picarbutrazox,tomato,,none,,
+picarbutrazox,grape,,none,,
+picarbutrazox,potato,,none,,
+polyoxorim-zinc,grape,,none,,
+polyoxorim-zinc,rice,,none,,
+polyoxorim-zinc,chilli,,none,,
+prochloraz,rice,Prochloraz (142),none,,
+propiconazole,cottonseed,Propiconazole (160),none,,
+propineb,cottonseed,Dithiocarbamates (105),commodity,0.4,Cotton seed
+pyriofenone,grape,Pyriofenone (310),subgroup,0.8,Small fruit vine climbing (subgroup)
+pyriofenone,chilli,Pyriofenone (310),none,,
+streptomycin,apple,,none,,
+tetracycline,apple,,none,,
+streptomycin,bean,,none,,
+tetracycline,bean,,none,,
+streptomycin,group:citrus,,none,,
+tetracycline,group:citrus,,none,,
+streptomycin,potato,,none,,
+tetracycline,potato,,none,,
+streptomycin,tomato,,none,,
+tetracycline,tomato,,none,,
+streptomycin,rice,,none,,
+tetracycline,rice,,none,,
+streptomycin,tea,,none,,
+tetracycline,tea,,none,,
+streptomycin,cottonseed,,none,,
+tetracycline,cottonseed,,none,,
+streptomycin,chilli,,none,,
+tetracycline,chilli,,none,,
+sulfur,bean,,none,,
+sulfur,cumin,,none,,
+sulfur,grape,,none,,
+sulfur,groundnut,,none,,
+sulfur,mango,,none,,
+sulfur,poppy,,none,,
+sulfur,pea,,none,,
+sulfur,chilli,,none,,
+sulfur,apple,,none,,
+sulfur,cowpea,,none,,
+sulfur,green gram,,none,,
+sulfur,black gram,,none,,
+sulfur,sorghum,,none,,
+sulfur,okra,,none,,
+sulfur,group:citrus,,none,,
+sulfur,cluster bean,,none,,
+sulfur,wheat,,none,,
+sulfur,coriander,,none,,
+tebuconazole,chickpea,Tebuconazole (189),none,,
+tebuconazole,cumin,Tebuconazole (189),commodity,0.9,Cumin seed
+tebuconazole,coffee,Tebuconazole (189),commodity,0.4,Coffee beans
+tebuconazole,pomegranate,Tebuconazole (189),none,,
+tetraconazole,grape,,none,,
+tetraconazole,mango,,none,,
+tetraconazole,tea,,none,,
+tetraconazole,cucumber,,none,,
+tetraconazole,cottonseed,,none,,
+thifluzamide,tomato,,none,,
+thifluzamide,potato,,none,,
+thiophanate-methyl,tomato,Thiophanate-Methyl (77),none,,
+thiophanate-methyl,rice,Thiophanate-Methyl (77),none,,
+thiophanate-methyl,cottonseed,Thiophanate-Methyl (77),none,,
+thiophanate-methyl,soybean,Thiophanate-Methyl (77),none,,
+thiophanate-methyl,chilli,Thiophanate-Methyl (77),none,,
+thiophanate-methyl,groundnut,Thiophanate-Methyl (77),none,,
+thiram,cottonseed,Dithiocarbamates (105),commodity,0.4,Cotton seed
+copper sulfate tribasic,cucumber,,none,,
+copper sulfate tribasic,chilli,,none,,
+copper sulfate tribasic,rice,,none,,
+copper sulfate tribasic,grape,,none,,
+triflumizole,chilli,Triflumizole (270),none,,
+zineb,onion,Dithiocarbamates (105),commodity,0.5,"Onion, bulb"
+zineb,tomato,Dithiocarbamates (105),commodity,2.0,Tomato
+zineb,brinjal,Dithiocarbamates (105),none,,
+zineb,cucurbits,Dithiocarbamates (105),none,,
+zineb,cauliflower,Dithiocarbamates (105),none,,
+zineb,cumin,Dithiocarbamates (105),commodity,10.0,Cumin seed
+ziram,grape,Dithiocarbamates (105),commodity,5.0,Grapes
+ziram,apple,Dithiocarbamates (105),group,5.0,Pome fruits (group)
+ziram,tomato,Dithiocarbamates (105),commodity,2.0,Tomato
+zoxamide,grape,Zoxamide (227),commodity,5.0,Grapes
+boscalid,tomato,Boscalid (221),group,3.0,"Fruiting vegetables, other than cucurbits (group)"
+boscalid,chilli,Boscalid (221),commodity,10.0,"Peppers chili, dried"
+azoxystrobin,soybean,Azoxystrobin (229),commodity,0.5,Soya bean (dry)
+carbendazim,soybean,,none,,
+azoxystrobin,groundnut,Azoxystrobin (229),commodity,0.2,Peanut
+azoxystrobin,watermelon,Azoxystrobin (229),commodity,5.0,Watermelon
+chlorothalonil,cucumber,Chlorothalonil (81),commodity,3.0,Cucumber
+azoxystrobin,cauliflower,Azoxystrobin (229),group,5.0,Brassica vegetables (except Brassica leafy vegetables) (group)
+chlorothalonil,tomato,Chlorothalonil (81),commodity,5.0,Tomato
+cyproconazole,wheat,Cyproconazole (239),group,0.08,Cereal grains (group)
+cyproconazole,maize,Cyproconazole (239),none,,
+azoxystrobin,banana,Azoxystrobin (229),commodity,2.0,Banana
+cyproconazole,banana,Cyproconazole (239),none,,
+azoxystrobin,black gram,Azoxystrobin (229),group,0.07,Pulses (group)
+cyproconazole,black gram,Cyproconazole (239),subgroup,0.02,Dry beans (subgroup)
+azoxystrobin,cottonseed,Azoxystrobin (229),commodity,0.7,Cotton seed
+cyproconazole,cottonseed,Cyproconazole (239),none,,
+cyproconazole,rice,Cyproconazole (239),none,,
+cyproconazole,groundnut,Cyproconazole (239),none,,
+cyproconazole,soybean,Cyproconazole (239),commodity,0.07,Soya bean (dry)
+metalaxyl,tomato,Metalaxyl (138),subgroup,0.3,Tomatoes (subgroup)
+difenoconazole,cottonseed,Difenoconazole (224),commodity,0.4,Cotton seed
+azoxystrobin,turmeric,Azoxystrobin (229),none,,
+difenoconazole,turmeric,Difenoconazole (224),none,,
+azoxystrobin,sugarcane,Azoxystrobin (229),commodity,0.05,Sugar cane
+difenoconazole,sugarcane,Difenoconazole (224),none,,
+difenoconazole,black gram,Difenoconazole (224),subgroup,0.05,Dry beans (subgroup)
+difenoconazole,soybean,Difenoconazole (224),commodity,0.1,Soya bean (dry)
+azoxystrobin,coffee,Azoxystrobin (229),commodity,0.03,Coffee beans
+difenoconazole,coffee,Difenoconazole (224),commodity,0.01,Coffee beans
+difenoconazole,banana,Difenoconazole (224),commodity,0.1,Banana
+mancozeb,soybean,Dithiocarbamates (105),commodity,0.3,Soya bean (dry)
+cyproconazole,chilli,Cyproconazole (239),none,,
+tebuconazole,cucumber,Tebuconazole (189),commodity,0.2,Cucumber
+azoxystrobin,apple,Azoxystrobin (229),none,,
+tebuconazole,potato,Tebuconazole (189),none,,
+prochloraz,chilli,Prochloraz (142),none,,
+prochloraz,black gram,Prochloraz (142),none,,
+thiophanate-methyl,potato,Thiophanate-Methyl (77),none,,
+thiophanate-methyl,maize,Thiophanate-Methyl (77),none,,
+propiconazole,banana,Propiconazole (160),commodity,0.1,Banana
+benalaxyl-m,grape,Benalaxyl (155),commodity,0.3,Grapes
+benalaxyl,cucumber,Benalaxyl (155),none,,
+boscalid,apple,Boscalid (221),group,2.0,Pome fruits (group)
+boscalid,onion,Boscalid (221),group,5.0,Bulb vegetables (group)
+captan,cumin,Captan (7),none,,
+hexaconazole,cumin,,none,,
+hexaconazole,pomegranate,,none,,
+mancozeb,cottonseed,Dithiocarbamates (105),commodity,0.4,Cotton seed
+carboxin,soybean,,none,,
+thiram,soybean,Dithiocarbamates (105),commodity,0.3,Soya bean (dry)
+carboxin,groundnut,,none,,
+carboxin,pigeon pea,,none,,
+carboxin,potato,,none,,
+metalaxyl,potato,Metalaxyl (138),commodity,0.02,Potato
+copper sulfate,cucumber,,none,,
+copper sulfate,group:citrus,,none,,
+fluindapyr,rice,Fluindapyr (328),none,,
+fluopicolide,cardamom,Fluopicolide (235),none,,
+fluopicolide,onion,Fluopicolide (235),commodity,1.0,"Onion, bulb"
+propamocarb hydrochloride,onion,Propamocarb (148),commodity,2.0,"Onion, bulb"
+fluopicolide,potato,Fluopicolide (235),none,,
+propamocarb hydrochloride,potato,Propamocarb (148),commodity,0.3,Potato
+fluopicolide,tomato,Fluopicolide (235),group,1.0,"Fruiting vegetables, other than cucurbits (group)"
+propamocarb hydrochloride,tomato,Propamocarb (148),commodity,2.0,Tomato
+fluopicolide,cucumber,Fluopicolide (235),group,0.5,"Fruiting vegetables, cucurbits (group)"
+fluopyram,chilli,Fluopyram (243),commodity,30.0,"Peppers chili, dried"
+fluopyram,rice,Fluopyram (243),commodity,4.0,Rice
+fluopyram,apple,Fluopyram (243),group,0.5,Pome fruits (group)
+fluopyram,onion,Fluopyram (243),commodity,0.07,"Onion, bulb"
+fluopyram,mango,Fluopyram (243),commodity,1.0,Mango
+fluopyram,kidney bean,Fluopyram (243),subgroup,0.15,Dry beans (subgroup)
+tebuconazole,kidney bean,Tebuconazole (189),none,,
+fluopyram,pomegranate,Fluopyram (243),none,,
+trifloxystrobin,onion,Trifloxystrobin (213),none,,
+trifloxystrobin,rice,Trifloxystrobin (213),commodity,5.0,Rice
+fluopyram,okra,Fluopyram (243),none,,
+trifloxystrobin,okra,Trifloxystrobin (213),none,,
+fluoxapiprolin,potato,Fluoxapiprolin (342),commodity,0.01,Potato
+fluxapyroxad,chilli,Fluxapyroxad (256),commodity,6.0,"Peppers chili, dried"
+fluxapyroxad,pomegranate,Fluxapyroxad (256),none,,
+fluxapyroxad,tomato,Fluxapyroxad (256),group,0.6,"Fruiting vegetables, other than cucurbits (group)"
+fluxapyroxad,cucumber,Fluxapyroxad (256),group,0.2,"Fruiting vegetables, cucurbits (group)"
+difenoconazole,cucumber,Difenoconazole (224),commodity,0.2,Cucumber
+fluxapyroxad,mango,Fluxapyroxad (256),commodity,0.6,Mango
+pyraclostrobin,mango,Pyraclostrobin (210),commodity,0.6,Mango
+fluxapyroxad,onion,Fluxapyroxad (256),commodity,0.6,"Onion, bulb"
+fluxapyroxad,groundnut,Fluxapyroxad (256),commodity,0.01,Peanut
+fluxapyroxad,coffee,Fluxapyroxad (256),commodity,0.15,Coffee beans
+fluxapyroxad,maize,Fluxapyroxad (256),commodity,0.01,Maize
+fluxapyroxad,wheat,Fluxapyroxad (256),commodity,0.3,Wheat
+fluxapyroxad,cumin,Fluxapyroxad (256),none,,
+fluxapyroxad,banana,Fluxapyroxad (256),commodity,3.0,Banana
+hexaconazole,cottonseed,,none,,
+zineb,cottonseed,Dithiocarbamates (105),commodity,0.4,Cotton seed
+hexaconazole,maize,,none,,
+inpyrfluxam,rice,Inpyrfluxam (329),commodity,0.01,"Rice, husked"
+ipconazole,maize,,none,,
+ipconazole,groundnut,,none,,
+metalaxyl,groundnut,Metalaxyl (138),none,,
+ipconazole,cottonseed,,none,,
+metalaxyl,cottonseed,Metalaxyl (138),none,,
+ipconazole,soybean,,none,,
+metalaxyl,soybean,Metalaxyl (138),none,,
+ipflufenoquin,rice,,none,,
+iprovalicarb,potato,,none,,
+iprovalicarb,grape,,none,,
+iprovalicarb,tomato,,none,,
+iprovalicarb,pomegranate,,none,,
+iprovalicarb,cucumber,,none,,
+copper oxychloride,cucumber,,none,,
+isopyrazam,rice,Isopyrazam (249),none,,
+kasugamycin,grape,,none,,
+copper oxychloride,rice,,none,,
+kasugamycin,pomegranate,,none,,
+copper oxychloride,pomegranate,,none,,
+kresoxim-methyl,groundnut,Kresoxim-Methyl (199),none,,
+kresoxim-methyl,cumin,Kresoxim-Methyl (199),none,,
+chlorothalonil,cumin,Chlorothalonil (81),none,,
+mefentrifluconazole,groundnut,Mefentrifluconazole (320),commodity,0.01,Peanut
+mefentrifluconazole,soybean,Mefentrifluconazole (320),commodity,0.4,Soya bean (dry)
+mefentrifluconazole,cottonseed,Mefentrifluconazole (320),commodity,0.2,Cotton seed
+mefentrifluconazole,tomato,Mefentrifluconazole (320),subgroup,0.7,Tomatoes (subgroup)
+mefentrifluconazole,maize,Mefentrifluconazole (320),commodity,0.01,Maize
+mefentrifluconazole,chilli,Mefentrifluconazole (320),commodity,15.0,"Peppers chili, dried"
+mefentrifluconazole,rice,Mefentrifluconazole (320),commodity,5.0,Rice
+metalaxyl-m,pomegranate,Metalaxyl (138),none,,
+metalaxyl-m,group:citrus,Metalaxyl (138),commodity,5.0,Citrus fruits (group)
+chlorothalonil,group:citrus,Chlorothalonil (81),none,,
+chlorothalonil,ginger,Chlorothalonil (81),none,,
+metalaxyl-m,onion,Metalaxyl (138),commodity,0.03,"Onion, bulb"
+chlorothalonil,onion,Chlorothalonil (81),commodity,1.5,"Onion, bulb"
+metalaxyl,grape,Metalaxyl (138),commodity,1.5,Grapes
+metalaxyl,black pepper,Metalaxyl (138),commodity,2.0,"Pepper, black, white"
+metiram,bitter gourd,Dithiocarbamates (105),none,,
+pyraclostrobin,bitter gourd,Pyraclostrobin (210),group,0.5,"Fruiting vegetables, cucurbits (group)"
+oxathiapiprolin,tomato,Oxathiapiprolin (291),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
+oxathiapiprolin,cucumber,Oxathiapiprolin (291),group,0.2,"Fruiting vegetables, cucurbits (group)"
+oxathiapiprolin,black pepper,Oxathiapiprolin (291),none,,
+oxathiapiprolin,group:citrus,Oxathiapiprolin (291),commodity,0.05,Citrus fruits (group)
+penflufen,groundnut,,none,,
+trifloxystrobin,groundnut,Trifloxystrobin (213),commodity,0.02,Peanut
+penflufen,soybean,,none,,
+trifloxystrobin,soybean,Trifloxystrobin (213),commodity,0.05,Soya bean (dry)
+penflufen,chickpea,,none,,
+trifloxystrobin,chickpea,Trifloxystrobin (213),none,,
+picoxystrobin,potato,Picoxystrobin (258),none,,
+picoxystrobin,tomato,Picoxystrobin (258),none,,
+picoxystrobin,onion,Picoxystrobin (258),none,,
+propiconazole,onion,Propiconazole (160),none,,
+picoxystrobin,maize,Picoxystrobin (258),commodity,0.015,Maize
+propiconazole,maize,Propiconazole (160),commodity,0.05,Maize
+picoxystrobin,cottonseed,Picoxystrobin (258),commodity,2.0,Cotton seed
+prochloraz,groundnut,Prochloraz (142),none,,
+prochloraz,chickpea,Prochloraz (142),none,,
+tricyclazole,tomato,Tricyclazole (337),none,,
+propiconazole,black gram,Propiconazole (160),none,,
+propiconazole,mango,Propiconazole (160),none,,
+difenoconazole,mango,Difenoconazole (224),commodity,0.07,Mango
+pydiflumetofen,cottonseed,Pydiflumetofen (309),commodity,0.6,Cotton seed
+pydiflumetofen,soybean,Pydiflumetofen (309),subgroup,0.4,Dry beans (subgroup)
+pydiflumetofen,wheat,Pydiflumetofen (309),subgroup,0.4,"Wheat, similar grains, and pseudocereals without husks (subgroup)"
+pydiflumetofen,grape,Pydiflumetofen (309),subgroup,1.5,Small fruit vine climbing (subgroup)
+pydiflumetofen,chilli,Pydiflumetofen (309),commodity,5.0,"Peppers chili, dried"
+pydiflumetofen,tomato,Pydiflumetofen (309),group,0.5,"Fruiting vegetables, other than cucurbits (group)"
+pydiflumetofen,groundnut,Pydiflumetofen (309),commodity,0.05,Peanut
+epoxiconazole,groundnut,,none,,
+epoxiconazole,banana,,none,,
+sedaxane,rice,Sedaxane (259),group,0.01,Cereal grains (group)
+sedaxane,maize,Sedaxane (259),group,0.01,Cereal grains (group)
+fludioxonil,maize,Fludioxonil (211),group,0.05,Cereal grains (group)
+sedaxane,cottonseed,Sedaxane (259),none,,
+fludioxonil,cottonseed,Fludioxonil (211),commodity,0.05,Cotton seed
+sedaxane,wheat,Sedaxane (259),group,0.01,Cereal grains (group)
+fludioxonil,wheat,Fludioxonil (211),group,0.05,Cereal grains (group)
+sedaxane,potato,Sedaxane (259),commodity,0.02,Potato
+fludioxonil,potato,Fludioxonil (211),commodity,5.0,Potato
+sedaxane,soybean,Sedaxane (259),group,0.01,Pulses (group)
+fludioxonil,soybean,Fludioxonil (211),commodity,0.2,Soya bean (dry)
+sedaxane,chickpea,Sedaxane (259),group,0.01,Pulses (group)
+fludioxonil,chickpea,Fludioxonil (211),subgroup,0.3,Dry peas (subgroup)
+sulfur,potato,,none,,
+sulfur,tomato,,none,,
+sulfur,rice,,none,,
+sulfur,soybean,,none,,
+trifloxystrobin,cumin,Trifloxystrobin (213),none,,
+trifloxystrobin,coffee,Trifloxystrobin (213),commodity,0.015,Coffee beans
+tebuconazole,brinjal,Tebuconazole (189),commodity,0.1,Eggplant
+trifloxystrobin,brinjal,Trifloxystrobin (213),commodity,0.7,Eggplant
+tebuconazole,pea,Tebuconazole (189),none,,
+trifloxystrobin,pea,Trifloxystrobin (213),subgroup,1.5,Peas with pods (subgroup)
+tebuconazole,tea,Tebuconazole (189),none,,
+trifloxystrobin,tea,Trifloxystrobin (213),none,,
+trifloxystrobin,potato,Trifloxystrobin (213),commodity,0.02,Potato
+thiophanate-methyl,garlic,Thiophanate-Methyl (77),none,,
+pyraclostrobin,garlic,Pyraclostrobin (210),commodity,0.15,Garlic
+thiophanate-methyl,okra,Thiophanate-Methyl (77),none,,
+mepiquat chloride,rice,Mepiquat Chloride (336),none,,
+triticonazole,wheat,,none,,
+valifenalate,tomato,Valifenalate (318),commodity,0.4,Tomato
+valifenalate,potato,Valifenalate (318),none,,
+valifenalate,grape,Valifenalate (318),commodity,0.3,Grapes
+valifenalate,cucumber,Valifenalate (318),none,,
+beflubutamid,rice,,none,,
+bixlozone,rice,,none,,
+clodinafop-propargyl,green gram,,none,,
+clethodim,soybean,Clethodim (187),commodity,10.0,Soya bean (dry)
+clethodim,cottonseed,Clethodim (187),commodity,0.5,Cotton seed
+clethodim,onion,Clethodim (187),commodity,0.5,"Onion, bulb"
+clomazone,sugarcane,,none,,
+dicamba,maize,Dicamba (240),commodity,0.01,Maize
+dicamba,wheat,Dicamba (240),commodity,2.0,Wheat
+diclosulam,groundnut,,none,,
+ethalfluralin,cottonseed,,none,,
+ethalfluralin,potato,,none,,
+ethalfluralin,soybean,,none,,
+ethoxysulfuron,sugarcane,,none,,
+flazasulfuron,sugarcane,,none,,
+florpyrauxifen-benzyl,rice,Florpyrauxifen-benzyl (341),commodity,0.3,Rice
+flumioxazin,soybean,Flumioxazin (284),commodity,0.02,Soya bean (dry)
+flumioxazin,wheat,Flumioxazin (284),commodity,0.4,Wheat
+flumioxazin,groundnut,Flumioxazin (284),commodity,0.02,Peanut
+flumioxazin,sugarcane,Flumioxazin (284),none,,
+flumioxazin,chickpea,Flumioxazin (284),commodity,0.07,Chick-pea (dry)
+fluroxypyr-meptyl,onion,,none,,
+fluthiacet-methyl,soybean,,none,,
+glufosinate-ammonium,grape,Glufosinate ammonium (175),commodity,0.15,Grapes
+glyphosate,grape,Glyphosate (158),none,,
+haloxyfop-p-methyl,onion,Haloxyfop (194),commodity,0.2,"Onion, bulb"
+haloxyfop-p-methyl,black gram,Haloxyfop (194),none,,
+haloxyfop-p-methyl,mint,Haloxyfop (194),none,,
+haloxyfop-p-methyl,cottonseed,Haloxyfop (194),commodity,0.7,Cotton seed
+imazethapyr,groundnut,Imazethapyr (289),commodity,0.1,Peanut
+imazethapyr,black gram,Imazethapyr (289),none,,
+imazethapyr,green gram,Imazethapyr (289),none,,
+imazethapyr,pigeon pea,Imazethapyr (289),none,,
+imazethapyr,rice,Imazethapyr (289),commodity,0.1,Rice
+imazethapyr,wheat,Imazethapyr (289),none,,
+ipfencarbazone,rice,,none,,
+metamifop,rice,,none,,
+metazosulfuron,rice,,none,,
+mesotrione,maize,Mesotrione (277),commodity,0.01,Maize
+mesotrione,sugarcane,Mesotrione (277),commodity,0.01,Sugar cane
+metamitron,sugar beet,,none,,
+metolachlor,soybean,,none,,
+metolachlor,cottonseed,,none,,
+metolachlor,maize,,none,,
+metribuzin,soybean,,none,,
+oxadiargyl,cabbage,,none,,
+paraquat,coffee,Paraquat (57),none,,
+pendimethalin,soybean,Pendimethalin (292),commodity,0.05,Soya bean (dry)
+pendimethalin,groundnut,Pendimethalin (292),none,,
+pendimethalin,mustard,Pendimethalin (292),none,,
+pendimethalin,cumin,Pendimethalin (292),none,,
+pendimethalin,chickpea,Pendimethalin (292),none,,
+propaquizafop,cottonseed,,none,,
+propaquizafop,groundnut,,none,,
+propaquizafop,tomato,,none,,
+propaquizafop,cluster bean,,none,,
+propaquizafop,chickpea,,none,,
+propaquizafop,chilli,,none,,
+propaquizafop,sesame,,none,,
+pyribenzoxim,rice,,none,,
+pyroxasulfone,wheat,,none,,
+pyroxasulfone,maize,,none,,
+pyroxasulfone,soybean,,none,,
+pyraflufen-ethyl,cottonseed,,none,,
+quinclorac,rice,Quinclorac (287),commodity,10.0,Rice
+saflufenacil,tea,Saflufenacil (251),none,,
+sulfentrazone,sugarcane,,none,,
+sulfentrazone,rice,,none,,
+tembotrione,sugarcane,,none,,
+tolpyralate,maize,,none,,
+triasulfuron,tea,,none,,
+triafamone,rice,,none,,
+trifloxysulfuron-sodium,sugarcane,,none,,
+aclonifen,wheat,,none,,
+diflufenican,wheat,,none,,
+bixlozone,wheat,,none,,
+clodinafop-propargyl,onion,,none,,
+pyrazosulfuron-ethyl,sugarcane,,none,,
+chlorimuron-ethyl,sugarcane,,none,,
+fluroxypyr-meptyl,wheat,,none,,
+fomesafen,black gram,,none,,
+fomesafen,green gram,,none,,
+propaquizafop,green gram,,none,,
+metolachlor,grape,,none,,
+halauxifen-methyl,wheat,,none,,
+florasulam,wheat,,none,,
+indaziflam,tea,,none,,
+indaziflam,grape,,none,,
+imazamox,soybean,Imazamox (276),commodity,0.01,Soya bean (dry)
+imazethapyr,cluster bean,Imazethapyr (289),none,,
+imazamox,cluster bean,Imazamox (276),none,,
+imazamox,pigeon pea,Imazamox (276),none,,
+imazapic,rice,Imazapic (266),commodity,0.05,Rice
+imazapyr,rice,Imazapyr (267),commodity,0.06,Rice
+imazapic,mustard,Imazapic (266),commodity,0.05,Rape seed
+imazapyr,mustard,Imazapyr (267),commodity,0.05,Rape seed
+imazosulfuron,rice,,none,,
+metamifop,groundnut,,none,,
+metamifop,soybean,,none,,
+oxyfluorfen,cottonseed,,none,,
+clodinafop-propargyl,potato,,none,,
+clodinafop-propargyl,tomato,,none,,
+metribuzin,pigeon pea,,none,,
+pendimethalin,potato,Pendimethalin (292),none,,
+pendimethalin,tomato,Pendimethalin (292),group,0.05,"Fruiting vegetables, other than cucurbits (group)"
+propyrisulfuron,rice,,none,,
+pyriftalid,rice,,none,,
+pyroxasulfone,sugarcane,,none,,
+diclosulam,sugarcane,,none,,
+saflufenacil,maize,Saflufenacil (251),group,0.01,Cereal grains (group)
+dimethenamid-p,maize,Dimethenamid-P (214),commodity,0.01,Maize
+clodinafop-propargyl,black gram,,none,,
+haloxyfop-p-methyl,green gram,Haloxyfop (194),none,,
+haloxyfop-p-methyl,groundnut,Haloxyfop (194),none,,
+clodinafop-propargyl,groundnut,,none,,
+topramezone,sugarcane,,none,,
+ethephon,grape,Ethephon (106),commodity,0.8,Grapes
+ethephon,banana,Ethephon (106),none,,
+forchlorfenuron,pigeon pea,,none,,
+gibberellic acid,grapefruit,,none,,
+gibberellic acid,cherry,,none,,
+gibberellic acid,grape,,none,,
+gibberellic acid,brinjal,,none,,
+gibberellic acid,rice,,none,,
+gibberellic acid,sugarcane,,none,,
+gibberellic acid,cottonseed,,none,,
+gibberellic acid,groundnut,,none,,
+gibberellic acid,banana,,none,,
+gibberellic acid,tomato,,none,,
+gibberellic acid,potato,,none,,
+gibberellic acid,cabbage,,none,,
+gibberellic acid,cauliflower,,none,,
+gibberellic acid,onion,,none,,
+gibberellic acid,okra,,none,,
+gibberellic acid,tea,,none,,
+gibberellic acid,wheat,,none,,
+gibberellic acid,maize,,none,,
+gibberellic acid,apple,,none,,
+cyanamide,apple,,none,,
+mepiquat chloride,groundnut,Mepiquat Chloride (336),none,,
+mepiquat chloride,chickpea,Mepiquat Chloride (336),none,,
+mepiquat chloride,soybean,Mepiquat Chloride (336),none,,
+mepiquat chloride,brinjal,Mepiquat Chloride (336),none,,
+mepiquat chloride,onion,Mepiquat Chloride (336),none,,
+mepiquat chloride,wheat,Mepiquat Chloride (336),none,,
+mepiquat chloride,cumin,Mepiquat Chloride (336),none,,
+mepiquat chloride,okra,Mepiquat Chloride (336),none,,
+nitrobenzene,tomato,,none,,
+nitrobenzene,rice,,none,,
+1-methylcyclopropene,apple,,none,,
+paclobutrazol,pomegranate,,none,,
+paclobutrazol,apple,,none,,
+paclobutrazol,cottonseed,,none,,
+paclobutrazol,groundnut,,none,,
+paclobutrazol,pigeon pea,,none,,
+paclobutrazol,soybean,,none,,
+triacontanol,cottonseed,,none,,
+triacontanol,rice,,none,,
+triacontanol,chilli,,none,,
+triacontanol,tomato,,none,,
+triacontanol,groundnut,,none,,
+triacontanol,potato,,none,,
+triacontanol,tea,,none,,
+cyclanilide,cottonseed,,none,,
+6-benzyladenine,apple,,none,,
+paclobutrazol,rice,,none,,

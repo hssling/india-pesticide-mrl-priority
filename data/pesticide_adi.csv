@@ -1,0 +1,223 @@
+residue_def_key,pesticide_keys,adi_mg_kg_bw,adi_type,adi_source,adi_year,residue_definition_text
+1-methylcyclopropene,1-methylcyclopropene,0.02,numeric,eu,2019,1-methylcyclopropene
+6-benzyladenine,6-benzyladenine,0.01,numeric,eu,,6-Benzyladenine
+abamectin,abamectin,0.001,numeric,jmpr,2015,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug
+acephate,acephate,0.03,numeric,jmpr,2005,Acephate and methamidophos. The residue is not fat soluble
+acetamiprid,acetamiprid,0.07,numeric,jmpr,2011,Acetamiprid The residue is not fat-soluble
+aclonifen,aclonifen,0.07,numeric,eu,,Aclonifen
+acynonapyr,acynonapyr,0.1,numeric,jmpr,2024,
+afidopyropen,afidopyropen,0.08,numeric,jmpr,2019,"Sum of afidopyropen + dimer of [(3R,6R,6aR,12S,12bR)-3-[(cyclopropanecarbonyl)oxy]-6,12-dihydroxy-4,6a,12b-trimethyl- 11-oxo-9-(pyridin-3-yl)-1,3,4,4a,5,6,6a,12,12a,12b-decahydro-2H,11H-naphtho[2,1-b]pyrano[3,4- e]pyran-4-yl]methyl rac-cyclopropanecarboxylate (M007)"
+aluminium phosphide,aluminium phosphide,0.019,numeric,eu,,Aluminium phosphide
+amisulbrom,amisulbrom,0.1,numeric,eu,2013,Amisulbrom
+aureofungin,aureofungin,0.0015,none,ttc,,
+azoxystrobin,azoxystrobin,0.03,numeric,jmpr,2024,Azoxystrobin. The residue is fat-soluble
+beflubutamid,beflubutamid,0.02,numeric,eu,,Beflubutamid
+benalaxyl,benalaxyl;benalaxyl-m,0.07,group,jmpr,2005,BENALAXYL
+benzpyrimoxan,benzpyrimoxan,0.1,numeric,jmpr,2022,
+cyfluthrin sum of isomers the residue is fat soluble used also as veterinary drug,beta-cyfluthrin,0.04,group,jmpr,2006,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug
+bifenazate,bifenazate,0.01,numeric,jmpr,2006,"Sum of bifenazate and bifenazatediazene (diazenecarboxylic acid, 2-(4-methoxy-[1,1'-biphenyl-3-yl] 1-methylethyl ester), expressed as bifenazate. The residue is fat-soluble"
+bifenthrin,bifenthrin,0.01,numeric,jmpr,2025,Bifenthrin (sum of isomers). The residue is fat-soluble
+bixlozone,bixlozone,0.29,numeric,eu,2026,Bixlozone
+boscalid,boscalid,0.04,numeric,jmpr,2019,"Sum of boscalid, 2-chloro-N-(4’-chloro-5-hydroxybiphenyl-2-yl)nicotinamide including its conjugate, expressed as boscalid. The residue is fat soluble"
+broflanilide,broflanilide,0.02,numeric,jmpr,2022,"Sum of broflanilide plus 3-benzamido-N-[2-bromo-4-(perfluoropropan-2-yl)-6-(trifluoromethyl)phenyl]-2-fluorobenzamide (DM-8007), expressed as broflanilide. The residue is fat-soluble"
+bromadiolone,bromadiolone,0.0015,none,ttc,,
+bupirimate,bupirimate,0.05,numeric,eu,2018,Bupirimate
+captan,captan,0.3,numeric,jmpr,2026,Captan. The residue is not fat soluble
+carbendazim,carbendazim,0.02,numeric,eu,2024,Carbendazim
+carbofuran,carbofuran,0.001,numeric,jmpr,2023,
+carbon tetrachloride,carbon tetrachloride,0.0015,none,ttc,,
+carbosulfan,carbosulfan,0.01,numeric,jmpr,2023,
+carboxin,carboxin,0.008,numeric,eu,,Carboxin
+cartap hydrochloride,cartap hydrochloride,0.1,numeric,jmpr,1978,
+chlorantraniliprole,chlorantraniliprole,2.0,numeric,jmpr,2008,Chlorantraniliprole. The residue is fat-soluble
+chlorfenapyr,chlorfenapyr,0.03,numeric,jmpr,2018,Sum of chlorfenapyr plus 10 × 4-bromo-2-(p-chlorophenyl)-5-(trifluoromethyl)-pyrrole-3-carbonitrile (tralopyril). The residue is fat-soluble
+chlorfluazuron,chlorfluazuron,0.0015,none,ttc,,
+chlorimuron-ethyl,chlorimuron-ethyl,0.0015,none,ttc,,
+chlorothalonil,chlorothalonil,0.02,numeric,jmpr,2019,"Chlorothalonil SDS-3701 (2,5,6-trichloro-4-hydroxyisophthalonitrile), all considered separately"
+chlorpyrifos,chlorpyrifos,0.0003,none,ttc,,
+clethodim,clethodim,0.2,numeric,jmpr,2019,"Sum of clethodim and its metabolites convertible to dimethyl 3-[2-(ethylsulfonyl)propyl]-pentanedioate (DME), expressed as clethodim"
+clodinafop-propargyl,clodinafop-propargyl,0.003,numeric,eu,,Clodinafop
+clomazone,clomazone,0.133,numeric,eu,,Clomazone
+clothianidin,clothianidin,0.1,numeric,jmpr,2010,Clothianidin. The residue is not fat soluble
+copper hydroxide,copper hydroxide,0.0015,none,ttc,,
+copper oxychloride,copper oxychloride,0.0015,none,ttc,,
+copper sulfate,copper sulfate,0.0015,none,ttc,,
+copper sulfate tribasic,copper sulfate tribasic,0.0015,none,ttc,,
+cyanamide,cyanamide,0.0015,none,ttc,,
+cyantraniliprole,cyantraniliprole,0.03,numeric,jmpr,2023,Cyantraniliprole
+cyclanilide,cyclanilide,0.0075,numeric,eu,,Cyclanilide
+cyclaniliprole,cyclaniliprole,0.04,numeric,jmpr,2017,"Cyclaniliprole + 3-bromo-2-((2-bromo-4H- pyrazolo[1,5-d]pyrido[3,2-b]-[1,4]oxazin-4-ylidene)amino)-5-chloro-N-(1-cyclopropylethyl)benzamide (NK-1375), expressed as cyclaniliprole equivalents. The molecular weight conversion factor to express NK-1375 in cyclaniliprole equivalents = 1.064"
+cyclobutrifluram,cyclobutrifluram,0.2,numeric,jmpr,2026,"Sum of residues of cyclobutrifluram and 2(trifluoromethyl)pyridine-3-carboxamide (SYN510275), expressed as cyclobutrifluram"
+cyenopyrafen,cyenopyrafen,0.0015,none,ttc,,
+cyflufenamid,cyflufenamid,0.04,numeric,eu,,Cyflufenamid
+cypermethrin sum of isomers the residue is fat soluble used also as veterinary drug,cypermethrin,0.02,group,jmpr,2006,Cypermethrin (sum of isomers). The residue is fat soluble. Used also as veterinary drug
+cyproconazole,cyproconazole,0.02,numeric,jmpr,2024,Cyproconazole
+dazomet,dazomet,0.01,numeric,eu,,Dazomet
+deltamethrin,deltamethrin,0.01,numeric,jmpr,2002,Sum of deltamethrin and its α-R- and trans– isomers. The residue is fat soluble. Used also as veterinary drug
+diafenthiuron,diafenthiuron,0.0015,none,ttc,,
+dicamba,dicamba,0.3,numeric,jmpr,2019,sum of dicamba and 5-OH dicamba expressed as dicamba
+diclosulam,diclosulam,0.0015,none,ttc,,
+difenoconazole,difenoconazole,0.01,numeric,jmpr,2007,"Sum of difenoconazole and 1-[2-chloro-4-(4-chloro-phenoxy)-phenyl]-2-(1,2,4-triazol)-1-yl-ethanol), expressed as difenoconazole. Residue is fat-soluble"
+diflovidazin,diflovidazin,0.0015,none,ttc,,
+diflufenican,diflufenican,0.2,numeric,eu,,Diflufenican
+dimethenamid-p,dimethenamid-p,0.07,numeric,jmpr,2005,Dimethenamid-P and its enantiomer. This definition applies to both plant and animal commodities. The residue definition could apply to residues arising from the use of either dimethenamid-P or dimethanamid
+dimethoate,dimethoate,0.001,numeric,jmpr,2025,Sum of dimethoate plus 2.5× omethoate for long-term dietary exposure and the sum of dimethoate plus 10× omethoate for acute dietary exposure. The residue is not fat-soluble
+dimpropyridaz,dimpropyridaz,0.2,numeric,jmpr,2026,
+dinotefuran,dinotefuran,0.2,numeric,jmpr,2012,"Sum of dinotefuran, 1-methyl-3-(tetrahydro-3furylmethyl) urea (UF) and 1-methyl-3-(tetrahydro-3furylmethyl)guanidium dihydrogen (DN) expressed as dinotefuran"
+emamectin benzoate,emamectin benzoate,0.0005,numeric,jmpr,2023,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug
+epoxiconazole,epoxiconazole,0.008,numeric,eu,,Epoxiconazole
+ethaboxam,ethaboxam,0.0015,none,ttc,,
+ethalfluralin,ethalfluralin,0.0015,none,ttc,,
+ethephon,ethephon,0.05,numeric,jmpr,2015,"Ethephon and its conjugates, expressed as ethephon. For animal commodities ("
+ethiprole,ethiprole,0.005,numeric,jmpr,2018,"Sum of ethiprole, 5-amino-1-[2,6-dichloro-4-(trifluoromethyl)phenyl]-4-(ethylsulfinyl)-1H-pyrazole-3-carboxamide (ethiprole-amide) and 5-amino-1-(2,6-dichloro-4-trifluoromethylphenyl)-4-ethylsulfonylpyrazole-3-carbonitrile (ethiprole-sulfone), expressed as parent equivalents"
+ethoxysulfuron,ethoxysulfuron,0.04,numeric,eu,,Ethoxysulfuron
+ethylene dichloride,ethylene dichloride,0.0015,none,ttc,,
+etoxazole,etoxazole,0.05,numeric,jmpr,2010,Etoxazole. The residue is fat soluble
+fenazaquin,fenazaquin,0.05,numeric,jmpr,2017,For plant commodities for compliance and for dietary risk assessment: Fenazaquin. For compliance and estimation of dietary exposure for animal commodities: Sum of fenazaquin and the metabolite 2-hydroxy-fenazaquin acid expressed as fenazaquin. The residue is fat soluble.
+fenmezoditiaz,fenmezoditiaz,0.04,numeric,jmpr,2026,
+fenpyroximate,fenpyroximate,0.005,numeric,jmpr,2021,"Sum of parent fenpyroximate and tert-butyl (Z)-α-(1,3-dimethyl-5-phenoxypyrazol-4- ylmethyleneamino-oxy)-p-toluate (its Z-isomer M-1), expressed as fenpyroximate"
+fipronil,fipronil,0.0002,numeric,jmpr,2021,"Sum of fipronil and 5-amino-3-cyano-1-(2,6-dichloro-4-trifluoromethylphenyl)-4- trifluoromethylsulfonylpyrazole (MB46136), 5-amino-3-cyano-1-(2,6-dichloro-4- trifluoromethylphenyl)-4-trifluoromethylthiopyrazole (MB45950) and 5-amino-3-cyano-1-(2,6- dichloro-4-trifluoromethylphenyl)-4-trifluoromethylpyrazole (MB46513) expressed in terms of fipronil. The residue is fat-soluble"
+flazasulfuron,flazasulfuron,0.013,numeric,eu,2017,Flazasulfuron
+flocoumafen,flocoumafen,0.0015,none,ttc,,
+flometoquin,flometoquin,0.0015,none,ttc,,
+flonicamid,flonicamid,0.07,numeric,jmpr,2015,"Flonicamid and the metabolite TFNA-AM, expressed as flonicamid. The residue is not fat soluble"
+florasulam,florasulam,0.05,numeric,eu,2015,Florasulam
+florpyrauxifen-benzyl,florpyrauxifen-benzyl,,not_specified,jmpr,2024,"Sum of florpyrauxifen-benzyl, X11966341 and X11438848, expressed as florpyrauxifen-benzyl"
+flubendiamide,flubendiamide,0.02,numeric,jmpr,2010,Flubendiamide
+fludioxonil,fludioxonil,0.4,numeric,jmpr,2025,"Sum of fludioxonil and metabolites determined as 2,2-difluorobenzo[1,1]dioxole-4-carboxylic acid, expressed as fludioxonil. Fludioxonil is fat-soluble"
+fluensulfone,fluensulfone,0.01,numeric,jmpr,2016,Fluensulfone
+fluindapyr,fluindapyr,0.04,numeric,jmpr,2022,Fluindapyr
+flumioxazin,flumioxazin,0.02,numeric,jmpr,2015,Flumioxazin. The residue is not fat soluble
+fluopicolide,fluopicolide,0.08,numeric,jmpr,2009,"Fluopicolide and 2,6-dichlorobenzamide measured separately. The residue is fat-soluble"
+fluopyram,fluopyram,0.01,numeric,jmpr,2010,"Sum of fluopyram and 2(trifluoromethyl)benzamide, expressed as fluopyram"
+fluoxapiprolin,fluoxapiprolin,,not_specified,jmpr,2024,Not necessary. The residue is fat-soluble
+flupyradifurone,flupyradifurone,0.08,numeric,jmpr,2015,"Sum of flupyradifurone, difluoroacetic acid and 6-chloronicotinic acid, expressed as parent equivalents"
+flupyrimin,flupyrimin,0.0015,none,ttc,,
+fluroxypyr-meptyl,fluroxypyr-meptyl,0.0015,none,ttc,,
+fluthiacet-methyl,fluthiacet-methyl,0.0015,none,ttc,,
+flutriafol,flutriafol,0.01,numeric,jmpr,2011,Flutriafol. The residue is fat-soluble
+fluxametamide,fluxametamide,0.0015,none,ttc,,
+fluxapyroxad,fluxapyroxad,0.02,numeric,jmpr,2018,"Sum of fluxapyroxad and 3-difluoromethyl)- N-(3′,4′,5′-trifluoro[1,1′- biphenyl]-2-yl)-1H-pyrazole-4-carboxamide (M700F008) and 3-(difluoromethyl)- 1-(ß-D-glucopyranosyl)-N-(3′,4′,5′-triflurobipheny-2-yl)-1H-pyrzaole-4- carboxamide (M700F048) and expressed as parent equivalents"
+fomesafen,fomesafen,0.0015,none,ttc,,
+forchlorfenuron,forchlorfenuron,0.05,numeric,eu,2018,Forchlorfenuron
+gibberellic acid,gibberellic acid,0.23,numeric,eu,2025,Gibberellic acid
+glufosinate-ammonium,glufosinate-ammonium,0.01,numeric,jmpr,2012,"Sum of glufosinate, 3-[hydroxy(methyl)phosphinoyl]propionic acid and N-acetyl-glufosinate, calculated as glufosinate (free acid). The residue is not fat soluble"
+glyphosate,glyphosate,1.0,numeric,jmpr,2016,"Sum of glyphosate and N-acetylglyphosate, expressed as glyphosate"
+halauxifen-methyl,halauxifen-methyl,0.058,numeric,eu,2015,Halauxifen-methyl
+haloxyfop-p-methyl,haloxyfop-p-methyl,0.0007,numeric,jmpr,2006,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop"
+hexaconazole,hexaconazole,0.005,numeric,jmpr,1990,
+hexythiazox,hexythiazox,0.03,numeric,jmpr,2008,"Sum of hexythiazox and all metabolites containing the trans-5-(4-chlorophenyl)-4-methyl-2-oxothiazolidine-moiety (PT-1-3), expressed as hexythiazox"
+imazamox,imazamox,3.0,numeric,jmpr,2014,"Sum of imazamox and 5-(hydroxymethyl)-2-(4-isopropyl-4-methyl-5-oxo-2-imazazolin-2-yl) nicotinic acid (CL 263284), expressed as imazamox. The residue is not fat-soluble"
+imazapic,imazapic,0.7,numeric,jmpr,2013,Imazapic. Residue is not fat-soluble
+imazapyr,imazapyr,3.0,numeric,jmpr,2013,Imazapyr. The residue is not fat-soluble
+imazethapyr,imazethapyr,0.6,numeric,jmpr,2016,"Sum of imazethapyr, and 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid (OH-imazethapyr), and 5-[1-(beta-D-glucopyranozyloxyethyl)-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr. The residue is not fat soluble"
+imazosulfuron,imazosulfuron,0.75,numeric,eu,,Imazosulfuron
+imidacloprid,imidacloprid,0.06,numeric,jmpr,2001,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble"
+indaziflam,indaziflam,0.0015,none,ttc,,
+indoxacarb,indoxacarb,0.01,numeric,jmpr,2026,"Sum of indoxacarb, its R enantiomer and methyl 7-chloro-2,5-dihydro-2-[[[4-(trifluoromethoxy)phenyl] amino]carbonyl]indeno[1,2-e][1,3,4]oxadiazine-4a(3H)-carboxylate, expressed as indoxacarb. The residue is fat soluble"
+inpyrfluxam,inpyrfluxam,0.06,numeric,jmpr,2022,Inpyrfluxam
+ipconazole,ipconazole,0.015,numeric,eu,2013,Ipconazole
+ipfencarbazone,ipfencarbazone,0.0015,none,ttc,,
+ipflufenoquin,ipflufenoquin,0.07,numeric,jmpr,2026,
+iprobenfos,iprobenfos,0.0015,none,ttc,,
+iprovalicarb,iprovalicarb,0.015,numeric,eu,2016,Iprovalicarb
+isocycloseram,isocycloseram,0.02,numeric,jmpr,2023,Isocycloseram
+isopyrazam,isopyrazam,0.06,numeric,jmpr,2011,"Sum of isopyrazam and 3-difluoromethyl-1-methyl-1H-pyrazole-4-carboxylic acid [9-(1-hydroxyl-1-methylethyl)-(1RS, 4RS, 9RS)-1,2,3,4-tetrahydro-1,4-methanonaphthalen-5-yl]amide expressed as isopyrazam"
+kasugamycin,kasugamycin,0.0015,none,ttc,,
+kresoxim-methyl,kresoxim-methyl,0.3,numeric,jmpr,2018,Sum of kresoxim-methyl and metabolites (2E)-(methoxyimino){2-[(2-methylphenoxy)methyl]phenyl}acetic acid (490M1) and (2E)-{2-[(4-hydroxy-2-methylphenoxy)methyl]phenyl}(methoxyimino)acetic acid (490M9) including their conjugates expressed as kresoxim-methyl
+lambda-cyhalothrin,lambda-cyhalothrin,0.02,numeric,jmpr,2024,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug"
+lime sulfur,lime sulfur,0.0015,none,ttc,,
+lufenuron,lufenuron,0.02,numeric,jmpr,2015,Lufenuron. The residue fat soluble
+total dithiocarbamates determined as cs2 evolved during acid digestion and expressed as mg cs2 kg for the estimation of dietary intake in plant and animal commodities mancozeb plus ethylenethiourea etu dithiocarbamate residues are not fat soluble,mancozeb;metiram;zineb,0.03,group,jmpr,1993,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble"
+mandipropamid,mandipropamid,0.2,numeric,jmpr,2018,Mandipropamid. The residue is not fat-soluble
+mefentrifluconazole,mefentrifluconazole,0.04,numeric,jmpr,2021,Mefentrifluconazole (free and conjugated)
+mepiquat chloride,mepiquat chloride,0.3,numeric,jmpr,2023,Mepiquat cation
+meptyldinocap,meptyldinocap,0.02,numeric,jmpr,2010,"For with the MRL for plant commodities: Dinocap, sum of all isomers. For estimation of dietary intake for plant commodities: Sum of meptyldinocap, and the corresponding phenol 2, 4-DNOP, expressed as parent meptyldinocap."
+mesotrione,mesotrione,0.5,numeric,jmpr,2019,Mesotrione. The residue is not fat soluble
+metalaxyl and metalaxyl m,metalaxyl;metalaxyl-m,0.08,group,jmpr,2021,METALAXYL AND METALAXYL-M
+metaldehyde,metaldehyde,0.02,numeric,eu,,Metaldehyde
+metamifop,metamifop,0.0015,none,ttc,,
+metamitron,metamitron,0.03,numeric,eu,,Metamitron
+metazosulfuron,metazosulfuron,0.0015,none,ttc,,
+methoxyfenozide,methoxyfenozide,0.1,numeric,jmpr,2003,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk"
+methyl bromide,methyl bromide,0.4,numeric,eu,,Methyl bromide
+metolachlor,metolachlor,0.0015,none,ttc,,
+metrafenone,metrafenone,0.3,numeric,jmpr,2014,Metrafenone. The residue is fat soluble
+metribuzin,metribuzin,0.0013,numeric,eu,2024,Metribuzin
+nitenpyram,nitenpyram,0.0015,none,ttc,,
+nitrobenzene,nitrobenzene,0.0015,none,ttc,,
+novaluron,novaluron,0.01,numeric,jmpr,2005,Novaluron. The residue is fat-soluble
+oxadiargyl,oxadiargyl,0.008,numeric,eu,,Oxadiargyl
+oxathiapiprolin,oxathiapiprolin,4.0,numeric,jmpr,2016,"Sum of: oxathiapiprolin, 5-(Trifluoromethyl)-1H-pyrazole-3-carboxylic acid and 1-ß-D-Glucopyranosyl-3-(-(trifluoromethyl)-1H-pyrazole-5-carboxylic acid, expressed as parent. The residue is not fat soluble"
+sum of oxydemeton methyl demeton s methyl and demeton s methylsulphon expressed as oxydemeton methyl the residue definition and mrls are based on the use of oxydemeton methyl only,oxydemeton-methyl,0.0003,group,jmpr,2004,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only"
+oxyfluorfen,oxyfluorfen,0.003,numeric,eu,2017,Oxyfluorfen
+paclobutrazol,paclobutrazol,0.1,numeric,jmpr,1988,
+paraquat,paraquat,0.005,numeric,jmpr,2003,Paraquat cation
+penconazole,penconazole,0.03,numeric,jmpr,2015,"Sum of penconazole and 4-(2,4-dichloro-phenyl)-5-[1,2,4]triazol-1-yl-pentan-2-ol (free and conjugated), expressed as penconazole"
+pencycuron,pencycuron,0.2,numeric,eu,,Pencycuron
+pendimethalin,pendimethalin,0.1,numeric,jmpr,2016,Pendimethalin. The residue is fat soluble
+penflufen,penflufen,0.04,numeric,eu,2012,Penflufen
+permethrin,permethrin,0.05,numeric,jmpr,2025,JMPR (2023) was unable to conclude on a residue definition for risk assessment
+phenthoate,phenthoate,0.003,numeric,jmpr,1984,Phenthoate (fat-soluble)
+phosalone,phosalone,0.02,numeric,jmpr,2001,Phosalone (fat-soluble)
+phosmet,phosmet,0.006,numeric,jmpr,2024,"Phosmet. For phosmet long-term dietary risk assessment for plant commodities: Sum of phosmet plus 6-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phosmet acute dietary risk assessment for plant commodities: Sum of phosmet plus 25-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phthalic acid dietary risk assessment for plant and animal commodities: Phthalic acid. For phthalamic acid dietary risk assessment for plant and animal commodities: Phthalamic acid, expressed as folpet. The residue is not fat-soluble"
+picarbutrazox,picarbutrazox,0.0015,none,ttc,,
+picoxystrobin,picoxystrobin,0.09,numeric,jmpr,2013,Picoxystrobin. The residue is fat-soluble
+polyoxorim-zinc,polyoxorim-zinc,0.0015,none,ttc,,
+prochloraz,prochloraz,0.02,numeric,jmpr,2023,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble."
+profenofos,profenofos,0.03,numeric,jmpr,2007,Profenofos. The residue is not fat-soluble
+propamocarb hydrochloride,propamocarb hydrochloride,0.4,numeric,jmpr,2005,Propamocarb. The residue is not fat-soluble
+propaquizafop,propaquizafop,0.015,numeric,eu,,Propaquizafop
+propargite,propargite,0.01,numeric,jmpr,1999,Propargite. This definition applies to both plant and animal commodities. The residue is fat-soluble
+propiconazole,propiconazole,0.07,numeric,jmpr,2004,"Propiconazole plus all metabolite convertible to 2,4-dichloro-benzoic acid, expressed as propiconazole. The residue is fat soluble"
+propineb,propineb,0.007,numeric,jmpr,2004,
+propyrisulfuron,propyrisulfuron,0.0015,none,ttc,,
+pydiflumetofen,pydiflumetofen,0.1,numeric,jmpr,2024,Pydiflumetofen
+pymetrozine,pymetrozine,0.03,numeric,jmpr,2014,
+pyraclostrobin,pyraclostrobin,0.03,numeric,jmpr,2018,Pyraclostrobin. The residue is fat-soluble
+pyraflufen-ethyl,pyraflufen-ethyl,0.2,numeric,eu,2016,Pyraflufen-ethyl
+pyrazosulfuron-ethyl,pyrazosulfuron-ethyl,0.0015,none,ttc,,
+pyribenzoxim,pyribenzoxim,0.0015,none,ttc,,
+pyridaben,pyridaben,0.01,numeric,eu,,Pyridaben
+pyridalyl,pyridalyl,0.03,numeric,eu,2013,Pyridalyl
+pyrifluquinazon,pyrifluquinazon,0.005,numeric,jmpr,2019,
+pyriftalid,pyriftalid,0.0015,none,ttc,,
+pyriofenone,pyriofenone,0.09,numeric,jmpr,2018,Pyriofenone
+pyriproxyfen,pyriproxyfen,0.1,numeric,jmpr,2001,Pyriproxyfen. The residue is fat-soluble
+pyroxasulfone,pyroxasulfone,0.0015,none,ttc,,
+quinalphos,quinalphos,0.0003,none,ttc,,
+quinclorac,quinclorac,0.4,numeric,jmpr,2015,Quinclorac plus quinclorac conjugates. The residue is fat-soluble
+saflufenacil,saflufenacil,0.05,numeric,jmpr,2011,Saflufenacil. The residue is not fat-soluble
+sedaxane,sedaxane,0.1,numeric,jmpr,2012,Sedaxane. The residue is fat-soluble
+spinetoram,spinetoram,0.05,numeric,jmpr,2008,Spinetoram and N-demethyl and N-formyl metabolites of the major spinetoram component. The residue is fat soluble
+spinosad,spinosad,0.02,numeric,jmpr,2001,"Sum of spinosyn A and spinosyn D. The residue is fat-soluble, but the residues in milk should be determined in the whole milk"
+spiropidion,spiropidion,0.02,numeric,jmpr,2026,"Sum of spiropidion, spiropidion-enol (SYN547305), 3-(4-chloro-2,6-dimethyl-phenyl)-4-hydroxy-8-methoxy-1,8- diazaspiro[4.5]dec-3-en-2-one (SYN547435) and 3-(4-chloro-2,6-dimethyl-phenyl)-4-hydroxy-1- methyl-1,8-diazaspiro[4.5]dec-3-en-2-one (SYN548430), expressed as spiropidion"
+spirotetramat,spirotetramat,0.05,numeric,jmpr,2008,"Spirotetramat, enol metabolite 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, ketohydroxy metabolite 3-(2,5-dimethylphenyl)-3-hydroxy-8-methyoxy-1-azaspiro[4.5]decane-2,4-dione, monohydroxy metabolite cis-3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]decan-2-one, and enol glucoside metabolite glucoside of 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat"
+streptomycin,streptomycin,0.0015,none,ttc,,
+sulfentrazone,sulfentrazone,0.0015,none,ttc,,
+sulfur,sulfur,0.0015,none,ttc,,
+tebuconazole,tebuconazole,0.03,numeric,jmpr,2010,Tebuconazole. The residue is not fat-soluble
+tebufenpyrad,tebufenpyrad,0.01,numeric,eu,,Tebufenpyrad
+tembotrione,tembotrione,0.0004,numeric,eu,2013,Tembotrione
+tetraconazole,tetraconazole,0.004,numeric,eu,,Tetraconazole
+tetracycline,tetracycline,0.0015,none,ttc,,
+tetraniliprole,tetraniliprole,2.0,numeric,jmpr,2022,"Tetraniliprole + tetraniliprole-N-methyl- quinazolinone, expressed as tetraniliprole"
+thiamethoxam,thiamethoxam,0.08,numeric,jmpr,2010,"Thiamethoxam. For estimation of the dietary intake for plant and animal commodities (except poultry): Thiamethoxam and clothianidin (considered separately). For estimation of the dietary intake for poultry: Sum of thiamethoxam, CGA 265307 and MU3, expressed as thiamethoxam; and clothianidin (clothianidin to be considered separately from thiamethoxam). The residue is not fat-soluble"
+thifluzamide,thifluzamide,0.0015,none,ttc,,
+thiophanate-methyl,thiophanate-methyl,0.09,numeric,jmpr,2023,"Sum of thiophanate-methyl, carbendazim, and sodium 2-(methoxycarbonylamino)-1H-benzimidazol-5-yl (5-OH-MBC) (free and conjugated), expressed as thiophanate-methyl"
+thiram,thiram,0.01,numeric,jmpr,1992,
+tolfenpyrad,tolfenpyrad,0.006,numeric,jmpr,2013,"Sum of tolfenpyrad, and free and conjugated PT-CA (4-[4-[(4-chloro-3-ethyl-1-methylpyrazol-5-yl)carbonylaminomethyl]phenoxy]benzoic acidand OH-PT-CA (4-[4-[[4-chloro-3(1-hydroxyethyl) -1-methylpyrazol-5-yl]carbonylaminomethyl]phenoxy] benzoic acid) (released with alkaline hydrolysis) expressed as tolfenpyrad. The residue is not fat soluble"
+tolpyralate,tolpyralate,0.0015,none,ttc,,
+topramezone,topramezone,0.001,numeric,eu,2014,Topramezone
+triacontanol,triacontanol,0.0015,none,ttc,,
+triafamone,triafamone,0.0015,none,ttc,,
+triasulfuron,triasulfuron,0.0015,none,ttc,,
+tricyclazole,tricyclazole,0.05,numeric,jmpr,2023,"Tricyclazole. For risk assessment for plant and animal commodities: Sum of tricyclazole and 1,3,4-triazolo[3,4-b][1,3]benzo-thiazol-5-methanol, expressed as tricyclazole. The residue is not fat-soluble"
+trifloxystrobin,trifloxystrobin,0.04,numeric,jmpr,2004,"Sum of trifloxystrobin and [(E,E)-methoxyimino-{2-[1-(3- trifluoromethylphenyl)ethylideneaminooxymethyl]phenyl}acetic acid] (CGA 321113), expressed as trifloxystrobin"
+trifloxysulfuron-sodium,trifloxysulfuron-sodium,0.0015,none,ttc,,
+triflumezopyrim,triflumezopyrim,0.2,numeric,jmpr,2017,"Triflumezopyrim. For the estimation of dietary exposure for plant commodities: Sum of triflumezopyrim and 3-(trifluoromethyl)benzoic acid (IN-Y2186), expressed as triflumezopyrim. For the estimation of dietary exposure) for animal commodities: Triflumezopyrim. The residue is not fat soluble"
+triflumizole,triflumizole,0.04,numeric,jmpr,2013,Residues analyzed as 4-chloro-2-(trifluoromethyl)aniline and expressed as parent triflumizole. The residue is fat soluble
+triticonazole,triticonazole,0.0015,none,ttc,,
+valifenalate,valifenalate,0.2,numeric,jmpr,2019,"Valifenalate and 3-(4-chlorophenyl)-3-[[N-(isopropoxycarbonyl)-L-valyl]amino]propionic acid (valifenalate-acid), free and conjugated, expressed as valifenalate"
+ziram,ziram,0.003,numeric,jmpr,1996,
+zoxamide,zoxamide,0.5,numeric,jmpr,2007,Zoxamide

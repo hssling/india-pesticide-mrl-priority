@@ -1,0 +1,708 @@
+name_raw,iso_name,parent_for_mrl,kind,source
+1-Methyl Cyclopropene,1-methylcyclopropene,1-methylcyclopropene,active,case/spelling variant
+1-Methylcyclopropene,1-methylcyclopropene,1-methylcyclopropene,active,exact
+1-methylcyclopropene,1-methylcyclopropene,1-methylcyclopropene,active,exact
+2 Alphacypermethrin Impregnated long lasting nets,alpha-cypermethrin,alpha-cypermethrin,active,product form (impregnated LLIN) of alpha-cypermethrin; leading '2' is a footnote/serial artefact
+2 Deltamethrin impregnated Bed Net 55 mg/m,deltamethrin,deltamethrin,active,product form (impregnated bed net) of deltamethrin; leading '2' is a footnote/serial artefact
+"2, 4-D Sodium","2,4-d-sodium","2,4-d",active,"salt of 2,4-D; FSSAI regulates 2,4-d"
+"2,4, 5-T","2,4,5-t","2,4,5-t",active,case/spelling variant
+"2,4-D Amine Salt","2,4-d","2,4-d",active,"unspecified amine salt of 2,4-D (no distinct ISO name); FSSAI entry '2,4-D Amine Salt' keyed to 2,4-d"
+"2,4-D Amine salt","2,4-d","2,4-d",active,"unspecified amine salt of 2,4-D (no distinct ISO name); FSSAI regulates 2,4-d"
+"2,4-D Dimethyl Amine salt","2,4-d-dimethylammonium","2,4-d",active,"salt of 2,4-D; FSSAI regulates 2,4-d"
+"2,4-D Ethyl Ester","2,4-d-ethyl","2,4-d",active,"ester of 2,4-D; FSSAI regulates 2,4-d"
+"2,4-D Sodium Salt","2,4-d-sodium","2,4-d",active,"salt of 2,4-D; FSSAI regulates 2,4-d"
+"2,4-D ethyl Ester","2,4-d-ethyl","2,4-d",active,"ester of 2,4-D; FSSAI regulates 2,4-d"
+"2,4-D sodium salt","2,4-d-sodium","2,4-d",active,"salt of 2,4-D; FSSAI regulates 2,4-d"
+"2,4-D- Ethyl Ester","2,4-d-ethyl","2,4-d",active,"ester of 2,4-D; FSSAI regulates 2,4-d"
+"2,4-Dichlorophenoxy Acetic Acid","2,4-d","2,4-d",active,"FSSAI entry: chemical name of 2,4-D"
+2. PUBLIC HEALTH USE,,,not_a_pesticide,not an active: section heading
+6-Benzyladenine,6-benzyladenine,6-benzyladenine,active,exact
+6-Benzylaminopurine,6-benzyladenine,6-benzyladenine,active,synonym of 6-benzyladenine (ISO)
+AZOXYSTROBIN,azoxystrobin,azoxystrobin,active,exact
+Abamectin,abamectin,abamectin,active,exact
+Acephate,acephate,acephate,active,exact
+Acephate (expressed as mixture of Methamidophos and acephate).,acephate,acephate,active,FSSAI residue definition names acephate (expressed as mixture with methamidophos)
+Acephate (expressed as mixture of Methamidophos and acephate).,methamidophos,methamidophos,active,FSSAI residue definition names methamidophos (in the acephate entry; acephate metabolite and an active in its own right)
+Acequinocyl,acequinocyl,acequinocyl,active,exact
+Acetamiprid,acetamiprid,acetamiprid,active,exact
+Aclonifen,aclonifen,aclonifen,active,exact
+Acynonapyr,acynonapyr,acynonapyr,active,exact
+Afidopyropen,afidopyropen,afidopyropen,active,exact
+Alachlor,alachlor,alachlor,active,exact
+Aldicarb,aldicarb,aldicarb,active,exact
+Aldrin,aldrin,aldrin,active,exact
+Allethrin,allethrin,allethrin,active,exact
+Alpha Cypermethrin,alpha-cypermethrin,alpha-cypermethrin,active,FSSAI sub-entry under Cypermethrin (sum of isomers); kept distinct from cypermethrin
+Alpha Naphthyl Acetic Acid,1-naphthylacetic acid,1-naphthylacetic acid,active,ISO name 1-naphthylacetic acid (NAA)
+Alpha cypermethrin,alpha-cypermethrin,alpha-cypermethrin,active,case/spelling variant
+Alpha naphthyl Acetic Acid,1-naphthylacetic acid,1-naphthylacetic acid,active,ISO name 1-naphthylacetic acid (NAA)
+Alphacypermethrin,alpha-cypermethrin,alpha-cypermethrin,active,case/spelling variant
+Alphanaphthyl Acetic Acid,1-naphthylacetic acid,1-naphthylacetic acid,active,ISO name 1-naphthylacetic acid (NAA)
+Aluminium Phosphide,aluminium phosphide,aluminium phosphide,active,exact
+Aluminum Phosphide,aluminium phosphide,aluminium phosphide,active,case/spelling variant (US spelling)
+Ametoctradin,ametoctradin,ametoctradin,active,exact
+Ametroctradin,ametoctradin,ametoctradin,active,typo of ametoctradin
+Ametryn,ametryn,ametryn,active,exact
+Ametyrn,ametryn,ametryn,active,typo of ametryn
+Amisulbrom,amisulbrom,amisulbrom,active,exact
+Ammonium Sulphamate,ammonium sulfamate,ammonium sulfamate,active,case/spelling variant
+Ampelomyces quisqualis,ampelomyces quisqualis,ampelomyces quisqualis,biological,biological
+Anilofos,anilofos,anilofos,active,exact
+Anilophos,anilofos,anilofos,active,case/spelling variant (anilofos)
+Atrazine,atrazine,atrazine,active,exact
+Aureofungin,aureofungin,aureofungin,active,exact
+Azadirachtin,azadirachtin,azadirachtin,biological,biological (neem-based botanical)
+Azadirachtin (Neem Products),azadirachtin,azadirachtin,biological,biological (neem-based botanical)
+Azimsulfuron,azimsulfuron,azimsulfuron,active,exact
+Azinphos Ethyl,azinphos-ethyl,azinphos-ethyl,active,case/spelling variant
+Azinphos Methyl,azinphos-methyl,azinphos-methyl,active,case/spelling variant
+Azoxystrobin,azoxystrobin,azoxystrobin,active,exact
+BIFENTHRIN,bifenthrin,bifenthrin,active,exact
+BUPROFEZIN,buprofezin,buprofezin,active,exact
+Bacillus firmus,bacillus firmus,bacillus firmus,biological,biological
+Bacillus sphaericus,bacillus sphaericus,bacillus sphaericus,biological,biological
+Bacillus sphaericus 1593 M serotype H 59 5b,bacillus sphaericus,bacillus sphaericus,biological,biological (strain/serotype dropped)
+Bacillus subtilis,bacillus subtilis,bacillus subtilis,biological,biological
+Bacillus subtillus,bacillus subtilis,bacillus subtilis,biological,biological; typo of Bacillus subtilis
+Bacillus thuringiensis serovar kurstaki,bacillus thuringiensis var. kurstaki,bacillus thuringiensis var. kurstaki,biological,biological; serovar = var.
+Bacillus thuringiensis var. galleriae,bacillus thuringiensis var. galleriae,bacillus thuringiensis var. galleriae,biological,biological
+Bacillus thuringiensis var. galleriae 1593 M serotype H 59 5b,bacillus thuringiensis var. galleriae,bacillus thuringiensis var. galleriae,biological,biological (strain text dropped; note 1593 M / H5a5b is the B. sphaericus strain designation - page check advisable p3)
+Bacillus thuringiensis var. israelensis,bacillus thuringiensis var. israelensis,bacillus thuringiensis var. israelensis,biological,biological
+Bacillus thuringiensis var. israelensis WP,bacillus thuringiensis var. israelensis,bacillus thuringiensis var. israelensis,biological,biological (formulation text dropped)
+"Bacillus thuringiensis var. israelensis, Serotyp H-14",bacillus thuringiensis var. israelensis,bacillus thuringiensis var. israelensis,biological,biological (serotype dropped)
+Bacillus thuringiensis var. krustaki,bacillus thuringiensis var. kurstaki,bacillus thuringiensis var. kurstaki,biological,biological; typo of var. kurstaki
+Bacillus thuringiensis var. kurstaki,bacillus thuringiensis var. kurstaki,bacillus thuringiensis var. kurstaki,biological,biological
+"Bacillus thuringiensis var. kurstaki Serotype 3a, 3b, SA II WG Potency:- 53000 SU/mg, 32000 IU/mg",bacillus thuringiensis var. kurstaki,bacillus thuringiensis var. kurstaki,biological,biological (serotype/strain/potency dropped)
+Bacillus thuringiensis var. kurstaki Strain HD-1,bacillus thuringiensis var. kurstaki,bacillus thuringiensis var. kurstaki,biological,biological (strain dropped)
+Bacillus thuringiensis var. sphaericus1593 M serotype H 59 5b,bacillus sphaericus,bacillus sphaericus,biological,biological; 'B. thuringiensis var. sphaericus 1593 M' is the B. sphaericus strain 1593 (mislabelled var.)
+Barium Carbonate,barium carbonate,barium carbonate,active,exact
+Beauveria bassiana,beauveria bassiana,beauveria bassiana,biological,biological
+Beflubutamid,beflubutamid,beflubutamid,active,exact
+Benalaxyl,benalaxyl,benalaxyl,active,exact
+Benalaxyl M,benalaxyl-m,benalaxyl-m,active,case/spelling variant
+Benalaxyl-M,benalaxyl-m,benalaxyl-m,active,exact
+Bendiocarb,bendiocarb,bendiocarb,active,exact
+Benfuracarb,benfuracarb,benfuracarb,active,exact
+Benomyl,benomyl,benomyl,active,exact
+Bensulfuron Methyl,bensulfuron-methyl,bensulfuron-methyl,active,case/spelling variant
+Bensulfuron methyl,bensulfuron-methyl,bensulfuron-methyl,active,case/spelling variant
+Bensulfuron-Methyl,bensulfuron-methyl,bensulfuron-methyl,active,exact
+Bentazone,bentazone,bentazone,active,exact
+Benzene Hexachloride,hch,hch,active,ISO name HCH (benzene hexachloride); distinct from lindane
+Benzoate,emamectin benzoate,emamectin benzoate,garbled,"garbled: page check needed (p99, household insecticides); 'Benzoate 00.10 % w/w Gel' cockroach bait - first word of active missing; best reading emamectin benzoate 0.1% gel"
+Benzpyrimoxan,benzpyrimoxan,benzpyrimoxan,active,exact
+Beta Cyfluthrin,beta-cyfluthrin,beta-cyfluthrin,active,case/spelling variant
+Beta-cyfluthrin,beta-cyfluthrin,beta-cyfluthrin,active,exact
+Bifenazate,bifenazate,bifenazate,active,exact
+Bifenthrin,bifenthrin,bifenthrin,active,exact
+Binapacryl,binapacryl,binapacryl,active,exact
+Bispyribac Sodium,bispyribac-sodium,bispyribac-sodium,active,case/spelling variant
+Bispyribac sodium,bispyribac-sodium,bispyribac-sodium,active,case/spelling variant
+Bispyribac-Sodium,bispyribac-sodium,bispyribac-sodium,active,exact
+Bispyribac-sodium,bispyribac-sodium,bispyribac-sodium,active,exact
+Bistrifluron,bistrifluron,bistrifluron,active,exact
+Bitertanol,bitertanol,bitertanol,active,exact
+Bixlozone,bixlozone,bixlozone,active,exact
+Boscalid,boscalid,boscalid,active,exact
+Brodifacoum,brodifacoum,brodifacoum,active,exact
+Broflanilide,broflanilide,broflanilide,active,exact
+Bromadiolone,bromadiolone,bromadiolone,active,exact
+Bupirimate,bupirimate,bupirimate,active,exact
+Buprimate,bupirimate,bupirimate,active,typo of bupirimate
+Buprofezin,buprofezin,buprofezin,active,exact
+Butachlor,butachlor,butachlor,active,exact
+CARTAP HYDROCHLORIDE,cartap hydrochloride,cartap hydrochloride,active,exact
+CF-1020,fluopicolide,fluopicolide,active,product code: label reads 'CF-1020 (Fluopicolide 10% + Dimethomorph 20% SC' - code token stands where fluopicolide should be; dimethomorph extracted separately (p62)
+CHLORANTRANILIPROLE,chlorantraniliprole,chlorantraniliprole,active,exact
+CHLORPYRIPHOS,chlorpyrifos,chlorpyrifos,active,case/spelling variant
+CLOTHIANIDIN,clothianidin,clothianidin,active,exact
+CYANTRANILIPROLE,cyantraniliprole,cyantraniliprole,active,exact
+Calcium Arsenate,calcium arsenate,calcium arsenate,active,exact
+Calcium Cyanide,calcium cyanide,calcium cyanide,active,exact
+Captafol,captafol,captafol,active,exact
+Captafol 80% Powder,captafol,captafol,active,formulation text appended; active captafol
+Captan,captan,captan,active,exact
+Carbaryl,carbaryl,carbaryl,active,exact
+Carbendazim,carbendazim,carbendazim,active,exact
+Carbofuran,carbofuran,carbofuran,active,exact
+Carbofuran (sum of carbofuran and 3-hydroxy carbofuran expressed as carbofuran),carbofuran,carbofuran,active,FSSAI residue definition names carbofuran (3-hydroxy metabolite only)
+Carbon tetrachloride,carbon tetrachloride,carbon tetrachloride,active,exact
+Carbophenothion,carbophenothion,carbophenothion,active,exact
+Carbosulfan,carbosulfan,carbosulfan,active,exact
+Carboxin,carboxin,carboxin,active,exact
+Carfentrazone -Ethyl,carfentrazone-ethyl,carfentrazone-ethyl,active,case/spelling variant
+Carfentrazone Ethyl,carfentrazone-ethyl,carfentrazone-ethyl,active,case/spelling variant
+Carfentrazone ethyl,carfentrazone-ethyl,carfentrazone-ethyl,active,case/spelling variant
+Carpropamid,carpropamid,carpropamid,active,exact
+Cartap Hydrochloride,cartap hydrochloride,cartap hydrochloride,active,exact
+Cartap Hydrofipronil ide,cartap hydrochloride,cartap hydrochloride,garbled,"garbled: page check needed (p60, insecticide combination section); reads as 'Cartap Hydrochloride 50% + Buprofezin 10% WP' with stray 'fipronil'; dose 480 g a.i. from 800 g product = 60% total supports cartap 50% + buprofezin 10% only (no fipronil)"
+Chinomethionate (Morestan),chinomethionat,chinomethionat,active,ISO chinomethionat (Morestan = trade name)
+Chlorantraniliprole,chlorantraniliprole,chlorantraniliprole,active,exact
+Chlorbenzilate,chlorbenzilate,chlorbenzilate,active,exact
+Chlordane,chlordane,chlordane,active,exact
+Chlorfenapyr,chlorfenapyr,chlorfenapyr,active,exact
+Chlorfenopyr,chlorfenapyr,chlorfenapyr,active,typo of chlorfenapyr
+Chlorfluazuron,chlorfluazuron,chlorfluazuron,active,exact
+Chlorimuron Ethyl,chlorimuron-ethyl,chlorimuron-ethyl,active,case/spelling variant
+Chlorimuron ethyl,chlorimuron-ethyl,chlorimuron-ethyl,active,case/spelling variant
+Chlormequat Chloride,chlormequat chloride,chlormequat chloride,active,exact
+Chlormequat Chloride (CCC),chlormequat chloride,chlormequat chloride,active,case/spelling variant (CCC = abbreviation)
+Chlorofenvinphos,chlorfenvinphos,chlorfenvinphos,active,typo of chlorfenvinphos
+Chlorothalonil,chlorothalonil,chlorothalonil,active,exact
+Chlorpropham,chlorpropham,chlorpropham,active,exact
+Chlorpyrifos,chlorpyrifos,chlorpyrifos,active,exact
+Chlorpyriphos,chlorpyrifos,chlorpyrifos,active,case/spelling variant
+Chlorpyriphos Methyl,chlorpyrifos-methyl,chlorpyrifos-methyl,active,case/spelling variant; distinct from chlorpyrifos
+"Chlothianidin (Chlothianidin and its metabolites Thiazolymethylguanidine (TMG), Thiazolymethylurea (TZMU), Methylnitroguanidine (MNG) TMG)",clothianidin,clothianidin,active,FSSAI residue definition names clothianidin (plus metabolites); typo Chlothianidin
+Chromafenozide,chromafenozide,chromafenozide,active,exact
+Cinmethylene,cinmethylin,cinmethylin,active,typo of cinmethylin
+Cinmethylin,cinmethylin,cinmethylin,active,exact
+Clethodim,clethodim,clethodim,active,exact
+Clodinafop Propargyl,clodinafop-propargyl,clodinafop-propargyl,active,case/spelling variant
+Clodinafop propargyl,clodinafop-propargyl,clodinafop-propargyl,active,case/spelling variant
+Clodinafop- propargyl,clodinafop-propargyl,clodinafop-propargyl,active,case/spelling variant
+Clodinafop-Propargyl,clodinafop-propargyl,clodinafop-propargyl,active,exact
+Clodinafop-propargyl,clodinafop-propargyl,clodinafop-propargyl,active,exact
+Clomazone,clomazone,clomazone,active,exact
+Clothianidin,clothianidin,clothianidin,active,exact
+Copper Acetoarsenite,copper acetoarsenite,copper acetoarsenite,active,exact
+Copper Hydroxide,copper hydroxide,copper hydroxide,active,exact
+Copper Hydroxide (Copper determined as elemental copper),copper hydroxide,copper hydroxide,active,FSSAI residue definition names copper hydroxide (as elemental Cu)
+Copper Oxychloride,copper oxychloride,copper oxychloride,active,exact
+Copper Oxychloride(Copper determined as elemental copper),copper oxychloride,copper oxychloride,active,FSSAI residue definition names copper oxychloride (as elemental Cu)
+Copper Sulphate,copper sulfate,copper sulfate,active,case/spelling variant
+Copper Sulphate (Copper determined as elemental copper,copper sulfate,copper sulfate,active,FSSAI residue definition names copper sulfate (as elemental Cu)
+Copper Sulphate Pentahydrate,copper sulfate,copper sulfate,active,hydrate of copper sulfate (no distinct ISO name); FSSAI entry Copper Sulphate
+Copper oxychloride,copper oxychloride,copper oxychloride,active,exact
+Coumachlor,coumachlor,coumachlor,active,exact
+Coumatetralyl,coumatetralyl,coumatetralyl,active,exact
+Cuprous Oxide,cuprous oxide,cuprous oxide,active,exact
+Cuprous Oxide (Copper determined as elemental copper),cuprous oxide,cuprous oxide,active,FSSAI residue definition names cuprous oxide (as elemental Cu)
+Cyantranilipole,cyantraniliprole,cyantraniliprole,active,typo of cyantraniliprole
+Cyantraniliprole,cyantraniliprole,cyantraniliprole,active,exact
+Cyazofamid,cyazofamid,cyazofamid,active,exact
+Cyclanilide,cyclanilide,cyclanilide,active,exact
+Cyclaniliprole,cyclaniliprole,cyclaniliprole,active,exact
+Cyclobutrifluram,cyclobutrifluram,cyclobutrifluram,active,exact
+Cyenopyrafen,cyenopyrafen,cyenopyrafen,active,exact
+Cyflufenamid,cyflufenamid,cyflufenamid,active,exact
+Cyflufenamide,cyflufenamid,cyflufenamid,active,typo of cyflufenamid
+Cyflumetofen,cyflumetofen,cyflumetofen,active,exact
+Cyfluthrin,cyfluthrin,cyfluthrin,active,exact
+Cyhalofop Butyl,cyhalofop-butyl,cyhalofop-butyl,active,case/spelling variant
+Cyhalofop-butyl,cyhalofop-butyl,cyhalofop-butyl,active,exact
+Cymbopogon plant extract based EC containing Geraniol,cymbopogon,cymbopogon,biological,biological (Cymbopogon plant extract; geraniol marker)
+Cymoxanil,cymoxanil,cymoxanil,active,exact
+Cypermethrin,cypermethrin,cypermethrin,active,exact
+Cypermethrin (sum of isomers) (Fat soluble residue),cypermethrin,cypermethrin,active,FSSAI residue definition names cypermethrin (sum of isomers)
+Cyphenothrin,cyphenothrin,cyphenothrin,active,exact
+Cyproconazole,cyproconazole,cyproconazole,active,exact
+Cyzofamide,cyazofamid,cyazofamid,active,typo of cyazofamid
+D-Allethrin,d-allethrin,d-allethrin,active,d-allethrin (not an ISO name; kept distinct from allethrin/bioallethrin)
+D-Trans Allethrin,bioallethrin,bioallethrin,active,d-trans-allethrin = ISO bioallethrin
+D-trans Allethrin,bioallethrin,bioallethrin,active,d-trans-allethrin = ISO bioallethrin
+D-trans allethrin,bioallethrin,bioallethrin,active,d-trans-allethrin = ISO bioallethrin
+DDT,ddt,ddt,active,exact
+DIMPROPYRIDAZ,dimpropyridaz,dimpropyridaz,active,exact
+Dalapon,dalapon,dalapon,active,exact
+Dazomet,dazomet,dazomet,active,exact
+Deltamethrin,deltamethrin,deltamethrin,active,exact
+Deltamethrin (Decamethrin),deltamethrin,deltamethrin,active,case/spelling variant (decamethrin = synonym)
+Diafenthiuron,diafenthiuron,diafenthiuron,active,exact
+Diazinon,diazinon,diazinon,active,exact
+Dibromochloropropane,dibromochloropropane,dibromochloropropane,active,exact
+Dicamba,dicamba,dicamba,active,exact
+Dichloro Diphenyl Trichloroethane (DDT),ddt,ddt,active,chemical name of DDT
+Dichloropropene and Dichloropropane mixture (DD mixture),"1,3-dichloropropene","1,3-dichloropropene",active,"mixture product (DD): component 1,3-dichloropropene"
+Dichloropropene and Dichloropropane mixture (DD mixture),"1,3-dichloropropene","1,3-dichloropropene",active,"mixture product (DD): component 1,3-dichloropropene (added by builder)"
+Dichloropropene and Dichloropropane mixture (DD mixture),"1,2-dichloropropane","1,2-dichloropropane",active,"mixture product (DD): component 1,2-dichloropropane"
+Dichlorovos,dichlorvos,dichlorvos,active,typo of dichlorvos
+Dichlorvos,dichlorvos,dichlorvos,active,exact
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),dichlorvos,dichlorvos,active,FSSAI residue definition names dichlorvos
+Diclofop (sum diclofop-methyl and diclofop acid expressed as diclofop-methyl),diclofop-methyl,diclofop-methyl,active,"FSSAI residue definition names diclofop-methyl (+ diclofop acid), expressed as diclofop-methyl"
+Diclofop Methyl,diclofop-methyl,diclofop-methyl,active,case/spelling variant
+Diclofop-Methyl,diclofop-methyl,diclofop-methyl,active,exact
+Diclosulam,diclosulam,diclosulam,active,exact
+Dicofol,dicofol,dicofol,active,exact
+"Dicofol (sum of o,p' and p,p' isomers)",dicofol,dicofol,active,FSSAI residue definition names dicofol (sum of isomers)
+Dicohlro Diphenyl Trichloroethane (DDT),ddt,ddt,active,typo of dichlorodiphenyltrichloroethane (DDT)
+Dicrotophos,dicrotophos,dicrotophos,active,exact
+Dieldrin,dieldrin,dieldrin,active,exact
+Difenconazole,difenoconazole,difenoconazole,active,typo of difenoconazole
+Difenoconazole,difenoconazole,difenoconazole,active,exact
+Diflubenzuron,diflubenzuron,diflubenzuron,active,exact
+Diflufenican,diflufenican,diflufenican,active,exact
+Dimethenamid- p,dimethenamid-p,dimethenamid-p,active,case/spelling variant
+Dimethenamid-P,dimethenamid-p,dimethenamid-p,active,exact
+Dimethenamid-p,dimethenamid-p,dimethenamid-p,active,exact
+Dimethoate,dimethoate,dimethoate,active,exact
+Dimethomorph,dimethomorph,dimethomorph,active,exact
+Dimpropyridaz,dimpropyridaz,dimpropyridaz,active,exact
+Dinocap,dinocap,dinocap,active,exact
+Dinotefuran,dinotefuran,dinotefuran,active,exact
+Dinotefuron,dinotefuran,dinotefuran,active,typo of dinotefuran
+Dithianon,dithianon,dithianon,active,exact
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),mancozeb,mancozeb,active,"FSSAI generic dithiocarbamate entry (as CS2; 'any or each group of dithiocarbamates', no active named): mancozeb is a dithiocarbamate"
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),maneb,maneb,active,"FSSAI generic dithiocarbamate entry (as CS2; 'any or each group of dithiocarbamates', no active named): maneb is a dithiocarbamate"
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),metiram,metiram,active,"FSSAI generic dithiocarbamate entry (as CS2; 'any or each group of dithiocarbamates', no active named): metiram is a dithiocarbamate"
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),nabam,nabam,active,"FSSAI generic dithiocarbamate entry (as CS2; 'any or each group of dithiocarbamates', no active named): nabam is a dithiocarbamate"
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),propineb,propineb,active,"FSSAI generic dithiocarbamate entry (as CS2; 'any or each group of dithiocarbamates', no active named): propineb is a dithiocarbamate"
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),thiram,thiram,active,"FSSAI generic dithiocarbamate entry (as CS2; 'any or each group of dithiocarbamates', no active named): thiram is a dithiocarbamate"
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),zineb,zineb,active,"FSSAI generic dithiocarbamate entry (as CS2; 'any or each group of dithiocarbamates', no active named): zineb is a dithiocarbamate"
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),ziram,ziram,active,"FSSAI generic dithiocarbamate entry (as CS2; 'any or each group of dithiocarbamates', no active named): ziram is a dithiocarbamate"
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),ferbam,ferbam,active,"FSSAI generic dithiocarbamate entry (as CS2; 'any or each group of dithiocarbamates', no active named): ferbam is a dithiocarbamate"
+Diuron,diuron,diuron,active,exact
+Dodine,dodine,dodine,active,exact
+EMAMECTIN BENZOATE,emamectin benzoate,emamectin benzoate,active,exact
+EPN,epn,epn,active,exact
+Edifenphos,edifenphos,edifenphos,active,exact
+Ediphenphos,edifenphos,edifenphos,active,case/spelling variant
+Emamectin Benzoate,emamectin benzoate,emamectin benzoate,active,exact
+Emamectin benzoate,emamectin benzoate,emamectin benzoate,active,exact
+Endosulfan,endosulfan,endosulfan,active,exact
+Endrin,endrin,endrin,active,exact
+Epoxiconazole,epoxiconazole,epoxiconazole,active,exact
+Epoxyconazole,epoxiconazole,epoxiconazole,active,case/spelling variant
+Ethaboxam,ethaboxam,ethaboxam,active,exact
+Ethalfluralin,ethalfluralin,ethalfluralin,active,exact
+Ethephon,ethephon,ethephon,active,exact
+Ethion,ethion,ethion,active,exact
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),ethion,ethion,active,FSSAI residue definition names ethion (+ oxygen analogue)
+Ethiprole,ethiprole,ethiprole,active,exact
+Ethofenoprox,etofenprox,etofenprox,active,case/spelling variant (ISO etofenprox)
+Ethofenprox (Etofenprox),etofenprox,etofenprox,active,case/spelling variant (ISO etofenprox)
+Ethoxysulfuron,ethoxysulfuron,ethoxysulfuron,active,exact
+Ethyl Mercury Chloride,ethylmercury chloride,ethylmercury chloride,active,case/spelling variant
+Ethyl Parathion,parathion,parathion,active,ISO parathion (ethyl parathion)
+Ethylene Dibromide,ethylene dibromide,ethylene dibromide,active,exact
+Ethylene Dichloride and Carbon Tetrachloride mixture,ethylene dichloride,ethylene dichloride,active,mixture product: component ethylene dichloride
+Ethylene Dichloride and Carbon Tetrachloride mixture,carbon tetrachloride,carbon tetrachloride,active,mixture product: component carbon tetrachloride
+Ethylene bis- dithiocarbamates,mancozeb,mancozeb,active,FSSAI sub-entry (b) ethylene bis-dithiocarbamates (group name only): mancozeb is an EBDC
+Ethylene bis- dithiocarbamates,maneb,maneb,active,FSSAI sub-entry (b) ethylene bis-dithiocarbamates (group name only): maneb is an EBDC
+Ethylene bis- dithiocarbamates,metiram,metiram,active,FSSAI sub-entry (b) ethylene bis-dithiocarbamates (group name only): metiram is an EBDC
+Ethylene bis- dithiocarbamates,zineb,zineb,active,FSSAI sub-entry (b) ethylene bis-dithiocarbamates (group name only): zineb is an EBDC
+Ethylene bis- dithiocarbamates,nabam,nabam,active,FSSAI sub-entry (b) ethylene bis-dithiocarbamates (group name only): nabam is an EBDC
+"Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate)",mancozeb,mancozeb,active,FSSAI residue definition names mancozeb
+"Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate)",maneb,maneb,active,FSSAI residue definition names maneb
+"Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate)",zineb,zineb,active,FSSAI residue definition names zineb
+"Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate)",nabam,nabam,active,FSSAI residue definition names nabam (as precursor of zineb with zinc sulphate)
+Ethylene dichloride,ethylene dichloride,ethylene dichloride,active,exact
+Etoxazole,etoxazole,etoxazole,active,exact
+FIPRONIL,fipronil,fipronil,active,exact
+FLUXAPYROXAD,fluxapyroxad,fluxapyroxad,active,exact
+Famoxadone,famoxadone,famoxadone,active,exact
+Fenamidone,fenamidone,fenamidone,active,exact
+Fenarimol,fenarimol,fenarimol,active,exact
+Fenazaquin,fenazaquin,fenazaquin,active,exact
+Fenitrothion,fenitrothion,fenitrothion,active,exact
+Fenmezoditiaz,fenmezoditiaz,fenmezoditiaz,active,exact
+Fenobucarb,fenobucarb,fenobucarb,active,exact
+Fenobucarb (BPMC),fenobucarb,fenobucarb,active,case/spelling variant (BPMC = abbreviation)
+Fenoxanil,fenoxanil,fenoxanil,active,exact
+Fenoxaprop-P-Ethyl,fenoxaprop-p-ethyl,fenoxaprop-p-ethyl,active,exact
+Fenoxaprop-p-Ethyl,fenoxaprop-p-ethyl,fenoxaprop-p-ethyl,active,exact
+Fenoxaprop-p-ethyl,fenoxaprop-p-ethyl,fenoxaprop-p-ethyl,active,exact
+Fenpropathrin,fenpropathrin,fenpropathrin,active,exact
+Fenpyroximate,fenpyroximate,fenpyroximate,active,exact
+Fenthion,fenthion,fenthion,active,exact
+Fentin Acetate,fentin acetate,fentin acetate,active,exact
+Fentin Hydroxide,fentin hydroxide,fentin hydroxide,active,exact
+Fenvalerate,fenvalerate,fenvalerate,active,exact
+Fenvalerate (Fat soluble residue),fenvalerate,fenvalerate,active,FSSAI residue definition names fenvalerate
+Ferbam,ferbam,ferbam,active,exact
+Fipronil,fipronil,fipronil,active,exact
+Flazasulfuron,flazasulfuron,flazasulfuron,active,exact
+Flocoumafen,flocoumafen,flocoumafen,active,exact
+Flometoquin,flometoquin,flometoquin,active,exact
+Flonicamid,flonicamid,flonicamid,active,exact
+Florasulam,florasulam,florasulam,active,exact
+Florpyrauxifen-benzyl,florpyrauxifen-benzyl,florpyrauxifen-benzyl,active,exact
+Fluazaindolizine,fluazaindolizine,fluazaindolizine,active,exact
+Fluazifop-p-butyl,fluazifop-p-butyl,fluazifop-p-butyl,active,exact
+Flubendamide,flubendiamide,flubendiamide,active,typo of flubendiamide
+Flubendiamide,flubendiamide,flubendiamide,active,exact
+Flucetosulfuron,flucetosulfuron,flucetosulfuron,active,exact
+Fluchloralin,fluchloralin,fluchloralin,active,exact
+Fludioxonil,fludioxonil,fludioxonil,active,exact
+Fluensulfone,fluensulfone,fluensulfone,active,exact
+Flufenacet,flufenacet,flufenacet,active,exact
+Flufenoxuron,flufenoxuron,flufenoxuron,active,exact
+Flufenzine,diflovidazin,diflovidazin,active,flufenzine = ISO diflovidazin
+Fluindapyr,fluindapyr,fluindapyr,active,exact
+Flumioxazin,flumioxazin,flumioxazin,active,exact
+Flumite,diflovidazin,diflovidazin,active,trade name Flumite = flufenzine (ISO diflovidazin); label 'Flumite 20 % SC / Flufenzine 20 % SC'
+Fluopicolide,fluopicolide,fluopicolide,active,exact
+Fluopyram,fluopyram,fluopyram,active,exact
+Fluopyram and its metabolites,fluopyram,fluopyram,active,FSSAI residue definition names fluopyram (+ metabolites)
+Fluoxametamide,fluxametamide,fluxametamide,active,typo of fluxametamide
+Fluoxapiprolin,fluoxapiprolin,fluoxapiprolin,active,exact
+Flupyradifurone,flupyradifurone,flupyradifurone,active,exact
+Flupyradifurone and its metabolites Difluroacetic Acid and Difluroethylamino-furanone,flupyradifurone,flupyradifurone,active,FSSAI residue definition names flupyradifurone (+ metabolites)
+Flupyrimin,flupyrimin,flupyrimin,active,exact
+Flurochloridone,flurochloridone,flurochloridone,active,exact
+Fluroxypyr,fluroxypyr-meptyl,fluroxypyr-meptyl,active,label states fluroxypyr acid equivalent of the meptyl ester ('Fluroxypyr 13.8% (Meptyl 20%)')
+Fluroxypyr meptyl,fluroxypyr-meptyl,fluroxypyr-meptyl,active,case/spelling variant
+Fluroxypyr-meptyl,fluroxypyr-meptyl,fluroxypyr-meptyl,active,exact
+Flusilazole,flusilazole,flusilazole,active,exact
+Fluthiacet Methyl,fluthiacet-methyl,fluthiacet-methyl,active,case/spelling variant
+Fluthiacet methyl,fluthiacet-methyl,fluthiacet-methyl,active,case/spelling variant
+Fluthiacet-methyl,fluthiacet-methyl,fluthiacet-methyl,active,exact
+Flutriafol,flutriafol,flutriafol,active,exact
+Fluvalinate,fluvalinate,fluvalinate,active,exact
+Fluxametamide,fluxametamide,fluxametamide,active,exact
+Fluxapyroxad,fluxapyroxad,fluxapyroxad,active,exact
+Fomesafen,fomesafen,fomesafen,active,exact
+Forchlorfenuron,forchlorfenuron,forchlorfenuron,active,exact
+Formothion,formothion,formothion,active,exact
+Fosetyl-AL,fosetyl-aluminium,fosetyl-aluminium,active,case/spelling variant (AL = aluminium)
+Fosetyl-Al,fosetyl-aluminium,fosetyl-aluminium,active,case/spelling variant (Al = aluminium)
+Fosetylaluminium,fosetyl-aluminium,fosetyl-aluminium,active,glued text; fosetyl-aluminium
+German Cockroaches,,,not_a_pesticide,not an active: pest name
+Gibberellic Acid,gibberellic acid,gibberellic acid,active,exact
+Gibberellic Acid Technical,gibberellic acid,gibberellic acid,active,"'Technical' = grade, not part of name"
+Gibberellic acid,gibberellic acid,gibberellic acid,active,exact
+Glufosinate Ammonium,glufosinate-ammonium,glufosinate-ammonium,active,case/spelling variant
+Glufosinate ammonium,glufosinate-ammonium,glufosinate-ammonium,active,case/spelling variant
+Glyphosate,glyphosate,glyphosate,active,exact
+Glyphosate (IPA Salt),glyphosate-isopropylammonium,glyphosate,active,salt of glyphosate; FSSAI regulates glyphosate
+Glyphosate Ammonium Salt,glyphosate-ammonium,glyphosate,active,salt of glyphosate; FSSAI regulates glyphosate
+Glyphosate Ammonium salt,glyphosate-ammonium,glyphosate,active,salt of glyphosate; FSSAI regulates glyphosate
+Glyphosate Isopropyl ammonium,glyphosate-isopropylammonium,glyphosate,active,salt of glyphosate; FSSAI regulates glyphosate
+Glyphosate Potassium Salt,glyphosate-potassium,glyphosate,active,salt of glyphosate; FSSAI regulates glyphosate
+Glyphosate Potassium salt,glyphosate-potassium,glyphosate,active,salt of glyphosate; FSSAI regulates glyphosate
+Gossyplure,gossyplure,gossyplure,biological,biological (pheromone)
+Halauxifen-methyl,halauxifen-methyl,halauxifen-methyl,active,exact
+Halosulfuron Methyl,halosulfuron-methyl,halosulfuron-methyl,active,case/spelling variant
+Halosulfuron methyl,halosulfuron-methyl,halosulfuron-methyl,active,case/spelling variant
+Haloxyfop R Methyl,haloxyfop-p-methyl,haloxyfop-p-methyl,active,haloxyfop-R-methyl = ISO haloxyfop-P-methyl
+Haloxyfop R Methyl Ester,haloxyfop-p-methyl,haloxyfop-p-methyl,active,haloxyfop-R-methyl = ISO haloxyfop-P-methyl
+Haloxyfop-R Methyl,haloxyfop-p-methyl,haloxyfop-p-methyl,active,haloxyfop-R-methyl = ISO haloxyfop-P-methyl; FSSAI entry is the R-methyl ester
+Haloxyfop-R-methyl,haloxyfop-p-methyl,haloxyfop-p-methyl,active,haloxyfop-R-methyl = ISO haloxyfop-P-methyl
+Heptachlor,heptachlor,heptachlor,active,exact
+Hexaconazole,hexaconazole,hexaconazole,active,exact
+Hexazinone,hexazinone,hexazinone,active,exact
+Hexythiazox,hexythiazox,hexythiazox,active,exact
+Hydrogen Cyanamide,cyanamide,cyanamide,active,ISO cyanamide (hydrogen cyanamide)
+ISOPROTHIOLANE,isoprothiolane,isoprothiolane,active,exact
+Imazamox,imazamox,imazamox,active,exact
+Imazapic,imazapic,imazapic,active,exact
+Imazapyr,imazapyr,imazapyr,active,exact
+Imazethapyr,imazethapyr,imazethapyr,active,exact
+Imazosulfuron,imazosulfuron,imazosulfuron,active,exact
+Imidacloprid,imidacloprid,imidacloprid,active,exact
+Imiprothrin,imiprothrin,imiprothrin,active,exact
+Indaziflam,indaziflam,indaziflam,active,exact
+Indoor,,,not_a_pesticide,not an active: use-site word
+Indoxacarb,indoxacarb,indoxacarb,active,exact
+Inpyrfluxam,inpyrfluxam,inpyrfluxam,active,exact
+Iodosulfuron Methyl Sodium,iodosulfuron-methyl-sodium,iodosulfuron-methyl-sodium,active,case/spelling variant
+Iodosulfuron methyl sodium,iodosulfuron-methyl-sodium,iodosulfuron-methyl-sodium,active,case/spelling variant
+Ipconazole,ipconazole,ipconazole,active,exact
+Ipfencarbazone,ipfencarbazone,ipfencarbazone,active,exact
+Ipflufenoqin,ipflufenoquin,ipflufenoquin,active,typo of ipflufenoquin
+Ipflufenoquin,ipflufenoquin,ipflufenoquin,active,exact
+Iprobenfos (Kitazin),iprobenfos,iprobenfos,active,case/spelling variant (Kitazin = trade name)
+Iprodione,iprodione,iprodione,active,exact
+Iprovalicarb,iprovalicarb,iprovalicarb,active,exact
+Isaria fumosorosea,isaria fumosorosea,isaria fumosorosea,biological,biological
+Isocycloseram,isocycloseram,isocycloseram,active,exact
+Isopropyl amine salt of Glyphosate,glyphosate-isopropylammonium,glyphosate,active,salt of glyphosate; FSSAI regulates glyphosate
+Isoprothiolane,isoprothiolane,isoprothiolane,active,exact
+Isoproturon,isoproturon,isoproturon,active,exact
+Isopyrazam,isopyrazam,isopyrazam,active,exact
+Kasugamycin,kasugamycin,kasugamycin,active,exact
+Kitazin,iprobenfos,iprobenfos,active,trade name Kitazin = iprobenfos
+Kresoxim Methyl,kresoxim-methyl,kresoxim-methyl,active,case/spelling variant
+Kresoxim methyl,kresoxim-methyl,kresoxim-methyl,active,case/spelling variant
+Kresoxim-Methyl,kresoxim-methyl,kresoxim-methyl,active,exact
+Kresoxim-methyl,kresoxim-methyl,kresoxim-methyl,active,exact
+LAMBDA-CYHALOTHRIN,lambda-cyhalothrin,lambda-cyhalothrin,active,exact
+Lambda Cyhalothrin,lambda-cyhalothrin,lambda-cyhalothrin,active,case/spelling variant
+Lambda cyhalothrin,lambda-cyhalothrin,lambda-cyhalothrin,active,case/spelling variant
+Lambda-Cyhalothrin,lambda-cyhalothrin,lambda-cyhalothrin,active,exact
+Lambda-cyhalothrin,lambda-cyhalothrin,lambda-cyhalothrin,active,exact
+Lambdacyhalothrin,lambda-cyhalothrin,lambda-cyhalothrin,active,glued text; lambda-cyhalothrin
+Lead Arsenate,lead arsenate,lead arsenate,active,exact
+Lecanicillium,lecanicillium lecanii,lecanicillium lecanii,biological,biological; label reads Lecanicillium (Verticillium) lecanii
+Leptophos (Phosvel),leptophos,leptophos,active,case/spelling variant (Phosvel = trade name)
+Lime Sulphur,lime sulfur,lime sulfur,active,case/spelling variant
+Lindane (Gamma-HCH),lindane,lindane,active,case/spelling variant; distinct from HCH
+Linuron,linuron,linuron,active,exact
+Lufenuron,lufenuron,lufenuron,active,exact
+"MCPA, Amine salt",mcpa,mcpa,active,unspecified amine salt of MCPA (no distinct ISO name); FSSAI regulates mcpa
+METHOXYFENOZIDE,methoxyfenozide,methoxyfenozide,active,exact
+METOFLUTHRIN,metofluthrin,metofluthrin,active,exact
+Magnesium Phosphide Plates,magnesium phosphide,magnesium phosphide,active,'Plates' = product form
+Malathion,malathion,malathion,active,exact
+Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon),malathion,malathion,active,FSSAI residue definition names malathion (+ malaoxon)
+Maleic Hydrazide,maleic hydrazide,maleic hydrazide,active,exact
+Mancozeb,mancozeb,mancozeb,active,exact
+Mandipropamid,mandipropamid,mandipropamid,active,exact
+Mefentrifluaconazole,mefentrifluconazole,mefentrifluconazole,active,typo of mefentrifluconazole
+Mefentrifluconazole,mefentrifluconazole,mefentrifluconazole,active,exact
+Menazon,menazon,menazon,active,exact
+Mephosfolan,mephosfolan,mephosfolan,active,exact
+Mepiquat Chloride,mepiquat chloride,mepiquat chloride,active,exact
+Mepiquat chloride,mepiquat chloride,mepiquat chloride,active,exact
+Meptyl Dinocap,meptyldinocap,meptyldinocap,active,case/spelling variant; distinct from dinocap
+Meptyldinocap,meptyldinocap,meptyldinocap,active,exact; distinct from dinocap
+Mesosulfuron Methyl,mesosulfuron-methyl,mesosulfuron-methyl,active,case/spelling variant
+Mesosulfuron methyl,mesosulfuron-methyl,mesosulfuron-methyl,active,case/spelling variant
+Mesotrione,mesotrione,mesotrione,active,exact
+Metaflumizone,metaflumizone,metaflumizone,active,exact
+Metalaxy,metalaxyl,metalaxyl,active,truncated text: printed 'Metalaxy l8%' = metalaxyl 8% (fungicide p74); unambiguous
+Metalaxyl,metalaxyl,metalaxyl,active,exact
+Metalaxyl M,metalaxyl-m,metalaxyl-m,active,case/spelling variant
+Metalaxyl-M,metalaxyl-m,metalaxyl-m,active,exact
+MetalaxylM,metalaxyl-m,metalaxyl-m,active,glued text; metalaxyl-M (distinct from metalaxyl)
+Metaldehyde,metaldehyde,metaldehyde,active,exact
+Metamifop,metamifop,metamifop,active,exact
+Metamitron,metamitron,metamitron,active,exact
+Metarhizium anisopliae,metarhizium anisopliae,metarhizium anisopliae,biological,biological
+Metazosulfuron,metazosulfuron,metazosulfuron,active,exact
+Methabenzthiazuron,methabenzthiazuron,methabenzthiazuron,active,exact
+Methomyl,methomyl,methomyl,active,exact
+Methoxy Ethyl Mercury Chloride,2-methoxyethylmercury chloride,2-methoxyethylmercury chloride,active,case/spelling variant
+Methoxyfenozide,methoxyfenozide,methoxyfenozide,active,exact
+Methyl Bromide,methyl bromide,methyl bromide,active,exact
+Methyl Chlorophenoxy Acetic Acid (MCPA),mcpa,mcpa,active,FSSAI entry: chemical name of MCPA
+Methyl Parathion,parathion-methyl,parathion-methyl,active,ISO parathion-methyl
+Methyl Parathion (combined residues of methyl parathion and its oxygen analogue to be determined and expressed as methyl parathion),parathion-methyl,parathion-methyl,active,FSSAI residue definition names parathion-methyl (+ oxygen analogue)
+Metiram,metiram,metiram,active,exact
+Metiram as CS2,metiram,metiram,active,FSSAI dithiocarbamate sub-entry (d) names metiram (as CS2)
+Metofluthrin,metofluthrin,metofluthrin,active,exact
+Metolachlor,metolachlor,metolachlor,active,exact
+Metoxuron,metoxuron,metoxuron,active,exact
+Metrafenone,metrafenone,metrafenone,active,exact
+Metribuzin,metribuzin,metribuzin,active,exact
+Metsulfuron Methyl,metsulfuron-methyl,metsulfuron-methyl,active,case/spelling variant
+Metsulfuron-methyl,metsulfuron-methyl,metsulfuron-methyl,active,exact
+Mevinphos (Phosdrin),mevinphos,mevinphos,active,case/spelling variant (Phosdrin = trade name)
+Milbemectin,milbemectin,milbemectin,active,exact
+Monocrotophos,monocrotophos,monocrotophos,active,exact
+Myclobutanil,myclobutanil,myclobutanil,active,exact
+NOVALURON,novaluron,novaluron,active,exact
+NPV of Helicoverpa armigera,helicoverpa armigera nucleopolyhedrovirus,helicoverpa armigera nucleopolyhedrovirus,biological,biological (HearNPV)
+"Neem oil based EC containing, Azadirachtin",azadirachtin,azadirachtin,biological,biological (neem oil botanical; active azadirachtin)
+Nickel Chloride,nickel chloride,nickel chloride,active,exact
+Nicotin Sulfate,nicotine,nicotine,active,sulfate salt of nicotine (no distinct ISO name)
+Nitenpyram,nitenpyram,nitenpyram,active,exact
+Nitrobenzene,nitrobenzene,nitrobenzene,active,exact
+Nitrofen,nitrofen,nitrofen,active,exact
+Novaluron,novaluron,novaluron,active,exact
+Nuclear Polyhedrosis Virus of Helicoverpa armigera,helicoverpa armigera nucleopolyhedrovirus,helicoverpa armigera nucleopolyhedrovirus,biological,biological (HearNPV)
+Nuclear Polyhedrosis Virus of Spodoptera litura,spodoptera litura nucleopolyhedrovirus,spodoptera litura nucleopolyhedrovirus,biological,biological (SpltNPV)
+Nuclear polyhyderosis virus of Helicoverpaarmigera,helicoverpa armigera nucleopolyhedrovirus,helicoverpa armigera nucleopolyhedrovirus,biological,biological (HearNPV); typo/glued text
+Nuclear polyhyderosis virus of Spodopteralitura,spodoptera litura nucleopolyhedrovirus,spodoptera litura nucleopolyhedrovirus,biological,biological (SpltNPV); typo/glued text
+Orthosulfamuron,orthosulfamuron,orthosulfamuron,active,exact
+Outdoor,,,not_a_pesticide,not an active: use-site word
+Oxadiargyl,oxadiargyl,oxadiargyl,active,exact
+Oxadiazon,oxadiazon,oxadiazon,active,exact
+Oxathiapiprolin,oxathiapiprolin,oxathiapiprolin,active,exact
+Oxathiapipron,oxathiapiprolin,oxathiapiprolin,active,typo of oxathiapiprolin
+Oxycarboxin,oxycarboxin,oxycarboxin,active,exact
+Oxydemeton-Methyl,oxydemeton-methyl,oxydemeton-methyl,active,exact
+Oxydemeton-methyl,oxydemeton-methyl,oxydemeton-methyl,active,exact
+Oxyfluorfen,oxyfluorfen,oxyfluorfen,active,exact
+PB Rope L,gossyplure,gossyplure,biological,biological: trade name PB-Rope L = gossyplure pheromone dispenser for pink bollworm (p11 table header 'Pheromones dispensers'); active not named in text
+PROPINEB,propineb,propineb,active,exact
+PYMETROZINE,pymetrozine,pymetrozine,active,exact
+PYRACLOSTROBIN AL,fosetyl-aluminium,fosetyl-aluminium,garbled,"garbled: the PDF prints 'PYRACLOSTROBIN AL 80% WP' (fungicide p13); doses and uses fit fosetyl-aluminium 80% WP; source inconsistency, page check done 10 Dec 2026"
+Paclobutrazol,paclobutrazol,paclobutrazol,active,exact
+Paecilomyces lilacinus,paecilomyces lilacinus,paecilomyces lilacinus,biological,biological
+Paradichlorobenzene (PDCB),paradichlorobenzene,paradichlorobenzene,active,case/spelling variant (PDCB = abbreviation)
+Paraquat Dichloride,paraquat dichloride,paraquat,active,salt of paraquat; FSSAI regulates paraquat (determined as paraquat cation)
+Paraquat Dimethyl Sulphate,paraquat dimetilsulfate,paraquat,active,salt of paraquat; FSSAI regulates paraquat (as cation)
+Paraquat dichloride,paraquat dichloride,paraquat,active,salt of paraquat; FSSAI regulates paraquat (determined as paraquat cation)
+Paraquat dichloride (Determined as Paraquatcations),paraquat dichloride,paraquat,active,salt of paraquat; FSSAI regulates paraquat (determined as paraquat cation); FSSAI residue definition names paraquat (determined as paraquat cation)
+Penconazole,penconazole,penconazole,active,exact
+Pencycuron,pencycuron,pencycuron,active,exact
+Pendimethalin,pendimethalin,pendimethalin,active,exact
+Penflufen,penflufen,penflufen,active,exact
+Penoxsulam,penoxsulam,penoxsulam,active,exact
+Penoxuslum,penoxsulam,penoxsulam,active,typo of penoxsulam
+Pentachloro Nitrobenzene,quintozene,quintozene,active,ISO quintozene (pentachloronitrobenzene)
+Pentachlorophenol,pentachlorophenol,pentachlorophenol,active,exact
+Permethrin,permethrin,permethrin,active,exact
+Phenthoate,phenthoate,phenthoate,active,exact
+Phenyl Mercury Acetate,phenylmercury acetate,phenylmercury acetate,active,case/spelling variant
+Phorate,phorate,phorate,active,exact
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",phorate,phorate,active,FSSAI residue definition names phorate (+ metabolites)
+Phosalone,phosalone,phosalone,active,exact
+Phosmet,phosmet,phosmet,active,exact
+Phosphamidon,phosphamidon,phosphamidon,active,exact
+Picabutrazox,picarbutrazox,picarbutrazox,active,typo of picarbutrazox
+Picarbutrazox,picarbutrazox,picarbutrazox,active,exact
+Picoxystrobin,picoxystrobin,picoxystrobin,active,exact
+Pinoxaden,pinoxaden,pinoxaden,active,exact
+Piperonyl,piperonyl butoxide,piperonyl butoxide,active,truncated text: 'Deltamethrin + Piperonyl 00.55% EC' = piperonyl butoxide (insecticide p89); unambiguous
+Pirimiphos methyl,pirimiphos-methyl,pirimiphos-methyl,active,case/spelling variant
+Pirimiphos-methyl,pirimiphos-methyl,pirimiphos-methyl,active,exact
+Polyoxin D Zinc Salt,polyoxorim-zinc,polyoxorim-zinc,active,polyoxin D zinc salt = ISO polyoxorim-zinc
+Polyoxin D Zinc salt,polyoxorim-zinc,polyoxorim-zinc,active,polyoxin D zinc salt = ISO polyoxorim-zinc
+Prallethrin,prallethrin,prallethrin,active,exact
+Pre and post construction: Bifenthrin,bifenthrin,bifenthrin,active,leading use heading 'Pre and post construction:' dropped
+Pretilachlor,pretilachlor,pretilachlor,active,exact
+Primiphos-methyl,pirimiphos-methyl,pirimiphos-methyl,active,typo of pirimiphos-methyl
+Prochloraz,prochloraz,prochloraz,active,exact
+Profenofos,profenofos,profenofos,active,exact
+Profenophos,profenofos,profenofos,active,case/spelling variant
+Prohexadione Calcium,prohexadione-calcium,prohexadione-calcium,active,case/spelling variant
+Prohexadione calcium,prohexadione-calcium,prohexadione-calcium,active,case/spelling variant
+Prohexadione-Ca,prohexadione-calcium,prohexadione-calcium,active,case/spelling variant (Ca = calcium)
+Propamocarb Hydrochloride,propamocarb hydrochloride,propamocarb hydrochloride,active,exact
+Propamocarb hydrochloride,propamocarb hydrochloride,propamocarb hydrochloride,active,exact
+Propanil,propanil,propanil,active,exact
+Propaquizafop,propaquizafop,propaquizafop,active,exact
+Propargite,propargite,propargite,active,exact
+Propergite,propargite,propargite,active,typo of propargite
+Propetamphos,propetamphos,propetamphos,active,exact
+Propiconazole,propiconazole,propiconazole,active,exact
+Propineb,propineb,propineb,active,exact
+Propoxur,propoxur,propoxur,active,exact
+Propyrisulfuron,propyrisulfuron,propyrisulfuron,active,exact
+Pseudomonas fluorescens,pseudomonas fluorescens,pseudomonas fluorescens,biological,biological
+Pydiflumetofen,pydiflumetofen,pydiflumetofen,active,exact
+Pymetrozin,pymetrozine,pymetrozine,active,typo of pymetrozine
+Pymetrozine,pymetrozine,pymetrozine,active,exact
+Pyraclostrobin,pyraclostrobin,pyraclostrobin,active,exact
+Pyraflufen ethyl,pyraflufen-ethyl,pyraflufen-ethyl,active,case/spelling variant
+Pyraflufen-ethyl,pyraflufen-ethyl,pyraflufen-ethyl,active,exact
+Pyrazosulfuron Ethyl,pyrazosulfuron-ethyl,pyrazosulfuron-ethyl,active,case/spelling variant
+Pyrazosulfuron ethyl,pyrazosulfuron-ethyl,pyrazosulfuron-ethyl,active,case/spelling variant
+Pyrazosulfuron-ethyl,pyrazosulfuron-ethyl,pyrazosulfuron-ethyl,active,exact
+Pyrethrin,pyrethrins,pyrethrins,biological,biological (botanical pyrethrum extract; ISO pyrethrins)
+Pyrethrin (pyrethrum),pyrethrins,pyrethrins,biological,biological (botanical pyrethrum extract; ISO pyrethrins)
+Pyribenzoxim,pyribenzoxim,pyribenzoxim,active,exact
+Pyridaben,pyridaben,pyridaben,active,exact
+Pyridalyl,pyridalyl,pyridalyl,active,exact
+Pyrifluinazon,pyrifluquinazon,pyrifluquinazon,active,typo of pyrifluquinazon
+Pyrifluquinazon,pyrifluquinazon,pyrifluquinazon,active,exact
+Pyriftalid,pyriftalid,pyriftalid,active,exact
+Pyriofenone,pyriofenone,pyriofenone,active,exact
+Pyriproxyfen,pyriproxyfen,pyriproxyfen,active,exact
+Pyrithiobac Sodium,pyrithiobac-sodium,pyrithiobac-sodium,active,case/spelling variant
+Pyrithiobac sodium,pyrithiobac-sodium,pyrithiobac-sodium,active,case/spelling variant
+Pyrithiolac Sodium,pyrithiobac-sodium,pyrithiobac-sodium,active,typo of pyrithiobac-sodium
+Pyroxasulfon,pyroxasulfone,pyroxasulfone,active,typo of pyroxasulfone
+Pyroxasulfone,pyroxasulfone,pyroxasulfone,active,exact
+Quinalphos,quinalphos,quinalphos,active,exact
+Quinclorac,quinclorac,quinclorac,active,exact
+Quizalofop Ethyl,quizalofop-ethyl,quizalofop-ethyl,active,case/spelling variant
+Quizalofop ethyl,quizalofop-ethyl,quizalofop-ethyl,active,case/spelling variant
+Quizalofop –p-tefuryl,quizalofop-p-tefuryl,quizalofop-p-tefuryl,active,case/spelling variant; distinct from quizalofop-ethyl
+Quizalofop-P-tefuryl,quizalofop-p-tefuryl,quizalofop-p-tefuryl,active,case/spelling variant; distinct from quizalofop-ethyl
+Quizalofop-ethyl,quizalofop-ethyl,quizalofop-ethyl,active,exact
+Renofluthrin,renofluthrin,renofluthrin,active,exact
+S-Bioallethrin,s-bioallethrin,s-bioallethrin,active,exact
+S-bioallethrin,s-bioallethrin,s-bioallethrin,active,exact
+SPINOSAD,spinosad,spinosad,active,exact
+SULFOXAFLOR,sulfoxaflor,sulfoxaflor,active,exact
+Saflufenacil,saflufenacil,saflufenacil,active,exact
+Sedaxane,sedaxane,sedaxane,active,exact
+Simazine,simazine,simazine,active,exact
+Sirmate,dichlormate,dichlormate,active,trade name Sirmate = dichlormate
+Sodium Aceflourofen,acifluorfen-sodium,acifluorfen-sodium,active,typo of acifluorfen-sodium
+Sodium Cyanide,sodium cyanide,sodium cyanide,active,exact
+Sodium Methane Arsonate,sodium methanearsonate,sodium methanearsonate,active,kept as listed: MSMA or DSMA not specified
+Sodium Para Nitro Phenolate,sodium p-nitrophenolate,sodium p-nitrophenolate,active,case/spelling variant (no ISO name)
+Sodium Para –Nitrophenolate,sodium p-nitrophenolate,sodium p-nitrophenolate,active,case/spelling variant (no ISO name)
+Sodium acifluorfen,acifluorfen-sodium,acifluorfen-sodium,active,case/spelling variant
+Sodium paranitrophinolate,sodium p-nitrophenolate,sodium p-nitrophenolate,active,typo of sodium p-nitrophenolate
+Spinetoram,spinetoram,spinetoram,active,exact
+Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),spinetoram,spinetoram,active,FSSAI residue definition names spinetoram (+ metabolites)
+Spinosad,spinosad,spinosad,active,exact
+Spiromesifen,spiromesifen,spiromesifen,active,exact
+Spiropidion,spiropidion,spiropidion,active,exact
+Spiropidon,spiropidion,spiropidion,active,typo of spiropidion
+Spirotetramat,spirotetramat,spirotetramat,active,exact
+Streptomycin,streptomycin,streptomycin,active,exact
+Sulfentrazone,sulfentrazone,sulfentrazone,active,exact
+Sulfentrazone and its metabolite Desmethylsulfentrazone and 3- Hydroxymethylsulfentrazone,sulfentrazone,sulfentrazone,active,FSSAI residue definition names sulfentrazone (+ metabolites)
+Sulfosulfuran,sulfosulfuron,sulfosulfuron,active,typo of sulfosulfuron
+Sulfosulfuron,sulfosulfuron,sulfosulfuron,active,exact
+Sulfoxaflor,sulfoxaflor,sulfoxaflor,active,exact
+Sulfur,sulfur,sulfur,active,exact
+Sulphur,sulfur,sulfur,active,case/spelling variant
+Sum of benomyl and carbendazim expressed as carbendazim,carbendazim,carbendazim,active,"FSSAI residue definition names carbendazim (sum with benomyl, expressed as carbendazim)"
+Sum of benomyl and carbendazim expressed as carbendazim,benomyl,benomyl,active,"FSSAI residue definition names benomyl (sum with carbendazim, expressed as carbendazim)"
+Surfactant,,,not_a_pesticide,not an active: adjuvant (unnamed surfactant)
+THIAMETHOXAM,thiamethoxam,thiamethoxam,active,exact
+THIOPHANATE METHYL,thiophanate-methyl,thiophanate-methyl,active,case/spelling variant
+TOLFENPYRAD,tolfenpyrad,tolfenpyrad,active,exact
+TRICYCLAZOLE,tricyclazole,tricyclazole,active,exact
+TRIFLOXYSTROBIN,trifloxystrobin,trifloxystrobin,active,exact
+Tebuconazole,tebuconazole,tebuconazole,active,exact
+Tebufenozide,tebufenozide,tebufenozide,active,exact
+Tebufenpyrad,tebufenpyrad,tebufenpyrad,active,exact
+Teflubenzuron,teflubenzuron,teflubenzuron,active,exact
+Tembotrione,tembotrione,tembotrione,active,exact
+Temephos,temephos,temephos,active,exact
+Tetraconazole,tetraconazole,tetraconazole,active,exact
+Tetracycline,tetracycline,tetracycline,active,exact
+Tetradifon,tetradifon,tetradifon,active,exact
+Tetraniliprole,tetraniliprole,tetraniliprole,active,exact
+Thaimethoxam,thiamethoxam,thiamethoxam,active,typo of thiamethoxam
+Thermal fogging Indoor,,,not_a_pesticide,not an active: application method/use site
+Thiacloprid,thiacloprid,thiacloprid,active,exact
+Thiamethoxam,thiamethoxam,thiamethoxam,active,exact
+Thifluzamide,thifluzamide,thifluzamide,active,exact
+Thiobencarb (Benthiocarb),thiobencarb,thiobencarb,active,case/spelling variant (benthiocarb = synonym)
+Thiocyclam Hydrogen Oxalate,thiocyclam hydrogen oxalate,thiocyclam hydrogen oxalate,active,exact
+Thiocyclam Hydrogen oxalate,thiocyclam hydrogen oxalate,thiocyclam hydrogen oxalate,active,exact
+Thiodemeton / Disulfoton,disulfoton,disulfoton,active,thiodemeton = synonym of disulfoton
+Thiodicarb,thiodicarb,thiodicarb,active,exact
+Thiomethoxam,thiamethoxam,thiamethoxam,active,typo of thiamethoxam
+Thiometon,thiometon,thiometon,active,exact
+Thiometon(Residues determined as thiometon its sulfoxide and sulphone expressed as thiometon),thiometon,thiometon,active,FSSAI residue definition names thiometon (+ metabolites)
+Thiophanate Methyl,thiophanate-methyl,thiophanate-methyl,active,case/spelling variant
+Thiophanate methyl,thiophanate-methyl,thiophanate-methyl,active,case/spelling variant
+Thiophanate-Methyl,thiophanate-methyl,thiophanate-methyl,active,exact
+Thiophanatemethyl,thiophanate-methyl,thiophanate-methyl,active,glued text; thiophanate-methyl
+Thiram,thiram,thiram,active,exact
+Tolfenpyrad,tolfenpyrad,tolfenpyrad,active,exact
+Tolpyralate,tolpyralate,tolpyralate,active,exact
+Topramezone,topramezone,topramezone,active,exact
+Toxaphene,camphechlor,camphechlor,active,ISO camphechlor (toxaphene)
+Transfluthrin,transfluthrin,transfluthrin,active,exact
+Triacontanol,triacontanol,triacontanol,active,exact
+Triadimefon,triadimefon,triadimefon,active,exact
+Triafamone,triafamone,triafamone,active,exact
+Triallate,tri-allate,tri-allate,active,ISO spelling tri-allate
+Triasulfuron,triasulfuron,triasulfuron,active,exact
+Triazophos,triazophos,triazophos,active,exact
+Tribasic Copper Sulfate,copper sulfate tribasic,copper sulfate tribasic,active,distinct copper compound; no FSSAI entry of its own
+Tribasic Copper sulfate,copper sulfate tribasic,copper sulfate tribasic,active,distinct copper compound; no FSSAI entry of its own
+Trichlorfon,trichlorfon,trichlorfon,active,exact
+Trichloro acetic acid,tca,tca,active,ISO TCA (trichloroacetic acid)
+Trichoderma harzianum,trichoderma harzianum,trichoderma harzianum,biological,biological
+Trichoderma reesei,trichoderma reesei,trichoderma reesei,biological,biological
+Trichoderma viride,trichoderma viride,trichoderma viride,biological,biological
+Tricyclazole,tricyclazole,tricyclazole,active,exact
+Tridemorph,tridemorph,tridemorph,active,exact
+Trifloxystrobin,trifloxystrobin,trifloxystrobin,active,exact
+Trifloxysulfuron Sodium,trifloxysulfuron-sodium,trifloxysulfuron-sodium,active,case/spelling variant
+Trifloxysulfuron sodium,trifloxysulfuron-sodium,trifloxysulfuron-sodium,active,case/spelling variant
+Triflumezopyrim,triflumezopyrim,triflumezopyrim,active,exact
+Triflumizole,triflumizole,triflumizole,active,exact
+Trifluralin,trifluralin,trifluralin,active,exact
+Trifluralin i.,trifluralin,trifluralin,active,trailing footnote marker 'i.' dropped
+Triticonazole,triticonazole,triticonazole,active,exact
+Validamycin,validamycin,validamycin,active,exact
+Valifenalate,valifenalate,valifenalate,active,exact
+Vamidothion,vamidothion,vamidothion,active,exact
+Verticillium Lecanii,lecanicillium lecanii,lecanicillium lecanii,biological,biological; Verticillium lecanii = Lecanicillium lecanii
+Verticillium chlamydosporium,verticillium chlamydosporium,verticillium chlamydosporium,biological,biological
+Verticillium lecanii,lecanicillium lecanii,lecanicillium lecanii,biological,biological; Verticillium lecanii = Lecanicillium lecanii
+Warfarin,warfarin,warfarin,active,exact
+Zinc Phosphide,zinc phosphide,zinc phosphide,active,exact
+Zineb,zineb,zineb,active,exact
+Zineb as CS2,zineb,zineb,active,FSSAI dithiocarbamate sub-entry (e) names zineb (as CS2)
+Ziram,ziram,ziram,active,exact
+Zoxamide,zoxamide,zoxamide,active,exact
+copper oxychloride,copper oxychloride,copper oxychloride,active,exact
+picoxystrobin,picoxystrobin,picoxystrobin,active,exact
+validamycin,validamycin,validamycin,active,exact
+Halosulfuron-methyl,halosulfuron-methyl,halosulfuron-methyl,active,case/spelling variant (added by builder after parser fix)
+Streptomycin Sulphate,streptomycin,streptomycin,active,"salt of streptomycin (added by builder after parser fix, fungicide p27/p31)"
+Tetracycline Hydrochloride,tetracycline,tetracycline,active,"salt of tetracycline (added by builder after parser fix, fungicide p27/p31)"

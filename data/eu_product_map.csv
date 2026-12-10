@@ -1,0 +1,73 @@
+crop_key,eu_product_code,mapping_type,mapping_note,source_url
+apple,0130010,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+banana,0163020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+barley,0500010,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+bean,0300010,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+betel leaf,0256990,grouped,Mapped to Annex I other herbs; crop-specific identity is not listed.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+bitter gourd,0239000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+black gram,0300990,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+black pepper,0820060,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+brinjal,0231030,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cabbage,0242020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+capsicum,0231020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cardamom,0820040,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cashew,0120030,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cauliflower,0241020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cherry,0140020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+chickpea,0300010,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+chilli,0820990,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cluster bean,0260990,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+coconut,0120050,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+coffee,0620000,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+coriander,0810040,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cottonseed,0401090,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cowpea,0300990,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cucumber,0232010,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cucurbits,0230000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+cumin,0810050,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+french bean,0260010,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+garlic,0220010,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+gherkin,0232020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+ginger,0840020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+grape,0151000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+grapefruit,0110010,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+green gram,0300990,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+groundnut,0401020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+group:citrus,0110000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+group:dry fruits,0120000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+group:food grains,0500000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+group:nuts,0120000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+group:oil seeds,0400000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+group:processed food,1300000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+group:spices,0800000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+group:vegetables,0200000,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+kidney bean,0300010,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+maize,0500030,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+mango,0163030,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+mint,0256990,grouped,Mapped to Annex I other herbs; crop-specific identity is not listed.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+mustard,0401080,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+okra,0231040,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+onion,0220020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+pea,0300030,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+peach,0140030,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+pear,0130020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+pearl millet,0500990,grouped,Mapped to Annex I other cereals; pearl millet has no individual product code.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+pigeon pea,0300990,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+plum,0140040,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+pomegranate,0163050,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+poppy,0401030,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+potato,0211000,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+rice,0500060,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+ridge gourd,0232990,grouped,Nearest Annex I group; broader than the Study 24 crop key.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+safflower,0401110,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+sesame,0401040,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+sorghum,0500080,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+soybean,0401070,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+sugar beet,0900010,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+sugarcane,0900020,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+sunflower,0401050,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+tea,0610000,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+tomato,0231010,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+turmeric,0840030,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+watermelon,0233030,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng
+wheat,0500090,commodity,Exact product or commodity-group match in the Commission MRL export.,https://eur-lex.europa.eu/eli/reg/2018/62/oj/eng

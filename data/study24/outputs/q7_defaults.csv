@@ -1,0 +1,916 @@
+pesticide_key,crop_key,spice,rule,applicable_limit
+abamectin,apple,False,default_0.01,0.01
+abamectin,tomato,False,default_0.01,0.01
+acephate,chilli,False,default_0.01,0.01
+acephate,cardamom,True,spice_order_codex,0.2
+acetamiprid,tea,False,default_0.01,0.01
+acetamiprid,soybean,False,default_0.01,0.01
+bifenthrin,soybean,False,default_0.01,0.01
+acynonapyr,tea,False,default_0.01,0.01
+afidopyropen,brinjal,False,default_0.01,0.01
+afidopyropen,cottonseed,False,default_0.01,0.01
+afidopyropen,cucumber,False,default_0.01,0.01
+aluminium phosphide,group:food grains,False,default_0.01,0.01
+aluminium phosphide,group:dry fruits,False,default_0.01,0.01
+aluminium phosphide,group:nuts,False,default_0.01,0.01
+aluminium phosphide,group:spices,True,spice_order_not_applicable_no_fssai_mrl,0.01
+aluminium phosphide,group:oil seeds,False,default_0.01,0.01
+aluminium phosphide,rice,False,default_0.01,0.01
+aluminium phosphide,group:processed food,False,default_0.01,0.01
+benzpyrimoxan,rice,False,default_0.01,0.01
+bifenazate,grape,False,default_0.01,0.01
+broflanilide,chilli,False,default_0.01,0.01
+broflanilide,brinjal,False,default_0.01,0.01
+broflanilide,tomato,False,default_0.01,0.01
+broflanilide,soybean,False,default_0.01,0.01
+broflanilide,pigeon pea,False,default_0.01,0.01
+broflanilide,cabbage,False,default_0.01,0.01
+broflanilide,okra,False,default_0.01,0.01
+broflanilide,maize,False,default_0.01,0.01
+broflanilide,cottonseed,False,default_0.01,0.01
+broflanilide,pomegranate,False,default_0.01,0.01
+bromadiolone,rice,False,default_0.01,0.01
+bromadiolone,wheat,False,default_0.01,0.01
+bromadiolone,chickpea,False,default_0.01,0.01
+bromadiolone,groundnut,False,default_0.01,0.01
+bromadiolone,sugarcane,False,default_0.01,0.01
+bromadiolone,coconut,False,default_0.01,0.01
+carbofuran,tea,False,default_0.01,0.01
+carbosulfan,cumin,True,spice_order_0.1,0.1
+carbosulfan,brinjal,False,default_0.01,0.01
+carbosulfan,cottonseed,False,default_0.01,0.01
+chlorantraniliprole,green gram,False,default_0.01,0.01
+chlorfenapyr,pigeon pea,False,default_0.01,0.01
+chlorfenapyr,cottonseed,False,default_0.01,0.01
+chlorfenapyr,chickpea,False,default_0.01,0.01
+chlorfenapyr,brinjal,False,default_0.01,0.01
+chlorfenapyr,soybean,False,default_0.01,0.01
+chlorfluazuron,soybean,False,default_0.01,0.01
+chlorfluazuron,chilli,False,default_0.01,0.01
+chlorfluazuron,tomato,False,default_0.01,0.01
+chlorpyrifos,sugarcane,False,default_0.01,0.01
+chlorpyrifos,groundnut,False,default_0.01,0.01
+chlorpyrifos,mustard,False,default_0.01,0.01
+clothianidin,okra,False,default_0.01,0.01
+clothianidin,grape,False,default_0.01,0.01
+clothianidin,groundnut,False,default_0.01,0.01
+cyantraniliprole,bitter gourd,False,default_0.01,0.01
+cyantraniliprole,ridge gourd,False,default_0.01,0.01
+cyantraniliprole,watermelon,False,default_0.01,0.01
+cyantraniliprole,potato,False,default_0.01,0.01
+cyantraniliprole,capsicum,False,default_0.01,0.01
+cyantraniliprole,group:citrus,False,default_0.01,0.01
+cyantraniliprole,cucumber,False,default_0.01,0.01
+cyantraniliprole,maize,False,default_0.01,0.01
+cyclaniliprole,chickpea,False,default_0.01,0.01
+cyclaniliprole,soybean,False,default_0.01,0.01
+cyclaniliprole,maize,False,default_0.01,0.01
+cyclaniliprole,sugarcane,False,default_0.01,0.01
+cyclaniliprole,rice,False,default_0.01,0.01
+cyclobutrifluram,banana,False,default_0.01,0.01
+cyclobutrifluram,okra,False,default_0.01,0.01
+cyclobutrifluram,cucumber,False,default_0.01,0.01
+cyclobutrifluram,tomato,False,default_0.01,0.01
+cyenopyrafen,apple,False,default_0.01,0.01
+cyenopyrafen,chilli,False,default_0.01,0.01
+cyenopyrafen,brinjal,False,default_0.01,0.01
+dazomet,tomato,False,default_0.01,0.01
+deltamethrin,onion,False,default_0.01,0.01
+diafenthiuron,potato,False,default_0.01,0.01
+diafenthiuron,soybean,False,default_0.01,0.01
+diafenthiuron,watermelon,False,default_0.01,0.01
+diafenthiuron,okra,False,default_0.01,0.01
+diafenthiuron,tomato,False,default_0.01,0.01
+dimethoate,pearl millet,False,default_0.01,0.01
+dimethoate,cottonseed,False,default_0.01,0.01
+dimethoate,maize,False,default_0.01,0.01
+dimethoate,sorghum,False,default_0.01,0.01
+dimethoate,safflower,False,default_0.01,0.01
+dimpropyridaz,brinjal,False,default_0.01,0.01
+dimpropyridaz,cottonseed,False,default_0.01,0.01
+dimpropyridaz,cucumber,False,default_0.01,0.01
+dimpropyridaz,tomato,False,default_0.01,0.01
+dimpropyridaz,chilli,False,default_0.01,0.01
+dinotefuran,brinjal,False,default_0.01,0.01
+emamectin benzoate,cabbage,False,default_0.01,0.01
+emamectin benzoate,chilli,False,default_0.01,0.01
+emamectin benzoate,brinjal,False,default_0.01,0.01
+emamectin benzoate,pigeon pea,False,default_0.01,0.01
+emamectin benzoate,chickpea,False,default_0.01,0.01
+emamectin benzoate,grape,False,default_0.01,0.01
+emamectin benzoate,rice,False,default_0.01,0.01
+emamectin benzoate,soybean,False,default_0.01,0.01
+ethylene dichloride,group:food grains,False,default_0.01,0.01
+carbon tetrachloride,group:food grains,False,default_0.01,0.01
+etoxazole,apple,False,default_0.01,0.01
+fenmezoditiaz,rice,False,default_0.01,0.01
+fenpyroximate,cottonseed,False,default_0.01,0.01
+fenpyroximate,coconut,False,default_0.01,0.01
+flocoumafen,rice,False,default_0.01,0.01
+flocoumafen,soybean,False,default_0.01,0.01
+flocoumafen,coconut,False,default_0.01,0.01
+flonicamid,okra,False,default_0.01,0.01
+flonicamid,brinjal,False,default_0.01,0.01
+flonicamid,mango,False,default_0.01,0.01
+flonicamid,tomato,False,default_0.01,0.01
+flonicamid,chilli,False,default_0.01,0.01
+flonicamid,soybean,False,default_0.01,0.01
+flonicamid,potato,False,default_0.01,0.01
+flometoquin,cabbage,False,default_0.01,0.01
+flometoquin,chilli,False,default_0.01,0.01
+flubendiamide,groundnut,False,default_0.01,0.01
+flubendiamide,sugarcane,False,default_0.01,0.01
+flubendiamide,maize,False,default_0.01,0.01
+flubendiamide,okra,False,default_0.01,0.01
+flubendiamide,gherkin,False,default_0.01,0.01
+flubendiamide,cardamom,True,spice_order_0.1,0.1
+fluensulfone,tomato,False,default_0.01,0.01
+fluensulfone,cucumber,False,default_0.01,0.01
+fluensulfone,okra,False,default_0.01,0.01
+fluensulfone,pomegranate,False,default_0.01,0.01
+diflovidazin,brinjal,False,default_0.01,0.01
+diflovidazin,tea,False,default_0.01,0.01
+fluopyram,tomato,False,default_0.01,0.01
+fluopyram,cucumber,False,default_0.01,0.01
+flupyradifurone,tea,False,default_0.01,0.01
+flupyrimin,rice,False,default_0.01,0.01
+fluxametamide,brinjal,False,default_0.01,0.01
+fluxametamide,cabbage,False,default_0.01,0.01
+fluxametamide,chilli,False,default_0.01,0.01
+fluxametamide,okra,False,default_0.01,0.01
+fluxametamide,pigeon pea,False,default_0.01,0.01
+fluxametamide,tomato,False,default_0.01,0.01
+hexythiazox,grape,False,default_0.01,0.01
+hexythiazox,brinjal,False,default_0.01,0.01
+hexythiazox,okra,False,default_0.01,0.01
+imidacloprid,potato,False,default_0.01,0.01
+imidacloprid,sorghum,False,default_0.01,0.01
+imidacloprid,pearl millet,False,default_0.01,0.01
+imidacloprid,maize,False,default_0.01,0.01
+imidacloprid,wheat,False,default_0.01,0.01
+imidacloprid,pea,False,default_0.01,0.01
+imidacloprid,chickpea,False,default_0.01,0.01
+imidacloprid,black gram,False,default_0.01,0.01
+imidacloprid,cumin,True,spice_order_0.1,0.1
+imidacloprid,mustard,False,default_0.01,0.01
+imidacloprid,tea,False,default_0.01,0.01
+isocycloseram,brinjal,False,default_0.01,0.01
+isocycloseram,cabbage,False,default_0.01,0.01
+isocycloseram,chilli,False,default_0.01,0.01
+isocycloseram,cottonseed,False,default_0.01,0.01
+isocycloseram,pigeon pea,False,default_0.01,0.01
+isocycloseram,groundnut,False,default_0.01,0.01
+isocycloseram,soybean,False,default_0.01,0.01
+isocycloseram,rice,False,default_0.01,0.01
+isocycloseram,maize,False,default_0.01,0.01
+lambda-cyhalothrin,pomegranate,False,default_0.01,0.01
+lambda-cyhalothrin,cardamom,True,spice_order_codex,2.0
+metaldehyde,group:citrus,False,default_0.01,0.01
+metaldehyde,rice,False,default_0.01,0.01
+metaldehyde,tea,False,default_0.01,0.01
+metaldehyde,group:vegetables,False,default_0.01,0.01
+methoxyfenozide,groundnut,False,default_0.01,0.01
+methoxyfenozide,sugarcane,False,default_0.01,0.01
+methyl bromide,group:food grains,False,default_0.01,0.01
+methyl bromide,group:dry fruits,False,default_0.01,0.01
+methyl bromide,group:nuts,False,default_0.01,0.01
+methyl bromide,group:spices,True,spice_order_not_applicable_no_fssai_mrl,0.01
+methyl bromide,group:oil seeds,False,default_0.01,0.01
+nitenpyram,cottonseed,False,default_0.01,0.01
+nitenpyram,rice,False,default_0.01,0.01
+oxydemeton-methyl,groundnut,False,default_0.01,0.01
+oxydemeton-methyl,mustard,False,default_0.01,0.01
+oxydemeton-methyl,sesame,False,default_0.01,0.01
+oxydemeton-methyl,okra,False,default_0.01,0.01
+oxydemeton-methyl,onion,False,default_0.01,0.01
+oxydemeton-methyl,tomato,False,default_0.01,0.01
+oxydemeton-methyl,potato,False,default_0.01,0.01
+oxydemeton-methyl,apple,False,default_0.01,0.01
+oxydemeton-methyl,banana,False,default_0.01,0.01
+oxydemeton-methyl,mango,False,default_0.01,0.01
+oxydemeton-methyl,peach,False,default_0.01,0.01
+oxydemeton-methyl,coffee,False,default_0.01,0.01
+phosalone,barley,False,default_0.01,0.01
+phosalone,sorghum,False,default_0.01,0.01
+phosalone,tea,False,default_0.01,0.01
+phosmet,chilli,False,default_0.01,0.01
+phosmet,rice,False,default_0.01,0.01
+phosmet,cottonseed,False,default_0.01,0.01
+phosmet,apple,False,default_0.01,0.01
+profenofos,chilli,False,default_0.01,0.01
+profenofos,onion,False,default_0.01,0.01
+pymetrozine,mango,False,default_0.01,0.01
+pyrifluquinazon,cottonseed,False,default_0.01,0.01
+pyridaben,tea,False,default_0.01,0.01
+pyridaben,cottonseed,False,default_0.01,0.01
+pyridaben,chilli,False,default_0.01,0.01
+pyridaben,brinjal,False,default_0.01,0.01
+pyridaben,apple,False,default_0.01,0.01
+pyridalyl,maize,False,default_0.01,0.01
+quinalphos,okra,False,default_0.01,0.01
+quinalphos,tomato,False,default_0.01,0.01
+quinalphos,groundnut,False,default_0.01,0.01
+quinalphos,wheat,False,default_0.01,0.01
+quinalphos,black gram,False,default_0.01,0.01
+quinalphos,french bean,False,default_0.01,0.01
+quinalphos,mustard,False,default_0.01,0.01
+quinalphos,sesame,False,default_0.01,0.01
+quinalphos,apple,False,default_0.01,0.01
+quinalphos,banana,False,default_0.01,0.01
+quinalphos,pomegranate,False,default_0.01,0.01
+quinalphos,safflower,False,default_0.01,0.01
+spinetoram,okra,False,default_0.01,0.01
+spinetoram,brinjal,False,default_0.01,0.01
+spinetoram,chickpea,False,default_0.01,0.01
+spinetoram,pigeon pea,False,default_0.01,0.01
+spinetoram,grape,False,default_0.01,0.01
+spinetoram,rice,False,default_0.01,0.01
+spinetoram,tomato,False,default_0.01,0.01
+spinetoram,mango,False,default_0.01,0.01
+spinetoram,maize,False,default_0.01,0.01
+spinosad,brinjal,False,default_0.01,0.01
+spinosad,grape,False,default_0.01,0.01
+spirotetramat,grape,False,default_0.01,0.01
+spirotetramat,cottonseed,False,default_0.01,0.01
+spirotetramat,group:citrus,False,default_0.01,0.01
+spirotetramat,cabbage,False,default_0.01,0.01
+tebufenpyrad,tea,False,default_0.01,0.01
+tebufenpyrad,tomato,False,default_0.01,0.01
+tetraniliprole,rice,False,default_0.01,0.01
+tetraniliprole,soybean,False,default_0.01,0.01
+tetraniliprole,tomato,False,default_0.01,0.01
+tetraniliprole,maize,False,default_0.01,0.01
+thiamethoxam,sorghum,False,default_0.01,0.01
+thiamethoxam,sunflower,False,default_0.01,0.01
+thiamethoxam,grape,False,default_0.01,0.01
+tolfenpyrad,cottonseed,False,default_0.01,0.01
+tolfenpyrad,cumin,True,spice_order_0.1,0.1
+tolfenpyrad,chilli,False,default_0.01,0.01
+tolfenpyrad,mango,False,default_0.01,0.01
+tolfenpyrad,onion,False,default_0.01,0.01
+tolfenpyrad,pomegranate,False,default_0.01,0.01
+triflumezopyrim,rice,False,default_0.01,0.01
+triflumezopyrim,mango,False,default_0.01,0.01
+acephate,maize,False,default_0.01,0.01
+cypermethrin,maize,False,default_0.01,0.01
+acephate,sugarcane,False,default_0.01,0.01
+acetamiprid,tomato,False,default_0.01,0.01
+acetamiprid,maize,False,default_0.01,0.01
+azoxystrobin,okra,False,default_0.01,0.01
+tebuconazole,okra,False,default_0.01,0.01
+beta-cyfluthrin,chilli,False,default_0.01,0.01
+beta-cyfluthrin,cucumber,False,default_0.01,0.01
+beta-cyfluthrin,wheat,False,default_0.01,0.01
+beta-cyfluthrin,cashew,False,default_0.01,0.01
+imidacloprid,cashew,False,default_0.01,0.01
+beta-cyfluthrin,tea,False,default_0.01,0.01
+bifenthrin,groundnut,False,default_0.01,0.01
+acephate,okra,False,default_0.01,0.01
+cartap hydrochloride,soybean,False,default_0.01,0.01
+fipronil,soybean,False,default_0.01,0.01
+emamectin benzoate,maize,False,default_0.01,0.01
+fipronil,tomato,False,default_0.01,0.01
+emamectin benzoate,tomato,False,default_0.01,0.01
+lambda-cyhalothrin,cabbage,False,default_0.01,0.01
+lambda-cyhalothrin,black gram,False,default_0.01,0.01
+chlorantraniliprole,pomegranate,False,default_0.01,0.01
+chlorantraniliprole,grape,False,default_0.01,0.01
+novaluron,maize,False,default_0.01,0.01
+novaluron,brinjal,False,default_0.01,0.01
+clothianidin,brinjal,False,default_0.01,0.01
+cyantraniliprole,rice,False,default_0.01,0.01
+lufenuron,rice,False,default_0.01,0.01
+lufenuron,tomato,False,default_0.01,0.01
+lufenuron,maize,False,default_0.01,0.01
+quinalphos,brinjal,False,default_0.01,0.01
+bifenthrin,chilli,False,default_0.01,0.01
+dinotefuran,chilli,False,default_0.01,0.01
+emamectin benzoate,cauliflower,False,default_0.01,0.01
+lufenuron,tea,False,default_0.01,0.01
+lufenuron,brinjal,False,default_0.01,0.01
+permethrin,maize,False,default_0.01,0.01
+profenofos,maize,False,default_0.01,0.01
+emamectin benzoate,green gram,False,default_0.01,0.01
+thiamethoxam,green gram,False,default_0.01,0.01
+cypermethrin,chilli,False,default_0.01,0.01
+ethiprole,rice,False,default_0.01,0.01
+abamectin,tea,False,default_0.01,0.01
+abamectin,brinjal,False,default_0.01,0.01
+bifenthrin,tomato,False,default_0.01,0.01
+fenazaquin,cottonseed,False,default_0.01,0.01
+flubendiamide,cucumber,False,default_0.01,0.01
+deltamethrin,cucumber,False,default_0.01,0.01
+hexaconazole,tomato,False,default_0.01,0.01
+kresoxim-methyl,rice,False,default_0.01,0.01
+kresoxim-methyl,tomato,False,default_0.01,0.01
+fipronil,groundnut,False,default_0.01,0.01
+fipronil,okra,False,default_0.01,0.01
+abamectin,okra,False,default_0.01,0.01
+bifenthrin,brinjal,False,default_0.01,0.01
+carboxin,wheat,False,default_0.01,0.01
+hexaconazole,wheat,False,default_0.01,0.01
+clothianidin,chilli,False,default_0.01,0.01
+lufenuron,soybean,False,default_0.01,0.01
+methoxyfenozide,chickpea,False,default_0.01,0.01
+methoxyfenozide,chilli,False,default_0.01,0.01
+methoxyfenozide,rice,False,default_0.01,0.01
+novaluron,pigeon pea,False,default_0.01,0.01
+novaluron,rice,False,default_0.01,0.01
+novaluron,soybean,False,default_0.01,0.01
+novaluron,black gram,False,default_0.01,0.01
+indoxacarb,black gram,False,default_0.01,0.01
+novaluron,groundnut,False,default_0.01,0.01
+indoxacarb,groundnut,False,default_0.01,0.01
+profenofos,sugarcane,False,default_0.01,0.01
+cypermethrin,sugarcane,False,default_0.01,0.01
+profenofos,rice,False,default_0.01,0.01
+phenthoate,chilli,False,default_0.01,0.01
+profenofos,brinjal,False,default_0.01,0.01
+fenpyroximate,brinjal,False,default_0.01,0.01
+propargite,okra,False,default_0.01,0.01
+bifenthrin,okra,False,default_0.01,0.01
+propargite,tomato,False,default_0.01,0.01
+pyraclostrobin,groundnut,False,default_0.01,0.01
+thiram,groundnut,False,default_0.01,0.01
+pyriproxyfen,soybean,False,default_0.01,0.01
+pyriproxyfen,green gram,False,default_0.01,0.01
+bifenthrin,green gram,False,default_0.01,0.01
+spinetoram,cabbage,False,default_0.01,0.01
+methoxyfenozide,cabbage,False,default_0.01,0.01
+spinetoram,cauliflower,False,default_0.01,0.01
+methoxyfenozide,cauliflower,False,default_0.01,0.01
+spinetoram,black gram,False,default_0.01,0.01
+methoxyfenozide,black gram,False,default_0.01,0.01
+spirotetramat,mango,False,default_0.01,0.01
+spiropidion,tomato,False,default_0.01,0.01
+spiropidion,cottonseed,False,default_0.01,0.01
+tetraniliprole,sugarcane,False,default_0.01,0.01
+tetraniliprole,okra,False,default_0.01,0.01
+tetraniliprole,cabbage,False,default_0.01,0.01
+tetraniliprole,chilli,False,default_0.01,0.01
+tetraniliprole,brinjal,False,default_0.01,0.01
+spirotetramat,tomato,False,default_0.01,0.01
+lambda-cyhalothrin,group:citrus,False,default_0.01,0.01
+tolfenpyrad,rice,False,default_0.01,0.01
+tolfenpyrad,cauliflower,False,default_0.01,0.01
+tolfenpyrad,brinjal,False,default_0.01,0.01
+amisulbrom,potato,False,default_0.01,0.01
+amisulbrom,grape,False,default_0.01,0.01
+azoxystrobin,pomegranate,False,default_0.01,0.01
+aureofungin,rice,False,default_0.01,0.01
+aureofungin,grape,False,default_0.01,0.01
+aureofungin,group:citrus,False,default_0.01,0.01
+aureofungin,apple,False,default_0.01,0.01
+aureofungin,potato,False,default_0.01,0.01
+bupirimate,apple,False,default_0.01,0.01
+bupirimate,grape,False,default_0.01,0.01
+bupirimate,chilli,False,default_0.01,0.01
+bupirimate,watermelon,False,default_0.01,0.01
+carboxin,barley,False,default_0.01,0.01
+carboxin,cottonseed,False,default_0.01,0.01
+chlorothalonil,apple,False,default_0.01,0.01
+chlorothalonil,grape,False,default_0.01,0.01
+chlorothalonil,chilli,False,default_0.01,0.01
+chlorothalonil,cauliflower,False,default_0.01,0.01
+chlorothalonil,watermelon,False,default_0.01,0.01
+copper oxychloride,grape,False,default_0.01,0.01
+copper oxychloride,mango,False,default_0.01,0.01
+copper oxychloride,group:citrus,False,default_0.01,0.01
+copper oxychloride,chilli,False,default_0.01,0.01
+copper oxychloride,betel leaf,False,default_0.01,0.01
+copper oxychloride,banana,False,default_0.01,0.01
+copper oxychloride,coffee,False,default_0.01,0.01
+copper oxychloride,potato,False,default_0.01,0.01
+copper oxychloride,tomato,False,default_0.01,0.01
+copper oxychloride,coconut,False,default_0.01,0.01
+copper oxychloride,cardamom,True,spice_order_not_applicable_no_fssai_mrl,0.01
+copper hydroxide,potato,False,default_0.01,0.01
+copper hydroxide,grape,False,default_0.01,0.01
+copper hydroxide,chilli,False,default_0.01,0.01
+copper hydroxide,rice,False,default_0.01,0.01
+copper hydroxide,tomato,False,default_0.01,0.01
+copper hydroxide,tea,False,default_0.01,0.01
+copper hydroxide,cucumber,False,default_0.01,0.01
+copper sulfate,tomato,False,default_0.01,0.01
+copper sulfate,potato,False,default_0.01,0.01
+copper sulfate,chilli,False,default_0.01,0.01
+copper sulfate,grape,False,default_0.01,0.01
+copper sulfate,rice,False,default_0.01,0.01
+copper sulfate,pomegranate,False,default_0.01,0.01
+copper sulfate,apple,False,default_0.01,0.01
+cyflufenamid,chilli,False,default_0.01,0.01
+cyflufenamid,grape,False,default_0.01,0.01
+cyflufenamid,black gram,False,default_0.01,0.01
+cyclobutrifluram,groundnut,False,default_0.01,0.01
+cyclobutrifluram,rice,False,default_0.01,0.01
+difenoconazole,cumin,True,spice_order_0.1,0.1
+difenoconazole,onion,False,default_0.01,0.01
+difenoconazole,groundnut,False,default_0.01,0.01
+ethaboxam,potato,False,default_0.01,0.01
+ethaboxam,grape,False,default_0.01,0.01
+fludioxonil,mango,False,default_0.01,0.01
+fludioxonil,group:citrus,False,default_0.01,0.01
+fludioxonil,apple,False,default_0.01,0.01
+fluoxapiprolin,grape,False,default_0.01,0.01
+fluoxapiprolin,cucumber,False,default_0.01,0.01
+fluoxapiprolin,tomato,False,default_0.01,0.01
+fluxapyroxad,sorghum,False,default_0.01,0.01
+fluxapyroxad,soybean,False,default_0.01,0.01
+fluxapyroxad,cottonseed,False,default_0.01,0.01
+flutriafol,rice,False,default_0.01,0.01
+hexaconazole,coffee,False,default_0.01,0.01
+kasugamycin,cabbage,False,default_0.01,0.01
+kasugamycin,chilli,False,default_0.01,0.01
+kasugamycin,potato,False,default_0.01,0.01
+iprobenfos,chilli,False,default_0.01,0.01
+iprobenfos,tomato,False,default_0.01,0.01
+iprobenfos,potato,False,default_0.01,0.01
+iprobenfos,onion,False,default_0.01,0.01
+iprobenfos,pomegranate,False,default_0.01,0.01
+iprobenfos,grape,False,default_0.01,0.01
+kresoxim-methyl,grape,False,default_0.01,0.01
+kresoxim-methyl,tea,False,default_0.01,0.01
+kresoxim-methyl,apple,False,default_0.01,0.01
+lime sulfur,apple,False,default_0.01,0.01
+lime sulfur,cherry,False,default_0.01,0.01
+lime sulfur,grape,False,default_0.01,0.01
+lime sulfur,pear,False,default_0.01,0.01
+lime sulfur,plum,False,default_0.01,0.01
+lime sulfur,bean,False,default_0.01,0.01
+lime sulfur,peach,False,default_0.01,0.01
+mancozeb,tomato,False,default_0.01,0.01
+mandipropamid,cucumber,False,default_0.01,0.01
+mandipropamid,watermelon,False,default_0.01,0.01
+mandipropamid,bitter gourd,False,default_0.01,0.01
+meptyldinocap,grape,False,default_0.01,0.01
+meptyldinocap,chilli,False,default_0.01,0.01
+meptyldinocap,mango,False,default_0.01,0.01
+meptyldinocap,pea,False,default_0.01,0.01
+metalaxyl-m,maize,False,default_0.01,0.01
+metalaxyl-m,pearl millet,False,default_0.01,0.01
+metalaxyl-m,sorghum,False,default_0.01,0.01
+metalaxyl-m,sunflower,False,default_0.01,0.01
+metalaxyl-m,ginger,True,spice_order_0.1,0.1
+metalaxyl,sunflower,False,default_0.01,0.01
+metalaxyl,mustard,False,default_0.01,0.01
+metiram,mango,False,default_0.01,0.01
+metiram,soybean,False,default_0.01,0.01
+metrafenone,mango,False,default_0.01,0.01
+metrafenone,apple,False,default_0.01,0.01
+metrafenone,cucumber,False,default_0.01,0.01
+metrafenone,chilli,False,default_0.01,0.01
+oxathiapiprolin,potato,False,default_0.01,0.01
+oxathiapiprolin,grape,False,default_0.01,0.01
+penconazole,green gram,False,default_0.01,0.01
+penflufen,potato,False,default_0.01,0.01
+penflufen,rice,False,default_0.01,0.01
+pencycuron,potato,False,default_0.01,0.01
+picarbutrazox,tomato,False,default_0.01,0.01
+picarbutrazox,grape,False,default_0.01,0.01
+picarbutrazox,potato,False,default_0.01,0.01
+polyoxorim-zinc,grape,False,default_0.01,0.01
+polyoxorim-zinc,rice,False,default_0.01,0.01
+polyoxorim-zinc,chilli,False,default_0.01,0.01
+prochloraz,rice,False,default_0.01,0.01
+propiconazole,cottonseed,False,default_0.01,0.01
+propineb,cottonseed,False,default_0.01,0.01
+pyriofenone,grape,False,default_0.01,0.01
+pyriofenone,chilli,False,default_0.01,0.01
+streptomycin,apple,False,default_0.01,0.01
+tetracycline,apple,False,default_0.01,0.01
+streptomycin,bean,False,default_0.01,0.01
+tetracycline,bean,False,default_0.01,0.01
+streptomycin,group:citrus,False,default_0.01,0.01
+tetracycline,group:citrus,False,default_0.01,0.01
+streptomycin,potato,False,default_0.01,0.01
+tetracycline,potato,False,default_0.01,0.01
+streptomycin,tomato,False,default_0.01,0.01
+tetracycline,tomato,False,default_0.01,0.01
+streptomycin,rice,False,default_0.01,0.01
+tetracycline,rice,False,default_0.01,0.01
+streptomycin,tea,False,default_0.01,0.01
+tetracycline,tea,False,default_0.01,0.01
+streptomycin,cottonseed,False,default_0.01,0.01
+tetracycline,cottonseed,False,default_0.01,0.01
+streptomycin,chilli,False,default_0.01,0.01
+tetracycline,chilli,False,default_0.01,0.01
+sulfur,bean,False,default_0.01,0.01
+sulfur,cumin,True,spice_order_not_applicable_no_fssai_mrl,0.01
+sulfur,grape,False,default_0.01,0.01
+sulfur,groundnut,False,default_0.01,0.01
+sulfur,mango,False,default_0.01,0.01
+sulfur,poppy,False,default_0.01,0.01
+sulfur,pea,False,default_0.01,0.01
+sulfur,chilli,False,default_0.01,0.01
+sulfur,apple,False,default_0.01,0.01
+sulfur,cowpea,False,default_0.01,0.01
+sulfur,green gram,False,default_0.01,0.01
+sulfur,black gram,False,default_0.01,0.01
+sulfur,sorghum,False,default_0.01,0.01
+sulfur,okra,False,default_0.01,0.01
+sulfur,group:citrus,False,default_0.01,0.01
+sulfur,cluster bean,False,default_0.01,0.01
+sulfur,wheat,False,default_0.01,0.01
+sulfur,coriander,True,spice_order_not_applicable_no_fssai_mrl,0.01
+tebuconazole,chickpea,False,default_0.01,0.01
+tebuconazole,cumin,True,spice_order_codex,0.9
+tebuconazole,coffee,False,default_0.01,0.01
+tebuconazole,pomegranate,False,default_0.01,0.01
+tetraconazole,grape,False,default_0.01,0.01
+tetraconazole,mango,False,default_0.01,0.01
+tetraconazole,tea,False,default_0.01,0.01
+tetraconazole,cucumber,False,default_0.01,0.01
+tetraconazole,cottonseed,False,default_0.01,0.01
+thifluzamide,tomato,False,default_0.01,0.01
+thifluzamide,potato,False,default_0.01,0.01
+thiophanate-methyl,tomato,False,default_0.01,0.01
+thiophanate-methyl,rice,False,default_0.01,0.01
+thiophanate-methyl,cottonseed,False,default_0.01,0.01
+thiophanate-methyl,soybean,False,default_0.01,0.01
+thiophanate-methyl,chilli,False,default_0.01,0.01
+thiophanate-methyl,groundnut,False,default_0.01,0.01
+thiram,cottonseed,False,default_0.01,0.01
+copper sulfate tribasic,cucumber,False,default_0.01,0.01
+copper sulfate tribasic,chilli,False,default_0.01,0.01
+copper sulfate tribasic,rice,False,default_0.01,0.01
+copper sulfate tribasic,grape,False,default_0.01,0.01
+triflumizole,chilli,False,default_0.01,0.01
+zineb,onion,False,default_0.01,0.01
+zineb,tomato,False,default_0.01,0.01
+zineb,brinjal,False,default_0.01,0.01
+zineb,cucurbits,False,default_0.01,0.01
+zineb,cauliflower,False,default_0.01,0.01
+zineb,cumin,True,spice_order_codex,10.0
+ziram,grape,False,default_0.01,0.01
+ziram,apple,False,default_0.01,0.01
+ziram,tomato,False,default_0.01,0.01
+zoxamide,grape,False,default_0.01,0.01
+boscalid,tomato,False,default_0.01,0.01
+boscalid,chilli,False,default_0.01,0.01
+azoxystrobin,soybean,False,default_0.01,0.01
+carbendazim,soybean,False,default_0.01,0.01
+azoxystrobin,groundnut,False,default_0.01,0.01
+azoxystrobin,watermelon,False,default_0.01,0.01
+chlorothalonil,cucumber,False,default_0.01,0.01
+azoxystrobin,cauliflower,False,default_0.01,0.01
+chlorothalonil,tomato,False,default_0.01,0.01
+cyproconazole,wheat,False,default_0.01,0.01
+cyproconazole,maize,False,default_0.01,0.01
+azoxystrobin,banana,False,default_0.01,0.01
+cyproconazole,banana,False,default_0.01,0.01
+azoxystrobin,black gram,False,default_0.01,0.01
+cyproconazole,black gram,False,default_0.01,0.01
+azoxystrobin,cottonseed,False,default_0.01,0.01
+cyproconazole,cottonseed,False,default_0.01,0.01
+cyproconazole,rice,False,default_0.01,0.01
+cyproconazole,groundnut,False,default_0.01,0.01
+cyproconazole,soybean,False,default_0.01,0.01
+metalaxyl,tomato,False,default_0.01,0.01
+difenoconazole,cottonseed,False,default_0.01,0.01
+azoxystrobin,turmeric,True,spice_order_0.1,0.1
+difenoconazole,turmeric,True,spice_order_0.1,0.1
+azoxystrobin,sugarcane,False,default_0.01,0.01
+difenoconazole,sugarcane,False,default_0.01,0.01
+difenoconazole,black gram,False,default_0.01,0.01
+difenoconazole,soybean,False,default_0.01,0.01
+azoxystrobin,coffee,False,default_0.01,0.01
+difenoconazole,coffee,False,default_0.01,0.01
+difenoconazole,banana,False,default_0.01,0.01
+mancozeb,soybean,False,default_0.01,0.01
+cyproconazole,chilli,False,default_0.01,0.01
+tebuconazole,cucumber,False,default_0.01,0.01
+azoxystrobin,apple,False,default_0.01,0.01
+tebuconazole,potato,False,default_0.01,0.01
+prochloraz,chilli,False,default_0.01,0.01
+prochloraz,black gram,False,default_0.01,0.01
+thiophanate-methyl,potato,False,default_0.01,0.01
+thiophanate-methyl,maize,False,default_0.01,0.01
+propiconazole,banana,False,default_0.01,0.01
+benalaxyl-m,grape,False,default_0.01,0.01
+benalaxyl,cucumber,False,default_0.01,0.01
+boscalid,apple,False,default_0.01,0.01
+boscalid,onion,False,default_0.01,0.01
+captan,cumin,True,spice_order_0.1,0.1
+hexaconazole,cumin,True,spice_order_0.1,0.1
+hexaconazole,pomegranate,False,default_0.01,0.01
+mancozeb,cottonseed,False,default_0.01,0.01
+carboxin,soybean,False,default_0.01,0.01
+thiram,soybean,False,default_0.01,0.01
+carboxin,groundnut,False,default_0.01,0.01
+carboxin,pigeon pea,False,default_0.01,0.01
+carboxin,potato,False,default_0.01,0.01
+metalaxyl,potato,False,default_0.01,0.01
+copper sulfate,cucumber,False,default_0.01,0.01
+copper sulfate,group:citrus,False,default_0.01,0.01
+fluindapyr,rice,False,default_0.01,0.01
+fluopicolide,cardamom,True,spice_order_0.1,0.1
+fluopicolide,onion,False,default_0.01,0.01
+propamocarb hydrochloride,onion,False,default_0.01,0.01
+fluopicolide,potato,False,default_0.01,0.01
+propamocarb hydrochloride,potato,False,default_0.01,0.01
+fluopicolide,tomato,False,default_0.01,0.01
+propamocarb hydrochloride,tomato,False,default_0.01,0.01
+fluopicolide,cucumber,False,default_0.01,0.01
+fluopyram,chilli,False,default_0.01,0.01
+fluopyram,rice,False,default_0.01,0.01
+fluopyram,apple,False,default_0.01,0.01
+fluopyram,onion,False,default_0.01,0.01
+fluopyram,mango,False,default_0.01,0.01
+fluopyram,kidney bean,False,default_0.01,0.01
+tebuconazole,kidney bean,False,default_0.01,0.01
+fluopyram,pomegranate,False,default_0.01,0.01
+trifloxystrobin,onion,False,default_0.01,0.01
+trifloxystrobin,rice,False,default_0.01,0.01
+fluopyram,okra,False,default_0.01,0.01
+trifloxystrobin,okra,False,default_0.01,0.01
+fluoxapiprolin,potato,False,default_0.01,0.01
+fluxapyroxad,chilli,False,default_0.01,0.01
+fluxapyroxad,pomegranate,False,default_0.01,0.01
+fluxapyroxad,tomato,False,default_0.01,0.01
+fluxapyroxad,cucumber,False,default_0.01,0.01
+difenoconazole,cucumber,False,default_0.01,0.01
+fluxapyroxad,mango,False,default_0.01,0.01
+pyraclostrobin,mango,False,default_0.01,0.01
+fluxapyroxad,onion,False,default_0.01,0.01
+fluxapyroxad,groundnut,False,default_0.01,0.01
+fluxapyroxad,coffee,False,default_0.01,0.01
+fluxapyroxad,maize,False,default_0.01,0.01
+fluxapyroxad,wheat,False,default_0.01,0.01
+fluxapyroxad,cumin,True,spice_order_0.1,0.1
+fluxapyroxad,banana,False,default_0.01,0.01
+hexaconazole,cottonseed,False,default_0.01,0.01
+zineb,cottonseed,False,default_0.01,0.01
+hexaconazole,maize,False,default_0.01,0.01
+inpyrfluxam,rice,False,default_0.01,0.01
+ipconazole,maize,False,default_0.01,0.01
+ipconazole,groundnut,False,default_0.01,0.01
+metalaxyl,groundnut,False,default_0.01,0.01
+ipconazole,cottonseed,False,default_0.01,0.01
+metalaxyl,cottonseed,False,default_0.01,0.01
+ipconazole,soybean,False,default_0.01,0.01
+metalaxyl,soybean,False,default_0.01,0.01
+ipflufenoquin,rice,False,default_0.01,0.01
+iprovalicarb,potato,False,default_0.01,0.01
+iprovalicarb,grape,False,default_0.01,0.01
+iprovalicarb,tomato,False,default_0.01,0.01
+iprovalicarb,pomegranate,False,default_0.01,0.01
+iprovalicarb,cucumber,False,default_0.01,0.01
+copper oxychloride,cucumber,False,default_0.01,0.01
+isopyrazam,rice,False,default_0.01,0.01
+kasugamycin,grape,False,default_0.01,0.01
+copper oxychloride,rice,False,default_0.01,0.01
+kasugamycin,pomegranate,False,default_0.01,0.01
+copper oxychloride,pomegranate,False,default_0.01,0.01
+kresoxim-methyl,groundnut,False,default_0.01,0.01
+kresoxim-methyl,cumin,True,spice_order_0.1,0.1
+chlorothalonil,cumin,True,spice_order_0.1,0.1
+mefentrifluconazole,groundnut,False,default_0.01,0.01
+mefentrifluconazole,soybean,False,default_0.01,0.01
+mefentrifluconazole,cottonseed,False,default_0.01,0.01
+mefentrifluconazole,tomato,False,default_0.01,0.01
+mefentrifluconazole,maize,False,default_0.01,0.01
+mefentrifluconazole,chilli,False,default_0.01,0.01
+mefentrifluconazole,rice,False,default_0.01,0.01
+metalaxyl-m,pomegranate,False,default_0.01,0.01
+metalaxyl-m,group:citrus,False,default_0.01,0.01
+chlorothalonil,group:citrus,False,default_0.01,0.01
+chlorothalonil,ginger,True,spice_order_0.1,0.1
+metalaxyl-m,onion,False,default_0.01,0.01
+chlorothalonil,onion,False,default_0.01,0.01
+metalaxyl,grape,False,default_0.01,0.01
+metalaxyl,black pepper,True,spice_order_codex,2.0
+metiram,bitter gourd,False,default_0.01,0.01
+pyraclostrobin,bitter gourd,False,default_0.01,0.01
+oxathiapiprolin,tomato,False,default_0.01,0.01
+oxathiapiprolin,cucumber,False,default_0.01,0.01
+oxathiapiprolin,black pepper,True,spice_order_not_applicable_no_fssai_mrl,0.01
+oxathiapiprolin,group:citrus,False,default_0.01,0.01
+penflufen,groundnut,False,default_0.01,0.01
+trifloxystrobin,groundnut,False,default_0.01,0.01
+penflufen,soybean,False,default_0.01,0.01
+trifloxystrobin,soybean,False,default_0.01,0.01
+penflufen,chickpea,False,default_0.01,0.01
+trifloxystrobin,chickpea,False,default_0.01,0.01
+picoxystrobin,potato,False,default_0.01,0.01
+picoxystrobin,tomato,False,default_0.01,0.01
+picoxystrobin,onion,False,default_0.01,0.01
+propiconazole,onion,False,default_0.01,0.01
+picoxystrobin,maize,False,default_0.01,0.01
+propiconazole,maize,False,default_0.01,0.01
+picoxystrobin,cottonseed,False,default_0.01,0.01
+prochloraz,groundnut,False,default_0.01,0.01
+prochloraz,chickpea,False,default_0.01,0.01
+tricyclazole,tomato,False,default_0.01,0.01
+propiconazole,black gram,False,default_0.01,0.01
+propiconazole,mango,False,default_0.01,0.01
+difenoconazole,mango,False,default_0.01,0.01
+pydiflumetofen,cottonseed,False,default_0.01,0.01
+pydiflumetofen,soybean,False,default_0.01,0.01
+pydiflumetofen,wheat,False,default_0.01,0.01
+pydiflumetofen,grape,False,default_0.01,0.01
+pydiflumetofen,chilli,False,default_0.01,0.01
+pydiflumetofen,tomato,False,default_0.01,0.01
+pydiflumetofen,groundnut,False,default_0.01,0.01
+epoxiconazole,groundnut,False,default_0.01,0.01
+epoxiconazole,banana,False,default_0.01,0.01
+sedaxane,rice,False,default_0.01,0.01
+sedaxane,maize,False,default_0.01,0.01
+fludioxonil,maize,False,default_0.01,0.01
+sedaxane,cottonseed,False,default_0.01,0.01
+fludioxonil,cottonseed,False,default_0.01,0.01
+sedaxane,wheat,False,default_0.01,0.01
+fludioxonil,wheat,False,default_0.01,0.01
+sedaxane,potato,False,default_0.01,0.01
+fludioxonil,potato,False,default_0.01,0.01
+sedaxane,soybean,False,default_0.01,0.01
+fludioxonil,soybean,False,default_0.01,0.01
+sedaxane,chickpea,False,default_0.01,0.01
+fludioxonil,chickpea,False,default_0.01,0.01
+sulfur,potato,False,default_0.01,0.01
+sulfur,tomato,False,default_0.01,0.01
+sulfur,rice,False,default_0.01,0.01
+sulfur,soybean,False,default_0.01,0.01
+trifloxystrobin,cumin,True,spice_order_0.1,0.1
+trifloxystrobin,coffee,False,default_0.01,0.01
+tebuconazole,brinjal,False,default_0.01,0.01
+trifloxystrobin,brinjal,False,default_0.01,0.01
+tebuconazole,pea,False,default_0.01,0.01
+trifloxystrobin,pea,False,default_0.01,0.01
+tebuconazole,tea,False,default_0.01,0.01
+trifloxystrobin,tea,False,default_0.01,0.01
+trifloxystrobin,potato,False,default_0.01,0.01
+thiophanate-methyl,garlic,False,default_0.01,0.01
+pyraclostrobin,garlic,False,default_0.01,0.01
+thiophanate-methyl,okra,False,default_0.01,0.01
+mepiquat chloride,rice,False,default_0.01,0.01
+triticonazole,wheat,False,default_0.01,0.01
+valifenalate,tomato,False,default_0.01,0.01
+valifenalate,potato,False,default_0.01,0.01
+valifenalate,grape,False,default_0.01,0.01
+valifenalate,cucumber,False,default_0.01,0.01
+beflubutamid,rice,False,default_0.01,0.01
+bixlozone,rice,False,default_0.01,0.01
+clodinafop-propargyl,green gram,False,default_0.01,0.01
+clethodim,soybean,False,default_0.01,0.01
+clethodim,cottonseed,False,default_0.01,0.01
+clethodim,onion,False,default_0.01,0.01
+clomazone,sugarcane,False,default_0.01,0.01
+dicamba,maize,False,default_0.01,0.01
+dicamba,wheat,False,default_0.01,0.01
+diclosulam,groundnut,False,default_0.01,0.01
+ethalfluralin,cottonseed,False,default_0.01,0.01
+ethalfluralin,potato,False,default_0.01,0.01
+ethalfluralin,soybean,False,default_0.01,0.01
+ethoxysulfuron,sugarcane,False,default_0.01,0.01
+flazasulfuron,sugarcane,False,default_0.01,0.01
+florpyrauxifen-benzyl,rice,False,default_0.01,0.01
+flumioxazin,soybean,False,default_0.01,0.01
+flumioxazin,wheat,False,default_0.01,0.01
+flumioxazin,groundnut,False,default_0.01,0.01
+flumioxazin,sugarcane,False,default_0.01,0.01
+flumioxazin,chickpea,False,default_0.01,0.01
+fluroxypyr-meptyl,onion,False,default_0.01,0.01
+fluthiacet-methyl,soybean,False,default_0.01,0.01
+glufosinate-ammonium,grape,False,default_0.01,0.01
+glyphosate,grape,False,default_0.01,0.01
+haloxyfop-p-methyl,onion,False,default_0.01,0.01
+haloxyfop-p-methyl,black gram,False,default_0.01,0.01
+haloxyfop-p-methyl,mint,True,spice_order_0.1,0.1
+haloxyfop-p-methyl,cottonseed,False,default_0.01,0.01
+imazethapyr,groundnut,False,default_0.01,0.01
+imazethapyr,black gram,False,default_0.01,0.01
+imazethapyr,green gram,False,default_0.01,0.01
+imazethapyr,pigeon pea,False,default_0.01,0.01
+imazethapyr,rice,False,default_0.01,0.01
+imazethapyr,wheat,False,default_0.01,0.01
+ipfencarbazone,rice,False,default_0.01,0.01
+metamifop,rice,False,default_0.01,0.01
+metazosulfuron,rice,False,default_0.01,0.01
+mesotrione,maize,False,default_0.01,0.01
+mesotrione,sugarcane,False,default_0.01,0.01
+metamitron,sugar beet,False,default_0.01,0.01
+metolachlor,soybean,False,default_0.01,0.01
+metolachlor,cottonseed,False,default_0.01,0.01
+metolachlor,maize,False,default_0.01,0.01
+metribuzin,soybean,False,default_0.01,0.01
+oxadiargyl,cabbage,False,default_0.01,0.01
+paraquat,coffee,False,default_0.01,0.01
+pendimethalin,soybean,False,default_0.01,0.01
+pendimethalin,groundnut,False,default_0.01,0.01
+pendimethalin,mustard,False,default_0.01,0.01
+pendimethalin,cumin,True,spice_order_0.1,0.1
+pendimethalin,chickpea,False,default_0.01,0.01
+propaquizafop,cottonseed,False,default_0.01,0.01
+propaquizafop,groundnut,False,default_0.01,0.01
+propaquizafop,tomato,False,default_0.01,0.01
+propaquizafop,cluster bean,False,default_0.01,0.01
+propaquizafop,chickpea,False,default_0.01,0.01
+propaquizafop,chilli,False,default_0.01,0.01
+propaquizafop,sesame,False,default_0.01,0.01
+pyribenzoxim,rice,False,default_0.01,0.01
+pyroxasulfone,wheat,False,default_0.01,0.01
+pyroxasulfone,maize,False,default_0.01,0.01
+pyroxasulfone,soybean,False,default_0.01,0.01
+pyraflufen-ethyl,cottonseed,False,default_0.01,0.01
+quinclorac,rice,False,default_0.01,0.01
+saflufenacil,tea,False,default_0.01,0.01
+sulfentrazone,sugarcane,False,default_0.01,0.01
+sulfentrazone,rice,False,default_0.01,0.01
+tembotrione,sugarcane,False,default_0.01,0.01
+tolpyralate,maize,False,default_0.01,0.01
+triasulfuron,tea,False,default_0.01,0.01
+triafamone,rice,False,default_0.01,0.01
+trifloxysulfuron-sodium,sugarcane,False,default_0.01,0.01
+aclonifen,wheat,False,default_0.01,0.01
+diflufenican,wheat,False,default_0.01,0.01
+bixlozone,wheat,False,default_0.01,0.01
+clodinafop-propargyl,onion,False,default_0.01,0.01
+pyrazosulfuron-ethyl,sugarcane,False,default_0.01,0.01
+chlorimuron-ethyl,sugarcane,False,default_0.01,0.01
+fluroxypyr-meptyl,wheat,False,default_0.01,0.01
+fomesafen,black gram,False,default_0.01,0.01
+fomesafen,green gram,False,default_0.01,0.01
+propaquizafop,green gram,False,default_0.01,0.01
+metolachlor,grape,False,default_0.01,0.01
+halauxifen-methyl,wheat,False,default_0.01,0.01
+florasulam,wheat,False,default_0.01,0.01
+indaziflam,tea,False,default_0.01,0.01
+indaziflam,grape,False,default_0.01,0.01
+imazamox,soybean,False,default_0.01,0.01
+imazethapyr,cluster bean,False,default_0.01,0.01
+imazamox,cluster bean,False,default_0.01,0.01
+imazamox,pigeon pea,False,default_0.01,0.01
+imazapic,rice,False,default_0.01,0.01
+imazapyr,rice,False,default_0.01,0.01
+imazapic,mustard,False,default_0.01,0.01
+imazapyr,mustard,False,default_0.01,0.01
+imazosulfuron,rice,False,default_0.01,0.01
+metamifop,groundnut,False,default_0.01,0.01
+metamifop,soybean,False,default_0.01,0.01
+oxyfluorfen,cottonseed,False,default_0.01,0.01
+clodinafop-propargyl,potato,False,default_0.01,0.01
+clodinafop-propargyl,tomato,False,default_0.01,0.01
+metribuzin,pigeon pea,False,default_0.01,0.01
+pendimethalin,potato,False,default_0.01,0.01
+pendimethalin,tomato,False,default_0.01,0.01
+propyrisulfuron,rice,False,default_0.01,0.01
+pyriftalid,rice,False,default_0.01,0.01
+pyroxasulfone,sugarcane,False,default_0.01,0.01
+diclosulam,sugarcane,False,default_0.01,0.01
+saflufenacil,maize,False,default_0.01,0.01
+dimethenamid-p,maize,False,default_0.01,0.01
+clodinafop-propargyl,black gram,False,default_0.01,0.01
+haloxyfop-p-methyl,green gram,False,default_0.01,0.01
+haloxyfop-p-methyl,groundnut,False,default_0.01,0.01
+clodinafop-propargyl,groundnut,False,default_0.01,0.01
+topramezone,sugarcane,False,default_0.01,0.01
+ethephon,grape,False,default_0.01,0.01
+ethephon,banana,False,default_0.01,0.01
+forchlorfenuron,pigeon pea,False,default_0.01,0.01
+gibberellic acid,grapefruit,False,default_0.01,0.01
+gibberellic acid,cherry,False,default_0.01,0.01
+gibberellic acid,grape,False,default_0.01,0.01
+gibberellic acid,brinjal,False,default_0.01,0.01
+gibberellic acid,rice,False,default_0.01,0.01
+gibberellic acid,sugarcane,False,default_0.01,0.01
+gibberellic acid,cottonseed,False,default_0.01,0.01
+gibberellic acid,groundnut,False,default_0.01,0.01
+gibberellic acid,banana,False,default_0.01,0.01
+gibberellic acid,tomato,False,default_0.01,0.01
+gibberellic acid,potato,False,default_0.01,0.01
+gibberellic acid,cabbage,False,default_0.01,0.01
+gibberellic acid,cauliflower,False,default_0.01,0.01
+gibberellic acid,onion,False,default_0.01,0.01
+gibberellic acid,okra,False,default_0.01,0.01
+gibberellic acid,tea,False,default_0.01,0.01
+gibberellic acid,wheat,False,default_0.01,0.01
+gibberellic acid,maize,False,default_0.01,0.01
+gibberellic acid,apple,False,default_0.01,0.01
+cyanamide,apple,False,default_0.01,0.01
+mepiquat chloride,groundnut,False,default_0.01,0.01
+mepiquat chloride,chickpea,False,default_0.01,0.01
+mepiquat chloride,soybean,False,default_0.01,0.01
+mepiquat chloride,brinjal,False,default_0.01,0.01
+mepiquat chloride,onion,False,default_0.01,0.01
+mepiquat chloride,wheat,False,default_0.01,0.01
+mepiquat chloride,cumin,True,spice_order_0.1,0.1
+mepiquat chloride,okra,False,default_0.01,0.01
+nitrobenzene,tomato,False,default_0.01,0.01
+nitrobenzene,rice,False,default_0.01,0.01
+1-methylcyclopropene,apple,False,default_0.01,0.01
+paclobutrazol,pomegranate,False,default_0.01,0.01
+paclobutrazol,apple,False,default_0.01,0.01
+paclobutrazol,cottonseed,False,default_0.01,0.01
+paclobutrazol,groundnut,False,default_0.01,0.01
+paclobutrazol,pigeon pea,False,default_0.01,0.01
+paclobutrazol,soybean,False,default_0.01,0.01
+triacontanol,cottonseed,False,default_0.01,0.01
+triacontanol,rice,False,default_0.01,0.01
+triacontanol,chilli,False,default_0.01,0.01
+triacontanol,tomato,False,default_0.01,0.01
+triacontanol,groundnut,False,default_0.01,0.01
+triacontanol,potato,False,default_0.01,0.01
+triacontanol,tea,False,default_0.01,0.01
+cyclanilide,cottonseed,False,default_0.01,0.01
+6-benzyladenine,apple,False,default_0.01,0.01
+paclobutrazol,rice,False,default_0.01,0.01

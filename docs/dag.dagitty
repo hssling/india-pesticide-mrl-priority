@@ -1,0 +1,42 @@
+dag {
+    registration
+    label_use
+    off_label_use
+    use_intensity
+    residue_on_crop
+    processing [label="Processing and washing"]
+    dietary_intake [exposure, estimated="true", label="Theoretical dietary intake (estimated)"]
+    other_routes [label="Occupational and water exposure"]
+    diet_pattern
+    age
+    tobacco
+    ses
+    registry_coverage [label="Diagnosis and registry coverage"]
+    health_outcome [outcome]
+    recorded_outcome
+
+    registration -> label_use
+    label_use -> use_intensity
+    off_label_use -> use_intensity
+    use_intensity -> residue_on_crop
+    use_intensity -> other_routes
+    residue_on_crop -> processing
+    residue_on_crop -> dietary_intake
+    processing -> dietary_intake
+    diet_pattern -> processing
+    diet_pattern -> dietary_intake
+    diet_pattern -> health_outcome
+    age -> dietary_intake
+    age -> health_outcome
+    tobacco -> dietary_intake
+    tobacco -> health_outcome
+    ses -> diet_pattern
+    ses -> dietary_intake
+    ses -> other_routes
+    ses -> health_outcome
+    ses -> registry_coverage
+    dietary_intake -> health_outcome
+    other_routes -> health_outcome
+    health_outcome -> recorded_outcome
+    registry_coverage -> recorded_outcome
+}

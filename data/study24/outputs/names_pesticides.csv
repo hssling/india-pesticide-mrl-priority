@@ -1,0 +1,686 @@
+name_raw,sources,n_rows,example
+1-Methyl Cyclopropene,cib_registered,0,
+1-Methylcyclopropene,label_claim:pgr,1,1-Methylcyclopropene 3.3% VP (Vapour Releasing Product) | crop Apple fruit (Under ambient and cold condition) | p9
+1-methylcyclopropene,label_claim:pgr,1,1-methylcyclopropene 0.014% VP | crop Apple | p9
+2 Alphacypermethrin Impregnated long lasting nets,label_claim:insecticide:non_food_section,1,2 Alphacypermethrin Impregnated long lasting nets 00.667 % w/w (200 mg/m ) (For Import only) | crop Ready to use Impregnated Bed Net | p89
+2 Deltamethrin impregnated Bed Net 55 mg/m,label_claim:insecticide:non_food_section,1,2 Deltamethrin impregnated Bed Net 55 mg/m (For Import only) | crop Ready to use insecticide Impregnated Bed net | p90
+"2, 4-D Sodium",label_claim:herbicide,1,"2, 4-D Sodium 95% WDG | crop Transplanted Rice | p11"
+"2,4, 5-T",cib_refused,0,
+"2,4-D Amine Salt",fssai_mrl,1,"parent: 2,4-D Amine Salt | food Tea | p38"
+"2,4-D Amine salt",cib_registered;label_claim:herbicide,6,"2,4-D Amine salt 22.5% SL | crop Sorghum | p8"
+"2,4-D Dimethyl Amine salt",label_claim:herbicide,6,"2,4-D Dimethyl Amine salt 58% SL | crop Maize | p9"
+"2,4-D Ethyl Ester",label_claim:herbicide,13,"2,4-D Ethyl Ester 38 % EC (having 2,4-D acid 34 % w/w) | crop Maize | p11"
+"2,4-D Sodium Salt",cib_registered;label_claim:herbicide,13,"2,4-D Sodium Salt 95% SP {Earlier Registered as 2,4-D Sodium Salt Technical (having 2,4-D acid 80 % w/w) or 2,4-D Sodium Salt 80%WP)} | crop Grapes | p10"
+"2,4-D ethyl Ester",label_claim:herbicide,1,"Anilofos 24% +2,4-D ethyl Ester 32% EC | crop Transplanted rice | p46"
+"2,4-D sodium salt",label_claim:herbicide,3,"Bispyribac sodium 2% + 2,4-D sodium salt 54.3% w/w SP | crop Transplanted Rice | p47"
+"2,4-D- Ethyl Ester",cib_registered,0,
+"2,4-Dichlorophenoxy Acetic Acid",fssai_mrl,11,"parent: 2,4-Dichlorophenoxy Acetic Acid | food Sugarcane | p16"
+6-Benzyladenine,cib_registered;label_claim:pgr,1,Gibberellic acid 1.8% + 6-Benzyladenine 1.8% L | crop Apple | p13
+6-Benzylaminopurine,cib_registered,0,
+AZOXYSTROBIN,label_claim:fungicide,4,AZOXYSTROBIN 2.5% + THIOPHANATE METHYL 11.25% + THIAMETHOXAM 25% FS | crop Potato | p53
+Abamectin,cib_registered;fssai_mrl;label_claim:insecticide,16,Abamectin 01.90 % EC | crop Rose (Ornamental) | p2
+Acephate,cib_registered;label_claim:insecticide,30,Acephate 75 % SP | crop Cotton | p2
+Acephate (expressed as mixture of Methamidophos and acephate).,fssai_mrl,5,parent: Acephate (expressed as mixture of Methamidophos and acephate). | food Rice | p16
+Acequinocyl,cib_registered;label_claim:insecticide,1,Acequinocyl 15% w/v SC | crop Rose | p2
+Acetamiprid,cib_registered;fssai_mrl;label_claim:insecticide;label_claim:insecticide:non_food_section,33,Acetamiprid 20 % SP | crop Cotton | p3
+Aclonifen,cib_registered;label_claim:herbicide,2,Aclonifen 40.65 %w/w + Diflufenican 8.13% w/w SC | crop Wheat | p46
+Acynonapyr,cib_registered;label_claim:insecticide,1,Acynonapyr 18.19 % w/w SC | crop Tea | p3
+Afidopyropen,cib_registered;label_claim:insecticide,3,Afidopyropen 50 g/L DC | crop Brinjal | p3
+Alachlor,cib_banned;fssai_mrl,4,parent: Alachlor | food Cotton seed | p17
+Aldicarb,cib_banned,0,
+Aldrin,cib_banned,0,
+Allethrin,cib_registered;label_claim:insecticide:non_food_section,9,Allethrin 00.50 % Coil | crop Ready to use household insecticides | p93
+Alpha Cypermethrin,fssai_mrl,1,parent: Cypermethrin (sum of isomers) (Fat soluble residue) | food Cotton seed Oil | p22
+Alpha Naphthyl Acetic Acid,label_claim:pgr,7,Alpha Naphthyl Acetic Acid 4.5% SL (Na salt) | crop Tomato | p2
+Alpha cypermethrin,fssai_mrl,2,parent: Alpha cypermethrin | food Cotton seed Oil | p17
+Alpha naphthyl Acetic Acid,fssai_mrl,7,parent: Alpha naphthyl Acetic Acid | food Tomato | p17
+Alphacypermethrin,cib_registered;label_claim:insecticide;label_claim:insecticide:non_food_section,7,Alphacypermethrin 10.00% EC | crop Cotton | p3
+Alphanaphthyl Acetic Acid,cib_registered,0,
+Aluminium Phosphide,cib_registered;cib_restricted;label_claim:insecticide,1,Aluminium Phosphide 77.50 % GR | crop Stored Grain | p5
+Aluminum Phosphide,label_claim:insecticide,10,"Aluminum Phosphide 56 % (3g Tablet, 10g Pouch) | crop Stored Whole Cereals and Seed Grains Millet, Pulses Dry Fruits, Nuts Spices & Oil Seeds | p4"
+Ametoctradin,cib_registered;label_claim:fungicide,6,Ametoctradin 27%+ Dimethomorph 20.27% w/w SC | crop Grape | p46
+Ametroctradin,fssai_mrl,4,parent: Ametroctradin | food Grapes | p17
+Ametryn,cib_registered;label_claim:herbicide,2,Ametryn 80% WG | crop Sugarcane | p2
+Ametyrn,fssai_mrl,1,parent: Ametyrn | food Sugarcane | p38
+Amisulbrom,cib_registered;label_claim:fungicide,5,Amisulbrom 20% SC | crop Potato | p2
+Ammonium Sulphamate,cib_refused,0,
+Ampelomyces quisqualis,cib_registered;label_claim:bio_fungicide,5,Ampelomyces quisqualis 2.0% WP | crop Okra (Bhindi) | p2
+Anilofos,label_claim:herbicide,3,Anilofos 30% EC | crop Transplanted paddy | p2
+Anilophos,cib_registered;fssai_mrl;label_claim:herbicide,2,Anilophos 2 % G | crop Transplanted rice | p2
+Atrazine,cib_registered;fssai_mrl;label_claim:herbicide,13,Atrazine 50% WP | crop Maize | p3
+Aureofungin,cib_registered;label_claim:fungicide,5,Aureofungin 46.15% w/v SP | crop Paddy(Rice) | p3
+Azadirachtin,label_claim:bio_insecticide;label_claim:bio_insecticide:non_food_section,26,Azadirachtin 0.15% EC w/w Min. Neem Seed Kernel Based | crop Cotton | p2
+Azadirachtin (Neem Products),cib_registered,0,
+Azimsulfuron,cib_registered;fssai_mrl;label_claim:herbicide,3,Azimsulfuron 50% DF | crop Rice (Transplanted) | p3
+Azinphos Ethyl,cib_refused,0,
+Azinphos Methyl,cib_refused,0,
+Azoxystrobin,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,129,Azoxystrobin 10.0% + Fipronil 5% SC | crop Chilli | p57
+BIFENTHRIN,label_claim:insecticide,2,TOLFENPYRAD 15% + BIFENTHRIN 7.5% SE | crop Cotton | p87
+BUPROFEZIN,label_claim:insecticide,1,SULFOXAFLOR 7.5% + BUPROFEZIN 15% SC | crop Paddy | p86
+Bacillus firmus,cib_registered;label_claim:bio_insecticide,1,"Bacillus firmus 1.5% AS (CFU count: 1 × 10⁸ /ml Min.) Strain name: AMMFA-BF1, NCMR Accession number MCC 0584) | crop Tomato | p6"
+Bacillus sphaericus,cib_registered,0,
+Bacillus sphaericus 1593 M serotype H 59 5b,label_claim:bio_insecticide:non_food_section,2,"Bacillus sphaericus 1593 M serotype H 59 5b, 1.3% Flowable concentrate Potency 13000 IU/mg | crop Anopheles species, Culex species | p19"
+Bacillus subtilis,label_claim:bio_fungicide,6,Bacillus subtilis 1.5% AS (AMMFA-BS1 strain; NCMR Accession number MCC0581) | crop Cucumber | p3
+Bacillus subtillus,cib_registered,0,
+Bacillus thuringiensis serovar kurstaki,label_claim:bio_insecticide,4,"Bacillus thuringiensis serovar kurstaki (3a, 3b, 3c) 5.0% WP Potency 55000 SU (Spodoptera unit based) (5x107 spore/mg) | crop Cotton | p4"
+Bacillus thuringiensis var. galleriae,cib_registered,0,
+Bacillus thuringiensis var. galleriae 1593 M serotype H 59 5b,label_claim:bio_insecticide,6,"Bacillus thuringiensis var. galleriae 1593 M serotype H 59 5b, 1.3% flowable concentrate Potency 1500 IU/mg | crop Cabbage & Cauliflower | p3"
+Bacillus thuringiensis var. israelensis,cib_registered;label_claim:bio_insecticide:non_food_section,38,"Bacillus thuringiensis var. israelensis , Serotype H-14 (VECTOBAC 12 AS) Potency 1200 ITU / MG (VCRC Serotype H-14 strain | crop Culex | p15"
+Bacillus thuringiensis var. israelensis WP,label_claim:bio_insecticide:non_food_section,1,Bacillus thuringiensis var. israelensis WP | crop Anopheles and Culex (larvae) | p15
+"Bacillus thuringiensis var. israelensis, Serotyp H-14",label_claim:bio_insecticide:non_food_section,2,"Bacillus thuringiensis var. israelensis, Serotyp H-14 (Vectobac 12 AS) potency 1200 ITU/mg | crop Anoppheles | p16"
+Bacillus thuringiensis var. krustaki,label_claim:bio_insecticide,8,"Bacillus thuringiensis var. krustaki, Serotype H-3a, 3b, Strain Z-52 Potency:- 3000 IU/mg min – on Gypsy moth 32000 IU/mg min – Trichoplusia vi 50000 IU/mg min – Helicoverpa armigera 55000 IU/mg min – Spodoptera exiqua | crop Cotton | p5"
+Bacillus thuringiensis var. kurstaki,cib_registered;label_claim:bio_insecticide,15,Bacillus thuringiensis var. kurstaki | crop Cotton | p4
+"Bacillus thuringiensis var. kurstaki Serotype 3a, 3b, SA II WG Potency:- 53000 SU/mg, 32000 IU/mg",label_claim:bio_insecticide,1,"Bacillus thuringiensis var. kurstaki Serotype 3a, 3b, SA II WG Potency:- 53000 SU/mg, 32000 IU/mg | crop Cabbage, Cauliflower | p6"
+Bacillus thuringiensis var. kurstaki Strain HD-1,label_claim:bio_insecticide,2,"Bacillus thuringiensis var. kurstaki Strain HD-1, serotype 3a, 3b, 3.5% ES for Import &repack. Potency17600 IU/mg | crop Cotton | p6"
+Bacillus thuringiensis var. sphaericus1593 M serotype H 59 5b,label_claim:bio_insecticide:non_food_section,2,"Bacillus thuringiensis var. sphaericus1593 M serotype H 59 5b | crop Anopheles species, Culex species | p18"
+Barium Carbonate,cib_registered;label_claim:insecticide,1,"Barium Carbonate 1% P | crop Godowns, Residential Premises, Public halls | p5"
+Beauveria bassiana,cib_registered;label_claim:bio_insecticide,19,Beauveria bassiana 1.15% WP | crop Cotton | p6
+Beflubutamid,cib_registered;label_claim:herbicide,2,Beflubutamid 2.5% GR | crop Transplanted Paddy | p3
+Benalaxyl,cib_registered;label_claim:fungicide,1,Benalaxyl 8% + Mancozeb 65% WP | crop Cucumber | p54
+Benalaxyl M,cib_registered,0,
+Benalaxyl-M,label_claim:fungicide,1,Benalaxyl-M 4% + Mancozeb 65% WP | crop Grape | p54
+Bendiocarb,cib_registered,0,
+Benfuracarb,cib_registered;fssai_mrl;label_claim:insecticide,4,Benfuracarb 03 % GR | crop Rice (Paddy) | p6
+Benomyl,cib_banned,0,
+Bensulfuron Methyl,cib_registered;fssai_mrl;label_claim:herbicide,3,Bensulfuron Methyl 60% DF | crop Transplanted Rice Pre-emergence (3 DAT) | p4
+Bensulfuron methyl,label_claim:herbicide,2,Bensulfuron methyl 0.6%+Pretilachlor 6% GR | crop Transplanted Rice | p46
+Bensulfuron-Methyl,label_claim:herbicide,1,Bensulfuron-Methyl 4.8 % + Pretilachlor 48% OD | crop Transplanted Rice | p47
+Bentazone,cib_registered;fssai_mrl;label_claim:herbicide,5,Bentazone 480 g/l SL | crop Soybean (Early POE: 2-3 leaf stage of weeds) | p4
+Benzene Hexachloride,cib_banned,0,
+Benzoate,label_claim:insecticide:non_food_section,2,Benzoate 00.10 % w/w Gel | crop American Cockroach (Periplaneta americana) | p99
+Benzpyrimoxan,cib_registered;label_claim:insecticide,5,Benzpyrimoxan 10% SC | crop Rice | p6
+Beta Cyfluthrin,cib_registered;fssai_mrl,5,parent: Beta Cyfluthrin | food Okra | p18
+Beta-cyfluthrin,label_claim:insecticide;label_claim:insecticide:non_food_section,14,Beta-cyfluthrin 02.45 % SC | crop Cotton | p5
+Bifenazate,cib_registered;label_claim:insecticide,3,Bifenazate 50 % WP | crop Rose | p6
+Bifenthrin,cib_registered;fssai_mrl;label_claim:insecticide;label_claim:insecticide:non_food_section,46,Acetamiprid 25% + Bifenthrin 25 % WG | crop Cotton | p3
+Binapacryl,cib_refused,0,
+Bispyribac Sodium,cib_registered;fssai_mrl;label_claim:herbicide,10,Bispyribac Sodium 10% SC | crop Rice (Nursery) (10-12 DAS) | p4
+Bispyribac sodium,label_claim:herbicide,2,"Bispyribac sodium 2% + 2,4-D sodium salt 54.3% w/w SP | crop Transplanted Rice | p47"
+Bispyribac-Sodium,label_claim:herbicide,1,Bispyribac-Sodium 15% + Metsulfuron-methyl 2.4% + Chlorimuron ethyl 3.6% OD | crop Transplanted Rice | p48
+Bispyribac-sodium,label_claim:herbicide,1,Bispyribac-sodium 25% + Metsulfuron-methyl 4% + Pyrazosulfuron-ethyl 20% WP | crop Paddy | p48
+Bistrifluron,cib_registered,0,
+Bitertanol,cib_registered;fssai_mrl;label_claim:fungicide,9,Bitertanol25%WP | crop Groundnut | p3
+Bixlozone,cib_registered;label_claim:herbicide,2,Bixlozone 4% GR | crop Transplanted Rice | p6
+Boscalid,cib_registered;fssai_mrl;label_claim:fungicide,11,Azoxystrobin 25% + Boscalid 35% WG | crop Grapes | p45
+Brodifacoum,cib_registered;label_claim:insecticide,2,Brodifacoum 0.005 %w/w BB | crop Pest | p7
+Broflanilide,cib_registered;label_claim:insecticide,18,Broflanilide 300 g/l SC | crop Chilli | p7
+Bromadiolone,cib_registered;label_claim:insecticide,13,Bromadiolone 00.25 % CB | crop Paddy (Rice) | p8
+Bupirimate,label_claim:fungicide,5,Bupirimate 26.7% w/w EC | crop Rose | p3
+Buprimate,cib_registered,0,
+Buprofezin,cib_registered;fssai_mrl;label_claim:insecticide,38,Buprofezin 25 % SC | crop Cotton | p10
+Butachlor,cib_registered;fssai_mrl;label_claim:herbicide,5,Butachlor 50% EC | crop Paddy (transplanted) | p5
+CARTAP HYDROCHLORIDE,label_claim:insecticide,1,CARTAP HYDROCHLORIDE 7.5% + CHLORANTRANILIPROLE 0.4 % GR | crop Paddy | p60
+CF-1020,label_claim:fungicide,1,CF-1020 (Fluopicolide 10% + Dimethomorph 20% SC | crop Grapes | p62
+CHLORANTRANILIPROLE,label_claim:insecticide,17,CHLORANTRANILIPROLE 0.53% w/w GR | crop Rice | p13
+CHLORPYRIPHOS,label_claim:insecticide,1,METHOXYFENOZIDE 5% + CHLORPYRIPHOS 25% SE | crop Bengal gram | p79
+CLOTHIANIDIN,label_claim:fungicide,1,TRIFLOXYSTROBIN 4% + FLUXAPYROXAD 6.66% + CLOTHIANIDIN 25% FS | crop Groundnut | p89
+CYANTRANILIPROLE,label_claim:insecticide,8,CYANTRANILIPROLE 18.41% w/w SC | crop Chilli | p19
+Calcium Arsenate,cib_refused,0,
+Calcium Cyanide,cib_banned,0,
+Captafol,cib_restricted,0,
+Captafol 80% Powder,cib_banned_formulation,0,
+Captan,cib_registered;fssai_mrl;label_claim:fungicide,46,Captan 50% WG | crop Chilli | p3
+Carbaryl,cib_banned;fssai_mrl,17,parent: Carbaryl | food Sesamum | p18
+Carbendazim,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,91,Lambda-Cyhalothrin 5% + Clothianidin 5% + Carbendazim 37% SC | crop Chilli | p78
+Carbofuran,cib_registered;cib_restricted;label_claim:insecticide,37,Carbofuran 03 % CG | crop Barley | p10
+Carbofuran (sum of carbofuran and 3-hydroxy carbofuran expressed as carbofuran),fssai_mrl,7,parent: Carbofuran (sum of carbofuran and 3-hydroxy carbofuran expressed as carbofuran) | food Food grains | p19
+Carbon tetrachloride,label_claim:insecticide,3,Ethylene dichloride + Carbon tetrachloride (3:1) | crop Stored whole cereals Millets Pulses | p26
+Carbophenothion,cib_refused,0,
+Carbosulfan,cib_registered;fssai_mrl;label_claim:insecticide,10,Carbosulfan 06 % Granules | crop Rice (Paddy) | p11
+Carboxin,cib_registered;label_claim:fungicide;label_claim:insecticide,15,Imidacloprid 18 + Carboxin 22.5% + Thiram 22.5 | crop Wheat | p77
+Carfentrazone -Ethyl,label_claim:herbicide,1,Carfentrazone -Ethyl 5% + Clodinafop Propargyl 15% DF | crop Wheat | p49
+Carfentrazone Ethyl,cib_registered;fssai_mrl,3,parent: Carfentrazone Ethyl | food Wheat | p19
+Carfentrazone ethyl,label_claim:herbicide,6,Carfentrazone ethyl 40% DF | crop Wheat (25-35 DAS) | p6
+Carpropamid,cib_registered;fssai_mrl;label_claim:fungicide,2,Carpropamid 27.8% SC | crop Rice (Paddy) | p7
+Cartap Hydrochloride,cib_registered;fssai_mrl;label_claim:insecticide,8,Cartap Hydrochloride 04 % Granules | crop Rice (Paddy) | p12
+Cartap Hydrofipronil ide,label_claim:insecticide,1,Cartap Hydrofipronil ide 50 % + Buprofezin 10 % w/w WP | crop Rice | p60
+Chinomethionate (Morestan),cib_refused,0,
+Chlorantraniliprole,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,95,Chlorantraniliprole 18.50 % SC | crop Rice | p12
+Chlorbenzilate,cib_banned,0,
+Chlordane,cib_banned,0,
+Chlorfenapyr,fssai_mrl;label_claim:insecticide,12,Chlorfenapyr 10 % SC | crop Cabbage | p15
+Chlorfenopyr,cib_registered,0,
+Chlorfluazuron,cib_registered;fssai_mrl;label_claim:insecticide,7,Chlorfluazuron 05.40 % EC | crop Cabbage | p15
+Chlorimuron Ethyl,label_claim:herbicide,5,Chlorimuron Ethyl 25% WP + Surfactant | crop Soybean (3-15DAS) | p6
+Chlorimuron ethyl,cib_registered;fssai_mrl;label_claim:herbicide,9,Bispyribac-Sodium 15% + Metsulfuron-methyl 2.4% + Chlorimuron ethyl 3.6% OD | crop Transplanted Rice | p48
+Chlormequat Chloride,label_claim:pgr,5,Chlormequat Chloride 50% SL | crop Cotton (American) | p3
+Chlormequat Chloride (CCC),cib_registered;fssai_mrl,4,parent: Chlormequat Chloride (CCC) | food Potato | p20
+Chlorofenvinphos,cib_banned,0,
+Chlorothalonil,cib_registered;fssai_mrl;label_claim:fungicide,35,Chlorothalonil 75% WP | crop Groundnut | p7
+Chlorpropham,cib_registered;fssai_mrl;label_claim:pgr,4,Chlorpropham 50% HN | crop Potato | p3
+Chlorpyrifos,label_claim:insecticide,31,Chlorpyrifos 10 % Granules | crop Rice (Paddy) | p16
+Chlorpyriphos,cib_registered;cib_restricted;fssai_mrl;label_claim:insecticide;label_claim:insecticide:non_food_section,23,Chlorpyriphos 75 % w/w WG | crop Rice | p16
+Chlorpyriphos Methyl,cib_registered;label_claim:insecticide:non_food_section,1,Chlorpyriphos Methyl 40 % EC | crop - | p89
+"Chlothianidin (Chlothianidin and its metabolites Thiazolymethylguanidine (TMG), Thiazolymethylurea (TZMU), Methylnitroguanidine (MNG) TMG)",fssai_mrl,7,"parent: Chlothianidin (Chlothianidin and its metabolites Thiazolymethylguanidine (TMG), Thiazolymethylurea (TZMU), Methylnitroguanidine (MNG) TMG) | food Sugarcane | p20"
+Chromafenozide,cib_registered;fssai_mrl;label_claim:insecticide,2,Chromafenozide 80 % WP | crop Paddy (Rice) | p17
+Cinmethylene,fssai_mrl,1,parent: Cinmethylene | food Rice | p21
+Cinmethylin,cib_registered;label_claim:herbicide,1,Cinmethylin 10% EC | crop Transplanted Rice | p7
+Clethodim,cib_registered;label_claim:herbicide,4,Clethodim 25% w/w (240 g/L) EC | crop Soybean | p7
+Clodinafop Propargyl,label_claim:herbicide,6,Carfentrazone -Ethyl 5% + Clodinafop Propargyl 15% DF | crop Wheat | p49
+Clodinafop propargyl,label_claim:herbicide,4,Clodinafop propargyl 9% + Metribuzin 20% WP (w/w) | crop Wheat | p50
+Clodinafop- propargyl,label_claim:herbicide,2,Clodinafop- propargyl 15%WP | crop Wheat | p7
+Clodinafop-Propargyl,label_claim:herbicide,2,Clodinafop-Propargyl 12.25% + Oxyfluorfen 14.7% EC | crop Onion | p50
+Clodinafop-propargyl,cib_registered;fssai_mrl;label_claim:herbicide,6,Clodinafop-propargyl 12.5% EC | crop Green gram | p7
+Clomazone,cib_registered;fssai_mrl;label_claim:herbicide,11,Clomazone 50% EC | crop Soybean | p8
+Clothianidin,cib_registered;label_claim:fungicide;label_claim:insecticide;label_claim:insecticide:non_food_section,22,Clothianidin 0.5 % GR | crop Okra | p17
+Copper Acetoarsenite,cib_banned,0,
+Copper Hydroxide,cib_registered;label_claim:fungicide,11,Copper Hydroxide 53.8% DF | crop Potato | p8
+Copper Hydroxide (Copper determined as elemental copper),fssai_mrl,3,parent: Copper Hydroxide (Copper determined as elemental copper) | food Rice | p21
+Copper Oxychloride,cib_registered;label_claim:fungicide,4,Copper Oxychloride 50% WG | crop Grape | p7
+Copper Oxychloride(Copper determined as elemental copper),fssai_mrl,9,parent: Copper Oxychloride(Copper determined as elemental copper) | food Fruit | p21
+Copper Sulphate,cib_registered;label_claim:fungicide,9,Copper Sulphate 2.62% SC | crop Tomato | p9
+Copper Sulphate (Copper determined as elemental copper,fssai_mrl,8,parent: Copper Sulphate (Copper determined as elemental copper | food Coffee | p21
+Copper Sulphate Pentahydrate,cib_registered;label_claim:fungicide,5,Copper Sulphate Pentahydrate 6% SC | crop Rice | p9
+Copper oxychloride,label_claim:fungicide,26,Copper oxychloride 50% WP | crop Citrus | p8
+Coumachlor,cib_registered,0,
+Coumatetralyl,cib_registered;label_claim:insecticide,4,Coumatetralyl 0.75 % w/w Gel | crop Indoor or outdoor | p17
+Cuprous Oxide,cib_registered,0,
+Cuprous Oxide (Copper determined as elemental copper),fssai_mrl,7,parent: Cuprous Oxide (Copper determined as elemental copper) | food Paddy | p21
+Cyantranilipole,fssai_mrl,11,parent: Cyantranilipole | food Grapes | p21
+Cyantraniliprole,cib_registered;label_claim:insecticide,27,Cyantraniliprole 10.26 % OD | crop Grapes | p18
+Cyazofamid,cib_registered;fssai_mrl;label_claim:fungicide,13,Cyazofamid 34.5% SC | crop Potato | p10
+Cyclanilide,cib_registered;label_claim:pgr,1,Cyclanilide 2.10% w/w +Mepiquat Chloride 8.40% w/w SC | crop Cotton | p13
+Cyclaniliprole,cib_registered;label_claim:insecticide,5,Cyclaniliprole 9.3% W/W DC (Cyclaniliprole 10.0% W/V DC) | crop Chick pea | p20
+Cyclobutrifluram,cib_registered;label_claim:fungicide;label_claim:insecticide,6,Cyclobutrifluram 38.4% w/w SC (Import only) | crop Banana | p20
+Cyenopyrafen,cib_registered;label_claim:insecticide,4,Cyenopyrafen 30 % SC | crop Apple | p20
+Cyflufenamid,label_claim:fungicide,3,Cyflufenamid 5% EW | crop Chilli | p10
+Cyflufenamide,cib_registered,0,
+Cyflumetofen,cib_registered;fssai_mrl;label_claim:insecticide,2,Cyflumetofen 20 % SC | crop Tea | p21
+Cyfluthrin,cib_registered;label_claim:insecticide:non_food_section,8,Cyfluthrin 10 % WP | crop Under Public Health Programme (Adult Mosquitoes) | p89
+Cyhalofop Butyl,label_claim:herbicide,1,Cyhalofop Butyl 10% EC | crop Rice (Direct seeded) | p8
+Cyhalofop-butyl,cib_registered;fssai_mrl;label_claim:herbicide,5,Florpyrauxifen-benzyl 2.13% w/w + Cyhalofop-butyl 10.64% w/w EC | crop Transplanted Rice | p54
+Cymbopogon plant extract based EC containing Geraniol,label_claim:bio_fungicide,1,Cymbopogon plant extract based EC containing Geraniol 1% w/w min | crop Chilli | p2
+Cymoxanil,cib_registered;fssai_mrl;label_claim:fungicide,23,Cymoxanil 50% WP | crop Grapes | p10
+Cypermethrin,cib_registered;cib_restricted;label_claim:insecticide;label_claim:insecticide:non_food_section,38,Cypermethrin 00.25% DP | crop Brinjal | p21
+Cypermethrin (sum of isomers) (Fat soluble residue),fssai_mrl,10,parent: Cypermethrin (sum of isomers) (Fat soluble residue) | food Rice | p22
+Cyphenothrin,cib_registered;label_claim:insecticide:non_food_section,5,Cyphenothrin 5 % EC | crop Pest | p95
+Cyproconazole,cib_registered;label_claim:fungicide,12,Azoxystrobin 18.2% w/w + Cyproconazole 7.3% w/w SC | crop Wheat | p46
+Cyzofamide,cib_registered,0,
+D-Allethrin,label_claim:insecticide:non_food_section,1,D-Allethrin 21.97 % w/w Mosquito Mat. | crop Used to control Adult Mosquitoes | p99
+D-Trans Allethrin,label_claim:insecticide:non_food_section,3,D-Trans Allethrin 00.10 % + Permethrin 00.03 % + Imiprothrin 00.02 % Aerosol w/w (all Insect Killer Aerosol) | crop Ready to use | p98
+D-trans Allethrin,cib_registered,0,
+D-trans allethrin,label_claim:insecticide:non_food_section,1,"Deltamethrin 02.50 % + D-trans allethrin 02 % w/w EC | crop Cockroach, Houseflies, Mosquitoes | p98"
+DDT,label_claim:insecticide:non_food_section,1,DDT 50 % WP | crop Adult mosquitoes | p89
+DIMPROPYRIDAZ,label_claim:insecticide,8,DIMPROPYRIDAZ 120 g/l SL | crop Brinjal | p24
+Dalapon,cib_withdrawn,0,
+Dazomet,cib_registered;cib_restricted;label_claim:insecticide,3,Dazomet | crop Tobacco (Nursery) | p21
+Deltamethrin,label_claim:insecticide;label_claim:insecticide:non_food_section,53,Deltamethrin 11% w/w EC | crop Cotton | p21
+Deltamethrin (Decamethrin),cib_registered;fssai_mrl,17,parent: Deltamethrin (Decamethrin) | food Chilli | p22
+Diafenthiuron,cib_registered;fssai_mrl;label_claim:insecticide,46,Diafenthiuron 47.80 % SC | crop Cotton | p23
+Diazinon,cib_banned,0,
+Dibromochloropropane,cib_banned,0,
+Dicamba,cib_registered;label_claim:herbicide,2,Dicamba 48% w/v SL | crop Maize | p12
+Dichloro Diphenyl Trichloroethane (DDT),cib_registered,0,
+Dichloropropene and Dichloropropane mixture (DD mixture),cib_registered,0,
+Dichlorovos,cib_banned,0,
+Dichlorvos,cib_banned_formulation,0,
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),fssai_mrl,10,parent: Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible) | food Wheat | p22
+Diclofop (sum diclofop-methyl and diclofop acid expressed as diclofop-methyl),fssai_mrl,1,parent: Diclofop (sum diclofop-methyl and diclofop acid expressed as diclofop-methyl) | food Wheat | p23
+Diclofop Methyl,label_claim:herbicide,1,Diclofop Methyl 28% EC | crop Wheat | p12
+Diclofop-Methyl,cib_registered,0,
+Diclosulam,cib_registered;fssai_mrl;label_claim:herbicide,8,Diclosulam 84% WDG | crop Soybean | p13
+Dicofol,cib_banned,0,
+"Dicofol (sum of o,p' and p,p' isomers)",fssai_mrl,4,"parent: Dicofol (sum of o,p' and p,p' isomers) | food Fruits and Vegetables | p23"
+Dicohlro Diphenyl Trichloroethane (DDT),cib_restricted,0,
+Dicrotophos,cib_refused,0,
+Dieldrin,cib_banned,0,
+Difenconazole,label_claim:fungicide,5,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC | crop Soybean | p53
+Difenoconazole,cib_registered;fssai_mrl;label_claim:fungicide,68,Difenoconazole 3% WS | crop Wheat | p10
+Diflubenzuron,cib_registered;fssai_mrl;label_claim:insecticide;label_claim:insecticide:non_food_section,11,Diflubenzuron 25 % WP | crop Cotton | p24
+Diflufenican,cib_registered;label_claim:herbicide,2,Aclonifen 40.65 %w/w + Diflufenican 8.13% w/w SC | crop Wheat | p46
+Dimethenamid- p,label_claim:herbicide,1,Saflufenacil 68 g/l + Dimethenamid- p 600 g/l EC | crop Maize | p76
+Dimethenamid-P,cib_registered,0,
+Dimethenamid-p,label_claim:herbicide,2,Topramezone 32 g/l + Dimethenamid-p 538 g/l EC | crop Maize | p78
+Dimethoate,cib_registered;cib_restricted;fssai_mrl;label_claim:insecticide,27,Dimethoate 30 % EC | crop Bajra | p24
+Dimethomorph,cib_registered;fssai_mrl;label_claim:fungicide,21,Dimethomorph 50% WP | crop Grapes | p11
+Dimpropyridaz,cib_registered,0,
+Dinocap,cib_banned;fssai_mrl;label_claim:fungicide,3,Dinocap 48% EC | crop Mango | p11
+Dinotefuran,fssai_mrl;label_claim:insecticide;label_claim:insecticide:non_food_section,24,Dinotefuran 20 % SG | crop Rice (Paddy) | p25
+Dinotefuron,cib_registered,0,
+Dithianon,cib_registered;fssai_mrl;label_claim:fungicide,2,Dithianon 75%WP | crop Apple | p12
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),fssai_mrl,6,parent: Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) | food Chilli | p23
+Diuron,cib_registered;fssai_mrl;label_claim:herbicide,15,Diuron 80% WP | crop Cotton | p12
+Dodine,cib_registered;fssai_mrl;label_claim:fungicide,4,Dodine 40% SC | crop Apple | p12
+EMAMECTIN BENZOATE,label_claim:insecticide,2,METHOXYFENOZIDE 18% + EMAMECTIN BENZOATE 1.8% SC | crop Chilli | p79
+EPN,cib_refused,0,
+Edifenphos,cib_registered;fssai_mrl,5,parent: Edifenphos | food Rice | p25
+Ediphenphos,label_claim:fungicide,2,Ediphenphos 50%EC | crop Paddy (Rice) | p12
+Emamectin Benzoate,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,38,Chlorantraniliprole 24% + Emamectin Benzoate 8.8% WG | crop Chilli | p61
+Emamectin benzoate,label_claim:insecticide,23,Emamectin benzoate 05 % SG | crop Cotton | p25
+Endosulfan,cib_banned,0,
+Endrin,cib_banned,0,
+Epoxiconazole,cib_registered;label_claim:fungicide,10,Azoxystrobin 14 % + Epoxiconazole 9 % SC | crop Rice | p48
+Epoxyconazole,fssai_mrl,9,parent: Epoxyconazole | food Ground nut oil | p25
+Ethaboxam,label_claim:fungicide,2,Ethaboxam 40% SC | crop Potato | p12
+Ethalfluralin,cib_registered;label_claim:herbicide,3,Ethalfluralin 35.65% w/w EC (36% EC) | crop Cotton | p14
+Ethephon,cib_registered;fssai_mrl;label_claim:pgr,16,Ethephon 10% Paste | crop Rubber | p4
+Ethion,cib_registered;label_claim:insecticide,10,Ethion 50 % EC | crop Tea | p26
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),fssai_mrl,15,parent: Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion) | food Gram | p25
+Ethiprole,cib_registered;label_claim:insecticide,3,Ethiprole 40% + Imidacloprid 40 % WG | crop Rice (Paddy) | p72
+Ethofenoprox,label_claim:insecticide,1,Ethofenoprox 10 % EC | crop Rice | p26
+Ethofenprox (Etofenprox),cib_registered;fssai_mrl,3,parent: Ethofenprox (Etofenprox) | food Rice | p25
+Ethoxysulfuron,cib_registered;fssai_mrl;label_claim:herbicide,5,Ethoxysulfuron 15% WDG | crop Transplanted Rice | p14
+Ethyl Mercury Chloride,cib_banned,0,
+Ethyl Parathion,cib_banned,0,
+Ethylene Dibromide,cib_banned,0,
+Ethylene Dichloride and Carbon Tetrachloride mixture,cib_registered,0,
+"Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate)",fssai_mrl,2,parent: Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) | food Cherries | p23
+Ethylene dichloride,label_claim:insecticide,3,Ethylene dichloride + Carbon tetrachloride (3:1) | crop Stored whole cereals Millets Pulses | p26
+Etoxazole,cib_registered;fssai_mrl;label_claim:insecticide,7,Etoxazole 10 % SC | crop Brinjal | p27
+FIPRONIL,label_claim:insecticide,4,FIPRONIL 12.5% + LAMBDA-CYHALOTHRIN 5% ZC | crop Cotton | p73
+FLUXAPYROXAD,label_claim:fungicide,1,TRIFLOXYSTROBIN 4% + FLUXAPYROXAD 6.66% + CLOTHIANIDIN 25% FS | crop Groundnut | p89
+Famoxadone,cib_registered;fssai_mrl;label_claim:fungicide,8,Famoxadone16.6%+ Cymoxanil22.1%SC | crop Grapes | p61
+Fenamidone,cib_registered;fssai_mrl;label_claim:fungicide,8,Fenamidone 4.44%+ Fosetyl-AL 66.7%WDG | crop Grape | p61
+Fenarimol,cib_banned;fssai_mrl,1,parent: Fenarimol | food Apple | p26
+Fenazaquin,cib_registered;fssai_mrl;label_claim:insecticide,23,Fenazaquin 10 % EC | crop Tea | p27
+Fenitrothion,cib_registered;cib_restricted;label_claim:insecticide:non_food_section,2,Fenitrothion 40 % WP | crop Mosquitoes & files | p90
+Fenmezoditiaz,cib_registered;label_claim:insecticide,1,Fenmezoditiaz 200g/L SC | crop Rice | p27
+Fenobucarb,label_claim:insecticide,3,Fenobucarb (BPMC) 50 % EC | crop Rice | p28
+Fenobucarb (BPMC),cib_registered;fssai_mrl,1,parent: Fenobucarb (BPMC) | food Rice | p26
+Fenoxanil,cib_registered,0,
+Fenoxaprop-P-Ethyl,label_claim:herbicide,1,Fenoxaprop-P-Ethyl 6% + Pyrazosulfuron Ethyl 1.5% + Pretilachlor 50% ME | crop Transplanted Rice | p53
+Fenoxaprop-p-Ethyl,label_claim:herbicide,2,Fenoxaprop-p-Ethyl 5% + Chlorimuron Ethyl 0.6% + Pretilachlor 50 % ME | crop Transplanted paddy | p53
+Fenoxaprop-p-ethyl,cib_registered;fssai_mrl;label_claim:herbicide,20,Fenoxaprop-p-ethyl 9% w/w DF | crop Transplanted Paddy | p14
+Fenpropathrin,cib_registered;fssai_mrl;label_claim:insecticide,23,Fenpropathrin 10 % EC | crop Cotton | p28
+Fenpyroximate,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,15,Fenpyroximate 05 % EC | crop Tea | p28
+Fenthion,cib_banned,0,
+Fentin Acetate,cib_refused,0,
+Fentin Hydroxide,cib_refused,0,
+Fenvalerate,cib_registered;label_claim:insecticide,8,Fenvalerate 20 % EC | crop Cauliflower | p29
+Fenvalerate (Fat soluble residue),fssai_mrl,7,parent: Fenvalerate (Fat soluble residue) | food Cauliflower | p26
+Ferbam,cib_withdrawn,0,
+Fipronil,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide;label_claim:insecticide:non_food_section,102,Fipronil 0.6% w/w WG | crop Rice | p29
+Flazasulfuron,cib_registered;label_claim:herbicide,1,Flazasulfuron 10% w/w WP | crop Sugarcane | p15
+Flocoumafen,cib_registered;label_claim:insecticide,1,"Flocoumafen 0.005% Block Bait (Strom) | crop For rodent control in field , storage and crops like rice, soybean and coconut) | p31"
+Flometoquin,cib_registered;label_claim:insecticide,2,Flometoquin 10% SC | crop Cabbage | p31
+Flonicamid,cib_registered;fssai_mrl;label_claim:insecticide,17,Flonicamid 50 % WG | crop Rice | p31
+Florasulam,cib_registered;label_claim:herbicide,1,Halauxifen-methyl 20.8% + Florasulam 20.0% w/w WG (with surfactant Polyglycol 26-2 N) | crop Wheat | p59
+Florpyrauxifen-benzyl,cib_registered;label_claim:herbicide,10,Florpyrauxifen-benzyl 2.7% w/w EC | crop Transplanted Rice | p15
+Fluazaindolizine,cib_registered,0,
+Fluazifop-p-butyl,cib_registered;fssai_mrl;label_claim:herbicide,9,Fluazifop-p-butyl 13.4% EC | crop Soybean | p16
+Flubendamide,label_claim:fungicide,3,Flubendamide 3.5% + Hexaconazole 5% WG | crop Paddy (Rice) | p61
+Flubendiamide,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,64,Flubendiamide 20 % WG | crop Rice | p32
+Flucetosulfuron,cib_registered;fssai_mrl;label_claim:herbicide,2,Flucetosulfuron 10% WG | crop Rice (Transplanted) | p16
+Fluchloralin,cib_registered;fssai_mrl;label_claim:herbicide,4,Fluchloralin 45% EC | crop Cotton | p17
+Fludioxonil,cib_registered;label_claim:fungicide,14,Fludioxonil 20.4% w/w SC | crop Mango | p12
+Fluensulfone,cib_registered;label_claim:insecticide,4,Fluensulfone 2% GR | crop Tomato | p33
+Flufenacet,cib_registered;fssai_mrl;label_claim:herbicide,2,Flufenacet 60% DF | crop Paddy (Transplanted) | p17
+Flufenoxuron,cib_registered;label_claim:insecticide,1,Flufenoxuron 10 % DC | crop Rose | p33
+Flufenzine,cib_registered,0,
+Fluindapyr,cib_registered;label_claim:fungicide,1,Fluindapyr 20.9% w/w + Flutriafol 20.9% w/w SC | crop Rice | p62
+Flumioxazin,cib_registered;label_claim:herbicide,5,Flumioxazin 50% SC | crop Soybean | p17
+Flumite,label_claim:insecticide,3,Flumite 20 % SC / Flufenzine 20 % SC | crop Brinjal | p33
+Fluopicolide,cib_registered;fssai_mrl;label_claim:fungicide,13,Fluopicolide 4.44% + Fosetylaluminium 66.67%WG | crop Grape | p62
+Fluopyram,cib_registered;label_claim:fungicide;label_claim:insecticide,17,Fluopyram 34.48 % w/w SC | crop Tomato | p33
+Fluopyram and its metabolites,fssai_mrl,1,parent: Fluopyram and its metabolites | food Grapes | p38
+Fluoxametamide,cib_registered,0,
+Fluoxapiprolin,cib_registered;label_claim:fungicide,7,Fluoxapiprolin 1.9 %w/w SC | crop Grape | p12
+Flupyradifurone,cib_registered;label_claim:insecticide,2,Flupyradifurone 17.09 % w/w SL | crop Okra (Bhindi) | p33
+Flupyradifurone and its metabolites Difluroacetic Acid and Difluroethylamino-furanone,fssai_mrl,1,parent: Flupyradifurone and its metabolites Difluroacetic Acid and Difluroethylamino-furanone | food Okra | p39
+Flupyrimin,cib_registered;label_claim:insecticide,2,Flupyrimin 2% GR | crop Rice | p34
+Flurochloridone,cib_registered,0,
+Fluroxypyr,label_claim:herbicide,1,Fluroxypyr 13.8% (Meptyl 20%) + Metribuzin 5.6% W/W EC | crop Wheat | p55
+Fluroxypyr meptyl,cib_registered;label_claim:herbicide,1,Fluroxypyr meptyl 48% w/v (45.5% w/w) EC | crop Onion | p18
+Fluroxypyr-meptyl,label_claim:herbicide,1,Halauxifen-methyl 1.21% w/w + Fluroxypyr-meptyl 38.9% w/w EC | crop Wheat | p59
+Flusilazole,cib_registered;fssai_mrl;label_claim:fungicide,14,Flusilazole 40% EC | crop Rice (Paddy) | p12
+Fluthiacet Methyl,label_claim:herbicide,1,Fluthiacet Methyl 10.3% EC | crop Soybean | p18
+Fluthiacet methyl,cib_registered,0,
+Fluthiacet-methyl,label_claim:herbicide,1,Fluthiacet-methyl 2.5% + Quizalofop-ethyl 10% EC | crop Soybean | p54
+Flutriafol,cib_registered;label_claim:fungicide,2,Flutriafol 23% w/w SC | crop Rice | p13
+Fluvalinate,cib_registered;fssai_mrl;label_claim:insecticide,4,Fluvalinate 25 % EC | crop Cotton | p34
+Fluxametamide,label_claim:insecticide,15,Fluxametamide 10% w/w EC | crop Brinjal | p34
+Fluxapyroxad,cib_registered;fssai_mrl;label_claim:fungicide,35,Fluxapyroxad 333 g/l FS | crop Sorghum | p13
+Fomesafen,cib_registered;fssai_mrl;label_claim:herbicide,16,Fluazifop-p-butyl 11.1% w/w + Fomesafen 11.1% w/w SL | crop Soybean | p55
+Forchlorfenuron,cib_registered;fssai_mrl;label_claim:pgr,4,Forchlorfenuron 0.1% L (w/v) | crop Grapes | p5
+Formothion,cib_withdrawn,0,
+Fosetyl-AL,label_claim:fungicide,1,Fenamidone 4.44%+ Fosetyl-AL 66.7%WDG | crop Grape | p61
+Fosetyl-Al,cib_registered;fssai_mrl,2,parent: Fosetyl-Al | food Grapes | p27
+Fosetylaluminium,label_claim:fungicide,2,Fluopicolide 4.44% + Fosetylaluminium 66.67%WG | crop Grape | p62
+German Cockroaches,label_claim:insecticide:non_food_section,1,"German Cockroaches (Blattella germanica) | crop Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti | p103"
+Gibberellic Acid,cib_registered;label_claim:pgr,19,Gibberellic Acid 0.001% L | crop Paddy | p5
+Gibberellic Acid Technical,label_claim:pgr,5,Gibberellic Acid Technical (90% w/w) | crop Grape fruit | p5
+Gibberellic acid,label_claim:pgr,3,Gibberellic acid 0.45% SL | crop Apple | p7
+Glufosinate Ammonium,cib_registered;fssai_mrl;label_claim:herbicide,8,Glufosinate Ammonium 13.5% SL (15% w/v) | crop Tea | p19
+Glufosinate ammonium,label_claim:herbicide,6,Glufosinate ammonium 50 % WG | crop Non-crop area | p20
+Glyphosate,fssai_mrl;label_claim:herbicide,15,Glyphosate 20.2% SL IPA salt | crop Non-Crop area | p20
+Glyphosate (IPA Salt),cib_registered,0,
+Glyphosate Ammonium Salt,cib_registered;label_claim:herbicide,2,Glyphosate Ammonium Salt 5% SL | crop Tea | p22
+Glyphosate Ammonium salt,label_claim:herbicide,1,Glyphosate Ammonium salt 20 % SL | crop Non-Crop area | p21
+Glyphosate Isopropyl ammonium,label_claim:herbicide,2,Indaziflam 1.65% w/w (2% w/v) + Glyphosate Isopropyl ammonium 44.63% w/w (40% w/v) SC | crop Tea | p60
+Glyphosate Potassium Salt,label_claim:herbicide,1,Glyphosate Potassium Salt 41.60 % w/w SL (Equivalent to 54% w/v) | crop Non cropped area | p23
+Glyphosate Potassium salt,cib_registered,0,
+Gossyplure,cib_registered;label_claim:insecticide,1,Gossyplure 4% RTU | crop Cotton | p34
+Halauxifen-methyl,cib_registered;label_claim:herbicide,2,Halauxifen-methyl 1.21% w/w + Fluroxypyr-meptyl 38.9% w/w EC | crop Wheat | p59
+Halosulfuron Methyl,label_claim:herbicide,5,Halosulfuron Methyl 75% WG | crop Sugarcane | p23
+Halosulfuron methyl,cib_registered;fssai_mrl;label_claim:herbicide,4,Halosulfuron methyl 6% + Metribuzin 50% WG | crop Sugarcane | p59
+Halosulfuron-methyl,label_claim:herbicide,1,Mesotrione 7.5% + Atrazine 60% + Halosulfuron-methyl 3.7% WG | crop Maize | p62
+Haloxyfop R Methyl,label_claim:herbicide,5,Haloxyfop R Methyl 10.5% w/w EC | crop Soybean | p23
+Haloxyfop R Methyl Ester,label_claim:herbicide,4,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl 8% EC | crop Soybean | p77
+Haloxyfop-R Methyl,fssai_mrl;label_claim:herbicide,4,Haloxyfop-R Methyl 12.8 % + Imazethapyr 10 % (w/w) ME | crop Soyabean | p60
+Haloxyfop-R-methyl,cib_registered,0,
+Heptachlor,cib_banned,0,
+Hexaconazole,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,77,Flubendiamide 03.50 % + Hexaconazole 05 % w/w WG | crop Paddy (Rice) | p74
+Hexazinone,cib_registered;fssai_mrl;label_claim:herbicide,2,Hexazinone 13.2% + Diuron 46.8 % WP | crop Sugarcane | p60
+Hexythiazox,cib_registered;fssai_mrl;label_claim:insecticide,18,Hexythiazox 05.45 % w/w EC | crop Tea | p34
+Hydrogen Cyanamide,cib_registered;fssai_mrl;label_claim:pgr,7,Hydrogen Cyanamide 50% SL (Import) | crop Grapes | p7
+ISOPROTHIOLANE,label_claim:fungicide,1,ISOPROTHIOLANE 15% + TRIFLOXYSTROBIN 2.5% + PYMETROZINE 7.5% SE | crop Paddy | p69
+Imazamox,cib_registered;fssai_mrl;label_claim:herbicide,8,Imazethapyr 35% + Imazamox 35% WG | crop Soybean | p60
+Imazapic,cib_registered;label_claim:herbicide,2,Imazapic 17.5% + Imazapyr 52.5% WG | crop Imazapic and Imazapyr – Hebicide Tolerant Rice | p61
+Imazapyr,cib_registered;label_claim:herbicide,2,Imazapic 17.5% + Imazapyr 52.5% WG | crop Imazapic and Imazapyr – Hebicide Tolerant Rice | p61
+Imazethapyr,cib_registered;fssai_mrl;label_claim:herbicide,26,Imazethapyr 10% SL | crop Soybean (1-2 Leaf stage of weeds or 7-14 days after sowing) | p24
+Imazosulfuron,cib_registered;label_claim:herbicide,1,Imazosulfuron 1% + Pretilachlor 8% GR | crop Transplanted Rice | p61
+Imidacloprid,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide;label_claim:insecticide:non_food_section,107,Imidacloprid 70 % WG | crop Cotton | p35
+Imiprothrin,cib_registered;label_claim:insecticide:non_food_section,4,D-Trans Allethrin 00.10 % + Permethrin 00.03 % + Imiprothrin 00.02 % Aerosol w/w (all Insect Killer Aerosol) | crop Ready to use | p98
+Indaziflam,cib_registered;label_claim:herbicide,2,Indaziflam 1.65% w/w (2% w/v) + Glyphosate Isopropyl ammonium 44.63% w/w (40% w/v) SC | crop Tea | p60
+Indoor,label_claim:insecticide:non_food_section,1,"Indoor | crop Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti | p102"
+Indoxacarb,cib_registered;fssai_mrl;label_claim:insecticide,43,Indoxacarb 14.50 % SC | crop Cotton | p37
+Inpyrfluxam,cib_registered;label_claim:fungicide,1,Inpyrfluxam 6% + Tebuconazole 20% w/v SC | crop Rice | p67
+Iodosulfuron Methyl Sodium,fssai_mrl,1,parent: Iodosulfuron Methyl Sodium | food Wheat | p28
+Iodosulfuron methyl sodium,cib_registered;label_claim:herbicide,1,Mesosulfuron methyl 3% + Iodosulfuron methyl sodium 0.6% WG | crop Wheat | p62
+Ipconazole,label_claim:fungicide,4,Ipconazole 2.35% + Metalaxyl 1.88% w/w ME | crop Maize | p68
+Ipfencarbazone,cib_registered;label_claim:herbicide,1,Ipfencarbazone 25% SC (22.81% w/w) | crop Transplanted Rice | p25
+Ipflufenoqin,cib_registered,0,
+Ipflufenoquin,label_claim:fungicide,2,Ipflufenoquin 20% W/V SC (18.30% w/w) | crop Transplanted Paddy | p68
+Iprobenfos (Kitazin),cib_registered;fssai_mrl,1,parent: Iprobenfos (Kitazin) | food Rice | p29
+Iprodione,cib_registered;fssai_mrl;label_claim:fungicide,10,Iprodione 50% WP | crop Rapeseed/ Mustard | p15
+Iprovalicarb,cib_registered;label_claim:fungicide,8,Iprovalicarb 5.5% + Propineb 61.25% WP | crop Potato | p68
+Isaria fumosorosea,cib_registered;label_claim:bio_insecticide,1,Isaria fumosorosea 5% SC (Strain: ICAR-NBAIR Pfu-5 Accession No. KC147664) | crop Coconut | p8
+Isocycloseram,cib_registered;label_claim:insecticide,13,Isocycloseram 9.2% W/W Dc (10% W/V) DC | crop Brinjal | p37
+Isopropyl amine salt of Glyphosate,label_claim:herbicide,2,Oxyfluorfen 2.5% + Isopropyl amine salt of Glyphosate 41% w/w SC | crop Tea | p65
+Isoprothiolane,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,7,Isoprothiolane 28% + Fipronil 5% EC | crop Rice | p78
+Isoproturon,cib_registered;fssai_mrl;label_claim:herbicide,3,Isoproturon 50% WP | crop Wheat | p25
+Isopyrazam,cib_registered;label_claim:fungicide,2,Isopyrazam 11.16% w/w + Azoxystrobin 17.86% w/w SC | crop Rice | p69
+Kasugamycin,cib_registered;fssai_mrl;label_claim:fungicide,15,Kasugamycin 3% SL | crop Rice (Paddy) | p15
+Kitazin,label_claim:fungicide,9,Kitazin 17% GR | crop Rice (Paddy) | p15
+Kresoxim Methyl,cib_registered;fssai_mrl;label_claim:insecticide,13,Flubendiamide 07.5 % + Kresoxim Methyl 37.5 % w/w SC | crop Rice | p74
+Kresoxim methyl,label_claim:fungicide,1,Kasugamycin 1% + Tebuconazole 14% + Kresoxim methyl 20% w/w SC | crop Rice | p70
+Kresoxim-Methyl,label_claim:fungicide,2,Flubendiamide 7.5% + Kresoxim-Methyl 37.5% SC | crop Rice | p62
+Kresoxim-methyl,label_claim:fungicide,19,Kresoxim-methyl 44.3% SC | crop Paddy (Rice) | p16
+LAMBDA-CYHALOTHRIN,label_claim:insecticide,7,FIPRONIL 12.5% + LAMBDA-CYHALOTHRIN 5% ZC | crop Cotton | p73
+Lambda Cyhalothrin,label_claim:insecticide;label_claim:insecticide:non_food_section,7,Emamectin Benzoate 3.5% (w/w) + Lambda Cyhalothrin 5% (w/w) WP | crop Chilli | p70
+Lambda cyhalothrin,fssai_mrl;label_claim:insecticide,19,Lambda cyhalothrin 24% w/w WDG | crop Rice | p39
+Lambda-Cyhalothrin,label_claim:insecticide,1,Lambda-Cyhalothrin 5% + Clothianidin 5% + Carbendazim 37% SC | crop Chilli | p78
+Lambda-cyhalothrin,label_claim:insecticide;label_claim:insecticide:non_food_section,58,Lambda-cyhalothrin 04.90 % CS | crop Cotton | p38
+Lambdacyhalothrin,cib_registered,0,
+Lead Arsenate,cib_refused,0,
+Lecanicillium,label_claim:bio_insecticide,1,"Lecanicillium (Verticillium) lecanii 1.5% AS (CFU count: 1x10^8 /ml Min.) Strain-AMMFA-V1, NCMR Accession Number MCC 0577 | crop Brinjal | p8"
+Leptophos (Phosvel),cib_refused,0,
+Lime Sulphur,cib_registered;label_claim:fungicide,8,Lime Sulphur 22% SC | crop Apple | p17
+Lindane (Gamma-HCH),cib_banned,0,
+Linuron,cib_banned;fssai_mrl,1,parent: Linuron | food Pea | p29
+Lufenuron,cib_registered;fssai_mrl;label_claim:insecticide,27,Lufenuron 05.40 % EC | crop Cabbage | p39
+"MCPA, Amine salt",cib_registered;label_claim:herbicide,2,"MCPA, Amine salt 40% WSC | crop Transplanted Rice | p26"
+METHOXYFENOZIDE,label_claim:insecticide,4,METHOXYFENOZIDE 20% + CHLORANTRANILIPROLE 5% SC | crop Groundnut | p79
+METOFLUTHRIN,label_claim:insecticide:non_food_section,1,METOFLUTHRIN 0.14% w/w AEROSOL | crop This is ready to use aerosol insecticide | p103
+Magnesium Phosphide Plates,cib_registered,0,
+Malathion,cib_registered;cib_restricted;label_claim:insecticide;label_claim:insecticide:non_food_section,5,Malathion 05 % DP | crop Paddy (Rice) | p40
+Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon),fssai_mrl,8,parent: Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon) | food Wheat | p30
+Maleic Hydrazide,cib_banned,0,
+Mancozeb,cib_registered;cib_restricted;fssai_mrl;label_claim:fungicide,149,Mancozeb 35% SC | crop Tomato | p18
+Mandipropamid,cib_registered;fssai_mrl;label_claim:fungicide,11,Mandipropamid 23.4% SC | crop Grapes | p19
+Mefentrifluaconazole,cib_registered,0,
+Mefentrifluconazole,label_claim:fungicide,11,Mefentrifluconazole 133 g/l + Fluxapyroxad 89 g/l + Pyraclostrobin 178 g/l SC | crop Groundnut | p72
+Menazon,cib_banned,0,
+Mephosfolan,cib_refused,0,
+Mepiquat Chloride,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:pgr,6,Trifloxystrobin 25% + Tebuconazole 35% + Mepiquat Chloride 10% WG | crop Rice | p90
+Mepiquat chloride,label_claim:pgr,11,Mepiquat chloride 5% AS | crop Potato | p7
+Meptyl Dinocap,label_claim:fungicide,4,Meptyl Dinocap 35.7% EC | crop Grapes | p19
+Meptyldinocap,cib_registered,0,
+Mesosulfuron Methyl,cib_registered;fssai_mrl,1,parent: Mesosulfuron Methyl | food Wheat | p30
+Mesosulfuron methyl,label_claim:herbicide,1,Mesosulfuron methyl 3% + Iodosulfuron methyl sodium 0.6% WG | crop Wheat | p62
+Mesotrione,cib_registered;label_claim:herbicide,10,Mesotrione 40% SC | crop Maize | p27
+Metaflumizone,cib_registered;fssai_mrl;label_claim:insecticide,2,Metaflumizone 22 % SC | crop Cabbage | p40
+Metalaxy,label_claim:fungicide,7,Metalaxy l8%+ Mancozeb 64%WP | crop Grapes | p74
+Metalaxyl,cib_registered;fssai_mrl;label_claim:fungicide,16,Metalaxyl 35% WS | crop Maize | p20
+Metalaxyl M,label_claim:fungicide,7,Metalaxyl M 3.3%+ Chlorothalonil 33.1% SC | crop Potato | p74
+Metalaxyl-M,cib_registered;fssai_mrl;label_claim:fungicide,18,Metalaxyl-M 31.8% ES | crop Maize | p19
+MetalaxylM,label_claim:fungicide,6,MetalaxylM 4%+ Mancozeb 64%WP | crop Grapes | p73
+Metaldehyde,cib_registered;label_claim:insecticide,1,"Metaldehyde 2.5% DP | crop Citrus, Rubber, Paddy (Rice), Tea, Vegetables | p40"
+Metamifop,cib_registered;label_claim:herbicide,3,Metamifop 10% EC | crop Direct seeded Rice | p26
+Metamitron,cib_registered;label_claim:herbicide,1,Metamitron 70% SC | crop Sugarbeet | p27
+Metarhizium anisopliae,cib_registered;label_claim:bio_insecticide,7,"Metarhizium anisopliae 1% WP (1x108 CFU/gm min) Strain No. IPL/KC/44, Accession No. ITCC-6895. | crop Brinjal | p8"
+Metazosulfuron,cib_registered;label_claim:herbicide,1,Metazosulfuron 33% w/w WG | crop Transplanted Rice | p26
+Methabenzthiazuron,cib_registered;fssai_mrl;label_claim:herbicide,4,Methabenzthiazuron 70% WP | crop Wheat (PE –2DAS) | p27
+Methomyl,cib_banned;fssai_mrl,9,parent: Methomyl | food Tomato | p30
+Methoxy Ethyl Mercury Chloride,cib_banned,0,
+Methoxyfenozide,cib_registered;label_claim:insecticide,8,Methoxyfenozide 21.8 % w/w SC | crop Groundnut | p40
+Methyl Bromide,cib_registered;cib_restricted;label_claim:insecticide,3,"Methyl Bromide 98 % w/w | crop Stored Whole Cereals and Seed, Millet, Pulses | p40"
+Methyl Chlorophenoxy Acetic Acid (MCPA),cib_registered;fssai_mrl,3,parent: Methyl Chlorophenoxy Acetic Acid (MCPA) | food Rice | p30
+Methyl Parathion,cib_banned,0,
+Methyl Parathion (combined residues of methyl parathion and its oxygen analogue to be determined and expressed as methyl parathion),fssai_mrl,4,parent: Methyl Parathion (combined residues of methyl parathion and its oxygen analogue to be determined and expressed as methyl parathion) | food Rice | p30
+Metiram,cib_registered;label_claim:fungicide,38,Metiram 70%WG | crop Tomato | p21
+Metiram as CS2,fssai_mrl,18,parent: Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) | food Chilli | p24
+Metofluthrin,cib_registered;label_claim:insecticide:non_food_section,4,Metofluthrin 00.005 % (Mosquito Coil)-Min. 07 Hrs. Burning time | crop Ready to use household insecticide. | p103
+Metolachlor,cib_registered;fssai_mrl;label_claim:herbicide,11,Metolachlor 50% EC | crop Soybean | p28
+Metoxuron,cib_banned,0,
+Metrafenone,cib_registered;fssai_mrl;label_claim:fungicide,6,Metrafenone 500 g/l SC | crop Grape | p22
+Metribuzin,cib_registered;fssai_mrl;label_claim:herbicide,34,Metribuzin 70% WP | crop Soybean | p28
+Metsulfuron Methyl,cib_registered;fssai_mrl;label_claim:herbicide,15,Metsulfuron Methyl 20% WP | crop Wheat | p30
+Metsulfuron-methyl,label_claim:herbicide,3,Bispyribac-Sodium 15% + Metsulfuron-methyl 2.4% + Chlorimuron ethyl 3.6% OD | crop Transplanted Rice | p48
+Mevinphos (Phosdrin),cib_refused,0,
+Milbemectin,cib_registered;fssai_mrl;label_claim:insecticide,4,Milbemectin 01 % EC | crop Rose | p40
+Monocrotophos,cib_registered;cib_restricted;fssai_mrl;label_claim:insecticide,14,Monocrotophos 15 % SG | crop Cotton | p41
+Myclobutanil,cib_registered;fssai_mrl;label_claim:fungicide,9,Myclobutanil 10% WP | crop Apple | p22
+NOVALURON,label_claim:insecticide,6,CHLORANTRANILIPROLE 5.2% + NOVALURON 8.5% SC | crop Chickpea | p64
+NPV of Helicoverpa armigera,label_claim:bio_insecticide,2,"NPV of Helicoverpa armigera 0.5%AS, (1x109 POB/ml Min.) | crop Chickpea | p14"
+"Neem oil based EC containing, Azadirachtin",label_claim:bio_fungicide,1,"Neem oil based EC containing, Azadirachtin 0.030% (300 ppm) | crop Okra | p2"
+Nickel Chloride,cib_withdrawn,0,
+Nicotin Sulfate,cib_banned_formulation,0,
+Nitenpyram,cib_registered;label_claim:insecticide,4,Nitenpyram 25% w/w SP | crop Cotton | p41
+Nitrobenzene,cib_registered;label_claim:pgr,2,Nitrobenzene 20% w/w EW | crop Tomato | p9
+Nitrofen,cib_banned,0,
+Novaluron,cib_registered;fssai_mrl;label_claim:insecticide;label_claim:insecticide:non_food_section,36,Novaluron 10 % EC | crop Cotton | p41
+Nuclear Polyhedrosis Virus of Helicoverpa armigera,label_claim:bio_insecticide,14,Nuclear Polyhedrosis Virus of Helicoverpa armigera 0.43% AS (1x109 POB/ml) | crop Cotton | p13
+Nuclear Polyhedrosis Virus of Spodoptera litura,label_claim:bio_insecticide,1,"Nuclear Polyhedrosis Virus of Spodoptera litura 0.5% AS, (1x109 POB/ml Min.) | crop Tobacco | p14"
+Nuclear polyhyderosis virus of Helicoverpaarmigera,cib_registered,0,
+Nuclear polyhyderosis virus of Spodopteralitura,cib_registered,0,
+Orthosulfamuron,cib_registered;fssai_mrl;label_claim:herbicide,3,Orthosulfamuron 50% WG | crop Transplanted Rice (Paddy) | p31
+Outdoor,label_claim:insecticide:non_food_section,4,"Outdoor | crop Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti | p96"
+Oxadiargyl,cib_registered;fssai_mrl;label_claim:herbicide,13,Oxadiargyl 80% WP | crop Sunflower | p31
+Oxadiazon,cib_registered;fssai_mrl;label_claim:herbicide,3,Oxadiazon 25% EC | crop Transplanted Rice | p32
+Oxathiapiprolin,cib_registered;label_claim:fungicide,14,Oxathiapiprolin 10.1% OD | crop Potato | p22
+Oxathiapipron,cib_registered,0,
+Oxycarboxin,cib_registered,0,
+Oxydemeton-Methyl,cib_registered;fssai_mrl,9,parent: Oxydemeton-Methyl | food Cotton seed oil | p31
+Oxydemeton-methyl,label_claim:insecticide,25,Oxydemeton-methyl 25 % EC | crop Paddy (Rice) | p41
+Oxyfluorfen,cib_registered;cib_restricted;fssai_mrl;label_claim:herbicide,25,Oxyfluorfen 0.35% GR | crop Rice (Direct sown puddled or Transplanted) | p32
+PB Rope L,label_claim:bio_insecticide,1,PB Rope L | crop Cotton | p11
+PROPINEB,label_claim:fungicide,3,PROPINEB 54.2%+TRICYCLAZOLE 15% w/w WP | crop Rice | p81
+PYMETROZINE,label_claim:fungicide,1,ISOPROTHIOLANE 15% + TRIFLOXYSTROBIN 2.5% + PYMETROZINE 7.5% SE | crop Paddy | p69
+PYRACLOSTROBIN AL,label_claim:fungicide,4,PYRACLOSTROBIN AL 80% WP | crop Grapes | p13
+Paclobutrazol,cib_registered;fssai_mrl;label_claim:pgr,13,"Paclobutrazol 23% w/w (25% w/v) SC (Import Source:- ZENECA Agrochemicals, Fernhurst, Haslemere, Surrey, UK) | crop Mango | p9"
+Paecilomyces lilacinus,label_claim:bio_insecticide,4,"Paecilomyces lilacinus 01.15% WP (Accession No. MTCC No. 5175, T-Stanes PI-1 Strain) | crop Brinjal | p15"
+Paradichlorobenzene (PDCB),cib_withdrawn,0,
+Paraquat Dichloride,cib_banned;label_claim:herbicide,3,Paraquat Dichloride 7.50% + Glyphosate 30% SC | crop Non-crop area | p66
+Paraquat Dimethyl Sulphate,cib_banned,0,
+Paraquat dichloride,cib_registered;label_claim:herbicide,12,Paraquat dichloride 24% SL | crop Tea (Post-emergence directed inter row application at 2-3 leaf stage of weeds) | p33
+Paraquat dichloride (Determined as Paraquatcations),fssai_mrl,10,parent: Paraquat dichloride (Determined as Paraquatcations) | food Sorghum | p32
+Penconazole,cib_registered;fssai_mrl;label_claim:fungicide,11,Penconazole 10% EC | crop Grapes | p22
+Pencycuron,cib_registered;fssai_mrl;label_claim:fungicide,3,Pencycuron 22.9% SC | crop Rice (Paddy) | p23
+Pendimethalin,cib_registered;fssai_mrl;label_claim:herbicide,36,Pendimethalin 30% EC | crop Wheat | p34
+Penflufen,cib_registered;label_claim:fungicide,7,Penflufen 22.43% FS | crop Potato | p23
+Penoxsulam,cib_registered;label_claim:herbicide,22,Penoxsulam 21.7 % SC | crop Rice (Transplanted) | p37
+Penoxuslum,fssai_mrl,1,parent: Penoxuslum | food Rice | p32
+Pentachloro Nitrobenzene,cib_banned,0,
+Pentachlorophenol,cib_banned,0,
+Permethrin,cib_registered;fssai_mrl;label_claim:insecticide;label_claim:insecticide:non_food_section,9,Permethrin 25 % EC | crop Cotton | p42
+Phenthoate,cib_registered;fssai_mrl;label_claim:insecticide,13,Phenthoate 02 % DP | crop Sorghum | p42
+Phenyl Mercury Acetate,cib_banned,0,
+Phorate,cib_banned;cib_banned_formulation,0,
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",fssai_mrl,11,"parent: Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate) | food Food Grains | p33"
+Phosalone,cib_registered;fssai_mrl;label_claim:insecticide,16,Phosalone 35 % EC | crop Barely | p42
+Phosmet,cib_registered;label_claim:insecticide,4,Phosmet 50% WP | crop Chilli | p43
+Phosphamidon,cib_banned,0,
+Picabutrazox,cib_registered,0,
+Picarbutrazox,label_claim:fungicide,3,Picarbutrazox 9.53% w/w SC | crop Tomato | p23
+Picoxystrobin,cib_registered;fssai_mrl;label_claim:fungicide,24,Picoxystrobin 22.52% w/w SC | crop Rice (Paddy) | p24
+Pinoxaden,cib_registered;fssai_mrl;label_claim:herbicide,2,Pinoxaden 5.1% EC | crop Wheat | p37
+Piperonyl,label_claim:insecticide:non_food_section,1,Deltamethrin 00.15 % + Piperonyl 00.55 % EC | crop Adult mosquitoes | p89
+Pirimiphos methyl,label_claim:insecticide:non_food_section,1,Pirimiphos methyl 50 % EC | crop Mosquito breeding surface | p92
+Pirimiphos-methyl,fssai_mrl;label_claim:insecticide:non_food_section,8,Pirimiphos-methyl 01 % Spray | crop Spot spray in houses | p105
+Polyoxin D Zinc Salt,label_claim:fungicide,3,Polyoxin D Zinc Salt 5% SC | crop Grape | p24
+Polyoxin D Zinc salt,cib_registered,0,
+Prallethrin,cib_registered;label_claim:insecticide:non_food_section,12,Prallethrin 01 % w/w Red Mosquitoes Mat | crop Ready to use household insecticide. | p105
+Pre and post construction: Bifenthrin,label_claim:insecticide,4,"Pre and post construction: Bifenthrin 2.5% EC shall be applied at 0.05% a.i. conc. i.e. 20.0 ml formulated product diluted in 1 liter of water for the control of termites in building during pre and post construction. Treatment should be as per IS 6313 (Part 2):2001 for pre construction chemical treatment and IS 6313 (Part-3): 2001 for post construction treatment of the existing building. Recommendation for use of control of Wood borer (Powder Post Beetle) in plywood, veneer and wood | crop Plywood | p7"
+Pretilachlor,cib_registered;fssai_mrl;label_claim:herbicide,21,Pretilachlor 37% EW | crop Transplanted Rice | p38
+Primiphos-methyl,cib_registered,0,
+Prochloraz,cib_registered;label_claim:fungicide,11,Prochloraz 39.6% w/w EC | crop Rice | p24
+Profenofos,fssai_mrl;label_claim:insecticide,18,Profenofos 50 % EC | crop Cotton | p43
+Profenophos,cib_registered,0,
+Prohexadione Calcium,cib_registered,0,
+Prohexadione calcium,fssai_mrl,1,parent: Prohexadione calcium | food Apple | p33
+Prohexadione-Ca,label_claim:pgr,1,Prohexadione-Ca 10% WG | crop Apple | p12
+Propamocarb Hydrochloride,label_claim:fungicide,1,Fluopicolide 5.56% w/w + Propamocarb Hydrochloride 55.6% w/w SC | crop Onion | p62
+Propamocarb hydrochloride,cib_registered;label_claim:fungicide,2,Fluopicolide 6.25% + Propamocarb hydrochloride 62.5% SC | crop Potato | p62
+Propanil,cib_registered;fssai_mrl;label_claim:herbicide,7,Propanil 35% EC | crop Rice | p39
+Propaquizafop,cib_registered;fssai_mrl;label_claim:herbicide,23,Propaquizafop 10% EC | crop Soybean | p38
+Propargite,fssai_mrl;label_claim:insecticide,17,Propargite 57 % EC | crop Tea | p43
+Propergite,cib_registered,0,
+Propetamphos,cib_registered;label_claim:insecticide:non_food_section,1,Propetamphos 01 % Spray | crop Ready to use household insecticide | p104
+Propiconazole,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:pgr,44,Propiconazole 25% EC | crop Wheat | p24
+Propineb,cib_registered;fssai_mrl;label_claim:fungicide,27,Propineb 70%WP | crop Apple | p25
+Propoxur,cib_registered;label_claim:insecticide:non_food_section,4,Propoxur 00.75 % + Cyfluthrin 00.025 % Aerosol | crop Ready to use household insecticide | p104
+Propyrisulfuron,cib_registered;label_claim:herbicide,2,Propanil 60% + Propyrisulfuron 2% w/w WG | crop Direct seeded Rice | p72
+Pseudomonas fluorescens,cib_registered;label_claim:bio_fungicide;label_claim:bio_insecticide,30,"Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2, Accession No. ITCC- B0034) | crop Tomato | p9"
+Pydiflumetofen,cib_registered;label_claim:fungicide,7,Pydiflumetofen 13.6%w/w + Propiconazole 11.4% w/w SE | crop Cotton | p81
+Pymetrozin,cib_registered,0,
+Pymetrozine,fssai_mrl;label_claim:fungicide;label_claim:insecticide,17,Pymetrozine 50 % WG | crop Paddy (Rice) | p43
+Pyraclostrobin,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,99,Pymetrozine 30% + Dinotefuran 10% + Pyraclostrobin 20% WG | crop Paddy | p83
+Pyraflufen ethyl,cib_registered,0,
+Pyraflufen-ethyl,label_claim:herbicide,1,Pyraflufen-ethyl 2.5%EC | crop Cotton | p41
+Pyrazosulfuron Ethyl,label_claim:herbicide,9,Pyrazosulfuron Ethyl 10% WP | crop Transplanted Rice | p40
+Pyrazosulfuron ethyl,cib_registered;fssai_mrl;label_claim:herbicide,3,"2,4-D sodium salt 44% + Metribuzin 35% + Pyrazosulfuron ethyl 1.0% WDG | crop Sugarcane | p51"
+Pyrazosulfuron-ethyl,label_claim:herbicide,1,Bispyribac-sodium 25% + Metsulfuron-methyl 4% + Pyrazosulfuron-ethyl 20% WP | crop Paddy | p48
+Pyrethrin,label_claim:insecticide:non_food_section,1,Pyrethrin 00.20 % Spray | crop Ready to use household insecticide | p105
+Pyrethrin (pyrethrum),cib_registered,0,
+Pyribenzoxim,cib_registered;label_claim:herbicide,3,Pyribenzoxim 5% EC w/w | crop Transplanted paddy | p40
+Pyridaben,cib_registered;label_claim:insecticide,7,Pyridaben 20 % w/w WP | crop Tea | p44
+Pyridalyl,cib_registered;fssai_mrl;label_claim:insecticide,9,Pyridalyl 10 % EC | crop Cotton | p44
+Pyrifluinazon,label_claim:insecticide,1,Pyrifluinazon 20% WG | crop Cotton | p44
+Pyrifluquinazon,cib_registered;label_claim:insecticide,1,Pyrifluquinazon 6% + Buprofezin 30% SC | crop Cotton | p83
+Pyriftalid,cib_registered;label_claim:herbicide,1,Pyriftalid 31.0% w/w + Bensulfuron methyl 15.7% w/w SC | crop Transplanted Rice | p74
+Pyriofenone,cib_registered;label_claim:fungicide,3,Pyriofenone 18.0% w/v SC | crop Grapes | p27
+Pyriproxyfen,cib_registered;fssai_mrl;label_claim:insecticide;label_claim:insecticide:non_food_section,36,Pyriproxyfen 10 % EC | crop Brinjal | p44
+Pyrithiobac Sodium,label_claim:herbicide,4,Pyrithiobac Sodium 10% EC | crop Cotton (Gossypium) | p40
+Pyrithiobac sodium,cib_registered,0,
+Pyrithiolac Sodium,fssai_mrl,1,parent: Pyrithiolac Sodium | food Cotton seed Oil | p35
+Pyroxasulfon,cib_registered,0,
+Pyroxasulfone,label_claim:herbicide,8,Pyroxasulfone 85% w/w WG | crop Wheat | p41
+Quinalphos,cib_registered;cib_restricted;fssai_mrl;label_claim:insecticide,64,Quinalphos 25 % Gel | crop Chilli | p44
+Quinclorac,cib_registered;label_claim:herbicide,1,Quinclorac 250g/l SC | crop Rice | p41
+Quizalofop Ethyl,label_claim:herbicide,1,Quizalofop Ethyl 10% EC + Chlorimuron Ethyl 25% WP + Surfactant (0.2) (Herbicide) (Twin pack) | crop Soyabean | p76
+Quizalofop ethyl,cib_registered;fssai_mrl;label_claim:herbicide,11,Fomesafen 12 % + Quizalofop ethyl 3% w/w SC | crop Soybean | p56
+Quizalofop –p-tefuryl,label_claim:herbicide,1,Quizalofop –p-tefuryl 4.41% EC | crop Soybean | p42
+Quizalofop-P-tefuryl,cib_registered;fssai_mrl,2,parent: Quizalofop-P-tefuryl | food Soya bean Seed | p35
+Quizalofop-ethyl,label_claim:herbicide,9,Quizalofop-ethyl 5% EC | crop Soybean | p41
+Renofluthrin,cib_registered,0,
+S-Bioallethrin,label_claim:insecticide:non_food_section,1,S-Bioallethrin 02.40 % Mosquitoes Mat | crop Ready to use household insecticide. | p106
+S-bioallethrin,cib_registered,0,
+SPINOSAD,label_claim:insecticide:non_food_section,1,"SPINOSAD 7.48% w/w TABLET | crop Domestic clean / potable waters, Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks and plastic containers | p92"
+SULFOXAFLOR,label_claim:insecticide,1,SULFOXAFLOR 7.5% + BUPROFEZIN 15% SC | crop Paddy | p86
+Saflufenacil,cib_registered;label_claim:herbicide,3,Saflufenacil 70.0% w/w WG | crop Non Cropped Areas | p42
+Sedaxane,cib_registered;label_claim:fungicide,14,Sedaxane 12.61% w/w + Azoxystrobin 3.15% w/w + Thiamethoxam 22.06% w/w | crop Rice | p83
+Simazine,cib_withdrawn,0,
+Sirmate,cib_withdrawn,0,
+Sodium Aceflourofen,fssai_mrl,1,parent: Sodium Aceflourofen | food Soya bean | p35
+Sodium Cyanide,cib_banned,0,
+Sodium Methane Arsonate,cib_banned,0,
+Sodium Para Nitro Phenolate,fssai_mrl,3,parent: Sodium Para Nitro Phenolate | food Tomato | p38
+Sodium Para –Nitrophenolate,label_claim:pgr,2,Sodium Para –Nitrophenolate 0.3% SL | crop Cotton | p12
+Sodium acifluorfen,cib_registered,0,
+Sodium paranitrophinolate,cib_registered,0,
+Spinetoram,cib_registered;label_claim:insecticide;label_claim:insecticide:non_food_section,23,Spinetoram 11.70 % SC | crop Cotton | p46
+Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),fssai_mrl,5,parent: Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L) | food Chilli | p38
+Spinosad,cib_registered;fssai_mrl;label_claim:insecticide;label_claim:insecticide:non_food_section,18,Spinosad 45 % SC | crop Cotton | p47
+Spiromesifen,cib_registered;fssai_mrl;label_claim:insecticide,17,Spiromesifen 22.90 % SC | crop Brinjal | p48
+Spiropidion,cib_registered,0,
+Spiropidon,label_claim:insecticide,2,Spiropidon 30% w/w + Acetamiprid 24% w/w WG | crop Tomato | p85
+Spirotetramat,cib_registered;fssai_mrl;label_claim:insecticide,20,Spirotetramat 15.31 % w/w OD | crop Chilli | p48
+Streptomycin,cib_registered,0,
+Streptomycin Sulphate,label_claim:fungicide,17,(Streptomycin Sulphate 90% + Tetracycline Hydrochloride 10%) SP | crop Apple | p27
+Sulfentrazone,cib_registered;label_claim:herbicide,7,Sulfentrazone 39.6% w/w SC | crop Soybean | p43
+Sulfentrazone and its metabolite Desmethylsulfentrazone and 3- Hydroxymethylsulfentrazone,fssai_mrl,3,parent: Sulfentrazone and its metabolite Desmethylsulfentrazone and 3- Hydroxymethylsulfentrazone | food Soya bean | p39
+Sulfosulfuran,label_claim:herbicide,1,Sulfosulfuran 75%+ Metsulfuron Methyl 5%WG | crop Wheat | p78
+Sulfosulfuron,cib_registered;fssai_mrl;label_claim:herbicide,3,Sulfosulfuron 75% WG | crop Wheat | p43
+Sulfoxaflor,cib_registered;fssai_mrl;label_claim:insecticide,8,Sulfoxaflor 21.8 % w/w SC | crop Rice | p48
+Sulfur,label_claim:fungicide,3,Trifloxystrobin 10% +Difenoconazole 12.5%+Sulfur 3% SC | crop Tomato | p89
+Sulphur,cib_registered;label_claim:fungicide,50,Sulphur40%SC | crop Beans | p35
+Sum of benomyl and carbendazim expressed as carbendazim,fssai_mrl,13,parent: Sum of benomyl and carbendazim expressed as carbendazim | food Food grains | p17
+Surfactant,label_claim:herbicide,4,Chlorimuron Ethyl 25% WP + Surfactant | crop Soybean (3-15DAS) | p6
+THIAMETHOXAM,label_claim:fungicide;label_claim:insecticide,6,CYANTRANILIPROLE 19.8%w/w + THIAMETHOXAM 19.8%w/w FS | crop Maize | p67
+THIOPHANATE METHYL,label_claim:fungicide,4,AZOXYSTROBIN 2.5% + THIOPHANATE METHYL 11.25% + THIAMETHOXAM 25% FS | crop Potato | p53
+TOLFENPYRAD,label_claim:insecticide,2,TOLFENPYRAD 15% + BIFENTHRIN 7.5% SE | crop Cotton | p87
+TRICYCLAZOLE,label_claim:fungicide,3,PROPINEB 54.2%+TRICYCLAZOLE 15% w/w WP | crop Rice | p81
+TRIFLOXYSTROBIN,label_claim:fungicide,2,ISOPROTHIOLANE 15% + TRIFLOXYSTROBIN 2.5% + PYMETROZINE 7.5% SE | crop Paddy | p69
+Tebuconazole,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,135,Azoxystrobin 1.3% + Tebuconazole 0.22% + Thiamethoxam 25.9% FS | crop Okra (seed treatment) | p57
+Tebufenozide,cib_registered,0,
+Tebufenpyrad,cib_registered;label_claim:insecticide,2,Tebufenpyrad 20% WP | crop Tea | p49
+Teflubenzuron,cib_registered,0,
+Tembotrione,cib_registered;fssai_mrl;label_claim:herbicide,4,Tembotrione 34.4% SC | crop Maize | p43
+Temephos,cib_registered;label_claim:insecticide:non_food_section,5,Temephos 1% granules | crop Mosquito | p93
+Tetraconazole,cib_registered;fssai_mrl;label_claim:fungicide,7,Tetraconazole 3.8% w/w EW | crop Grape | p39
+Tetracycline,cib_registered,0,
+Tetracycline Hydrochloride,label_claim:fungicide,17,(Streptomycin Sulphate 90% + Tetracycline Hydrochloride 10%) SP | crop Apple | p27
+Tetradifon,cib_banned,0,
+Tetraniliprole,cib_registered;label_claim:insecticide,14,Tetraniliprole 18.18% w/w SC | crop Rice | p49
+Thaimethoxam,label_claim:fungicide,2,Trifloxystrobin 6% +Thiophanate Methyl 9.5%+Thaimethoxam 24% FS | crop Okra | p90
+Thermal fogging Indoor,label_claim:insecticide:non_food_section,1,"Thermal fogging Indoor | crop Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti | p95"
+Thiacloprid,cib_registered;fssai_mrl;label_claim:insecticide,24,Thiacloprid 21.70 % SC | crop Cotton | p49
+Thiamethoxam,fssai_mrl;label_claim:fungicide;label_claim:insecticide;label_claim:insecticide:non_food_section,123,Thiamethoxam 1.2% W/W G.R | crop Rice | p50
+Thifluzamide,cib_registered;fssai_mrl;label_claim:fungicide,15,Thifluzamide24%SC | crop Rice (Paddy) | p39
+Thiobencarb (Benthiocarb),cib_registered,0,
+Thiocyclam Hydrogen Oxalate,fssai_mrl;label_claim:insecticide,3,Thiocyclam Hydrogen Oxalate 50% SP | crop Rice | p50
+Thiocyclam Hydrogen oxalate,cib_registered,0,
+Thiodemeton / Disulfoton,cib_refused,0,
+Thiodicarb,cib_registered;fssai_mrl;label_claim:insecticide,14,Thiodicarb 75 % WP | crop Cabbage | p50
+Thiomethoxam,cib_registered,0,
+Thiometon,cib_banned,0,
+Thiometon(Residues determined as thiometon its sulfoxide and sulphone expressed as thiometon),fssai_mrl,5,parent: Thiometon(Residues determined as thiometon its sulfoxide and sulphone expressed as thiometon) | food Food grains | p37
+Thiophanate Methyl,label_claim:fungicide,17,Thiophanate Methyl 70%WP | crop Papaya | p40
+Thiophanate methyl,label_claim:fungicide,7,Mancozeb 50% + Thiophanate methyl 25%WG | crop Rice (Paddy) | p72
+Thiophanate-Methyl,cib_registered;fssai_mrl;label_claim:fungicide,9,Propiconazole 10% + Thiophanate-Methyl 42% WP | crop Wheat | p81
+Thiophanatemethyl,label_claim:fungicide,5,Thiophanatemethyl70%WG | crop Bottle gourd | p40
+Thiram,cib_registered;label_claim:fungicide;label_claim:insecticide,21,Imidacloprid 18 + Carboxin 22.5% + Thiram 22.5 | crop Wheat | p77
+Tolfenpyrad,cib_registered;fssai_mrl;label_claim:insecticide,16,Tolfenpyrad 15 % EC | crop Cabbage | p53
+Tolpyralate,label_claim:herbicide,1,Tolpyralate 40% (w/v) SC | crop Maize | p44
+Topramezone,cib_registered;fssai_mrl;label_claim:herbicide,6,Topramezone 336 g/l w/v SC | crop Maize | p44
+Toxaphene,cib_banned,0,
+Transfluthrin,cib_registered;label_claim:insecticide:non_food_section,11,Cyfluthrin 00.025 % + Transfluthrin 00.04 % Aerosol | crop Ready to use | p96
+Triacontanol,cib_registered;fssai_mrl;label_claim:pgr,18,Triacontanol 0.05% EC | crop Cotton | p12
+Triadimefon,cib_registered;fssai_mrl;label_claim:fungicide,15,Triadimefon 25% WP | crop Wheat | p41
+Triafamone,cib_registered;label_claim:herbicide,4,Triafamone 18.52% w/w SC | crop Transplanted Rice | p45
+Triallate,cib_registered;fssai_mrl;label_claim:herbicide,2,Triallate 50% EC | crop Wheat | p44
+Triasulfuron,cib_registered;fssai_mrl;label_claim:herbicide,3,Triasulfuron 20% WG | crop Wheat | p44
+Triazophos,cib_banned;cib_banned_formulation;fssai_mrl,5,parent: Triazophos | food Chilli | p38
+Tribasic Copper Sulfate,cib_registered,0,
+Tribasic Copper sulfate,label_claim:fungicide,4,Tribasic Copper sulfate 34.5% SC | crop Cucumber | p41
+Trichlorfon,cib_banned;fssai_mrl,8,parent: Trichlorfon | food Food grains | p37
+Trichloro acetic acid,cib_banned,0,
+Trichoderma harzianum,cib_registered;label_claim:bio_fungicide;label_claim:bio_insecticide,26,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888) | crop Tomato | p10
+Trichoderma reesei,label_claim:bio_fungicide,2,Trichoderma reesei 3.0% WP (CSR-T-3 Strain Accession No. NAIMCC-SF-0030) | crop Banana | p10
+Trichoderma viride,cib_registered;label_claim:bio_fungicide;label_claim:bio_insecticide,46,Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5 Accessions No. ITCC 6889) | crop Tomato | p11
+Tricyclazole,cib_registered;fssai_mrl;label_claim:fungicide,15,Tricyclazole75%WP | crop Paddy (Rice) | p42
+Tridemorph,cib_banned;fssai_mrl,3,parent: Tridemorph | food Wheat | p38
+Trifloxystrobin,cib_registered;fssai_mrl;label_claim:fungicide,54,Fluopyram 21.37% w/w + Trifloxystrobin 21.37% w/w SC | crop Onion | p64
+Trifloxysulfuron Sodium,cib_registered,0,
+Trifloxysulfuron sodium,label_claim:herbicide,1,Ametryn 73.1% w/w + Trifloxysulfuron sodium 1.8% w/w WG | crop Sugarcane | p46
+Triflumezopyrim,cib_registered;label_claim:insecticide;label_claim:insecticide:non_food_section,8,Triflumezopyrim 10% w/w SC | crop Paddy | p53
+Triflumizole,cib_registered;label_claim:fungicide,1,Triflumizole 15 % w/w EC | crop Chilli | p42
+Trifluralin,cib_registered;fssai_mrl,1,parent: Trifluralin | food Wheat | p38
+Trifluralin i.,cib_restricted,0,
+Triticonazole,cib_registered;label_claim:fungicide,1,Triticonazole 80 g/l + Pyraclostrobin 40 g/l (w/v) FS | crop Wheat | p90
+Validamycin,cib_registered;fssai_mrl;label_claim:fungicide,10,Validamycin3%L | crop Rice (Paddy) | p42
+Valifenalate,cib_registered,0,
+Vamidothion,cib_refused,0,
+Verticillium Lecanii,label_claim:bio_insecticide,1,"Verticillium Lecanii 1.50% Liquid Formulation, (1x108 CFU/ml. min.) Strain – T Stanes VI-1, Accession No – MTCC-5172 | crop Tomato | p13"
+Verticillium chlamydosporium,cib_registered;label_claim:bio_insecticide,4,"Verticillium chlamydosporium 1.0% WP, (2x106 CFU/gm min) Strain – IIHR-VC-3 Accession No – ITCC-6898 | crop Tomato | p12"
+Verticillium lecanii,cib_registered;label_claim:bio_insecticide,5,"Verticillium lecanii 1.15%WP, (1x108 CFU/gm min) Strain – AS MEGH-VL Accession No – MCC-1028 | crop Cotton | p12"
+Warfarin,cib_withdrawn,0,
+Zinc Phosphide,cib_registered;label_claim:insecticide;label_claim:insecticide:non_food_section,11,Zinc Phosphide 80 % Powder | crop For rodent control in field and residential premises (to be used under the supervision of trained personal) | p54
+Zineb,cib_registered;label_claim:fungicide,35,Zineb 75%WP | crop Jowar | p42
+Zineb as CS2,fssai_mrl,2,parent: Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) | food Turmeric | p24
+Ziram,cib_registered;label_claim:fungicide,5,Ziram 80%WP | crop Grape | p43
+Zoxamide,cib_registered;label_claim:fungicide,2,Amisulbrom 5.21% w/w + Zoxamide 10.41% w/w SC | crop Grapes | p45
+copper oxychloride,label_claim:fungicide,3,Kasugamycin 5% + copper oxychloride 45% WP | crop Grapes | p69
+picoxystrobin,label_claim:fungicide,1,Thiophanate methyl 50% + picoxystrobin 10% WG | crop Rice (Paddy) | p89
+validamycin,label_claim:fungicide,1,Difenoconazole 6% + validamycin 6% SC | crop Rice | p61

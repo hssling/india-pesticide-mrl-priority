@@ -1,0 +1,177 @@
+pesticide_key,substance_name,as_cas_number,substance_status,tox_value_adi,classification_reg_1272,pesticide_residue_linked
+1-methylcyclopropene,1-methylcyclopropene,3100-04-7,Approved,0.02 mg/kg bw/day,,1-methylcyclopropene
+6-benzyladenine,6-Benzyladenine,1214-39-7,Approved,0.01 mg/kg bw/day,,6-Benzyladenine
+abamectin,Abamectin (aka avermectin),71751-41-2,Approved,0.0012 mg/kg bw/day,Acute Tox. 1 - H330; Acute Tox. 2 - H300; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 2 - H361d; STOT RE 1 - H372,"Abamectin (sum of avermectin B1a, avermectin B1b and delta-8,9 isomer of avermectin B1a, expressed as avermectin B1a)"
+acephate,Acephate,30560-19-1,Not approved,,Acute Tox. 4 - H302,Acephate
+acetamiprid,Acetamiprid,135410-20-7,Approved,0.005 mg/kg bw/day,Acute Tox. 3 - H301; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 2 - H361d,Acetamiprid
+aclonifen,Aclonifen,74070-46-5,Approved,0.07 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Carc. 2 - H351; Skin Sens. 1A - H317,Aclonifen
+afidopyropen,Afidopyropen,915972-17-7,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+aluminium phosphide,Aluminium phosphide,20859-73-8,Approved,0.019 mg/kg bw/day,Acute Tox. 1 - H330; Acute Tox. 2 - H300; Acute Tox. 3 - H311; Aquatic Acute 1 - H400; Water-react. 1 - H260,"Phosphane and phosphide salts (sum of phosphane and phosphane generators (relevant phosphide salts), determined and expressed as phosphane)"
+amisulbrom,Amisulbrom,348635-87-0,Approved,0.1 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Carc. 2 - H351; Eye Irrit. 2 - H319,Amisulbrom
+azoxystrobin,Azoxystrobin,131860-33-8,Approved,0.2 mg/kg bw/day,Acute Tox. 3 - H331; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Azoxystrobin
+beflubutamid,Beflubutamid,113614-08-7,Approved,0.02 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Beflubutamid
+benalaxyl,Benalaxyl,71626-11-4,Not approved,0.04 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Benalaxyl including other mixtures of constituent isomers including benalaxyl-M (sum of isomers)
+benalaxyl-m,Benalaxyl-M,98243-83-5,Approved,0.04 mg/kg bw/day,,Benalaxyl including other mixtures of constituent isomers including benalaxyl-M (sum of isomers)
+beta-cyfluthrin,Beta-Cyfluthrin,1820573-27-0,Not approved,0.01 mg/kg bw/day,Acute Tox. 2 - H300; Acute Tox. 2 - H330; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Cyfluthrin (cyfluthrin including other mixtures of constituent isomers (sum of isomers))
+bifenazate,Bifenazate,149877-41-8,Approved,0.01 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; STOT RE 2 - H373; Skin Sens. 1 - H317,Bifenazate (sum of bifenazate plus bifenazate-diazene expressed as bifenazate)
+bifenthrin,Bifenthrin,82657-04-3,Not approved,0.015 mg/kg bw/day,Acute Tox. 2 - H300; Acute Tox. 3 - H331; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Carc. 2 - H351; STOT RE 1 - H372; Skin Sens. 1B - H317,Bifenthrin (sum of isomers)
+bixlozone,Bixlozone,81777-95-9,Approved,0.29 mg/kg bw/day,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+boscalid,Boscalid (formerly nicobifen),188425-85-6,Approved,0.04 mg/kg bw/day,,Boscalid
+bromadiolone,Bromadiolone,28772-56-7,Not approved,Not appl.,Acute Tox. 1 - H300; Acute Tox. 1 - H310; Acute Tox. 1 - H330; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 1B - H360D; STOT RE 1 - H372,Bromadiolone
+bupirimate,Bupirimate,41483-43-6,Approved,0.05 mg/kg bw/day,Aquatic Chronic 1 - H410; Carc. 2 - H351; Skin Sens. 1B - H317,Bupirimate
+captan,Captan,133-06-02,Approved,0.25 mg/kg bw/day,Acute Tox. 3 - H331; Aquatic Acute 1 - H400; Carc. 2 - H351; Eye Dam. 1 - H318; Skin Sens. 1 - H317,"Captan (Sum of captan and THPI, expressed as captan)"
+carbendazim,Carbendazim,10605-21-7,Not approved,0.02 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Muta. 1B - H340; Repr. 1B - H360FD,Carbendazim | Carbendazim and benomyl (sum of benomyl and carbendazim expressed as carbendazim)
+carbofuran,Carbofuran,1563-66-2,Not approved,0.00015 mg/kg bw/day,Acute Tox. 2 - H300; Acute Tox. 2 - H330; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,"Carbofuran (sum of carbofuran (including any carbofuran generated from carbosulfan, benfuracarb or furathiocarb) and 3-OH carbofuran expressed as carbofuran)"
+carbon tetrachloride,Carbon tetrachloride,56-23-5,Not approved,,,Carbon tetrachloride
+carbosulfan,Carbosulfan,55285-14-8,Not approved,0.005 mg/kg bw/day,Acute Tox. 2 - H330; Acute Tox. 3 - H301; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Skin Sens. 1 - H317,"Carbofuran (sum of carbofuran (including any carbofuran generated from carbosulfan, benfuracarb or furathiocarb) and 3-OH carbofuran expressed as carbofuran)"
+carboxin,Carboxin,5234-68-4,Not approved,0.008 mg/kg bw/day,,"Carboxin (carboxin plus its metabolites carboxin sulfoxide and oxycarboxin (carboxin sulfone), expressed as carboxin)"
+chlorantraniliprole,Chlorantraniliprole,500008-45-7,Approved,1.56 mg/kg bw/day,,Chlorantraniliprole | Chlorantraniliprole (DPX E-2Y45)
+chlorfenapyr,Chlorfenapyr,122453-73-0,Not approved,0.015 mg/kg bw/day,,Chlorfenapyr
+chlorfluazuron,Chlorfluazuron,71422-67-8,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+chlorothalonil,Chlorothalonil,1897-45-6,Not approved,0.015 mg/kg bw/day,Acute Tox. 2 - H330; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Carc. 2 - H351; Eye Dam. 1 - H318; STOT SE 3 - H335; Skin Sens. 1 - H317,Chlorothalonil
+chlorpyrifos,Chlorpyrifos,2921-88-2,Not approved,Not appl.,Acute Tox. 3 - H301; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Chlorpyrifos
+clethodim,Clethodim,99129-21-2,Approved,0.16 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Chronic 3 - H412; Skin Sens. 1 - H317,Clethodim (sum of Sethoxydim and Clethodim including degradation products calculated as Sethoxydim)
+clodinafop-propargyl,Clodinafop,105512-06-9,Approved,0.003 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; STOT RE 2 - H373; Skin Sens. 1 - H317,"Clodinafop and its S-isomers and their salts, expressed as clodinafop"
+clomazone,Clomazone,81777-89-1,Approved,0.133 mg/kg bw/day,,Clomazone
+clothianidin,Clothianidin,210880-92-5,Not approved,0.097 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Clothianidin
+copper hydroxide,Copper hydroxide,20427-59-2,Approved,,,Copper compounds (Copper) | Total copper
+cyantraniliprole,Cyantraniliprole,736994-63-1,Approved,0.01 mg/kg bw/day,,Cyantraniliprole
+cyclanilide,Cyclanilide,113136-77-9,Not approved,0.0075 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Chronic 2 - H411,Cyclanilide
+cyclaniliprole,Cyclaniliprole,1031756-98-5,Not approved,,,Cyclaniliprole
+cyenopyrafen,Cyenopyrafen,560121-52-0,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+cyflufenamid,Cyflufenamid,180409-60-3,Approved,0.04 mg/kg bw/day,,"Cyflufenamid (sum of cyflufenamid (Z-isomer) and its E-isomer, expressed as cyflufenamid)"
+cypermethrin,Cypermethrin,52315-07-8,Approved,0.005 mg/kg bw/day,--- - ---; Acute Tox. 4 - H302; Acute Tox. 4 - H332; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; STOT SE 3 - H335,Cypermethrin (cypermethrin including other mixtures of constituent isomers (sum of isomers))
+cyproconazole,Cyproconazole,94361-06-5,Not approved,0.02 mg/kg bw/day,Acute Tox. 3 - H301; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 1B - H360D; STOT RE 2 - H373,Cyproconazole
+dazomet,Dazomet,533-74-4,Approved,0.01 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Eye Irrit. 2 - H319,Dazomet (Methylisothiocyanate resulting from the use of dazomet and metam)
+deltamethrin,Deltamethrin,52918-63-5,Approved,0.01 mg/kg bw/day,Acute Tox. 3 - H301; Acute Tox. 3 - H331; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Deltamethrin (cis-deltamethrin)
+diafenthiuron,Diafenthiuron,80060-09-9,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+dicamba,Dicamba,1918-00-9,Approved,0.3 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Chronic 3 - H412; Eye Dam. 1 - H318,Dicamba
+difenoconazole,Difenoconazole,119446-68-3,Approved,0.01 mg/kg bw/day,,Difenoconazole | Difenoconazole (sum of constituent isomers)
+diflufenican,Diflufenican,83164-33-4,Approved,0.2 mg/kg bw/day,Aquatic Chronic 3 - H412,Diflufenican
+dimethenamid-p,Dimethenamid-P,163515-14-8,Approved,0.04 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Skin Sens. 1 - H317,Dimethenamid including other mixtures of constituent isomers including dimethenamid-P (sum of isomers)
+dimethoate,Dimethoate,60-51-5,Not approved,,Acute Tox. 4 - H302; Acute Tox. 4 - H312,Dimethoate
+dimpropyridaz,Dimpropyridaz,1403615-77-9,Pending,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+dinotefuran,Dinotefuran,165252-70-0,Not approved,,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Dinotefuran
+epoxiconazole,Epoxiconazole,133855-98-8,Not approved,0.008 mg/kg bw/day,Aquatic Chronic 2 - H411; Carc. 2 - H351; Repr. 1B - H360Df,Epoxiconazole
+ethaboxam,Ethaboxam,162650-77-3,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+ethalfluralin,Ethalfluralin,55283-68-6,Not approved,,,Ethalfluralin
+ethephon,Ethephon,16672-87-0,Approved,0.02 mg/kg bw/day,Acute Tox. 3 - H311; Acute Tox. 4 - H302; Acute Tox. 4 - H332; Aquatic Chronic 2 - H411; Skin Corr. 1C - H314,Ethephon
+ethiprole,Ethiprole,181587-01-9,Not approved,0.002 mg/kg bw/day,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+ethoxysulfuron,Ethoxysulfuron,126801-58-9,Not approved,0.04 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Ethoxysulfuron
+etoxazole,Etoxazole,153233-91-1,Approved,0.04 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Etoxazole
+fenazaquin,Fenazaquin,120928-09-8,Approved,0.005 mg/kg bw/day,Acute Tox. 3 - H301; Acute Tox. 4 - H332; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Fenazaquin
+fenpyroximate,Fenpyroximate,134098-61-6,Approved,0.01 mg/kg bw/day,Acute Tox. 2 - H330; Acute Tox. 3 - H301; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Skin Sens. 1B - H317,Fenpyroximate
+fipronil,Fipronil,120068-37-3,Not approved,0.0002 mg/kg bw/day,Acute Tox. 3 - H301; Acute Tox. 3 - H311; Acute Tox. 3 - H331; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; STOT RE 1 - H372,Fipronil (sum fipronil + sulfone metabolite (MB46136) expressed as fipronil)
+flazasulfuron,Flazasulfuron,104040-78-0,Approved,0.013 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Flazasulfuron
+flocoumafen,Flocoumafen,90035-08-8,Not approved,,Acute Tox. 1 - H300; Acute Tox. 1 - H310; Acute Tox. 1 - H330; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 1B - H360D; STOT RE 1 - H372,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+flonicamid,Flonicamid (IKI-220),158062-67-0,Approved,0.025 mg/kg bw/day,Acute Tox. 4 - H302,"Flonicamid (sum of flonicamid, TFNA and TFNG expressed as flonicamid)"
+florasulam,Florasulam,145701-23-1,Approved,0.05 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Florasulam
+florpyrauxifen-benzyl,Florpyrauxifen-benzyl,1390661-72-9,Approved,0.5 mg/kg bw/day,,Florpyrauxifen-benzyl
+flubendiamide,Flubendiamide,272451-65-7,Not approved,0.017 mg/kg bw/day,,Flubendiamide
+fludioxonil,Fludioxonil,131341-86-1,Approved,0.37 mg/kg bw/day,,Fludioxonil
+fluindapyr,Fluindapyr,1383809-87-7,Pending,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+flumioxazin,Flumioxazin,103361-09-7,Approved,0.018 mg/kg bw/day,Aquatic Acute 1 - ---; Aquatic Chronic 1 - H410; Repr. 2 - H361d,Flumioxazine
+fluopicolide,Fluopicolide,239110-15-7,Approved,0.08 mg/kg bw/day,,Fluopicolide
+fluopyram,Fluopyram,658066-35-4,Approved,0.012 mg/kg bw/day,Aquatic Chronic 2 - H411,Fluopyram
+fluoxapiprolin,Fluoxapiprolin,1360819-11-9,Pending,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+flupyradifurone,Flupyradifurone,951659-40-8,Approved,0.064 mg/kg bw/day,,Difluoroacetic acid (DFA) | Flupyradifurone
+flutriafol,Flutriafol,76674-21-0,Not approved,0.01 mg/kg bw/day,,Flutriafol
+fluxapyroxad,Fluxapyroxad,907204-31-3,Approved,0.02 mg/kg bw/day,,Fluxapyroxad
+fomesafen,Fomesafen,72178-02-0,Not approved,,Acute Tox. 4 - H302,Fomesafen
+forchlorfenuron,Forchlorfenuron,68157-60-8,Approved,0.05 mg/kg bw/day,Aquatic Chronic 2 - H411; Carc. 2 - H351,Forchlorfenuron
+gibberellic acid,Gibberellic acid,77-06-5,Approved,0.23 mg/kg bw/day,,Gibberellic acid
+glufosinate-ammonium,Glufosinate,77182-82-2,Not approved,0.021 mg/kg bw/day,Acute Tox. 4 - H302; Acute Tox. 4 - H312; Acute Tox. 4 - H332; Repr. 1B - H360FD; STOT RE 2 - H373,"Glufosinate (sum of glufosinate isomers, its salts and its metabolites 3-[hydroxy(methyl)phosphinoyl]propionic acid (MPP) and N-acetyl-glufosinate (NAG), expressed as glufosinate)"
+glyphosate,Glyphosate,1071-83-6,Approved,0.5 mg/kg bw/day,Aquatic Chronic 2 - H411; Eye Dam. 1 - H318,"Glyphosate | Trimethyl-sulfonium cation, resulting from the use of glyphosate"
+halauxifen-methyl,Halauxifen-methyl,943831-98-9,Approved,0.058 mg/kg bw/day,,"Halauxifen-methyl (sum of halauxifen-methyl and X11393729 (halauxifen), expressed as halauxifen-methyl)"
+hexaconazole,Hexaconazole,79983-71-4,Not approved,0.005 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Chronic 2 - H411; Skin Sens. 1 - H317,Hexaconazole
+hexythiazox,Hexythiazox,78587-05-0,Approved,0.03 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Hexythiazox | Hexythiazox (any ratio of constituent isomers)
+imazamox,Imazamox,114311-32-9,Approved,3.0 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,"Imazamox (Sum of imazamox and its salts, expressed as imazamox)"
+imazapic,Imazapic,104098-48-8,Not approved,,,Imazapic
+imazapyr,Imazapyr,81334-34-1,Not approved,2.5 mg/kg bw/day,Aquatic Chronic 3 - H412; Eye Irrit. 2 - H319,Imazapyr
+imazethapyr,Imazethapyr,81335-77-5,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+imazosulfuron,Imazosulfuron,122548-33-8,Not approved,0.75 mg/kg bw/day,,Imazosulfuron
+imidacloprid,Imidacloprid,138261-41-3,Not approved,0.06 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Imidacloprid
+indaziflam,Indaziflam,950782-86-2,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+indoxacarb,Indoxacarb,173584-44-6,Not approved,0.005 mg/kg bw/day,Acute Tox. 3 - H301; Acute Tox. 4 - H332; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; STOT RE 1 - H372; Skin Sens. 1B - H317,Indoxacarb (sum of indoxacarb and its R enantiomer)
+ipconazole,Ipconazole,125225-28-7,Not approved,0.015 mg/kg bw/day,,Ipconazole | Ipconazole (sum of constituent isomers)
+ipflufenoquin,Ipflufenoquin,1314008-27-9,Pending,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+iprobenfos,Iprobenfos,26087-47-8,Not approved,,Acute Tox. 4 - H302; Aquatic Chronic 2 - H411,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+iprovalicarb,Iprovalicarb,140923-17-7,Approved,0.015 mg/kg bw/day,,Iprovalicarb
+isopyrazam,Isopyrazam,881685-58-1,Not approved,0.03 mg/kg bw/day,,Isopyrazam
+kresoxim-methyl,Kresoxim-methyl,143390-89-0,Approved,0.4 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Carc. 2 - H351,Kresoxim-methyl
+lambda-cyhalothrin,lambda-Cyhalothrin,91465-08-6,Approved,0.0025 mg/kg bw/day,Acute Tox. 2 - H330; Acute Tox. 3 - H301; Acute Tox. 4 - H312; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,"Lambda-cyhalothrin (includes gamma-cyhalothrin) (sum of R,S and S,R isomers)"
+lufenuron,Lufenuron,103055-07-8,Not approved,0.015 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Skin Sens. 1 - H317,Lufenuron (any ratio of constituent isomers)
+mancozeb,Mancozeb,8018-01-7,Not approved,0.023 mg/kg bw/day,Aquatic Acute 1 - H400; Repr. 2 - H361d; Skin Sens. 1 - H317,"Dithiocarbamates (dithiocarbamates expressed as CS2, including maneb, mancozeb, metiram, propineb, thiram and ziram)"
+mandipropamid,Mandipropamid,374726-62-2,Approved,0.15 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Mandipropamid (any ratio of constituent isomers)
+mefentrifluconazole,Mefentrifluconazole,1417782-03-6,Approved,0.035 mg/kg bw/day,,Mefentrifluconazole
+mesotrione,Mesotrione,104206-8,Approved,0.01 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Mesotrione
+metalaxyl,Metalaxyl,57837-19-1,Approved,0.08 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Chronic 3 - H412; Skin Sens. 1 - H317,Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers))
+metalaxyl-m,Metalaxyl-M,70630-17-0 (R),Approved,0.08 mg/kg bw/day,Acute Tox. 4 - H302; Eye Dam. 1 - H318,Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers))
+metaldehyde,Metaldehyde,see remark,Approved,0.02 mg/kg bw/day,,Metaldehyde
+metamifop,Metamifop,256412-89-2,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+metamitron,Metamitron,41394-05-2,Approved,0.03 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400,Metamitron
+methoxyfenozide,Methoxyfenozide,161050-58-4,Not approved,0.1 mg/kg bw/day,,Methoxyfenozide
+methyl bromide,Methyl bromide,74-83-9,Not approved,0.4 mg/kg bw/day,Acute Tox. 3 - H301; Acute Tox. 3 - H331; Aquatic Acute 1 - H400; Eye Irrit. 2 - H319; Muta. 2 - H341; Ozone 1 - H420; Press. Gas - /; STOT RE 2 - H373; STOT SE 3 - H335; Skin Irrit. 2 - H315,Bromide ion
+metiram,Metiram,9006-42-2,Not approved,0.026 mg/kg bw/day,,"Dithiocarbamates (dithiocarbamates expressed as CS2, including maneb, mancozeb, metiram, propineb, thiram and ziram)"
+metolachlor,Metolachlor,51218-45-2,Not approved,,,Metolachlor and S-metolachlor (metolachlor including other mixtures of constituent isomers including S-metolachlor (sum of isomers))
+metrafenone,Metrafenone,220899-03-6,Approved,0.25 mg/kg bw/day,,Metrafenone
+metribuzin,Metribuzin,21087-64-9,Not approved,0.0013 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Metribuzin | metribuzin-DADK
+nitenpyram,Nitenpyram,150824-47-8,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+novaluron,Novaluron,116714-46-6,Not approved,,,Novaluron | Novaluron (sum of constituent isomers)
+oxadiargyl,Oxadiargyl,39807-15-3,Not approved,0.008 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 2 - H361d; STOT RE 2 - H373,Oxadiargyl
+oxathiapiprolin,Oxathiapiprolin,1003318-67-9,Approved,0.14 mg/kg bw/day,,Oxathiapiprolin
+oxydemeton-methyl,Oxydemeton-methyl,301-12-2,Not approved,0.0003 mg/kg bw/day,Acute Tox. 3 - H301; Acute Tox. 3 - H311; Aquatic Acute 1 - H400,Oxydemeton-methyl (sum of oxydemeton-methyl and demeton-S-methylsulfone expressed as oxydemeton-methyl)
+oxyfluorfen,Oxyfluorfen,42874-03-3,Approved,0.003 mg/kg bw/day,,Oxyfluorfen
+paclobutrazol,Paclobutrazol,76738-62-0,Approved,0.022 mg/kg bw/day,,Paclobutrazol (sum of constituent isomers)
+paraquat,Paraquat,4685-14-7,Not approved,0.004 mg/kg bw/day,Acute Tox. 2 - H330; Acute Tox. 3 - H301; Acute Tox. 3 - H311; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Eye Irrit. 2 - H319; STOT RE 1 - H372; STOT SE 3 - H335; Skin Irrit. 2 - H315,Paraquat
+penconazole,Penconazole,66246-88-6,Approved,0.03 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 2 - H361d,Penconazole (sum of constituent isomers)
+pencycuron,Pencycuron,66063-05-6,Not approved,0.2 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,"Pencycuron | Pencycuron (sum of pencycuron and pencycuron-PB-amine, expressed as pencycuron)"
+pendimethalin,Pendimethalin,40487-42-1,Approved,0.125 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Skin Sens. 1 - H317,Pendimethalin
+penflufen,Penflufen,494793-67-8,Not approved,0.04 mg/kg bw/day,,Penflufen (sum of isomers)
+permethrin,Permethrin,52645-53-1,Not approved,,Acute Tox. 4 - H302; Acute Tox. 4 - H332; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; STOT SE 3 - H335,Permethrin (sum of isomers)
+phenthoate,Phenthoate,2597-03-7,Not approved,0.003 mg/kg bw/day,Acute Tox. 4 - H302; Acute Tox. 4 - H312; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Phenthoate
+phosalone,Phosalone,2310-17-0,Not approved,,Acute Tox. 3 - H301; Acute Tox. 4 - H312; Acute Tox. 4 - H332; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Skin Sens. 1 - H317,Phosalone
+phosmet,Phosmet,732-11-6,Not approved,0.001 mg/kg bw/day,Acute Tox. 3 - H301; Acute Tox. 4 - H332; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 2 - H361f; STOT SE 1 - H370,Phosmet | Phosmet (phosmet and phosmet oxon expressed as phosmet)
+picoxystrobin,Picoxystrobin,117428-22-5,Not approved,,,Picoxystrobin
+prochloraz,Prochloraz,67747-09-5,Not approved,0.01 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,"Prochloraz (sum of prochloraz, BTS 44595 (M201-04) and BTS 44596 (M201-03), expressed as prochloraz)"
+profenofos,Profenofos,41198-08-7,Not approved,0.03 mg/kg bw/day,Acute Tox. 4 - H302; Acute Tox. 4 - H312; Acute Tox. 4 - H332; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Profenofos
+propaquizafop,Propaquizafop,111479-05-1,Approved,0.015 mg/kg bw/day,,"Quizalofop (sum of quizalofop, its salts, its esters (including propaquizafop) and its conjugates, expressed as quizalofop (any ratio of constituent isomers))"
+propargite,Propargite,2312-35-8,Not approved,0.03 mg/kg bw/day,Acute Tox. 3 - H331; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Carc. 2 - H351; Eye Dam. 1 - H318; Skin Irrit. 2 - H315,Propargite
+propiconazole,Propiconazole,60207-90-1,Not approved,0.04 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 1B - H360D; Skin Sens. 1 - H317,Propiconazole (sum of isomers)
+propyrisulfuron,Propyrisulfuron,570415-88-2,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+pydiflumetofen,Pydiflumetofen,1228284-64-7,Pending,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+pymetrozine,Pymetrozine,123312-89-0,Not approved,0.03 mg/kg bw/day,Aquatic Chronic 3 - H412; Carc. 2 - H351,Pymetrozine
+pyraclostrobin,Pyraclostrobin,175013-18-0,Approved,0.03 mg/kg bw/day,Acute Tox. 3 - H331; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Skin Irrit. 2 - H315,Pyraclostrobin
+pyraflufen-ethyl,Pyraflufen-ethyl,129630-19-9,Approved,0.2 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,"Pyraflufen-ethyl (Sum of pyraflufen-ethyl and pyraflufen, expressed as pyraflufen-ethyl)"
+pyridaben,Pyridaben,96489-71-3,Approved,0.01 mg/kg bw/day,Acute Tox. 3 - H301; Acute Tox. 3 - H331; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Pyridaben
+pyridalyl,Pyridalyl,179101-81-6,Not approved,0.03 mg/kg bw/day,,Pyridalyl
+pyrifluquinazon,Pyrifluquinazon,337458-27-2,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+pyriftalid,Pyriftalid,135186-78-6,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+pyriofenone,Pyriofenone,688046-61-9,Approved,0.07 mg/kg bw/day,,Pyriofenone
+pyriproxyfen,Pyriproxyfen,95737-68-1,Approved,0.05 mg/kg bw/day,,Pyriproxyfen
+pyroxasulfone,Pyroxasulfone,447399-55-5,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+quinalphos,Quinalphos,13593-03-8,Not approved,,Acute Tox. 3 - H301; Acute Tox. 4 - H312; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Quinalphos
+quinclorac,Quinclorac,84087-01-4,Not approved,,Skin Sens. 1 - H317,Quinclorac
+saflufenacil,Saflufenacil,372137-35-4,Not approved,,,"Saflufenacil (sum of saflufenacil, M800H11 and M800H35, expressed as saflufenacil)"
+sedaxane,Sedaxane,874967-67-6,Approved,0.11 mg/kg bw/day,,Sedaxane (sum of isomers)
+spinetoram,Spinetoram,See note,Not approved,0.025 mg/kg bw/day,,Spinetoram (XDE-175) | Spinetoram (sum of spinetoram-J and spinetoram-L)
+spirotetramat,Spirotetramat,203313-25-1,Not approved,0.05 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Eye Irrit. 2 - H319; Repr. 2 - H361fd; STOT SE 3 - H335; Skin Sens. 1A - H317,"Spirotetramat and spirotetramat-enol (sum of), expressed as spirotetramat"
+streptomycin,Streptomycin,57-92-1,Not approved,,,Streptomycin
+sulfentrazone,Sulfentrazone,122836-35-5,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+tebuconazole,Tebuconazole,107534-96-3,Approved,0.03 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 2 - H361d,Tebuconazole
+tebufenpyrad,Tebufenpyrad,119168-77-3,Approved,0.01 mg/kg bw/day,Acute Tox. 3 - H301; Acute Tox. 4 - H332; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; STOT RE 2 - H373; Skin Sens. 1B - H317,Tebufenpyrad
+tembotrione,Tembotrione,335104-84-2,Approved,0.0004 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Repr. 2 - H361d; STOT RE 2 - H373; Skin Sens. 1 - H317,"Tembotrione (Sum of parent tembotrione (AE 0172747) and its metabolite M5 (4,6-dihydroxy tembotrione), expressed as tembotrione)"
+tetraconazole,Tetraconazole,112281-77-3,Approved,0.004 mg/kg bw/day,Acute Tox. 4 - H302; Acute Tox. 4 - H332; Aquatic Chronic 2 - H411,Tetraconazole
+thiamethoxam,Thiamethoxam,153719-23-4,Not approved,0.026 mg/kg bw/day,Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Thiamethoxam
+thiophanate-methyl,Thiophanate-methyl,23564-05-8,Not approved,0.02 mg/kg bw/day,Acute Tox. 4 - H332; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Muta. 2 - H341; Skin Sens. 1 - H317,Thiophanate-methyl
+thiram,Thiram,137-26-8,Not approved,0.01 mg/kg bw/day,Acute Tox. 4 - H302; Acute Tox. 4 - H332; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Eye Irrit. 2 - H319; STOT RE 2 - H373; Skin Irrit. 2 - H315; Skin Sens. 1 - H317,"Dithiocarbamates (dithiocarbamates expressed as CS2, including maneb, mancozeb, metiram, propineb, thiram and ziram) | Thiram (expressed as thiram)"
+tolfenpyrad,Tolfenpyrad,129558-76-5,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+tolpyralate,Tolpyralate,1101132-67-5,Not approved,,,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+topramezone,Topramezone,210631-68-8,Not approved,0.001 mg/kg bw/day,,Topramezone (BAS 670H)
+triasulfuron,Triasulfuron,82097-50-5,Not approved,,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410,Triasulfuron
+tricyclazole,Tricyclazole,41814-78-2,Not approved,0.05 mg/kg bw/day,Acute Tox. 4 - H302,Tricyclazole
+trifloxystrobin,Trifloxystrobin,141517-21-7,Approved,0.1 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Skin Sens. 1 - H317,Trifloxystrobin
+triflumezopyrim,Triflumezopyrim,1263133-33-0,Not approved,,,Triflumezopyrim
+zineb,Zineb,12122-67-7,Not approved,0.03 mg/kg bw/day,STOT SE 3 - H335; Skin Sens. 1 - H317,Default MRL of 0.01 mg/kg according to Art 18(1)(b) Reg 396 / 2005
+ziram,Ziram,137-30-4,Approved,0.006 mg/kg bw/day,Acute Tox. 2 - H330; Acute Tox. 4 - H302; Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Eye Dam. 1 - H318; STOT RE 2 - H373; STOT SE 3 - H335; Skin Sens. 1 - H317,"Dithiocarbamates (dithiocarbamates expressed as CS2, including maneb, mancozeb, metiram, propineb, thiram and ziram) | Ziram"
+zoxamide,Zoxamide,156052-68-5,Approved,0.5 mg/kg bw/day,Aquatic Acute 1 - H400; Aquatic Chronic 1 - H410; Skin Sens. 1 - H317,Zoxamide | Zoxamide (sum of constituent isomers)

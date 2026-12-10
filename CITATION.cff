@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, its outputs or its analysis plan, please cite it as below."
+title: "Which missing pesticide residue limits matter most for Indian diets? Hazard, intake and multi-criteria prioritisation of uncovered registered uses"
+type: software
+version: "0.1.0"
+date-released: "2026-12-10"
+authors:
+  - family-names: "Siddalingaiah"
+    given-names: "H S"
+    orcid: "https://orcid.org/0000-0002-4771-8285"
+    affiliation: "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
+license: MIT
+repository-code: "https://github.com/hssling/india-pesticide-mrl-priority"
+keywords:
+  - "pesticides"
+  - "maximum residue limits"
+  - "dietary intake"
+  - "multi-criteria decision analysis"
+  - "TOPSIS"
+  - "network analysis"
+  - "One Health"
+  - "India"

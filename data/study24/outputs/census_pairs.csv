@@ -1,0 +1,2301 @@
+pesticide_key,crop_key,category,mrl_basis,stratum,pclass,banned_category,registered_pesticide,mrl_mg_kg
+abamectin,ornamental,,,non_food,insecticide,,True,
+abamectin,grape,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+abamectin,apple,registered_no_mrl,none,field_crop,insecticide,,True,
+abamectin,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+acequinocyl,ornamental,,,non_food,insecticide,,True,
+acephate,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+acephate,safflower,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+acephate,rice,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+acephate,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+acephate,cardamom,registered_no_mrl,none,field_crop,insecticide,,True,
+acetamiprid,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+acetamiprid,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+acetamiprid,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+acetamiprid,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+acetamiprid,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+acetamiprid,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+bifenthrin,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+acetamiprid,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+bifenthrin,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+acynonapyr,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+afidopyropen,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+afidopyropen,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+afidopyropen,cucumber,registered_no_mrl,none,field_crop,insecticide,,True,
+alpha-cypermethrin,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+aluminium phosphide,group:food grains,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+aluminium phosphide,group:dry fruits,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+aluminium phosphide,group:nuts,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+aluminium phosphide,group:spices,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+aluminium phosphide,group:oil seeds,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+aluminium phosphide,rice,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+aluminium phosphide,group:processed food,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+aluminium phosphide,empty godowns,,,non_food,insecticide,restricted,True,
+aluminium phosphide,rodent control site,,,non_food,insecticide,restricted,True,
+aluminium phosphide,non-crop area,,,non_food,insecticide,restricted,True,
+barium carbonate,rodent control site,,,non_food,insecticide,,True,
+beta-cyfluthrin,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+benfuracarb,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+benfuracarb,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+benzpyrimoxan,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+bifenazate,ornamental,,,non_food,insecticide,,True,
+bifenazate,grape,registered_no_mrl,none,field_crop,insecticide,,True,
+bifenthrin,tea,registered_with_mrl,crop,field_crop,insecticide,,True,30.0
+bifenthrin,apple,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+bifenthrin,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+bifenthrin,sugarcane,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+bifenthrin,wood,,,non_food,insecticide,,True,
+brodifacoum,unresolved,,,non_food,insecticide,,True,
+brodifacoum,rodent control site,,,non_food,insecticide,,True,
+broflanilide,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+broflanilide,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+broflanilide,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+broflanilide,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+broflanilide,pigeon pea,registered_no_mrl,none,field_crop,insecticide,,True,
+broflanilide,cabbage,registered_no_mrl,none,field_crop,insecticide,,True,
+broflanilide,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+broflanilide,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+broflanilide,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+broflanilide,pomegranate,registered_no_mrl,none,field_crop,insecticide,,True,
+bromadiolone,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+bromadiolone,wheat,registered_no_mrl,none,field_crop,insecticide,,True,
+bromadiolone,chickpea,registered_no_mrl,none,field_crop,insecticide,,True,
+bromadiolone,groundnut,registered_no_mrl,none,field_crop,insecticide,,True,
+bromadiolone,sugarcane,registered_no_mrl,none,field_crop,insecticide,,True,
+bromadiolone,coconut,registered_no_mrl,none,field_crop,insecticide,,True,
+bromadiolone,rodent control site,,,non_food,insecticide,,True,
+buprofezin,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+buprofezin,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+buprofezin,mango,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+buprofezin,grape,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+buprofezin,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+buprofezin,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+carbofuran,barley,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,pearl millet,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,sorghum,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,jute,,,non_food,insecticide,restricted,True,
+carbofuran,groundnut,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,french bean,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,potato,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,tomato,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,apple,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,group:citrus,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,maize,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,rice,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,mustard,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,soybean,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,sugarcane,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.1
+carbofuran,okra,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,chilli,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,cabbage,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,wheat,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,brinjal,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,banana,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,peach,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,mandarin,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,pea,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbofuran,tea,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+carbosulfan,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+carbosulfan,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+carbosulfan,cumin,registered_no_mrl,none,field_crop,insecticide,,True,
+carbosulfan,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+carbosulfan,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+cartap hydrochloride,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+chlorantraniliprole,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.4
+chlorantraniliprole,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+chlorantraniliprole,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+chlorantraniliprole,sugarcane,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+chlorantraniliprole,tomato,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.6
+chlorantraniliprole,chilli,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.6
+chlorantraniliprole,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.6
+chlorantraniliprole,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+chlorantraniliprole,soybean,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+chlorantraniliprole,chickpea,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+chlorantraniliprole,black gram,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+chlorantraniliprole,bitter gourd,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+chlorantraniliprole,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+chlorantraniliprole,maize,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+chlorantraniliprole,groundnut,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+chlorantraniliprole,green gram,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorfenapyr,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+chlorfenapyr,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+chlorfenapyr,pigeon pea,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorfenapyr,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorfenapyr,chickpea,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorfenapyr,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorfenapyr,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorfluazuron,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+chlorfluazuron,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+chlorfluazuron,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorfluazuron,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorfluazuron,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorpyrifos,rice,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.5
+chlorpyrifos,bean,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.2
+chlorpyrifos,chickpea,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.05
+chlorpyrifos,sugarcane,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+chlorpyrifos,cottonseed,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.3
+chlorpyrifos,groundnut,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+chlorpyrifos,mustard,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+chlorpyrifos,brinjal,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.2
+chlorpyrifos,cabbage,registered_with_mrl,crop,field_crop,insecticide,restricted,True,1.0
+chlorpyrifos,onion,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.01
+chlorpyrifos,apple,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.5
+chlorpyrifos,ber,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.5
+chlorpyrifos,group:citrus,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.5
+chlorpyrifos,tobacco,,,non_food,insecticide,restricted,True,
+chromafenozide,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+clothianidin,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+clothianidin,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.5
+clothianidin,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+clothianidin,sugarcane,registered_with_mrl,crop,field_crop,insecticide,,True,0.4
+clothianidin,tea,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+clothianidin,grape,registered_no_mrl,none,field_crop,insecticide,,True,
+clothianidin,groundnut,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+coumatetralyl,rodent control site,,,non_food,insecticide,,True,
+cyantraniliprole,grape,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+cyantraniliprole,pomegranate,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+cyantraniliprole,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+cyantraniliprole,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+cyantraniliprole,tomato,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+cyantraniliprole,gherkin,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+cyantraniliprole,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+cyantraniliprole,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.06
+cyantraniliprole,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,1.5
+cyantraniliprole,bitter gourd,registered_no_mrl,none,field_crop,insecticide,,True,
+cyantraniliprole,ridge gourd,registered_no_mrl,none,field_crop,insecticide,,True,
+cyantraniliprole,watermelon,registered_no_mrl,none,field_crop,insecticide,,True,
+cyantraniliprole,potato,registered_no_mrl,none,field_crop,insecticide,,True,
+cyantraniliprole,capsicum,registered_no_mrl,none,field_crop,insecticide,,True,
+cyantraniliprole,group:citrus,registered_no_mrl,none,field_crop,insecticide,,True,
+cyantraniliprole,cucumber,registered_no_mrl,none,field_crop,insecticide,,True,
+cyantraniliprole,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+cyclaniliprole,chickpea,registered_no_mrl,none,field_crop,insecticide,,True,
+cyclaniliprole,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+cyclaniliprole,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+cyclaniliprole,sugarcane,registered_no_mrl,none,field_crop,insecticide,,True,
+cyclaniliprole,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+cyclobutrifluram,banana,registered_no_mrl,none,field_crop,insecticide,,True,
+cyclobutrifluram,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+cyclobutrifluram,cucumber,registered_no_mrl,none,field_crop,insecticide,,True,
+cyclobutrifluram,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+cyenopyrafen,apple,registered_no_mrl,none,field_crop,insecticide,,True,
+cyenopyrafen,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+cyenopyrafen,ornamental,,,non_food,insecticide,,True,
+cyenopyrafen,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+cyflumetofen,tea,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+cypermethrin,brinjal,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.2
+cypermethrin,cottonseed,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.01
+cypermethrin,cabbage,registered_with_mrl,crop,field_crop,insecticide,restricted,True,2.0
+cypermethrin,okra,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.5
+cypermethrin,wheat,registered_with_mrl,crop,field_crop,insecticide,restricted,True,2.0
+cypermethrin,sunflower,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.2
+dazomet,tobacco,,,non_food,insecticide,restricted,True,
+dazomet,tomato,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+dazomet,ornamental,,,non_food,insecticide,restricted,True,
+deltamethrin,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+deltamethrin,rice,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+deltamethrin,tea,registered_with_mrl,crop,field_crop,insecticide,,True,5.0
+deltamethrin,tomato,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+deltamethrin,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+deltamethrin,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+deltamethrin,onion,registered_no_mrl,none,field_crop,insecticide,,True,
+deltamethrin,wheat,registered_with_mrl,crop,stored_product,insecticide,,True,2.0
+deltamethrin,empty godowns,,,non_food,insecticide,,True,
+deltamethrin,public health,,,non_food,insecticide,,True,
+deltamethrin,groundnut,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+deltamethrin,mango,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+deltamethrin,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+deltamethrin,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+diafenthiuron,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+diafenthiuron,potato,registered_no_mrl,none,field_crop,insecticide,,True,
+diafenthiuron,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+diafenthiuron,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+diafenthiuron,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+diafenthiuron,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+diafenthiuron,cardamom,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+diafenthiuron,group:citrus,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+diafenthiuron,watermelon,registered_no_mrl,none,field_crop,insecticide,,True,
+diafenthiuron,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+diafenthiuron,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+diflubenzuron,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+dimethoate,pearl millet,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+dimethoate,cottonseed,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+dimethoate,cauliflower,registered_with_mrl,group,field_crop,insecticide,restricted,True,2.0
+dimethoate,maize,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+dimethoate,sorghum,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+dimethoate,castor,,,non_food,insecticide,restricted,True,
+dimethoate,mustard,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.01
+dimethoate,safflower,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+dimethoate,potato,registered_with_mrl,group,field_crop,insecticide,restricted,True,2.0
+dimethoate,okra,registered_with_mrl,group,field_crop,insecticide,restricted,True,2.0
+dimethoate,brinjal,registered_with_mrl,group,field_crop,insecticide,restricted,True,2.0
+dimethoate,ornamental,,,non_food,insecticide,restricted,True,
+dimpropyridaz,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+dimpropyridaz,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+dimpropyridaz,cucumber,registered_no_mrl,none,field_crop,insecticide,,True,
+dimpropyridaz,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+dimpropyridaz,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+dinotefuran,rice,registered_with_mrl,crop,field_crop,insecticide,,True,8.0
+dinotefuran,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+dinotefuran,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+emamectin benzoate,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+emamectin benzoate,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+emamectin benzoate,cabbage,registered_no_mrl,none,field_crop,insecticide,,True,
+emamectin benzoate,chilli,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+emamectin benzoate,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+emamectin benzoate,pigeon pea,registered_no_mrl,none,field_crop,insecticide,,True,
+emamectin benzoate,chickpea,registered_no_mrl,none,field_crop,insecticide,,True,
+emamectin benzoate,grape,registered_no_mrl,none,field_crop,insecticide,,True,
+emamectin benzoate,tea,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+emamectin benzoate,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+emamectin benzoate,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+ethion,tea,registered_with_mrl,crop,field_crop,insecticide,,True,5.0
+ethion,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+ethion,chilli,registered_with_mrl,group,field_crop,insecticide,,True,1.0
+ethion,chickpea,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+ethion,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+ethion,soybean,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+etofenprox,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+ethylene dichloride,group:food grains,registered_no_mrl,none,stored_product,insecticide,,True,
+carbon tetrachloride,group:food grains,registered_no_mrl,none,stored_product,insecticide,,True,
+etoxazole,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+etoxazole,tea,registered_with_mrl,crop,field_crop,insecticide,,True,15.0
+etoxazole,apple,registered_no_mrl,none,field_crop,insecticide,,True,
+fenazaquin,tea,registered_with_mrl,crop,field_crop,insecticide,,True,3.0
+fenazaquin,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+fenazaquin,apple,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+fenazaquin,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+fenazaquin,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+fenazaquin,tomato,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+fenmezoditiaz,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+fenobucarb,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+fenpropathrin,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,3.0
+fenpropathrin,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+fenpropathrin,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+fenpropathrin,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+fenpropathrin,tea,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+fenpropathrin,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+fenpyroximate,tea,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+fenpyroximate,chilli,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,1.0
+fenpyroximate,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+fenpyroximate,coconut,registered_no_mrl,none,field_crop,insecticide,,True,
+fenvalerate,cauliflower,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+fenvalerate,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+fenvalerate,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+fenvalerate,okra,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+fipronil,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.01
+fipronil,sugarcane,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+fipronil,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+fipronil,chilli,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.01
+fipronil,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+fipronil,building,,,non_food,insecticide,,True,
+fipronil,wheat,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+fipronil,grape,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+fipronil,onion,registered_with_mrl,crop,field_crop,insecticide,,True,0.04
+flocoumafen,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+flocoumafen,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+flocoumafen,coconut,registered_no_mrl,none,field_crop,insecticide,,True,
+flonicamid,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+flonicamid,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+flonicamid,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+flonicamid,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+flonicamid,mango,registered_no_mrl,none,field_crop,insecticide,,True,
+flonicamid,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+flonicamid,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+flonicamid,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+flonicamid,potato,registered_no_mrl,none,field_crop,insecticide,,True,
+flometoquin,cabbage,registered_no_mrl,none,field_crop,insecticide,,True,
+flometoquin,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+flubendiamide,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.1
+flubendiamide,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,1.5
+flubendiamide,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+flubendiamide,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,4.0
+flubendiamide,tomato,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,2.0
+flubendiamide,tea,registered_with_mrl,crop,field_crop,insecticide,,True,50.0
+flubendiamide,chilli,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.02
+flubendiamide,soybean,registered_with_mrl,crop,field_crop,insecticide,,True,0.07
+flubendiamide,groundnut,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+flubendiamide,black gram,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+flubendiamide,chickpea,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+flubendiamide,sugarcane,registered_no_mrl,none,field_crop,insecticide,,True,
+flubendiamide,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+flubendiamide,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+flubendiamide,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+flubendiamide,gherkin,registered_no_mrl,none,field_crop,insecticide,,True,
+flubendiamide,cardamom,registered_no_mrl,none,field_crop,insecticide,,True,
+fluensulfone,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+fluensulfone,cucumber,registered_no_mrl,none,field_crop,insecticide,,True,
+fluensulfone,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+fluensulfone,pomegranate,registered_no_mrl,none,field_crop,insecticide,,True,
+flufenoxuron,ornamental,,,non_food,insecticide,,True,
+diflovidazin,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+diflovidazin,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+fluopyram,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+fluopyram,cucumber,registered_no_mrl,none,field_crop,insecticide,,True,
+flupyradifurone,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.8
+flupyradifurone,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+flupyrimin,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+fluvalinate,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+fluxametamide,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+fluxametamide,cabbage,registered_no_mrl,none,field_crop,insecticide,,True,
+fluxametamide,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+fluxametamide,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+fluxametamide,pigeon pea,registered_no_mrl,none,field_crop,insecticide,,True,
+fluxametamide,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+gossyplure,cottonseed,,none,field_crop,bio_insecticide;insecticide,,True,
+hexythiazox,tea,registered_with_mrl,crop,field_crop,insecticide,,True,15.0
+hexythiazox,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+hexythiazox,apple,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+hexythiazox,grape,registered_no_mrl,none,field_crop,insecticide,,True,
+hexythiazox,ornamental,,,non_food,insecticide,,True,
+hexythiazox,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+hexythiazox,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+imidacloprid,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+imidacloprid,okra,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+imidacloprid,cucumber,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+imidacloprid,tomato,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+imidacloprid,potato,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,sunflower,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+imidacloprid,sorghum,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,pearl millet,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,soybean,registered_with_mrl,crop,field_crop,insecticide,,True,3.0
+imidacloprid,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,wheat,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+imidacloprid,pea,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,chickpea,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,black gram,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,cumin,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,groundnut,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,1.0
+imidacloprid,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+imidacloprid,sugarcane,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+imidacloprid,mustard,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,mango,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+imidacloprid,group:citrus,registered_with_mrl,member,field_crop,insecticide,,True,1.0
+imidacloprid,grape,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+imidacloprid,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+indoxacarb,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+indoxacarb,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,3.0
+indoxacarb,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+indoxacarb,tomato,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+indoxacarb,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+indoxacarb,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+indoxacarb,soybean,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+indoxacarb,chickpea,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+isocycloseram,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+isocycloseram,cabbage,registered_no_mrl,none,field_crop,insecticide,,True,
+isocycloseram,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+isocycloseram,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+isocycloseram,pigeon pea,registered_no_mrl,none,field_crop,insecticide,,True,
+isocycloseram,groundnut,registered_no_mrl,none,field_crop,insecticide,,True,
+isocycloseram,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+isocycloseram,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+isocycloseram,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+lambda-cyhalothrin,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+lambda-cyhalothrin,rice,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+lambda-cyhalothrin,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+lambda-cyhalothrin,okra,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+lambda-cyhalothrin,tomato,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+lambda-cyhalothrin,grape,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+lambda-cyhalothrin,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+lambda-cyhalothrin,soybean,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+lambda-cyhalothrin,pomegranate,registered_no_mrl,none,field_crop,insecticide,,True,
+lambda-cyhalothrin,cardamom,registered_no_mrl,none,field_crop,insecticide,,True,
+lambda-cyhalothrin,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+lambda-cyhalothrin,onion,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+lambda-cyhalothrin,chickpea,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+lambda-cyhalothrin,groundnut,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+lambda-cyhalothrin,mango,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+lufenuron,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+lufenuron,cauliflower,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+lufenuron,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+lufenuron,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+lufenuron,black gram,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+lufenuron,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+malathion,rice,registered_with_mrl,group,field_crop,insecticide,restricted,True,4.0
+malathion,cabbage,registered_with_mrl,group,field_crop,insecticide,restricted,True,3.0
+metaflumizone,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+metaldehyde,group:citrus,registered_no_mrl,none,field_crop,insecticide,,True,
+metaldehyde,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+metaldehyde,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+metaldehyde,group:vegetables,registered_no_mrl,none,field_crop,insecticide,,True,
+methoxyfenozide,groundnut,registered_no_mrl,none,field_crop,insecticide,,True,
+methoxyfenozide,sugarcane,registered_no_mrl,none,field_crop,insecticide,,True,
+methyl bromide,group:food grains,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+methyl bromide,group:dry fruits,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+methyl bromide,group:nuts,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+methyl bromide,group:spices,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+methyl bromide,group:oil seeds,registered_no_mrl,none,stored_product,insecticide,restricted,True,
+milbemectin,ornamental,,,non_food,insecticide,,True,
+milbemectin,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+monocrotophos,cottonseed,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.1
+nitenpyram,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+nitenpyram,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+novaluron,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+novaluron,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+novaluron,tomato,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+novaluron,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+novaluron,chickpea,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+oxydemeton-methyl,rice,registered_with_mrl,group,field_crop,insecticide,,True,0.02
+oxydemeton-methyl,maize,registered_with_mrl,group,field_crop,insecticide,,True,0.02
+oxydemeton-methyl,sorghum,registered_with_mrl,group,field_crop,insecticide,,True,0.02
+oxydemeton-methyl,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+oxydemeton-methyl,groundnut,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,mustard,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,sesame,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+oxydemeton-methyl,onion,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,potato,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,apple,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,banana,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,mango,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,peach,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,coffee,registered_no_mrl,none,field_crop,insecticide,,True,
+oxydemeton-methyl,tobacco,,,non_food,insecticide,,True,
+permethrin,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+phenthoate,sorghum,registered_with_mrl,group,field_crop,insecticide,,True,0.05
+phenthoate,safflower,registered_with_mrl,group,field_crop,insecticide,,True,0.03
+phenthoate,rice,registered_with_mrl,group,field_crop,insecticide,,True,0.05
+phenthoate,groundnut,registered_with_mrl,group,field_crop,insecticide,,True,0.03
+phosalone,barley,registered_no_mrl,none,field_crop,insecticide,,True,
+phosalone,sorghum,registered_no_mrl,none,field_crop,insecticide,,True,
+phosalone,jute,,,non_food,insecticide,,True,
+phosalone,brinjal,registered_with_mrl,group,field_crop,insecticide,,True,1.0
+phosalone,cabbage,registered_with_mrl,group,field_crop,insecticide,,True,1.0
+phosalone,tomato,registered_with_mrl,group,field_crop,insecticide,,True,1.0
+phosalone,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+phosmet,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+phosmet,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+phosmet,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+phosmet,apple,registered_no_mrl,none,field_crop,insecticide,,True,
+profenofos,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,3.0
+profenofos,soybean,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+profenofos,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+profenofos,onion,registered_no_mrl,none,field_crop,insecticide,,True,
+propargite,tea,registered_with_mrl,crop,field_crop,insecticide,,True,10.0
+propargite,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+propargite,apple,registered_with_mrl,crop,field_crop,insecticide,,True,3.0
+propargite,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+pymetrozine,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.01
+pymetrozine,mango,registered_no_mrl,none,field_crop,insecticide,,True,
+pyrifluquinazon,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+pyriproxyfen,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+pyriproxyfen,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+pyriproxyfen,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+pyriproxyfen,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+pyridaben,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+pyridaben,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+pyridaben,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+pyridaben,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+pyridaben,apple,registered_no_mrl,none,field_crop,insecticide,,True,
+pyridalyl,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+pyridalyl,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+pyridalyl,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+pyridalyl,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+quinalphos,chilli,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.2
+quinalphos,rice,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.01
+quinalphos,okra,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,cottonseed,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.05
+quinalphos,tomato,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,tea,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.01
+quinalphos,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.01
+quinalphos,groundnut,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,wheat,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,chickpea,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.05
+quinalphos,black gram,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,french bean,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,soybean,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.05
+quinalphos,mustard,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,sesame,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,cauliflower,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.1
+quinalphos,apple,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,banana,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,group:citrus,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.05
+quinalphos,pomegranate,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+quinalphos,safflower,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+spinetoram,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+spinetoram,soybean,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+spinetoram,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+spinetoram,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,chickpea,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,pigeon pea,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,grape,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,mango,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+spinosad,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+spinosad,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+spinosad,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+spinosad,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+spinosad,grape,registered_no_mrl,none,field_crop,insecticide,,True,
+spinosad,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+spinosad,cauliflower,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+spiromesifen,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+spiromesifen,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+spiromesifen,apple,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+spiromesifen,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+spiromesifen,tea,registered_with_mrl,crop,field_crop,insecticide,,True,70.0
+spiromesifen,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+spiromesifen,tomato,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+spirotetramat,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+spirotetramat,okra,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+spirotetramat,grape,registered_no_mrl,none,field_crop,insecticide,,True,
+spirotetramat,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+spirotetramat,group:citrus,registered_no_mrl,none,field_crop,insecticide,,True,
+spirotetramat,cabbage,registered_no_mrl,none,field_crop,insecticide,,True,
+sulfoxaflor,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+sulfoxaflor,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.4
+tebufenpyrad,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+tebufenpyrad,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+tetraniliprole,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+tetraniliprole,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+tetraniliprole,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+tetraniliprole,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+thiacloprid,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+thiacloprid,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+thiacloprid,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+thiacloprid,tea,registered_with_mrl,crop,field_crop,insecticide,,True,5.0
+thiacloprid,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+thiacloprid,soybean,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+thiacloprid,apple,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+thiocyclam hydrogen oxalate,rice,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+thiodicarb,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+thiodicarb,cottonseed,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+thiodicarb,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+thiodicarb,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+thiodicarb,black gram,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+thiodicarb,pigeon pea,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+thiamethoxam,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.02
+thiamethoxam,groundnut,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.05
+thiamethoxam,sugarcane,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+thiamethoxam,cottonseed,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.01
+thiamethoxam,sorghum,registered_no_mrl,none,field_crop,insecticide,,True,
+thiamethoxam,wheat,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.05
+thiamethoxam,soybean,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.05
+thiamethoxam,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+thiamethoxam,okra,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.5
+thiamethoxam,maize,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.05
+thiamethoxam,sunflower,registered_no_mrl,none,field_crop,insecticide,,True,
+thiamethoxam,tomato,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+thiamethoxam,mango,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+thiamethoxam,mustard,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+thiamethoxam,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+thiamethoxam,tea,registered_with_mrl,crop,field_crop,insecticide,,True,20.0
+thiamethoxam,potato,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.3
+thiamethoxam,group:citrus,registered_with_mrl,member,field_crop,insecticide,,True,0.5
+thiamethoxam,cumin,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+thiamethoxam,grape,registered_no_mrl,none,field_crop,insecticide,,True,
+tolfenpyrad,cabbage,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+tolfenpyrad,okra,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+tolfenpyrad,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+tolfenpyrad,cumin,registered_no_mrl,none,field_crop,insecticide,,True,
+tolfenpyrad,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+tolfenpyrad,mango,registered_no_mrl,none,field_crop,insecticide,,True,
+tolfenpyrad,onion,registered_no_mrl,none,field_crop,insecticide,,True,
+tolfenpyrad,pomegranate,registered_no_mrl,none,field_crop,insecticide,,True,
+triflumezopyrim,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+triflumezopyrim,mango,registered_no_mrl,none,field_crop,insecticide,,True,
+zinc phosphide,rodent control site,,,non_food,insecticide,,True,
+acephate,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+cypermethrin,maize,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+acephate,sugarcane,registered_no_mrl,none,field_crop,insecticide,,True,
+acetamiprid,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+acetamiprid,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+azoxystrobin,chilli,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,1.0
+azoxystrobin,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.03
+azoxystrobin,okra,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+tebuconazole,okra,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+beta-cyfluthrin,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+imidacloprid,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+beta-cyfluthrin,soybean,registered_with_mrl,crop,field_crop,insecticide,,True,0.03
+beta-cyfluthrin,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+beta-cyfluthrin,cucumber,registered_no_mrl,none,field_crop,insecticide,,True,
+beta-cyfluthrin,wheat,registered_no_mrl,none,field_crop,insecticide,,True,
+beta-cyfluthrin,cashew,registered_no_mrl,none,field_crop,insecticide,,True,
+imidacloprid,cashew,registered_no_mrl,none,field_crop,insecticide,,True,
+beta-cyfluthrin,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+bifenthrin,groundnut,registered_no_mrl,none,field_crop,insecticide,,True,
+acephate,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+cartap hydrochloride,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+fipronil,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+abamectin,chilli,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+emamectin benzoate,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+fipronil,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+emamectin benzoate,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+lambda-cyhalothrin,cabbage,registered_no_mrl,none,field_crop,insecticide,,True,
+lambda-cyhalothrin,black gram,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorantraniliprole,pomegranate,registered_no_mrl,none,field_crop,insecticide,,True,
+lambda-cyhalothrin,maize,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+chlorantraniliprole,grape,registered_no_mrl,none,field_crop,insecticide,,True,
+novaluron,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+novaluron,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+tebuconazole,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,1.5
+cypermethrin,rice,registered_with_mrl,crop,field_crop,insecticide,restricted,True,2.0
+chlorpyrifos,okra,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.2
+clothianidin,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+cyantraniliprole,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+lufenuron,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+lufenuron,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+lufenuron,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+quinalphos,brinjal,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+bifenthrin,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+dinotefuran,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+ethion,rice,registered_with_mrl,group,field_crop,insecticide,,True,0.03
+emamectin benzoate,cauliflower,registered_no_mrl,none,field_crop,insecticide,,True,
+lufenuron,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+lufenuron,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+permethrin,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+profenofos,maize,registered_no_mrl,none,field_crop,insecticide,,True,
+emamectin benzoate,green gram,registered_no_mrl,none,field_crop,insecticide,,True,
+thiamethoxam,green gram,registered_no_mrl,none,field_crop,insecticide,,True,
+cypermethrin,chilli,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+ethiprole,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+abamectin,tea,registered_no_mrl,none,field_crop,insecticide,,True,
+abamectin,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+bifenthrin,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+fenazaquin,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+deltamethrin,chickpea,registered_with_mrl,group,field_crop,insecticide,,True,2.0
+flubendiamide,cucumber,registered_no_mrl,none,field_crop,insecticide,,True,
+deltamethrin,cucumber,registered_no_mrl,none,field_crop,insecticide,,True,
+hexaconazole,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.02
+hexaconazole,groundnut,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.02
+hexaconazole,chilli,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.5
+hexaconazole,tomato,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+kresoxim-methyl,rice,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+kresoxim-methyl,tomato,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+fipronil,groundnut,registered_no_mrl,none,field_crop,insecticide,,True,
+fipronil,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+abamectin,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+bifenthrin,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+carboxin,wheat,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+thiram,wheat,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,1.0
+hexaconazole,wheat,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+isoprothiolane,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.1
+clothianidin,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+carbendazim,chilli,registered_with_mrl,group,field_crop,fungicide;insecticide,,True,0.5
+lufenuron,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+methoxyfenozide,chickpea,registered_no_mrl,none,field_crop,insecticide,,True,
+methoxyfenozide,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+methoxyfenozide,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+novaluron,pigeon pea,registered_no_mrl,none,field_crop,insecticide,,True,
+novaluron,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+novaluron,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+novaluron,black gram,registered_no_mrl,none,field_crop,insecticide,,True,
+indoxacarb,black gram,registered_no_mrl,none,field_crop,insecticide,,True,
+novaluron,groundnut,registered_no_mrl,none,field_crop,insecticide,,True,
+indoxacarb,groundnut,registered_no_mrl,none,field_crop,insecticide,,True,
+profenofos,sugarcane,registered_no_mrl,none,field_crop,insecticide,,True,
+cypermethrin,sugarcane,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+profenofos,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+phenthoate,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+profenofos,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+fenpyroximate,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+propargite,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+bifenthrin,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+propargite,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+pyraclostrobin,rice,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.02
+pyraclostrobin,chilli,registered_with_mrl,crop,field_crop,fungicide;insecticide,,True,0.05
+pyraclostrobin,groundnut,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+thiram,groundnut,registered_no_mrl,none,field_crop,fungicide;insecticide,,True,
+pyriproxyfen,soybean,registered_no_mrl,none,field_crop,insecticide,,True,
+pyriproxyfen,green gram,registered_no_mrl,none,field_crop,insecticide,,True,
+bifenthrin,green gram,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,cabbage,registered_no_mrl,none,field_crop,insecticide,,True,
+methoxyfenozide,cabbage,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,cauliflower,registered_no_mrl,none,field_crop,insecticide,,True,
+methoxyfenozide,cauliflower,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,black gram,registered_no_mrl,none,field_crop,insecticide,,True,
+methoxyfenozide,black gram,registered_no_mrl,none,field_crop,insecticide,,True,
+spirotetramat,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+spirotetramat,mango,registered_no_mrl,none,field_crop,insecticide,,True,
+spiropidion,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+spiropidion,cottonseed,registered_no_mrl,none,field_crop,insecticide,,True,
+tetraniliprole,sugarcane,registered_no_mrl,none,field_crop,insecticide,,True,
+tetraniliprole,okra,registered_no_mrl,none,field_crop,insecticide,,True,
+tetraniliprole,cabbage,registered_no_mrl,none,field_crop,insecticide,,True,
+tetraniliprole,chilli,registered_no_mrl,none,field_crop,insecticide,,True,
+tetraniliprole,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+spirotetramat,tomato,registered_no_mrl,none,field_crop,insecticide,,True,
+lambda-cyhalothrin,tea,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+lambda-cyhalothrin,group:citrus,registered_no_mrl,none,field_crop,insecticide,,True,
+tolfenpyrad,rice,registered_no_mrl,none,field_crop,insecticide,,True,
+tolfenpyrad,cauliflower,registered_no_mrl,none,field_crop,insecticide,,True,
+tolfenpyrad,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+triflumezopyrim,unresolved,,,non_food,insecticide,,True,
+spinetoram,unresolved,,,non_food,insecticide,,True,
+alpha-cypermethrin,public health,,,non_food,insecticide,,True,
+alpha-cypermethrin,household,,,non_food,insecticide,,True,
+bifenthrin,public health,,,non_food,insecticide,,True,
+chlorpyrifos-methyl,unresolved,,,non_food,insecticide,,True,
+cyfluthrin,public health/household,,,non_food,insecticide,,True,
+ddt,public health,,,non_food,insecticide,restricted,True,
+piperonyl butoxide,public health,,,non_food,insecticide,,False,
+deltamethrin,household,,,non_food,insecticide,,True,
+diflubenzuron,public health,,,non_food,insecticide,,True,
+fenitrothion,public health/household,,,non_food,insecticide,restricted,True,
+lambda-cyhalothrin,public health/household,,,non_food,insecticide,,True,
+lambda-cyhalothrin,unresolved,,,non_food,insecticide,,True,
+malathion,unresolved,,,non_food,insecticide,restricted,True,
+novaluron,clean water containers,,,non_food,insecticide,,True,
+novaluron,public health,,,non_food,insecticide,,True,
+pyriproxyfen,public health/household,,,non_food,insecticide,,True,
+pyriproxyfen,clean water containers,,,non_food,insecticide,,True,
+pyriproxyfen,public health,,,non_food,insecticide,,True,
+pirimiphos-methyl,public health/household,,,non_food,insecticide,,True,
+spinosad,public health,,,non_food,insecticide,,True,
+spinosad,clean water containers,,,non_food,insecticide,,True,
+temephos,public health/household,,,non_food,insecticide,,True,
+alpha-cypermethrin,public health/household,,,non_food,insecticide,,True,
+allethrin,household,,,non_food,insecticide,,True,
+bifenthrin,household,,,non_food,insecticide,,True,
+bifenthrin,public health/household,,,non_food,insecticide,,True,
+acetamiprid,public health/household,,,non_food,insecticide,,True,
+clothianidin,public health/household,,,non_food,insecticide,,True,
+chlorpyrifos,household,,,non_food,insecticide,restricted,True,
+cyphenothrin,unresolved,,,non_food,insecticide,,True,
+cyphenothrin,public health/household,,,non_food,insecticide,,True,
+cypermethrin,household,,,non_food,insecticide,restricted,True,
+cyfluthrin,household,,,non_food,insecticide,,True,
+transfluthrin,household,,,non_food,insecticide,,True,
+deltamethrin,public health/household,,,non_food,insecticide,,True,
+deltamethrin,group:food grains,registered_with_mrl,crop,stored_product,insecticide,,True,2.0
+diflubenzuron,public health/household,,,non_food,insecticide,,True,
+diflubenzuron,building,,,non_food,insecticide,,True,
+dinotefuran,household,,,non_food,insecticide,,True,
+allethrin,public health/household,,,non_food,insecticide,,True,
+bioallethrin,public health/household,,,non_food,insecticide,,True,
+bioallethrin,household,,,non_food,insecticide,,True,
+permethrin,household,,,non_food,insecticide,,True,
+imiprothrin,household,,,non_food,insecticide,,True,
+d-allethrin,public health/household,,,non_food,insecticide,,False,
+fipronil,household,,,non_food,insecticide,,True,
+cyphenothrin,household,,,non_food,insecticide,,True,
+imidacloprid,unresolved,,,non_food,insecticide,,True,
+imidacloprid,public health/household,,,non_food,insecticide,,True,
+imidacloprid,household,,,non_food,insecticide,,True,
+beta-cyfluthrin,public health/household,,,non_food,insecticide,,True,
+imidacloprid,public health,,,non_food,insecticide,,True,
+beta-cyfluthrin,public health,,,non_food,insecticide,,True,
+lambda-cyhalothrin,household,,,non_food,insecticide,,True,
+malathion,household,,,non_food,insecticide,restricted,True,
+metofluthrin,household,,,non_food,insecticide,,True,
+propetamphos,household,,,non_food,insecticide,,True,
+propoxur,household,,,non_food,insecticide,,True,
+propoxur,public health/household,,,non_food,insecticide,,True,
+pirimiphos-methyl,household,,,non_food,insecticide,,True,
+pyrethrins,household,,,non_food,insecticide,,True,
+prallethrin,household,,,non_food,insecticide,,True,
+prallethrin,public health/household,,,non_food,insecticide,,True,
+s-bioallethrin,household,,,non_food,insecticide,,True,
+thiamethoxam,public health/household,,,non_food,insecticide,,True,
+zinc phosphide,household,,,non_food,insecticide,,True,
+zinc phosphide,unresolved,,,non_food,insecticide,,True,
+amisulbrom,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+amisulbrom,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,grape,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+azoxystrobin,mango,registered_with_mrl,crop,field_crop,fungicide,,True,0.7
+azoxystrobin,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+azoxystrobin,potato,registered_with_mrl,crop,field_crop,fungicide,,True,7.0
+azoxystrobin,cucumber,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+azoxystrobin,cumin,registered_with_mrl,crop,field_crop,fungicide,,True,0.03
+azoxystrobin,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+aureofungin,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+aureofungin,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+aureofungin,group:citrus,registered_no_mrl,none,field_crop,fungicide,,True,
+aureofungin,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+aureofungin,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+bitertanol,groundnut,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+bitertanol,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+bupirimate,ornamental,,,non_food,fungicide,,True,
+bupirimate,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+bupirimate,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+bupirimate,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+bupirimate,watermelon,registered_no_mrl,none,field_crop,fungicide,,True,
+captan,chilli,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+captan,potato,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+captan,apple,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+captan,cherry,registered_with_mrl,crop,field_crop,fungicide,,True,25.0
+captan,grape,registered_with_mrl,crop,field_crop,fungicide,,True,25.0
+captan,tomato,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+captan,cabbage,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+captan,cauliflower,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+captan,brinjal,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+captan,bean,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+captan,group:citrus,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+captan,ornamental,,,non_food,fungicide,,True,
+captan,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.3
+carbendazim,rice,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+carbendazim,grape,registered_with_mrl,crop,field_crop,fungicide,,True,3.0
+carbendazim,mango,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+carbendazim,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+carbendazim,barley,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+carbendazim,cassava,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+carbendazim,cottonseed,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+carbendazim,jute,,,non_food,fungicide,,True,
+carbendazim,groundnut,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+carbendazim,sugar beet,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+carbendazim,pea,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+carbendazim,cluster bean,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+carbendazim,cucurbits,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+carbendazim,brinjal,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+carbendazim,apple,registered_with_mrl,group,field_crop,fungicide,,True,5.0
+carbendazim,walnut,registered_with_mrl,group,field_crop,fungicide,,True,0.1
+carbendazim,ornamental,,,non_food,fungicide,,True,
+carbendazim,ber,registered_with_mrl,group,field_crop,fungicide,,True,5.0
+carbendazim,green gram,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+carbendazim,cowpea,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+carbendazim,tobacco,,,non_food,fungicide,,True,
+carboxin,barley,registered_no_mrl,none,field_crop,fungicide,,True,
+carboxin,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+carpropamid,rice,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+chlorothalonil,groundnut,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+chlorothalonil,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+chlorothalonil,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,cauliflower,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,watermelon,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,group:citrus,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,betel leaf,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,banana,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,coffee,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,tobacco,,,non_food,fungicide,,True,
+copper oxychloride,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,coconut,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,cardamom,registered_no_mrl,none,field_crop,fungicide,,True,
+copper hydroxide,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+copper hydroxide,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+copper hydroxide,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+copper hydroxide,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+copper hydroxide,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+copper hydroxide,tea,registered_no_mrl,none,field_crop,fungicide,,True,
+copper hydroxide,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+cyflufenamid,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+cyflufenamid,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+cyflufenamid,black gram,registered_no_mrl,none,field_crop,fungicide,,True,
+cymoxanil,grape,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+cyazofamid,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+cyazofamid,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+cyazofamid,grape,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+cyclobutrifluram,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+cyclobutrifluram,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+difenoconazole,apple,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+difenoconazole,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+difenoconazole,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+difenoconazole,cumin,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,pomegranate,registered_with_mrl,crop,field_crop,fungicide,,True,0.8
+difenoconazole,grape,registered_with_mrl,crop,field_crop,fungicide,,True,3.0
+difenoconazole,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+dimethomorph,grape,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+dimethomorph,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+dinocap,mango,registered_with_mrl,crop,field_crop,fungicide,banned,False,0.1
+dinocap,ornamental,,,non_food,fungicide,banned,False,
+dithianon,apple,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+dodine,apple,registered_with_mrl,crop,field_crop,fungicide,,True,5.0
+edifenphos,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+ethaboxam,potato,registered_no_mrl,none,field_crop,fungicide,,False,
+ethaboxam,grape,registered_no_mrl,none,field_crop,fungicide,,False,
+fludioxonil,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+fludioxonil,group:citrus,registered_no_mrl,none,field_crop,fungicide,,True,
+fludioxonil,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+fluoxapiprolin,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+fluoxapiprolin,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+fluoxapiprolin,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+flusilazole,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+flusilazole,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+fluxapyroxad,sorghum,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+flutriafol,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+hexaconazole,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+hexaconazole,grape,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+hexaconazole,apple,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+hexaconazole,mango,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+hexaconazole,soybean,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+hexaconazole,tea,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+hexaconazole,coffee,registered_no_mrl,none,field_crop,fungicide,,True,
+iprodione,mustard,registered_with_mrl,crop,field_crop,fungicide,,True,0.5
+iprodione,rice,registered_with_mrl,crop,field_crop,fungicide,,True,10.0
+iprodione,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,5.0
+iprodione,grape,registered_with_mrl,crop,field_crop,fungicide,,True,10.0
+kasugamycin,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+kasugamycin,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+kasugamycin,cabbage,registered_no_mrl,none,field_crop,fungicide,,True,
+kasugamycin,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+kasugamycin,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+iprobenfos,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+iprobenfos,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+iprobenfos,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+iprobenfos,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+iprobenfos,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+iprobenfos,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+iprobenfos,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+kresoxim-methyl,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+kresoxim-methyl,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,0.15
+kresoxim-methyl,soybean,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+kresoxim-methyl,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+kresoxim-methyl,cottonseed,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+kresoxim-methyl,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+kresoxim-methyl,maize,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+kresoxim-methyl,tea,registered_no_mrl,none,field_crop,fungicide,,True,
+kresoxim-methyl,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+lime sulfur,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+lime sulfur,cherry,registered_no_mrl,none,field_crop,fungicide,,True,
+lime sulfur,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+lime sulfur,pear,registered_no_mrl,none,field_crop,fungicide,,True,
+lime sulfur,plum,registered_no_mrl,none,field_crop,fungicide,,True,
+lime sulfur,ornamental,,,non_food,fungicide,,True,
+lime sulfur,bean,registered_no_mrl,none,field_crop,fungicide,,True,
+lime sulfur,peach,registered_no_mrl,none,field_crop,fungicide,,True,
+mancozeb,tomato,registered_no_mrl,none,field_crop,fungicide,restricted,True,
+mancozeb,potato,registered_with_mrl,crop,field_crop,fungicide,restricted,True,0.2
+mancozeb,apple,registered_with_mrl,group,field_crop,fungicide,restricted,True,3.0
+mancozeb,wheat,registered_with_mrl,crop,field_crop,fungicide,restricted,True,1.0
+mancozeb,maize,registered_with_mrl,group,field_crop,fungicide,restricted,True,0.2
+mancozeb,rice,registered_with_mrl,crop,field_crop,fungicide,restricted,True,0.5
+mancozeb,sorghum,registered_with_mrl,group,field_crop,fungicide,restricted,True,0.2
+mancozeb,chilli,registered_with_mrl,crop,field_crop,fungicide,restricted,True,1.0
+mancozeb,cauliflower,registered_with_mrl,crop,field_crop,fungicide,restricted,True,0.02
+mancozeb,groundnut,registered_with_mrl,crop,field_crop,fungicide,restricted,True,0.1
+mancozeb,grape,registered_with_mrl,crop,field_crop,fungicide,restricted,True,5.0
+mancozeb,guava,registered_with_mrl,group,field_crop,fungicide,restricted,True,3.0
+mancozeb,banana,registered_with_mrl,group,field_crop,fungicide,restricted,True,3.0
+mancozeb,cumin,registered_with_mrl,crop,field_crop,fungicide,restricted,True,10.0
+mandipropamid,grape,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+mandipropamid,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+mandipropamid,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,0.3
+mandipropamid,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+mandipropamid,watermelon,registered_no_mrl,none,field_crop,fungicide,,True,
+mandipropamid,bitter gourd,registered_no_mrl,none,field_crop,fungicide,,True,
+meptyldinocap,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+meptyldinocap,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+meptyldinocap,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+meptyldinocap,pea,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl-m,maize,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl-m,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+metalaxyl-m,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,0.5
+metalaxyl-m,pearl millet,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl-m,sorghum,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl-m,sunflower,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl-m,mustard,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+metalaxyl-m,ginger,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl,maize,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+metalaxyl,pearl millet,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+metalaxyl,sorghum,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+metalaxyl,sunflower,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl,mustard,registered_no_mrl,none,field_crop,fungicide,,True,
+metiram,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,5.0
+metiram,groundnut,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+metiram,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+metiram,grape,registered_with_mrl,crop,field_crop,fungicide,,True,5.0
+metiram,rice,registered_with_mrl,group,field_crop,fungicide,,True,0.2
+metiram,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+metiram,apple,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+metiram,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+metiram,pomegranate,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+metiram,black gram,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+metiram,cottonseed,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+metiram,onion,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+metiram,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+metiram,cucumber,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+metrafenone,grape,registered_with_mrl,crop,field_crop,fungicide,,True,5.0
+metrafenone,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+metrafenone,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+metrafenone,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+metrafenone,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+myclobutanil,apple,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+myclobutanil,grape,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+myclobutanil,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+oxathiapiprolin,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+oxathiapiprolin,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+penconazole,grape,registered_with_mrl,crop,field_crop,fungicide,,True,0.4
+penconazole,apple,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+penconazole,mango,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+penconazole,black gram,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+penconazole,green gram,registered_no_mrl,none,field_crop,fungicide,,True,
+penflufen,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+penflufen,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+pencycuron,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+pencycuron,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+picarbutrazox,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+picarbutrazox,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+picarbutrazox,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+picoxystrobin,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+picoxystrobin,grape,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+picoxystrobin,soybean,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+picoxystrobin,cumin,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+polyoxorim-zinc,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+polyoxorim-zinc,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+polyoxorim-zinc,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+prochloraz,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+propiconazole,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+propiconazole,rice,registered_with_mrl,crop,field_crop,fungicide;pgr,,True,0.05
+propiconazole,groundnut,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+propiconazole,tea,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+propiconazole,soybean,registered_with_mrl,crop,field_crop,fungicide,,True,0.07
+propiconazole,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+propineb,apple,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+propineb,pomegranate,registered_with_mrl,crop,field_crop,fungicide,,True,0.5
+propineb,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+propineb,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+propineb,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+propineb,grape,registered_with_mrl,crop,field_crop,fungicide,,True,0.5
+propineb,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+propineb,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+pyraclostrobin,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,0.3
+pyraclostrobin,soybean,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+pyraclostrobin,cottonseed,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+pyraclostrobin,maize,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+pyraclostrobin,banana,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+pyriofenone,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+pyriofenone,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+streptomycin,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+tetracycline,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+streptomycin,bean,registered_no_mrl,none,field_crop,fungicide,,True,
+tetracycline,bean,registered_no_mrl,none,field_crop,fungicide,,True,
+streptomycin,group:citrus,registered_no_mrl,none,field_crop,fungicide,,True,
+tetracycline,group:citrus,registered_no_mrl,none,field_crop,fungicide,,True,
+streptomycin,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+tetracycline,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+streptomycin,tobacco,,,non_food,fungicide,,True,
+tetracycline,tobacco,,,non_food,fungicide,,True,
+streptomycin,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+tetracycline,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+streptomycin,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+tetracycline,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+streptomycin,tea,registered_no_mrl,none,field_crop,fungicide,,True,
+tetracycline,tea,registered_no_mrl,none,field_crop,fungicide,,True,
+streptomycin,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+tetracycline,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+streptomycin,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+tetracycline,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,bean,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,cumin,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,poppy,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,pea,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,ornamental,,,non_food,fungicide,,True,
+sulfur,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,cowpea,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,green gram,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,black gram,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,sorghum,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,okra,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,group:citrus,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,cluster bean,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,wheat,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,rubber,,,non_food,fungicide,,True,
+sulfur,coriander,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,tobacco,,,non_food,fungicide,,True,
+tebuconazole,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.15
+tebuconazole,groundnut,registered_with_mrl,crop,field_crop,fungicide,,True,0.15
+tebuconazole,chickpea,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,0.4
+tebuconazole,onion,registered_with_mrl,crop,field_crop,fungicide,,True,0.15
+tebuconazole,soybean,registered_with_mrl,crop,field_crop,fungicide,,True,0.15
+tebuconazole,black gram,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+tebuconazole,cumin,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,cabbage,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+tebuconazole,grape,registered_with_mrl,crop,field_crop,fungicide,,True,6.0
+tebuconazole,coffee,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,apple,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+tebuconazole,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+tebuconazole,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,mango,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+tetraconazole,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+tetraconazole,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+tetraconazole,watermelon,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+tetraconazole,tea,registered_no_mrl,none,field_crop,fungicide,,True,
+tetraconazole,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+tetraconazole,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+thifluzamide,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+thifluzamide,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+thifluzamide,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,papaya,registered_with_mrl,crop,field_crop,fungicide,,True,7.0
+thiophanate-methyl,apple,registered_with_mrl,crop,field_crop,fungicide,,True,5.0
+thiophanate-methyl,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,bottle gourd,registered_with_mrl,crop,field_crop,fungicide,,True,0.4
+thiophanate-methyl,grape,registered_with_mrl,crop,field_crop,fungicide,,True,3.0
+thiophanate-methyl,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+thiram,maize,registered_with_mrl,group,field_crop,fungicide,,True,0.2
+thiram,barley,registered_with_mrl,group,field_crop,fungicide,,True,0.2
+thiram,sorghum,registered_with_mrl,group,field_crop,fungicide,,True,0.2
+thiram,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+thiram,rice,registered_with_mrl,group,field_crop,fungicide,,True,0.2
+thiram,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+triadimefon,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.5
+triadimefon,pea,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+triadimefon,grape,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+copper sulfate tribasic,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate tribasic,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate tribasic,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate tribasic,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+tricyclazole,rice,registered_with_mrl,crop,field_crop,fungicide,,True,3.0
+triflumizole,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+validamycin,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+zineb,sorghum,registered_with_mrl,group,field_crop,fungicide,,True,0.2
+zineb,rice,registered_with_mrl,group,field_crop,fungicide,,True,0.2
+zineb,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+zineb,maize,registered_with_mrl,group,field_crop,fungicide,,True,0.2
+zineb,finger millet,registered_with_mrl,group,field_crop,fungicide,,True,0.2
+zineb,tobacco,,,non_food,fungicide,,True,
+zineb,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+zineb,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+zineb,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+zineb,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+zineb,brinjal,registered_no_mrl,none,field_crop,fungicide,,True,
+zineb,cucurbits,registered_no_mrl,none,field_crop,fungicide,,True,
+zineb,cauliflower,registered_no_mrl,none,field_crop,fungicide,,True,
+zineb,cumin,registered_no_mrl,none,field_crop,fungicide,,True,
+zineb,apple,registered_with_mrl,group,field_crop,fungicide,,True,3.0
+zineb,group:citrus,registered_with_mrl,group,field_crop,fungicide,,True,3.0
+zineb,cherry,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+zineb,grape,registered_with_mrl,group,field_crop,fungicide,,True,3.0
+zineb,guava,registered_with_mrl,group,field_crop,fungicide,,True,3.0
+ziram,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+ziram,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+ziram,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+ziram,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+zoxamide,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+boscalid,grape,registered_with_mrl,crop,field_crop,fungicide,,True,5.0
+boscalid,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+boscalid,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+carbendazim,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,watermelon,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,cauliflower,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+cyproconazole,wheat,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,maize,registered_with_mrl,crop,field_crop,fungicide,,True,0.03
+cyproconazole,maize,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,banana,registered_no_mrl,none,field_crop,fungicide,,True,
+cyproconazole,banana,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,black gram,registered_no_mrl,none,field_crop,fungicide,,True,
+cyproconazole,black gram,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+cyproconazole,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+cyproconazole,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+cyproconazole,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+cyproconazole,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+ametoctradin,grape,registered_with_mrl,crop,field_crop,fungicide,,True,6.0
+ametoctradin,cucumber,registered_with_mrl,crop,field_crop,fungicide,,True,0.4
+dimethomorph,cucumber,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+ametoctradin,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+ametoctradin,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,0.3
+dimethomorph,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+metalaxyl,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+difenoconazole,maize,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+difenoconazole,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,turmeric,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,turmeric,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,onion,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+azoxystrobin,sugarcane,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,sugarcane,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,black gram,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,coffee,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,coffee,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,banana,registered_no_mrl,none,field_crop,fungicide,,True,
+epoxiconazole,rice,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+epoxiconazole,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+mancozeb,onion,registered_with_mrl,crop,field_crop,fungicide,restricted,True,4.0
+mancozeb,soybean,registered_no_mrl,none,field_crop,fungicide,restricted,True,
+mancozeb,pomegranate,registered_with_mrl,group,field_crop,fungicide,restricted,True,3.0
+mancozeb,black gram,registered_with_mrl,group,field_crop,fungicide,restricted,True,0.2
+cyproconazole,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+mancozeb,cucumber,registered_with_mrl,crop,field_crop,fungicide,restricted,True,0.4
+tebuconazole,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+azoxystrobin,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+prochloraz,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+prochloraz,black gram,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,maize,registered_no_mrl,none,field_crop,fungicide,,True,
+propiconazole,banana,registered_no_mrl,none,field_crop,fungicide,,True,
+benalaxyl-m,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+benalaxyl,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+pyraclostrobin,grape,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+boscalid,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+pyraclostrobin,apple,registered_with_mrl,crop,field_crop,fungicide,,True,0.5
+boscalid,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+pyraclostrobin,onion,registered_with_mrl,crop,field_crop,fungicide,,True,1.5
+captan,black gram,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+hexaconazole,black gram,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+captan,cumin,registered_no_mrl,none,field_crop,fungicide,,True,
+hexaconazole,cumin,registered_no_mrl,none,field_crop,fungicide,,True,
+captan,pomegranate,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+hexaconazole,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+carbendazim,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+carbendazim,tea,registered_with_mrl,crop,field_crop,fungicide,,True,0.5
+mancozeb,tea,registered_with_mrl,crop,field_crop,fungicide,restricted,True,3.0
+mancozeb,mango,registered_with_mrl,crop,field_crop,fungicide,restricted,True,2.0
+carbendazim,maize,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+mancozeb,cottonseed,registered_no_mrl,none,field_crop,fungicide,restricted,True,
+carbendazim,mandarin,registered_with_mrl,group,field_crop,fungicide,,True,5.0
+mancozeb,mandarin,registered_with_mrl,group,field_crop,fungicide,restricted,True,3.0
+mancozeb,pea,registered_with_mrl,group,field_crop,fungicide,restricted,True,0.2
+carbendazim,black gram,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+carbendazim,chickpea,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+mancozeb,chickpea,registered_with_mrl,group,field_crop,fungicide,restricted,True,0.2
+carbendazim,onion,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+flusilazole,groundnut,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+flusilazole,apple,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+carboxin,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+thiram,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+carboxin,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+carboxin,pigeon pea,registered_no_mrl,none,field_crop,fungicide,,True,
+thiram,pigeon pea,registered_with_mrl,group,field_crop,fungicide,,True,0.2
+carboxin,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,ornamental,,,non_food,fungicide,,True,
+difenoconazole,ornamental,,,non_food,fungicide,,True,
+cymoxanil,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+metalaxyl,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+copper sulfate,group:citrus,registered_no_mrl,none,field_crop,fungicide,,True,
+mancozeb,group:citrus,registered_with_mrl,crop,field_crop,fungicide,restricted,True,0.05
+cymoxanil,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+cymoxanil,cucumber,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+cymoxanil,group:citrus,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+pyraclostrobin,cucumber,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+pyraclostrobin,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+famoxadone,grape,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+famoxadone,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+famoxadone,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+famoxadone,gherkin,registered_with_mrl,crop,field_crop,fungicide,,True,0.3
+cymoxanil,gherkin,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+fenamidone,grape,registered_with_mrl,crop,field_crop,fungicide,,True,0.6
+fosetyl-aluminium,grape,registered_with_mrl,crop,field_crop,fungicide,,True,10.0
+fenamidone,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+fenamidone,gherkin,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+mancozeb,gherkin,registered_with_mrl,crop,field_crop,fungicide,restricted,True,0.1
+fluindapyr,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopicolide,grape,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+fluopicolide,cardamom,registered_no_mrl,none,field_crop,fungicide,,True,
+fosetyl-aluminium,cardamom,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+fluopicolide,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+propamocarb hydrochloride,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopicolide,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+propamocarb hydrochloride,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopicolide,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+propamocarb hydrochloride,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopicolide,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopyram,grape,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+fluopyram,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopyram,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopyram,apple,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopyram,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopyram,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopyram,kidney bean,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,kidney bean,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopyram,ornamental,,,non_food,fungicide,,True,
+tebuconazole,ornamental,,,non_food,fungicide,,True,
+fluopyram,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,0.4
+trifloxystrobin,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+fluopyram,okra,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,okra,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,apple,registered_with_mrl,crop,field_crop,fungicide,,True,0.7
+trifloxystrobin,grape,registered_with_mrl,crop,field_crop,fungicide,,True,3.0
+fluoxapiprolin,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,grape,registered_with_mrl,crop,field_crop,fungicide,,True,3.0
+fluxapyroxad,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,rice,registered_with_mrl,crop,field_crop,fungicide,,True,5.0
+fluxapyroxad,apple,registered_with_mrl,crop,field_crop,fungicide,,True,0.9
+fluxapyroxad,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+pyraclostrobin,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,coffee,registered_no_mrl,none,field_crop,fungicide,,True,
+pyraclostrobin,coffee,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+fluxapyroxad,maize,registered_no_mrl,none,field_crop,fungicide,,True,
+fluxapyroxad,wheat,registered_no_mrl,none,field_crop,fungicide,,True,
+pyraclostrobin,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+fluxapyroxad,cumin,registered_no_mrl,none,field_crop,fungicide,,True,
+pyraclostrobin,cumin,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+fluxapyroxad,banana,registered_no_mrl,none,field_crop,fungicide,,True,
+zineb,tea,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+hexaconazole,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+zineb,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+hexaconazole,maize,registered_no_mrl,none,field_crop,fungicide,,True,
+zineb,mango,registered_with_mrl,group,field_crop,fungicide,,True,3.0
+inpyrfluxam,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+ipconazole,maize,registered_no_mrl,none,field_crop,fungicide,,False,
+ipconazole,groundnut,registered_no_mrl,none,field_crop,fungicide,,False,
+metalaxyl,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+ipconazole,cottonseed,registered_no_mrl,none,field_crop,fungicide,,False,
+metalaxyl,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+ipconazole,soybean,registered_no_mrl,none,field_crop,fungicide,,False,
+metalaxyl,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+ipflufenoquin,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+iprovalicarb,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+iprovalicarb,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+iprovalicarb,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+iprovalicarb,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+iprovalicarb,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+isopyrazam,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+kasugamycin,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+kasugamycin,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+copper oxychloride,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+kresoxim-methyl,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+kresoxim-methyl,cumin,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,cumin,registered_no_mrl,none,field_crop,fungicide,,True,
+mefentrifluconazole,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+mefentrifluconazole,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+mefentrifluconazole,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+mefentrifluconazole,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+mefentrifluconazole,maize,registered_no_mrl,none,field_crop,fungicide,,True,
+mefentrifluconazole,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+mefentrifluconazole,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl-m,grape,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+metalaxyl-m,potato,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+metalaxyl-m,black pepper,registered_with_mrl,crop,field_crop,fungicide,,True,0.5
+mancozeb,black pepper,registered_with_mrl,crop,field_crop,fungicide,restricted,True,2.0
+mancozeb,mustard,registered_with_mrl,crop,field_crop,fungicide,restricted,True,0.1
+metalaxyl-m,pomegranate,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl-m,group:citrus,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,group:citrus,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,ginger,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl-m,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+chlorothalonil,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+metalaxyl,tobacco,,,non_food,fungicide,,True,
+mancozeb,tobacco,,,non_food,fungicide,restricted,True,
+metalaxyl,black pepper,registered_no_mrl,none,field_crop,fungicide,,True,
+mancozeb,pearl millet,registered_with_mrl,group,field_crop,fungicide,restricted,True,0.2
+pyraclostrobin,pomegranate,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+pyraclostrobin,black gram,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+metiram,cumin,registered_with_mrl,crop,field_crop,fungicide,,True,10.0
+metiram,green gram,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+pyraclostrobin,green gram,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+metiram,banana,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+metiram,bitter gourd,registered_no_mrl,none,field_crop,fungicide,,True,
+pyraclostrobin,bitter gourd,registered_no_mrl,none,field_crop,fungicide,,True,
+oxathiapiprolin,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+oxathiapiprolin,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+oxathiapiprolin,black pepper,registered_no_mrl,none,field_crop,fungicide,,True,
+oxathiapiprolin,group:citrus,registered_no_mrl,none,field_crop,fungicide,,True,
+penflufen,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+penflufen,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+penflufen,chickpea,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,chickpea,registered_no_mrl,none,field_crop,fungicide,,True,
+picoxystrobin,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+picoxystrobin,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+picoxystrobin,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+picoxystrobin,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+propiconazole,onion,registered_no_mrl,none,field_crop,fungicide,,True,
+picoxystrobin,maize,registered_no_mrl,none,field_crop,fungicide,,True,
+propiconazole,maize,registered_no_mrl,none,field_crop,fungicide,,True,
+picoxystrobin,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+picoxystrobin,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+tricyclazole,chilli,registered_with_mrl,crop,field_crop,fungicide,,True,0.3
+prochloraz,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+prochloraz,chickpea,registered_no_mrl,none,field_crop,fungicide,,True,
+tricyclazole,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+propiconazole,black gram,registered_no_mrl,none,field_crop,fungicide,,True,
+propiconazole,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+difenoconazole,mango,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.03
+pydiflumetofen,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+pydiflumetofen,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+pydiflumetofen,wheat,registered_no_mrl,none,field_crop,fungicide,,True,
+pydiflumetofen,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+pydiflumetofen,chilli,registered_no_mrl,none,field_crop,fungicide,,True,
+pydiflumetofen,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+pydiflumetofen,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+epoxiconazole,groundnut,registered_no_mrl,none,field_crop,fungicide,,True,
+epoxiconazole,soybean,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+epoxiconazole,coffee,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+epoxiconazole,cumin,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+epoxiconazole,maize,registered_with_mrl,crop,field_crop,fungicide,,True,0.01
+epoxiconazole,banana,registered_no_mrl,none,field_crop,fungicide,,True,
+sedaxane,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+sedaxane,maize,registered_no_mrl,none,field_crop,fungicide,,True,
+fludioxonil,maize,registered_no_mrl,none,field_crop,fungicide,,True,
+sedaxane,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+fludioxonil,cottonseed,registered_no_mrl,none,field_crop,fungicide,,True,
+sedaxane,wheat,registered_no_mrl,none,field_crop,fungicide,,True,
+fludioxonil,wheat,registered_no_mrl,none,field_crop,fungicide,,True,
+sedaxane,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+fludioxonil,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+sedaxane,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+fludioxonil,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+sedaxane,chickpea,registered_no_mrl,none,field_crop,fungicide,,True,
+fludioxonil,chickpea,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,rice,registered_no_mrl,none,field_crop,fungicide,,True,
+sulfur,soybean,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,tomato,registered_with_mrl,crop,field_crop,fungicide,,True,1.0
+trifloxystrobin,wheat,registered_with_mrl,crop,field_crop,fungicide,,True,0.2
+trifloxystrobin,mango,registered_with_mrl,crop,field_crop,fungicide,,True,0.4
+trifloxystrobin,cumin,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,coffee,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,brinjal,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,brinjal,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,maize,registered_with_mrl,crop,field_crop,fungicide,,True,0.05
+trifloxystrobin,maize,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+tebuconazole,pea,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,pea,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,tea,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,tea,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,cottonseed,registered_with_mrl,crop,field_crop,fungicide,,True,2.0
+trifloxystrobin,cottonseed,registered_with_mrl,crop,field_crop,fungicide,,True,0.02
+tebuconazole,banana,registered_with_mrl,crop,field_crop,fungicide,,True,1.5
+trifloxystrobin,banana,registered_with_mrl,crop,field_crop,fungicide,,True,0.1
+trifloxystrobin,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,garlic,registered_no_mrl,none,field_crop,fungicide,,True,
+pyraclostrobin,garlic,registered_no_mrl,none,field_crop,fungicide,,True,
+thiophanate-methyl,okra,registered_no_mrl,none,field_crop,fungicide,,True,
+mepiquat chloride,rice,registered_no_mrl,none,field_crop,fungicide;pgr,,True,
+triticonazole,wheat,registered_no_mrl,none,field_crop,fungicide,,True,
+valifenalate,tomato,registered_no_mrl,none,field_crop,fungicide,,True,
+valifenalate,potato,registered_no_mrl,none,field_crop,fungicide,,True,
+valifenalate,grape,registered_no_mrl,none,field_crop,fungicide,,True,
+valifenalate,cucumber,registered_no_mrl,none,field_crop,fungicide,,True,
+ametryn,sugarcane,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+anilofos,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+atrazine,maize,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+atrazine,sugarcane,registered_with_mrl,crop,field_crop,herbicide,,True,0.25
+azimsulfuron,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+beflubutamid,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+bensulfuron-methyl,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+bentazone,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+bentazone,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+bispyribac-sodium,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+butachlor,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+bixlozone,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+carfentrazone-ethyl,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+carfentrazone-ethyl,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+chlorimuron-ethyl,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+chlorimuron-ethyl,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+cinmethylin,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+clodinafop-propargyl,green gram,registered_no_mrl,none,field_crop,herbicide,,True,
+clodinafop-propargyl,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+clethodim,soybean,registered_no_mrl,none,field_crop,herbicide,,True,
+clethodim,cottonseed,registered_no_mrl,none,field_crop,herbicide,,True,
+clethodim,onion,registered_no_mrl,none,field_crop,herbicide,,True,
+clomazone,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+clomazone,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+clomazone,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+cyhalofop-butyl,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.5
+"2,4-d",sorghum,registered_with_mrl,group,field_crop,herbicide,,True,0.01
+"2,4-d",maize,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+"2,4-d",wheat,registered_with_mrl,crop,field_crop,herbicide,,True,2.0
+"2,4-d",sugarcane,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+"2,4-d",potato,registered_with_mrl,crop,field_crop,herbicide,,True,0.2
+"2,4-d",tea,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+"2,4-d",aquatic weeds,,,non_food,herbicide,,True,
+"2,4-d",grape,registered_with_mrl,group,field_crop,herbicide,,True,2.0
+"2,4-d",group:citrus,registered_with_mrl,group,field_crop,herbicide,,True,2.0
+"2,4-d",non-crop area,,,non_food,herbicide,,True,
+"2,4-d",rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+dicamba,maize,registered_no_mrl,none,field_crop,herbicide,,True,
+dicamba,wheat,registered_no_mrl,none,field_crop,herbicide,,True,
+diclofop-methyl,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+diuron,cottonseed,registered_with_mrl,crop,field_crop,herbicide,,True,1.0
+diuron,banana,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+diuron,rubber,,,non_food,herbicide,,True,
+diuron,maize,registered_with_mrl,crop,field_crop,herbicide,,True,0.5
+diuron,sweet orange,registered_with_mrl,crop,field_crop,herbicide,,True,1.0
+diuron,sugarcane,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+diuron,grape,registered_with_mrl,crop,field_crop,herbicide,,True,1.0
+diclosulam,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+diclosulam,groundnut,registered_no_mrl,none,field_crop,herbicide,,True,
+ethalfluralin,cottonseed,registered_no_mrl,none,field_crop,herbicide,,True,
+ethalfluralin,potato,registered_no_mrl,none,field_crop,herbicide,,True,
+ethalfluralin,soybean,registered_no_mrl,none,field_crop,herbicide,,True,
+ethoxysulfuron,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+ethoxysulfuron,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+fenoxaprop-p-ethyl,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+fenoxaprop-p-ethyl,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+fenoxaprop-p-ethyl,black gram,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+fenoxaprop-p-ethyl,cottonseed,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+fenoxaprop-p-ethyl,onion,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+fenoxaprop-p-ethyl,groundnut,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+fenoxaprop-p-ethyl,jute,,,non_food,herbicide,,True,
+fenoxaprop-p-ethyl,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+flazasulfuron,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+florpyrauxifen-benzyl,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+fluazifop-p-butyl,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+fluazifop-p-butyl,cottonseed,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+fluazifop-p-butyl,groundnut,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+flucetosulfuron,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+fluchloralin,cottonseed,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+fluchloralin,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+flufenacet,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+flumioxazin,soybean,registered_no_mrl,none,field_crop,herbicide,,True,
+flumioxazin,wheat,registered_no_mrl,none,field_crop,herbicide,,True,
+flumioxazin,groundnut,registered_no_mrl,none,field_crop,herbicide,,True,
+flumioxazin,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+flumioxazin,chickpea,registered_no_mrl,none,field_crop,herbicide,,True,
+fluroxypyr-meptyl,onion,registered_no_mrl,none,field_crop,herbicide,,True,
+fluthiacet-methyl,soybean,registered_no_mrl,none,field_crop,herbicide,,True,
+glufosinate-ammonium,tea,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+glufosinate-ammonium,cottonseed,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+glufosinate-ammonium,non-crop area,,,non_food,herbicide,,True,
+glufosinate-ammonium,grape,registered_no_mrl,none,field_crop,herbicide,,True,
+glyphosate,non-crop area,,,non_food,herbicide,,True,
+glyphosate,tea,registered_with_mrl,crop,field_crop,herbicide,,True,1.0
+glyphosate,grape,registered_no_mrl,none,field_crop,herbicide,,True,
+halosulfuron-methyl,sugarcane,registered_with_mrl,crop,field_crop,herbicide,,True,0.03
+halosulfuron-methyl,maize,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+halosulfuron-methyl,bottle gourd,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+haloxyfop-p-methyl,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,2.0
+haloxyfop-p-methyl,onion,registered_no_mrl,none,field_crop,herbicide,,True,
+haloxyfop-p-methyl,black gram,registered_no_mrl,none,field_crop,herbicide,,True,
+haloxyfop-p-methyl,mint,registered_no_mrl,none,field_crop,herbicide,,True,
+haloxyfop-p-methyl,cottonseed,registered_no_mrl,none,field_crop,herbicide,,True,
+imazethapyr,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.03
+imazethapyr,groundnut,registered_no_mrl,none,field_crop,herbicide,,True,
+imazethapyr,black gram,registered_no_mrl,none,field_crop,herbicide,,True,
+imazethapyr,green gram,registered_no_mrl,none,field_crop,herbicide,,True,
+imazethapyr,pigeon pea,registered_no_mrl,none,field_crop,herbicide,,True,
+imazethapyr,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+imazethapyr,wheat,registered_no_mrl,none,field_crop,herbicide,,True,
+ipfencarbazone,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+isoproturon,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+mcpa,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+mcpa,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.2
+metamifop,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+metazosulfuron,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+mesotrione,maize,registered_no_mrl,none,field_crop,herbicide,,True,
+mesotrione,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+metamitron,sugar beet,registered_no_mrl,none,field_crop,herbicide,,True,
+methabenzthiazuron,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.5
+metolachlor,soybean,registered_no_mrl,none,field_crop,herbicide,,True,
+metolachlor,cottonseed,registered_no_mrl,none,field_crop,herbicide,,True,
+metolachlor,maize,registered_no_mrl,none,field_crop,herbicide,,True,
+metribuzin,soybean,registered_no_mrl,none,field_crop,herbicide,,True,
+metribuzin,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.03
+metribuzin,sugarcane,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+metribuzin,potato,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+metribuzin,tomato,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+metsulfuron-methyl,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+metsulfuron-methyl,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+metsulfuron-methyl,sugarcane,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+orthosulfamuron,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+oxadiargyl,sunflower,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+oxadiargyl,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+oxadiargyl,cabbage,registered_no_mrl,none,field_crop,herbicide,,True,
+oxadiargyl,cumin,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+oxadiargyl,mustard,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+oxadiazon,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.03
+oxyfluorfen,rice,registered_with_mrl,crop,field_crop,herbicide,restricted,True,0.05
+oxyfluorfen,onion,registered_with_mrl,crop,field_crop,herbicide,restricted,True,0.05
+oxyfluorfen,tea,registered_with_mrl,crop,field_crop,herbicide,restricted,True,0.2
+oxyfluorfen,mint,registered_with_mrl,crop,field_crop,herbicide,restricted,True,0.01
+paraquat,tea,registered_with_mrl,crop,field_crop,herbicide,banned,True,0.2
+paraquat,potato,registered_with_mrl,crop,field_crop,herbicide,banned,True,0.2
+paraquat,cottonseed,registered_with_mrl,crop,field_crop,herbicide,banned,True,2.0
+paraquat,rubber,,,non_food,herbicide,banned,True,
+paraquat,coffee,registered_no_mrl,none,field_crop,herbicide,banned,True,
+paraquat,rice,registered_with_mrl,group,field_crop,herbicide,banned,True,0.1
+paraquat,wheat,registered_with_mrl,group,field_crop,herbicide,banned,True,0.1
+paraquat,maize,registered_with_mrl,group,field_crop,herbicide,banned,True,0.1
+paraquat,grape,registered_with_mrl,group,field_crop,herbicide,banned,True,0.05
+paraquat,apple,registered_with_mrl,group,field_crop,herbicide,banned,True,0.05
+paraquat,aquatic weeds,,,non_food,herbicide,banned,True,
+pendimethalin,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+pendimethalin,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+pendimethalin,cottonseed,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+pendimethalin,soybean,registered_no_mrl,none,field_crop,herbicide,,True,
+pendimethalin,pigeon pea,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+pendimethalin,chilli,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+pendimethalin,onion,registered_with_mrl,crop,field_crop,herbicide,,True,0.4
+pendimethalin,groundnut,registered_no_mrl,none,field_crop,herbicide,,True,
+pendimethalin,mustard,registered_no_mrl,none,field_crop,herbicide,,True,
+pendimethalin,cumin,registered_no_mrl,none,field_crop,herbicide,,True,
+pendimethalin,chickpea,registered_no_mrl,none,field_crop,herbicide,,True,
+pinoxaden,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.7
+penoxsulam,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+pretilachlor,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+propaquizafop,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+propaquizafop,black gram,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+propaquizafop,onion,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+propaquizafop,jute,,,non_food,herbicide,,True,
+propaquizafop,cottonseed,registered_no_mrl,none,field_crop,herbicide,,True,
+propaquizafop,groundnut,registered_no_mrl,none,field_crop,herbicide,,True,
+propaquizafop,tomato,registered_no_mrl,none,field_crop,herbicide,,True,
+propaquizafop,cluster bean,registered_no_mrl,none,field_crop,herbicide,,True,
+propaquizafop,chickpea,registered_no_mrl,none,field_crop,herbicide,,True,
+propaquizafop,chilli,registered_no_mrl,none,field_crop,herbicide,,True,
+propaquizafop,sesame,registered_no_mrl,none,field_crop,herbicide,,True,
+propanil,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+pyrazosulfuron-ethyl,rice,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+pyribenzoxim,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+pyrithiobac-sodium,cottonseed,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+pyroxasulfone,wheat,registered_no_mrl,none,field_crop,herbicide,,True,
+pyroxasulfone,maize,registered_no_mrl,none,field_crop,herbicide,,True,
+pyroxasulfone,soybean,registered_no_mrl,none,field_crop,herbicide,,True,
+pyraflufen-ethyl,cottonseed,registered_no_mrl,none,field_crop,herbicide,,True,
+quinclorac,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+quizalofop-ethyl,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+quizalofop-ethyl,cottonseed,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+quizalofop-ethyl,groundnut,registered_with_mrl,crop,field_crop,herbicide,,True,0.1
+quizalofop-ethyl,black gram,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+quizalofop-ethyl,onion,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+quizalofop-p-tefuryl,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+saflufenacil,non-crop area,,,non_food,herbicide,,True,
+saflufenacil,tea,registered_no_mrl,none,field_crop,herbicide,,True,
+sulfentrazone,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.2
+sulfentrazone,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+sulfentrazone,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+sulfosulfuron,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+tembotrione,maize,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+tembotrione,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+tolpyralate,maize,registered_no_mrl,none,field_crop,herbicide,,False,
+topramezone,maize,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+tri-allate,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+triasulfuron,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+triasulfuron,tea,registered_no_mrl,none,field_crop,herbicide,,True,
+triafamone,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+trifloxysulfuron-sodium,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+aclonifen,wheat,registered_no_mrl,none,field_crop,herbicide,,True,
+diflufenican,wheat,registered_no_mrl,none,field_crop,herbicide,,True,
+bixlozone,wheat,registered_no_mrl,none,field_crop,herbicide,,True,
+carfentrazone-ethyl,tea,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+carfentrazone-ethyl,non-crop area,,,non_food,herbicide,,True,
+clodinafop-propargyl,onion,registered_no_mrl,none,field_crop,herbicide,,True,
+pyrazosulfuron-ethyl,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+chlorimuron-ethyl,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+diuron,non-crop area,,,non_food,herbicide,,True,
+oxyfluorfen,non-crop area,,,non_food,herbicide,restricted,True,
+fluroxypyr-meptyl,wheat,registered_no_mrl,none,field_crop,herbicide,,True,
+fomesafen,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+fomesafen,groundnut,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+fomesafen,black gram,registered_no_mrl,none,field_crop,herbicide,,True,
+fomesafen,green gram,registered_no_mrl,none,field_crop,herbicide,,True,
+propaquizafop,green gram,registered_no_mrl,none,field_crop,herbicide,,True,
+clodinafop-propargyl,soybean,registered_with_mrl,crop,field_crop,herbicide,,True,0.05
+metolachlor,non-crop area,,,non_food,herbicide,,True,
+metolachlor,grape,registered_no_mrl,none,field_crop,herbicide,,True,
+halauxifen-methyl,wheat,registered_no_mrl,none,field_crop,herbicide,,True,
+florasulam,wheat,registered_no_mrl,none,field_crop,herbicide,,True,
+hexazinone,sugarcane,registered_with_mrl,crop,field_crop,herbicide,,True,0.02
+indaziflam,tea,registered_no_mrl,none,field_crop,herbicide,,True,
+indaziflam,grape,registered_no_mrl,none,field_crop,herbicide,,True,
+imazamox,soybean,registered_no_mrl,none,field_crop,herbicide,,True,
+imazamox,groundnut,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+imazethapyr,cluster bean,registered_no_mrl,none,field_crop,herbicide,,True,
+imazamox,cluster bean,registered_no_mrl,none,field_crop,herbicide,,True,
+imazamox,pigeon pea,registered_no_mrl,none,field_crop,herbicide,,True,
+imazapic,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+imazapyr,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+imazapic,mustard,registered_no_mrl,none,field_crop,herbicide,,True,
+imazapyr,mustard,registered_no_mrl,none,field_crop,herbicide,,True,
+imazosulfuron,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+mesosulfuron-methyl,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+iodosulfuron-methyl-sodium,wheat,registered_with_mrl,crop,field_crop,herbicide,,True,0.01
+metamifop,groundnut,registered_no_mrl,none,field_crop,herbicide,,True,
+metamifop,soybean,registered_no_mrl,none,field_crop,herbicide,,True,
+oxyfluorfen,cottonseed,registered_no_mrl,none,field_crop,herbicide,restricted,True,
+clodinafop-propargyl,potato,registered_no_mrl,none,field_crop,herbicide,,True,
+clodinafop-propargyl,tomato,registered_no_mrl,none,field_crop,herbicide,,True,
+paraquat,non-crop area,,,non_food,herbicide,banned,True,
+metribuzin,pigeon pea,registered_no_mrl,none,field_crop,herbicide,,True,
+pendimethalin,potato,registered_no_mrl,none,field_crop,herbicide,,True,
+pendimethalin,tomato,registered_no_mrl,none,field_crop,herbicide,,True,
+propyrisulfuron,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+pyriftalid,rice,registered_no_mrl,none,field_crop,herbicide,,True,
+pyrithiobac-sodium,non-crop area,,,non_food,herbicide,,True,
+pyroxasulfone,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+diclosulam,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+saflufenacil,maize,registered_no_mrl,none,field_crop,herbicide,,True,
+dimethenamid-p,maize,registered_no_mrl,none,field_crop,herbicide,,True,
+clodinafop-propargyl,black gram,registered_no_mrl,none,field_crop,herbicide,,True,
+haloxyfop-p-methyl,green gram,registered_no_mrl,none,field_crop,herbicide,,True,
+haloxyfop-p-methyl,groundnut,registered_no_mrl,none,field_crop,herbicide,,True,
+clodinafop-propargyl,groundnut,registered_no_mrl,none,field_crop,herbicide,,True,
+topramezone,sugarcane,registered_no_mrl,none,field_crop,herbicide,,True,
+1-naphthylacetic acid,tomato,registered_with_mrl,crop,field_crop,pgr,,True,0.1
+1-naphthylacetic acid,chilli,registered_with_mrl,crop,field_crop,pgr,,True,0.2
+1-naphthylacetic acid,mango,registered_with_mrl,crop,field_crop,pgr,,True,0.05
+1-naphthylacetic acid,grape,registered_with_mrl,crop,field_crop,pgr,,True,0.05
+1-naphthylacetic acid,pineapple,registered_with_mrl,crop,field_crop,pgr,,True,0.5
+1-naphthylacetic acid,cottonseed,registered_with_mrl,crop,field_crop,pgr,,True,0.05
+chlormequat chloride,cottonseed,registered_with_mrl,crop,field_crop,pgr,,True,1.0
+chlormequat chloride,brinjal,registered_with_mrl,crop,field_crop,pgr,,True,0.1
+chlormequat chloride,potato,registered_with_mrl,crop,field_crop,pgr,,True,0.1
+chlormequat chloride,grape,registered_with_mrl,crop,field_crop,pgr,,True,0.05
+chlorpropham,potato,registered_with_mrl,crop,field_crop,pgr,,True,30.0
+ethephon,rubber,,,non_food,pgr,,True,
+ethephon,mango,registered_with_mrl,crop,field_crop,pgr,,True,2.0
+ethephon,pineapple,registered_with_mrl,crop,field_crop,pgr,,True,2.0
+ethephon,coffee,registered_with_mrl,crop,field_crop,pgr,,True,0.1
+ethephon,tomato,registered_with_mrl,crop,field_crop,pgr,,True,2.0
+ethephon,pomegranate,registered_with_mrl,crop,field_crop,pgr,,True,0.05
+ethephon,grape,registered_no_mrl,none,field_crop,pgr,,True,
+ethephon,banana,registered_no_mrl,none,field_crop,pgr,,True,
+forchlorfenuron,grape,registered_with_mrl,crop,field_crop,pgr,,True,0.01
+forchlorfenuron,pigeon pea,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,grapefruit,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,cherry,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,grape,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,brinjal,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,rice,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,sugarcane,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,cottonseed,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,groundnut,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,banana,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,tomato,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,potato,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,cabbage,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,cauliflower,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,onion,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,okra,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,tea,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,sericulture mulberry,,,non_food,pgr,,True,
+gibberellic acid,wheat,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,maize,registered_no_mrl,none,field_crop,pgr,,True,
+gibberellic acid,apple,registered_no_mrl,none,field_crop,pgr,,True,
+cyanamide,grape,registered_with_mrl,crop,field_crop,pgr,,True,0.01
+cyanamide,sugarcane,registered_with_mrl,crop,field_crop,pgr,,True,0.03
+cyanamide,apple,registered_no_mrl,none,field_crop,pgr,,True,
+mepiquat chloride,potato,registered_with_mrl,crop,field_crop,pgr,,True,0.1
+mepiquat chloride,cottonseed,registered_with_mrl,crop,field_crop,pgr,,True,0.5
+mepiquat chloride,groundnut,registered_no_mrl,none,field_crop,pgr,,True,
+mepiquat chloride,chickpea,registered_no_mrl,none,field_crop,pgr,,True,
+mepiquat chloride,soybean,registered_no_mrl,none,field_crop,pgr,,True,
+mepiquat chloride,brinjal,registered_no_mrl,none,field_crop,pgr,,True,
+mepiquat chloride,onion,registered_no_mrl,none,field_crop,pgr,,True,
+mepiquat chloride,wheat,registered_no_mrl,none,field_crop,pgr,,True,
+mepiquat chloride,cumin,registered_no_mrl,none,field_crop,pgr,,True,
+mepiquat chloride,okra,registered_no_mrl,none,field_crop,pgr,,True,
+nitrobenzene,tomato,registered_no_mrl,none,field_crop,pgr,,True,
+nitrobenzene,rice,registered_no_mrl,none,field_crop,pgr,,True,
+1-methylcyclopropene,apple,registered_no_mrl,none,field_crop,pgr,,True,
+paclobutrazol,mango,registered_with_mrl,crop,field_crop,pgr,,True,0.01
+paclobutrazol,pomegranate,registered_no_mrl,none,field_crop,pgr,,True,
+paclobutrazol,apple,registered_no_mrl,none,field_crop,pgr,,True,
+paclobutrazol,cottonseed,registered_no_mrl,none,field_crop,pgr,,True,
+paclobutrazol,groundnut,registered_no_mrl,none,field_crop,pgr,,True,
+paclobutrazol,pigeon pea,registered_no_mrl,none,field_crop,pgr,,True,
+paclobutrazol,soybean,registered_no_mrl,none,field_crop,pgr,,True,
+prohexadione-calcium,apple,registered_with_mrl,crop,field_crop,pgr,,True,0.01
+sodium p-nitrophenolate,cottonseed,registered_with_mrl,crop,field_crop,pgr,,True,0.5
+sodium p-nitrophenolate,tomato,registered_with_mrl,crop,field_crop,pgr,,True,0.3
+triacontanol,cottonseed,registered_no_mrl,none,field_crop,pgr,,True,
+triacontanol,rice,registered_no_mrl,none,field_crop,pgr,,True,
+triacontanol,chilli,registered_no_mrl,none,field_crop,pgr,,True,
+triacontanol,tomato,registered_no_mrl,none,field_crop,pgr,,True,
+triacontanol,groundnut,registered_no_mrl,none,field_crop,pgr,,True,
+triacontanol,potato,registered_no_mrl,none,field_crop,pgr,,True,
+triacontanol,tea,registered_no_mrl,none,field_crop,pgr,,True,
+cyclanilide,cottonseed,registered_no_mrl,none,field_crop,pgr,,True,
+6-benzyladenine,apple,registered_no_mrl,none,field_crop,pgr,,True,
+paclobutrazol,rice,registered_no_mrl,none,field_crop,pgr,,True,
+azadirachtin,cottonseed,,none,field_crop,bio_insecticide,,True,
+azadirachtin,rice,,none,field_crop,bio_insecticide,,True,
+azadirachtin,tea,,none,field_crop,bio_insecticide,,True,
+azadirachtin,tomato,,none,field_crop,bio_insecticide,,True,
+azadirachtin,brinjal,,none,field_crop,bio_insecticide,,True,
+azadirachtin,chickpea,,none,field_crop,bio_insecticide,,True,
+azadirachtin,pigeon pea,,none,field_crop,bio_insecticide,,True,
+azadirachtin,okra,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+azadirachtin,cabbage,,none,field_crop,bio_insecticide,,True,
+azadirachtin,jute,,,non_food,bio_insecticide,,True,
+azadirachtin,tobacco,,,non_food,bio_insecticide,,True,
+azadirachtin,cauliflower,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. galleriae,cabbage,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. galleriae,cauliflower,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. galleriae,tomato,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. galleriae,okra,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. galleriae,chilli,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. galleriae,cottonseed,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. galleriae,rice,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,cottonseed,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,rice,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,chickpea,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,pigeon pea,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,soybean,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,tobacco,,,non_food,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,castor,,,non_food,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,teak,,,non_food,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,cabbage,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,tea,,none,field_crop,bio_insecticide,,True,
+bacillus thuringiensis var. kurstaki,cauliflower,,none,field_crop,bio_insecticide,,True,
+bacillus firmus,tomato,,none,field_crop,bio_insecticide,,True,
+beauveria bassiana,cottonseed,,none,field_crop,bio_insecticide,,True,
+beauveria bassiana,rice,,none,field_crop,bio_insecticide,,True,
+beauveria bassiana,cabbage,,none,field_crop,bio_insecticide,,True,
+beauveria bassiana,chickpea,,none,field_crop,bio_insecticide,,True,
+beauveria bassiana,okra,,none,field_crop,bio_insecticide,,True,
+beauveria bassiana,tomato,,none,field_crop,bio_insecticide,,True,
+beauveria bassiana,maize,,none,field_crop,bio_insecticide,,True,
+lecanicillium lecanii,brinjal,,none,field_crop,bio_insecticide,,True,
+isaria fumosorosea,coconut,,none,field_crop,bio_insecticide,,True,
+metarhizium anisopliae,brinjal,,none,field_crop,bio_insecticide,,True,
+metarhizium anisopliae,rice,,none,field_crop,bio_insecticide,,True,
+metarhizium anisopliae,chickpea,,none,field_crop,bio_insecticide,,True,
+metarhizium anisopliae,okra,,none,field_crop,bio_insecticide,,True,
+metarhizium anisopliae,potato,,none,field_crop,bio_insecticide,,True,
+pseudomonas fluorescens,tomato,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+pseudomonas fluorescens,brinjal,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+pseudomonas fluorescens,carrot,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+pseudomonas fluorescens,okra,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+trichoderma harzianum,tomato,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+trichoderma harzianum,brinjal,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+trichoderma harzianum,carrot,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+trichoderma harzianum,okra,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+trichoderma harzianum,ornamental,,,non_food,bio_insecticide,,True,
+trichoderma harzianum,banana,,none,field_crop,bio_insecticide,,True,
+trichoderma harzianum,acid lime,,none,field_crop,bio_insecticide,,True,
+trichoderma harzianum,papaya,,none,field_crop,bio_insecticide,,True,
+trichoderma viride,tomato,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+trichoderma viride,brinjal,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+trichoderma viride,carrot,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+trichoderma viride,okra,,none,field_crop,bio_fungicide;bio_insecticide,,True,
+verticillium chlamydosporium,tomato,,none,field_crop,bio_insecticide,,True,
+verticillium chlamydosporium,brinjal,,none,field_crop,bio_insecticide,,True,
+verticillium chlamydosporium,carrot,,none,field_crop,bio_insecticide,,True,
+verticillium chlamydosporium,okra,,none,field_crop,bio_insecticide,,True,
+lecanicillium lecanii,cottonseed,,none,field_crop,bio_insecticide,,True,
+lecanicillium lecanii,group:citrus,,none,field_crop,bio_insecticide,,True,
+lecanicillium lecanii,tomato,,none,field_crop,bio_insecticide,,True,
+lecanicillium lecanii,onion,,none,field_crop,bio_insecticide,,True,
+lecanicillium lecanii,cabbage,,none,field_crop,bio_insecticide,,True,
+lecanicillium lecanii,rice,,none,field_crop,bio_insecticide,,True,
+helicoverpa armigera nucleopolyhedrovirus,cottonseed,,none,field_crop,bio_insecticide,,True,
+helicoverpa armigera nucleopolyhedrovirus,tomato,,none,field_crop,bio_insecticide,,True,
+helicoverpa armigera nucleopolyhedrovirus,pigeon pea,,none,field_crop,bio_insecticide,,True,
+helicoverpa armigera nucleopolyhedrovirus,chickpea,,none,field_crop,bio_insecticide,,True,
+spodoptera litura nucleopolyhedrovirus,tobacco,,,non_food,bio_insecticide,,True,
+paecilomyces lilacinus,brinjal,,none,field_crop,bio_insecticide,,False,
+paecilomyces lilacinus,chilli,,none,field_crop,bio_insecticide,,False,
+paecilomyces lilacinus,cucumber,,none,field_crop,bio_insecticide,,False,
+paecilomyces lilacinus,tomato,,none,field_crop,bio_insecticide,,False,
+azadirachtin,public health,,,non_food,bio_insecticide,,True,
+bacillus thuringiensis var. israelensis,public health,,,non_food,bio_insecticide,,True,
+bacillus thuringiensis var. israelensis,mosquito breeding habitat,,,non_food,bio_insecticide,,True,
+bacillus thuringiensis var. israelensis,unresolved,,,non_food,bio_insecticide,,True,
+bacillus sphaericus,public health,,,non_food,bio_insecticide,,True,
+ampelomyces quisqualis,okra,,none,field_crop,bio_fungicide,,True,
+ampelomyces quisqualis,cucumber,,none,field_crop,bio_fungicide,,True,
+ampelomyces quisqualis,grape,,none,field_crop,bio_fungicide,,True,
+ampelomyces quisqualis,chilli,,none,field_crop,bio_fungicide,,True,
+cymbopogon,chilli,,none,field_crop,bio_fungicide,,False,
+pseudomonas fluorescens,wheat,,none,field_crop,bio_fungicide,,True,
+bacillus subtilis,cucumber,,none,field_crop,bio_fungicide,,True,
+bacillus subtilis,banana,,none,field_crop,bio_fungicide,,True,
+bacillus subtilis,tomato,,none,field_crop,bio_fungicide,,True,
+pseudomonas fluorescens,rice,,none,field_crop,bio_fungicide,,True,
+bacillus subtilis,rice,,none,field_crop,bio_fungicide,,True,
+bacillus subtilis,grape,,none,field_crop,bio_fungicide,,True,
+pseudomonas fluorescens,groundnut,,none,field_crop,bio_fungicide,,True,
+pseudomonas fluorescens,chilli,,none,field_crop,bio_fungicide,,True,
+pseudomonas fluorescens,cottonseed,,none,field_crop,bio_fungicide,,True,
+trichoderma harzianum,cardamom,,none,field_crop,bio_fungicide,,True,
+trichoderma harzianum,chickpea,,none,field_crop,bio_fungicide,,True,
+trichoderma harzianum,maize,,none,field_crop,bio_fungicide,,True,
+trichoderma reesei,banana,,none,field_crop,bio_fungicide,,False,
+trichoderma reesei,cumin,,none,field_crop,bio_fungicide,,False,
+trichoderma viride,pigeon pea,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,cowpea,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,green gram,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,black gram,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,chilli,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,groundnut,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,wheat,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,chickpea,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,rice,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,cauliflower,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,cabbage,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,sunflower,,none,field_crop,bio_fungicide,,True,
+trichoderma harzianum,rice,,none,field_crop,bio_fungicide,,True,
+trichoderma viride,pea,,none,field_crop,bio_fungicide,,True,
+methamidophos,rice,mrl_not_registered,,field_crop,,,False,1.0
+methamidophos,safflower,mrl_not_registered,,field_crop,,,False,2.0
+methamidophos,cottonseed,mrl_not_registered,,field_crop,,,False,2.0
+alachlor,cottonseed,mrl_not_registered,,field_crop,,banned,False,0.05
+alachlor,groundnut,mrl_not_registered,,field_crop,,banned,False,0.05
+alachlor,maize,mrl_not_registered,,field_crop,,banned,False,0.1
+alachlor,soybean,mrl_not_registered,,field_crop,,banned,False,0.1
+alpha-cypermethrin,pineapple,mrl_not_registered,,field_crop,,,True,0.5
+benomyl,mango,mrl_not_registered,,field_crop,,banned,False,2.0
+carbendazim,banana,mrl_not_registered,,field_crop,,,True,1.0
+benomyl,banana,mrl_not_registered,,field_crop,,banned,False,1.0
+benomyl,cottonseed,mrl_not_registered,,field_crop,,banned,False,0.1
+benomyl,groundnut,mrl_not_registered,,field_crop,,banned,False,0.1
+benomyl,sugar beet,mrl_not_registered,,field_crop,,banned,False,0.1
+beta-cyfluthrin,okra,mrl_not_registered,,field_crop,,,True,0.01
+bitertanol,tea,mrl_not_registered,,field_crop,,,True,0.05
+bitertanol,apple,mrl_not_registered,,field_crop,,,True,0.4
+captan,melon,mrl_not_registered,,field_crop,,,True,10.0
+carbaryl,sesame,mrl_not_registered,,field_crop,,banned,False,0.05
+carbaryl,wheat,mrl_not_registered,,field_crop,,banned,False,2.0
+carbaryl,maize,mrl_not_registered,,field_crop,,banned,False,0.02
+carbaryl,okra,mrl_not_registered,,field_crop,,banned,False,10.0
+carbaryl,group:leafy vegetables,mrl_not_registered,,field_crop,,banned,False,10.0
+carbaryl,potato,mrl_not_registered,,field_crop,,banned,False,0.2
+carbaryl,cottonseed,mrl_not_registered,,field_crop,,banned,False,1.0
+carbaryl,rice,mrl_not_registered,,field_crop,,banned,False,2.5
+carbaryl,chilli,mrl_not_registered,,field_crop,,banned,False,5.0
+carbaryl,mandarin,mrl_not_registered,,field_crop,,banned,False,15.0
+chlorimuron-ethyl,wheat,mrl_not_registered,,field_crop,,,True,0.05
+chlorpyrifos,tea,mrl_not_registered,,field_crop,,restricted,True,2.0
+chlorpyrifos,wheat,mrl_not_registered,,field_crop,,restricted,True,0.5
+chlorpyrifos,strawberry,mrl_not_registered,,field_crop,,restricted,True,0.03
+chlorpyrifos,plum,mrl_not_registered,,field_crop,,restricted,True,0.5
+chlorpyrifos,potato,mrl_not_registered,,field_crop,,restricted,True,2.0
+chlorpyrifos,cauliflower,mrl_not_registered,,field_crop,,restricted,True,1.0
+copper oxychloride,areca nut,mrl_not_registered,,field_crop,,,True,
+copper oxychloride,black pepper,mrl_not_registered,,field_crop,,,True,
+copper sulfate,coffee,mrl_not_registered,,field_crop,,,True,
+copper sulfate,cardamom,mrl_not_registered,,field_crop,,,True,
+copper sulfate,coconut,mrl_not_registered,,field_crop,,,True,
+copper sulfate,guava,mrl_not_registered,,field_crop,,,True,
+copper sulfate,papaya,mrl_not_registered,,field_crop,,,True,
+copper sulfate,pea,mrl_not_registered,,field_crop,,,True,
+cuprous oxide,rice,mrl_not_registered,,field_crop,,,True,
+cuprous oxide,potato,mrl_not_registered,,field_crop,,,True,
+cuprous oxide,areca nut,mrl_not_registered,,field_crop,,,True,
+cuprous oxide,chilli,mrl_not_registered,,field_crop,,,True,
+cuprous oxide,group:citrus,mrl_not_registered,,field_crop,,,True,
+cuprous oxide,coffee,mrl_not_registered,,field_crop,,,True,
+cuprous oxide,grape,mrl_not_registered,,field_crop,,,True,
+dichlorvos,wheat,mrl_not_registered,,field_crop,,banned,False,7.0
+dichlorvos,rice,mrl_not_registered,,field_crop,,banned,False,7.0
+dichlorvos,groundnut,mrl_not_registered,,field_crop,,banned,False,0.05
+dichlorvos,mustard,mrl_not_registered,,field_crop,,banned,False,0.01
+dicofol,tea,mrl_not_registered,,field_crop,,banned,False,40.0
+dicofol,chilli,mrl_not_registered,,field_crop,,banned,False,1.0
+dimethoate,chilli,mrl_not_registered,,field_crop,,restricted,True,0.5
+maneb,chilli,mrl_not_registered,,field_crop,,,False,1.0
+nabam,chilli,mrl_not_registered,,field_crop,,,False,1.0
+thiram,chilli,mrl_not_registered,,field_crop,,,True,1.0
+ziram,chilli,mrl_not_registered,,field_crop,,,True,1.0
+ferbam,chilli,mrl_not_registered,,field_crop,,withdrawn,False,1.0
+maneb,wheat,mrl_not_registered,,field_crop,,,False,1.0
+metiram,wheat,mrl_not_registered,,field_crop,,,True,1.0
+nabam,wheat,mrl_not_registered,,field_crop,,,False,1.0
+propineb,wheat,mrl_not_registered,,field_crop,,,True,1.0
+ziram,wheat,mrl_not_registered,,field_crop,,,True,1.0
+ferbam,wheat,mrl_not_registered,,field_crop,,withdrawn,False,1.0
+maneb,potato,mrl_not_registered,,field_crop,,,False,0.2
+nabam,potato,mrl_not_registered,,field_crop,,,False,0.2
+ferbam,potato,mrl_not_registered,,field_crop,,withdrawn,False,0.2
+mancozeb,cherry,mrl_not_registered,,field_crop,,restricted,True,1.0
+maneb,cherry,mrl_not_registered,,field_crop,,,False,1.0
+nabam,cherry,mrl_not_registered,,field_crop,,,False,1.0
+zineb,turmeric,mrl_not_registered,,field_crop,,,True,2.0
+ethion,cucumber,mrl_not_registered,,field_crop,,,True,0.5
+ethion,squash,mrl_not_registered,,field_crop,,,True,0.5
+ethion,peach,mrl_not_registered,,field_crop,,,True,1.0
+fenamidone,tomato,mrl_not_registered,,field_crop,,,True,1.5
+fenarimol,apple,mrl_not_registered,,field_crop,,banned,False,5.0
+flusilazole,grape,mrl_not_registered,,field_crop,,,True,0.05
+fluvalinate,tea,mrl_not_registered,,field_crop,,,True,0.01
+glyphosate,rice,mrl_not_registered,,field_crop,,,True,0.01
+imidacloprid,acid lime,registered_with_mrl,group_claim,field_crop,,,True,1.0
+linuron,pea,mrl_not_registered,,field_crop,,banned,False,0.05
+malathion,wheat,mrl_not_registered,,field_crop,,restricted,True,10.0
+malathion,maize,mrl_not_registered,,field_crop,,restricted,True,0.05
+methomyl,tomato,mrl_not_registered,,field_crop,,banned,False,1.0
+methomyl,pigeon pea,mrl_not_registered,,field_crop,,banned,False,0.05
+methomyl,chilli,mrl_not_registered,,field_crop,,banned,False,0.05
+methomyl,groundnut,mrl_not_registered,,field_crop,,banned,False,0.05
+methomyl,grape,mrl_not_registered,,field_crop,,banned,False,0.3
+methomyl,soybean,mrl_not_registered,,field_crop,,banned,False,0.2
+parathion-methyl,rice,mrl_not_registered,,field_crop,,banned,False,0.01
+parathion-methyl,black gram,mrl_not_registered,,field_crop,,banned,False,0.01
+parathion-methyl,mustard,mrl_not_registered,,field_crop,,banned,False,0.01
+monocrotophos,group:citrus,mrl_not_registered,,field_crop,,restricted,True,0.2
+monocrotophos,coffee,mrl_not_registered,,field_crop,,restricted,True,0.1
+monocrotophos,chilli,mrl_not_registered,,field_crop,,restricted,True,0.2
+monocrotophos,cardamom,mrl_not_registered,,field_crop,,restricted,True,0.5
+myclobutanil,groundnut,mrl_not_registered,,field_crop,,,True,0.1
+oxadiargyl,onion,mrl_not_registered,,field_crop,,,True,0.1
+oxydemeton-methyl,wheat,mrl_not_registered,,field_crop,,,True,0.02
+oxyfluorfen,potato,mrl_not_registered,,field_crop,,restricted,True,0.01
+paraquat,sorghum,mrl_not_registered,,field_crop,,banned,True,0.03
+permethrin,cucumber,mrl_not_registered,,field_crop,,,True,0.5
+permethrin,soybean,mrl_not_registered,,field_crop,,,True,0.05
+permethrin,sunflower,mrl_not_registered,,field_crop,,,True,1.0
+phorate,tomato,mrl_not_registered,,field_crop,,banned,False,0.1
+phorate,sugarcane,mrl_not_registered,,field_crop,,banned,False,0.05
+phorate,green gram,mrl_not_registered,,field_crop,,banned,False,0.01
+phosalone,pear,mrl_not_registered,,field_crop,,,True,2.0
+phosalone,group:citrus,mrl_not_registered,,field_crop,,,True,1.0
+phosalone,apple,mrl_not_registered,,field_crop,,,True,5.0
+phosalone,potato,mrl_not_registered,,field_crop,,,True,0.1
+pirimiphos-methyl,rice,mrl_not_registered,,field_crop,,,True,0.5
+pyridalyl,chilli,mrl_not_registered,,field_crop,,,True,0.02
+quinalphos,cardamom,mrl_not_registered,,field_crop,,restricted,True,0.01
+quizalofop-p-tefuryl,cottonseed,mrl_not_registered,,field_crop,,,True,0.05
+acifluorfen-sodium,soybean,mrl_not_registered,,field_crop,,,True,0.05
+thiamethoxam,acid lime,registered_with_mrl,group_claim,field_crop,,,True,0.5
+thiometon,potato,mrl_not_registered,,field_crop,,banned,False,0.05
+thiometon,carrot,mrl_not_registered,,field_crop,,banned,False,0.05
+thiometon,sugar beet,mrl_not_registered,,field_crop,,banned,False,0.05
+thiophanate-methyl,pigeon pea,mrl_not_registered,,field_crop,,,True,0.03
+thiophanate-methyl,cucumber,mrl_not_registered,,field_crop,,,True,0.2
+trichlorfon,sugar beet,mrl_not_registered,,field_crop,,banned,False,0.05
+triadimefon,chilli,mrl_not_registered,,field_crop,,,True,0.4
+triadimefon,coffee,mrl_not_registered,,field_crop,,,True,0.5
+triadimefon,mango,mrl_not_registered,,field_crop,,,True,0.03
+triadimefon,soybean,mrl_not_registered,,field_crop,,,True,0.02
+trifloxystrobin,cabbage,mrl_not_registered,,field_crop,,,True,0.5
+triazophos,chilli,mrl_not_registered,,field_crop,,banned,False,0.2
+triazophos,rice,mrl_not_registered,,field_crop,,banned,False,0.6
+tridemorph,wheat,mrl_not_registered,,field_crop,,banned,False,0.1
+tridemorph,grape,mrl_not_registered,,field_crop,,banned,False,0.5
+tridemorph,mango,mrl_not_registered,,field_crop,,banned,False,0.05
+trifluralin,wheat,mrl_not_registered,,field_crop,,restricted,True,0.05
+"2,4-d",group:other food grains,,,broad_group,,,True,0.01
+"2,4-d",group:food grains,,,processed_food,,,True,0.01
+"2,4-d",milk,,,animal_food,,,True,0.05
+"2,4-d",meat,,,animal_food,,,True,0.2
+"2,4-d",poultry,,,animal_food,,,True,0.2
+"2,4-d",egg,,,animal_food,,,True,0.05
+"2,4-d",group:fruits,,,broad_group,,,True,2.0
+acephate,milk,,,animal_food,,,True,0.02
+methamidophos,milk,,,animal_food,,,False,0.02
+acephate,meat,,,animal_food,,,True,0.05
+methamidophos,meat,,,animal_food,,,False,0.05
+acetamiprid,milk,,,animal_food,,,True,0.02
+acetamiprid,meat,,,animal_food,,,True,0.05
+azoxystrobin,milk,,,animal_food,,,True,0.01
+carbendazim,group:food grains,,,broad_group,,,True,0.5
+benomyl,group:food grains,,,broad_group,,banned,False,0.5
+carbendazim,group:vegetables,,,broad_group,,,True,0.5
+benomyl,group:vegetables,,,broad_group,,banned,False,0.5
+carbendazim,group:other fruits,,,broad_group,,,True,5.0
+benomyl,group:other fruits,,,broad_group,,banned,False,5.0
+carbendazim,group:dry fruits,,,broad_group,,,True,0.1
+benomyl,group:dry fruits,,,broad_group,,banned,False,0.1
+carbendazim,egg,,,animal_food,,,True,0.1
+benomyl,egg,,,animal_food,,banned,False,0.1
+carbendazim,meat,,,animal_food,,,True,0.1
+carbendazim,poultry,,,animal_food,,,True,0.1
+benomyl,meat,,,animal_food,,banned,False,0.1
+benomyl,poultry,,,animal_food,,banned,False,0.1
+carbendazim,milk,,,animal_food,,,True,0.1
+benomyl,milk,,,animal_food,,banned,False,0.1
+bifenthrin,milk,,,animal_food,,,True,0.2
+bitertanol,milk,,,animal_food,,,True,0.05
+bitertanol,meat,,,animal_food,,,True,0.05
+buprofezin,milk,,,animal_food,,,True,0.01
+captan,group:other fruits,,,broad_group,,,True,15.0
+captan,group:other vegetables,,,broad_group,,,True,15.0
+carbaryl,fish,,,animal_food,,banned,False,0.2
+carbaryl,group:other food grains,,,broad_group,,banned,False,1.5
+carbaryl,group:food grains,,,processed_food,,banned,False,0.01
+carbaryl,group:other vegetables,,,broad_group,,banned,False,5.0
+carbaryl,milk,,,animal_food,,banned,False,0.05
+carbendazim,group:other food grains,,,broad_group,,,True,0.1
+carbofuran,group:food grains,,,broad_group,,restricted,True,0.1
+carbofuran,group:fruits and vegetables,,,broad_group,,restricted,True,0.1
+carbofuran,group:oil seeds,,,broad_group,,restricted,True,0.1
+carbofuran,meat,,,animal_food,,restricted,True,0.1
+carbofuran,poultry,,,animal_food,,restricted,True,0.1
+carbofuran,milk,,,animal_food,,restricted,True,0.05
+chlorantraniliprole,milk,,,animal_food,,,True,0.05
+chlorantraniliprole,meat,,,animal_food,,,True,0.2
+chlorothalonil,milk,,,animal_food,,,True,0.07
+chlorothalonil,meat,,,animal_food,,,True,0.02
+chlorpyrifos,group:food grains,,,broad_group,,restricted,True,0.05
+chlorpyrifos,group:pome fruit,,,broad_group,,restricted,True,1.0
+chlorpyrifos,group:other fruits,,,broad_group,,restricted,True,0.5
+chlorpyrifos,group:other vegetables,,,broad_group,,restricted,True,0.2
+chlorpyrifos,meat,,,animal_food,,restricted,True,0.1
+chlorpyrifos,poultry,,,animal_food,,restricted,True,0.1
+chlorpyrifos,milk,,,animal_food,,restricted,True,0.02
+chlorpyrifos,carbonated water,,,processed_food,,restricted,True,0.001
+clothianidin,milk,,,animal_food,,,True,0.02
+clothianidin,meat,,,animal_food,,,True,0.02
+copper oxychloride,group:fruits,,,broad_group,,,True,
+copper oxychloride,group:other vegetables,,,broad_group,,,True,
+cypermethrin,group:oil seeds except groundnut,,,broad_group,,restricted,True,0.2
+cypermethrin,meat,,,animal_food,,restricted,True,2.0
+cypermethrin,poultry,,,animal_food,,restricted,True,2.0
+cypermethrin,milk,,,animal_food,,restricted,True,0.05
+deltamethrin,milk,,,animal_food,,,True,0.05
+deltamethrin,meat,,,animal_food,,,True,0.5
+dichlorvos,group:other food grains,,,broad_group,,banned,False,1.0
+dichlorvos,group:food grains,,,processed_food,,banned,False,0.25
+dichlorvos,group:vegetables,,,broad_group,,banned,False,0.15
+dichlorvos,group:fruits,,,broad_group,,banned,False,0.1
+dichlorvos,milk,,,animal_food,,banned,False,0.01
+dicofol,group:fruits and vegetables,,,broad_group,,banned,False,5.0
+difenoconazole,milk,,,animal_food,,,True,0.02
+difenoconazole,meat,,,animal_food,,,True,0.2
+dimethoate,group:fruits and vegetables,,,broad_group,,restricted,True,2.0
+dimethoate,milk,,,animal_food,,restricted,True,0.05
+dimethoate,meat,,,animal_food,,restricted,True,0.05
+dinotefuran,milk,,,animal_food,,,True,0.1
+mancozeb,group:other food grains,,,broad_group,,restricted,True,0.2
+maneb,group:other food grains,,,broad_group,,,False,0.2
+metiram,group:other food grains,,,broad_group,,,True,0.2
+nabam,group:other food grains,,,broad_group,,,False,0.2
+propineb,group:other food grains,,,broad_group,,,True,0.2
+thiram,group:other food grains,,,broad_group,,,True,0.2
+zineb,group:other food grains,,,broad_group,,,True,0.2
+ziram,group:other food grains,,,broad_group,,,True,0.2
+ferbam,group:other food grains,,,broad_group,,withdrawn,False,0.2
+mancozeb,group:food grains,,,processed_food,,restricted,True,0.05
+maneb,group:food grains,,,processed_food,,,False,0.05
+metiram,group:food grains,,,processed_food,,,True,0.05
+nabam,group:food grains,,,processed_food,,,False,0.05
+propineb,group:food grains,,,processed_food,,,True,0.05
+thiram,group:food grains,,,processed_food,,,True,0.05
+zineb,group:food grains,,,processed_food,,,True,0.05
+ziram,group:food grains,,,processed_food,,,True,0.05
+ferbam,group:food grains,,,processed_food,,withdrawn,False,0.05
+mancozeb,group:other fruits,,,broad_group,,restricted,True,3.0
+maneb,group:other fruits,,,broad_group,,,False,3.0
+zineb,group:other fruits,,,broad_group,,,True,3.0
+nabam,group:other fruits,,,broad_group,,,False,3.0
+mancozeb,milk,,,animal_food,,restricted,True,0.05
+mancozeb,meat,,,animal_food,,restricted,True,0.1
+metiram,milk,,,animal_food,,,True,0.05
+edifenphos,egg,,,animal_food,,,True,0.01
+edifenphos,meat,,,animal_food,,,True,0.02
+edifenphos,poultry,,,animal_food,,,True,0.02
+edifenphos,milk,,,animal_food,,,True,0.01
+emamectin benzoate,groundnut,,,processed_food,,,True,0.05
+emamectin benzoate,milk,,,animal_food,,,True,0.01
+ethion,group:other vegetables,,,broad_group,,,True,1.0
+ethion,milk,,,animal_food,,,True,0.5
+ethion,meat,,,animal_food,,,True,0.2
+ethion,poultry,,,animal_food,,,True,0.2
+ethion,egg,,,animal_food,,,True,0.2
+ethion,group:dry fruits,,,broad_group,,,True,0.1
+ethion,group:food grains,,,broad_group,,,True,0.03
+ethion,group:other fruits,,,broad_group,,,True,2.0
+etofenprox,milk,,,animal_food,,,True,0.02
+etofenprox,meat,,,animal_food,,,True,0.5
+fenpropathrin,milk,,,animal_food,,,True,0.1
+fenpropathrin,meat,,,animal_food,,,True,0.02
+fenvalerate,meat,,,animal_food,,,True,1.0
+fenvalerate,poultry,,,animal_food,,,True,1.0
+fenvalerate,milk,,,animal_food,,,True,0.01
+fipronil,milk,,,animal_food,,,True,0.02
+fipronil,meat,,,animal_food,,,True,0.01
+flubendiamide,milk,,,animal_food,,,True,0.1
+flusilazole,milk,,,animal_food,,,True,0.05
+flusilazole,meat,,,animal_food,,,True,1.0
+glufosinate-ammonium,milk,,,animal_food,,,True,0.02
+glyphosate,meat,,,animal_food,,,True,0.05
+imidacloprid,milk,,,animal_food,,,True,0.1
+imidacloprid,meat,,,animal_food,,,True,0.1
+indoxacarb,milk,,,animal_food,,,True,0.1
+indoxacarb,meat,,,animal_food,,,True,2.0
+kresoxim-methyl,milk,,,animal_food,,,True,0.01
+kresoxim-methyl,meat,,,animal_food,,,True,0.05
+malathion,group:other food grains,,,broad_group,,restricted,True,4.0
+malathion,group:food grains,,,processed_food,,restricted,True,1.0
+malathion,group:fruits,,,broad_group,,restricted,True,4.0
+malathion,group:vegetables,,,broad_group,,restricted,True,3.0
+malathion,group:dry fruits,,,broad_group,,restricted,True,8.0
+malathion,carbonated water,,,processed_food,,restricted,True,0.01
+methomyl,milk,,,animal_food,,banned,False,0.02
+methomyl,meat,,,animal_food,,banned,False,0.02
+mcpa,milk,,,animal_food,,,True,0.04
+parathion-methyl,cottonseed,,,processed_food,,banned,False,0.01
+metolachlor,milk,,,animal_food,,,True,0.01
+monocrotophos,group:food grains,,,broad_group,,restricted,True,0.03
+monocrotophos,group:other fruits,,,broad_group,,restricted,True,1.0
+monocrotophos,meat,,,animal_food,,restricted,True,0.02
+monocrotophos,poultry,,,animal_food,,restricted,True,0.02
+monocrotophos,milk,,,animal_food,,restricted,True,0.02
+monocrotophos,egg,,,animal_food,,restricted,True,0.02
+oxydemeton-methyl,rye,,,not_grown_in_india,,,True,0.02
+oxydemeton-methyl,group:other food grains,,,broad_group,,,True,0.02
+oxydemeton-methyl,milk,,,animal_food,,,True,0.01
+oxydemeton-methyl,meat,,,animal_food,,,True,0.05
+oxyfluorfen,groundnut,,,processed_food,,restricted,True,0.05
+paraquat,group:other food grains,,,broad_group,,banned,True,0.1
+paraquat,group:food grains,,,processed_food,,banned,True,0.03
+paraquat,group:other vegetables,,,broad_group,,banned,True,0.05
+paraquat,milk,,,animal_food,,banned,True,0.01
+paraquat,group:fruits,,,broad_group,,banned,True,0.05
+penconazole,milk,,,animal_food,,,True,0.01
+penconazole,meat,,,animal_food,,,True,0.05
+phenthoate,group:food grains,,,broad_group,,,True,0.05
+phenthoate,group:oil seeds,,,broad_group,,,True,0.03
+phenthoate,egg,,,animal_food,,,True,0.05
+phenthoate,meat,,,animal_food,,,True,0.05
+phenthoate,poultry,,,animal_food,,,True,0.05
+phenthoate,milk,,,animal_food,,,True,0.01
+phorate,group:food grains,,,broad_group,,banned,False,0.05
+phorate,group:fruits,,,broad_group,,banned,False,0.05
+phorate,group:oil seeds,,,broad_group,,banned,False,0.05
+phorate,egg,,,animal_food,,banned,False,0.05
+phorate,meat,,,animal_food,,banned,False,0.02
+phorate,poultry,,,animal_food,,banned,False,0.02
+phorate,milk,,,animal_food,,banned,False,0.05
+phorate,cottonseed,,,processed_food,,banned,False,0.05
+phosalone,group:pome fruit,,,broad_group,,,True,2.0
+phosalone,group:other fruits,,,broad_group,,,True,2.0
+phosalone,group:other vegetables,,,broad_group,,,True,1.0
+phosalone,mustard,,,processed_food,,,True,0.05
+pirimiphos-methyl,group:food grains except rice,,,broad_group,,,True,7.0
+pirimiphos-methyl,egg,,,animal_food,,,True,0.05
+pirimiphos-methyl,meat,,,animal_food,,,True,0.05
+pirimiphos-methyl,poultry,,,animal_food,,,True,0.05
+pirimiphos-methyl,milk,,,animal_food,,,True,0.05
+profenofos,meat,,,animal_food,,,True,0.05
+propiconazole,milk,,,animal_food,,,True,0.01
+propiconazole,meat,,,animal_food,,,True,0.01
+pyraclostrobin,milk,,,animal_food,,,True,0.03
+quinalphos,fish,,,animal_food,,restricted,True,0.01
+spinosad,meat,,,animal_food,,,True,2.0
+tebuconazole,milk,,,animal_food,,,True,0.01
+tebuconazole,meat,,,animal_food,,,True,0.05
+thiacloprid,milk,,,animal_food,,,True,0.05
+thiacloprid,meat,,,animal_food,,,True,0.1
+thiodicarb,meat,,,animal_food,,,True,0.02
+thiamethoxam,milk,,,animal_food,,,True,0.05
+thiamethoxam,meat,,,animal_food,,,True,0.02
+thiometon,group:food grains,,,broad_group,,banned,False,0.03
+thiometon,group:fruits,,,broad_group,,banned,False,0.5
+thiometon,group:other vegetables,,,broad_group,,banned,False,0.5
+thiophanate-methyl,milk,,,animal_food,,,True,0.05
+trichlorfon,group:food grains,,,broad_group,,banned,False,0.05
+trichlorfon,group:fruits and vegetables,,,broad_group,,banned,False,0.1
+trichlorfon,group:oil seeds,,,broad_group,,banned,False,0.1
+trichlorfon,meat,,,animal_food,,banned,False,0.1
+trichlorfon,poultry,,,animal_food,,banned,False,0.1
+trichlorfon,milk,,,animal_food,,banned,False,0.05
+triacontanol,milk,,,animal_food,,,True,0.01
+triadimefon,milk,,,animal_food,,,True,0.01
+triadimefon,meat,,,animal_food,,,True,0.02
+triazophos,cottonseed,,,processed_food,,banned,False,1.0
+triazophos,soybean,,,processed_food,,banned,False,0.05

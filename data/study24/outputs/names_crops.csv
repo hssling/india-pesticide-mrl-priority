@@ -1,0 +1,565 @@
+name_raw,sources,n_rows,example
+(Direct seeded rice under puddled condition),label_claim:herbicide,1,Pretilachlor 30.7% EC | pest Echinochloa crusgalli Echinochloa colonum Cyperus difformis  | p38
+-,label_claim:insecticide:non_food_section,2,Chlorpyriphos Methyl 40 % EC | pest Used to control of adult vector mosquitoes | p89
+1,label_claim:insecticide:non_food_section,1,Zinc Phosphide 01 % bait (Household Product) | pest Chlorpyriphos 20 % & 50 % EC | p108
+2,label_claim:insecticide:non_food_section,1,Zinc Phosphide 01 % bait (Household Product) | pest Deltamethrin 2.8 % EC & 1.25 % ULV | p108
+3,label_claim:insecticide:non_food_section,1,Zinc Phosphide 01 % bait (Household Product) | pest Diflubenzuron 25 % WP | p108
+4,label_claim:insecticide:non_food_section,1,Zinc Phosphide 01 % bait (Household Product) | pest Fipronil 5 % SC & 2.92 % EC | p108
+5,label_claim:insecticide:non_food_section,1,Zinc Phosphide 01 % bait (Household Product) | pest Lambdacyhalothrin 5 % EC & 10% WP | p108
+6,label_claim:insecticide:non_food_section,1,Zinc Phosphide 01 % bait (Household Product) | pest Malathion 50 % EC & 25 % WP & 96 %ULV | p108
+7,label_claim:insecticide:non_food_section,1,Zinc Phosphide 01 % bait (Household Product) | pest Fenitrothion is also recommended for the control of locust b | p108
+8,label_claim:insecticide:non_food_section,1,Zinc Phosphide 01 % bait (Household Product) | pest Powder formulations are approved (RC-413) for control of des | p108
+Acid Lime,fssai_mrl_food,1,MRL Thiamethoxam 0.5 (group: )
+Acid lime,label_claim:bio_insecticide,2,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888) | pest Citrus nematodes | p10
+Adult Mosquito,label_claim:insecticide:non_food_section,3,Alphacypermethrin 05 % WP | pest - | p88
+Adult Mosquitoes,label_claim:insecticide:non_food_section,4,Deltamethrin 01.25 % w/w or 01.00 % w/v EC | pest Thermal fogging | p90
+"Adult Mosquitoes (Aedes sp., Anopheles sp. and Culex sp.)",label_claim:insecticide:non_food_section,1,"Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC | pest Houses, factories, offices, market places, restaurants, hote | p101"
+Adult mosquitoes,label_claim:insecticide:non_food_section,2,DDT 50 % WP | pest - | p89
+"Adult mosquitoes, Adult house flies, Cockroaches",label_claim:insecticide:non_food_section,1,Lambda-cyhalothrin 02.43 % CS | pest 20 - 30 mg/m2 | p102
+"Adult mosquitoes, Cockroaches, House flies & Mosquitoes in house",label_claim:insecticide:non_food_section,2,Cyfluthrin 10 % WP | pest  | p95
+Aedes,label_claim:bio_insecticide:non_food_section,5,"Bacillus thuringiensis var. israelensis , Serotype H-14 (VECTOBAC 12 AS) Potency 1200 ITU / MG (VCRC Serotype H-14 strain | pest Tree holes, Disused tyres | p15"
+American Cockroach (Periplaneta americana),label_claim:insecticide:non_food_section,1,Benzoate 00.10 % w/w Gel | pest 0.001 g a.i./m2 | p99
+"American Cockroach (Periplaneta americana) , German Cockroach (Blattella germanica), Housefly (Musa domestica), Bed bug (Cimex hemipterus) in house hold (houses, commercial establishments, etc.,)",label_claim:insecticide:non_food_section,1,Bifenthrin 2.5% + Acetamiprid 2.1% w/w ME | pest 0.115 g a.i per liter of water | p94
+American Cockroaches & German Cockroaches,label_claim:insecticide:non_food_section,1,Cyphenothrin 07.20 % VP w/w (For use by pest control operator only) | pest  | p96
+"American Cockroaches, German Cockroaches",label_claim:insecticide:non_food_section,1,"Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC | pest Private Houses, Factories, Offices, Market places, Restauran | p101"
+Anopheles,label_claim:bio_insecticide:non_food_section,4,"Bacillus thuringiensis var. israelensis , Serotype H-14 (VECTOBAC 12 AS) Potency 1200 ITU / MG (VCRC Serotype H-14 strain | pest Paddy fields, Ponds, Pools | p15"
+Anopheles and Culex (larvae),label_claim:bio_insecticide:non_food_section,1,Bacillus thuringiensis var. israelensis WP | pest - | p15
+Anopheles species,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis 12% AS (Vectobac) | pest Clean water, cement tanks | p18"
+"Anopheles species, Culex species",label_claim:bio_insecticide:non_food_section,4,"Bacillus thuringiensis var. sphaericus1593 M serotype H 59 5b | pest For Drains, Cesspits Cesspools, Paddy fields, ponds | p18"
+"Anopheles species, Culex species, Aedes",label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Strain Designation- ABIL, Accession No. NAMICC-B01318 (CFU Count- 4.8 x 108) Serotyp H-14, 5% WP Potency 7000 ITU/mg | pest Clean water, (Cement tanks, coolers, Drains, Pools | p17"
+"Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti",label_claim:insecticide:non_food_section,2,Thermal fogging Indoor | pest 0.5 | p95
+"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",label_claim:insecticide:non_food_section,4,Indoor | pest 0.5 | p102
+"Anopheles, Culex and Aedes",label_claim:bio_insecticide:non_food_section,2,"Bacillus thuringiensis var. israelensis 5.0% AS (Visible spore count 8.6x107 /ml min.) (Strain VCRC-B- 17, Accession No.- MTCC 5596) potency 630 ITU/mg.min. | pest Highly polluted water | p16"
+Anoppheles,label_claim:bio_insecticide:non_food_section,3,"Bacillus thuringiensis var. israelensis, Serotyp H-14 (Vectobac 12 AS) potency 1200 ITU/mg | pest Clean water, cement tanks | p16"
+Apple,fssai_mrl_food;label_claim:fungicide;label_claim:insecticide;label_claim:pgr,101,Abamectin 01.90 % EC | pest European Red Mite and Spotted Red Spider Mite | p2
+Apple (Post-emergence directed inter row application at 2-3 leaf stage of weeds),label_claim:herbicide,1,Paraquat dichloride 24% SL | pest Rosa moschata Rosa eglantaria Rubus ellipticus | p34
+Apple fruit (Under ambient and cold condition),label_claim:pgr,1,"1-Methylcyclopropene 3.3% VP (Vapour Releasing Product) | pest Applied as soon as possible after harvest, within a maximum  | p9"
+Apple*,label_claim:fungicide,1,"Captan 75% WP | pest Scab, Fly speck & Bitter rot | p4"
+Apples,label_claim:fungicide,1,Carbendazim 50%WP | pest Scab | p6
+Aquatic Weeds,label_claim:herbicide,2,"2,4-D Sodium Salt 95% SP {Earlier Registered as 2,4-D Sodium Salt Technical (having 2,4-D acid 80 % w/w) or 2,4-D Sodium Salt 80%WP)} | pest Boerhaavia hispada, Eichhornia crassipes | p10"
+Aquatic Weeds Non crop area,label_claim:herbicide,1,"2,4-D Dimethyl Amine salt 58% SL | pest Eichhornia crassipes, Parthenium hysterophorus, Cyperus rotu | p10"
+"Aquatic weed control Water ways Canals, Ponds Etc.",label_claim:herbicide,1,Paraquat dichloride 24% SL | pest Eichhornia crassipes Hydrilla Typha latifolia | p34
+Area and Breeding (Habitat),label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Areca nut,fssai_mrl_food,2,MRL Copper Oxychloride(Copper determined as  $ (group: )
+Bajra,label_claim:fungicide;label_claim:insecticide,3,Carbofuran 03 % CG | pest Shoot fly | p10
+Banana,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,29,Carbofuran 03 % CG | pest Rhizome weevil | p11
+Banana (whole),fssai_mrl_food,2,MRL Sum of benomyl and carbendazim expressed 1 (group: )
+Barely,label_claim:insecticide,1,Phosalone 35 % EC | pest Aphid | p42
+Barley,label_claim:fungicide;label_claim:insecticide,6,"Carbofuran 03 % CG | pest Aphid, Cyst nematode | p10"
+Bean,label_claim:fungicide,1,Lime Sulphur 22% SC | pest Rust | p17
+Beans,label_claim:fungicide;label_claim:insecticide,4,"Chlorpyrifos 20 % EC | pest Pod borer, Black bug | p16"
+"Beans (Cowpea, moong, Urd)",label_claim:fungicide,1,"Sulphur 85% DP | pest Powdery mildew, Rust | p36"
+Bed Bug,label_claim:insecticide:non_food_section,1,"Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC | pest Hospitals, Houses, Commercial establishments, Hotels, Dormit | p101"
+Bedbug (Cimex spp.),label_claim:insecticide:non_food_section,1,Fenitrothion 20 % OL | pest 2 | p100
+Bengal Gram,fssai_mrl_food,4,MRL Chlorantraniliprole 0.03* (group: )
+Bengal Gram (Gram or Chickpea),label_claim:bio_insecticide,1,Azadirachtin 00.03% WSP (300 PPM) Neem Oil Based | pest Pod borer (Helicoverpa armigera) | p2
+Bengal gram,label_claim:bio_fungicide;label_claim:fungicide;label_claim:insecticide,12,Chlorantraniliprole 18.50 % SC | pest Pod borers | p12
+Ber,label_claim:fungicide;label_claim:insecticide,2,Chlorpyrifos 20 % EC | pest Leaf hopper | p16
+Betel,label_claim:fungicide,2,Copper oxychloride 50% WP | pest Foot rot | p8
+Bhindi (Okra),label_claim:bio_insecticide;label_claim:insecticide,11,Carbofuran 03 % CG | pest Jassids | p11
+Bhindi (okra),label_claim:insecticide,2,Dimethoate 30 % EC | pest Aphid | p24
+Bitter Gourd,fssai_mrl_food,1,MRL Chlorantraniliprole 0.03* (group: )
+Bitter gourd,label_claim:fungicide;label_claim:insecticide,3,Chlorantraniliprole 18.50 % SC | pest Fruit borers & Leaf Caterpillars | p12
+Bittergourd,label_claim:insecticide,1,Cyantraniliprole 10.26 % OD | pest Thrips- Thrips palmi White fly- Bemisia tabaci Aphids- Aphis | p19
+Black Carpenter Ants (Camponotus spp.),label_claim:insecticide:non_food_section,1,Thiamethoxam 00.01 % w/w Gel Bait | pest 0.0001 g.a.i. per spot (2-4 spots per square meter) | p106
+Black Gram,fssai_mrl_food;label_claim:fungicide,8,Azoxystrobin 5.1%w/w +Tebuconazole 9.1% w/w+ Prochloraz 18.2 % w/w EC | pest Leaf Spot (Cercospora canescens)& Powdery Mildew (Erysiphepo | p52
+Black Pepper,label_claim:fungicide,1,Metalaxy l8%+ Mancozeb 64%WP | pest Phytophthora foot rot | p75
+Black gram,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,27,Chlorantraniliprole 18.50 % SC | pest Pod borers | p12
+Black gram seed,fssai_mrl_food,1,MRL Penconazole 0.02 (group: )
+Black pepper,fssai_mrl_food;label_claim:fungicide,4,MetalaxylM 4%+ Mancozeb 64%WP | pest Phytophthora Foot rot | p73
+Blackgram,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,8,"Chlorantraniliprole 09.30 % + Lambda-cyhalothrin 04.60 % ZC | pest Pod Borers (Spodoptera litura, Maruca vitrata, Helicoverpa a | p63"
+Bottle Gourd,fssai_mrl_food,1,MRL Halosulfuron methyl 0.01* (group: )
+Bottle gourd,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide,4,Thiophanate Methyl 70%WP | pest Anthracnose | p40
+Breeding habitats,label_claim:insecticide:non_food_section,1,Pyriproxyfen 00.50 % GR | pest Dosage/ha | p91
+Brinjal,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:insecticide;label_claim:pgr,116,"Afidopyropen 50 g/L DC | pest Whitefly, Jassids | p3"
+Brinjal Foliar application,label_claim:insecticide,1,Thiamethoxam 25 % WG | pest Whitefly | p52
+"Brinjal, Bhindi",label_claim:pgr,1,Gibberellic Acid 0.001% L | pest a) First spray 34 DAP b) Second spray 70 DAP c)Third spray 1 | p6
+Cabbage,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,70,Acetamiprid 20 % SP | pest Aphids | p3
+Cabbage & Cauliflower,label_claim:bio_insecticide;label_claim:insecticide,2,Spinosad 02.50 % SC | pest Diamond back moth | p48
+"Cabbage, Cauliflower",label_claim:bio_insecticide,1,"Bacillus thuringiensis var. kurstaki Serotype 3a, 3b, SA II WG Potency:- 53000 SU/mg, 32000 IU/mg | pest Diamond back moth | p6"
+"Cabbage/ Cauliflower, Tomato, Brinjal, Chillies, Beans, Ornamental",label_claim:fungicide,1,Captan 75% WP | pest Damping off (Nursery) | p4
+Capsicum,label_claim:insecticide,2,"Cyantraniliprole 10.26 % OD | pest Thrips (Scirtothrips dorsalis ), Tobacco caterpillar (Spodop | p19"
+Carbonated Water,fssai_mrl_food,2,MRL Chlorpyriphos 0.001 (group: )
+Cardamom,fssai_mrl_food;label_claim:bio_fungicide;label_claim:fungicide;label_claim:insecticide,15,"Acephate 95 % SG | pest Thrips, Shoot, Panicle & Capsule borer | p3"
+Carnations,label_claim:bio_insecticide,1,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888) | pest Meloidogyne incognita | p10
+Carrot,label_claim:bio_fungicide;label_claim:bio_insecticide,8,"Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2, Accession No. ITCC- B0034) | pest Root-knot nematodes (Meloidogyne spp.) | p10"
+Cashew,label_claim:insecticide,1,Beta-cyfluthrin 08.49 % + Imidacloprid 19.81 % w/w OD | pest Tea mosquito bug and Thrips | p58
+Caster,label_claim:bio_insecticide,2,"Bacillus thuringiensis var. kurstaki 0.5% WP serotype 3a, 3b, 3c, Strain DOR Bt-1, Potency 9000 IU/mg min. U/s 9(3b) | pest Caster 5rustaki5r (Achaea janata) | p5"
+Castor,label_claim:bio_insecticide;label_claim:insecticide,4,"Dimethoate 30 % EC | pest Jassids, Mites | p24"
+Cauliflower,fssai_mrl_food;label_claim:bio_insecticide;label_claim:fungicide;label_claim:insecticide,18,"Dimethoate 30 % EC | pest Painted bug, Mustard Aphid | p24"
+Cauliflower and Cabbage,fssai_mrl_food,1,MRL Chlorpyriphos 1 (group: )
+Cauliflower r,label_claim:bio_fungicide,2,Trichoderma viride 1.0% WP(IPL/VT/101) | pest Stalk rot (Sclerotinia sclerotiorum) | p15
+Ccumber,label_claim:fungicide,1,Iprovalicarb 8.4 % w/w + Copper oxychloride 68.2 % w/w (40.6 % w/w as Cu) WG | pest Downy mildew | p69
+Cement tanks,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Cherries,fssai_mrl_food;label_claim:fungicide,3,Zineb 75%WP | pest Leafspot | p43
+Cherry,label_claim:fungicide,3,Captan 50% WP | pest Brown rot | p4
+Chick Pea,fssai_mrl_food,1,MRL Indoxacarb 0.2 (group: )
+Chick pea,label_claim:bio_insecticide;label_claim:insecticide,7,Cyclaniliprole 9.3% W/W DC (Cyclaniliprole 10.0% W/V DC) | pest Pod borer (Helicoverpa armigera) | p20
+Chickpea,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,25,CHLORANTRANILIPROLE 47.85 % w/w SC | pest Pod borer (Helicoverpa armigera) Tobacco caterpillar (Spodop | p13
+Chickpea (Bengal gram),label_claim:herbicide,1,"Flumioxazin 50% SC | pest Echinochloa sp, Digitaría sanguinalis, Cynodon dactylon, Cyp | p18"
+Chili,label_claim:insecticide,1,CHLORANTRANILIPROLE 47.85 % w/w SC | pest Fruit borer (Helicoverpa armigera) Tobacco caterpillar (Spod | p14
+Chili seedlings,label_claim:bio_fungicide,1,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately | pest Damping off (Pythium aphanidermatu m) | p13
+Chilies,label_claim:fungicide;label_claim:insecticide,4,Buprofezin 25 % SC | pest Yellow Mite | p10
+Chilli,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,274,"Acephate 95 % SG | pest Thrips, Fruit borer (Helicoverpa armigera), Aphid | p3"
+Chilli (Nursery ),label_claim:bio_fungicide,1,Trichoderma viride 5.0% SC (Strain Accession No. ITCC 7111) | pest Damping off (Pythium aphanidermatu m) | p19
+Chilli seedlings,label_claim:bio_fungicide,1,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005) | pest Damping off (Pythium aphanidermatum) | p6
+Chilli- nursery (soil drenching),label_claim:fungicide,1,MetalaxylM 4%+ Mancozeb 64%WP | pest Damping off | p73
+Chilli`,label_claim:insecticide,1,Flubendiamide 8.33 % + Deltamethrin 5.56 % w/w SC | pest Thrips (Scirtothrips dorsalis) and Fruit borer (Helicoverpa  | p74
+Chillies,label_claim:fungicide;label_claim:pgr,9,Captan 75% WP | pest Early blight | p4
+Chillies & Okra,label_claim:fungicide,1,Sulphur 80% WP | pest Powdery mildew | p36
+Chillies (soil drench),label_claim:fungicide,1,Captan 75% WS | pest Damping off (soil drench) | p5
+Chilly,fssai_mrl_food;label_claim:fungicide,2,Kitazin 48% EC | pest Fruit rot /die- back | p15
+Citrus,fssai_mrl_food;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,32,Carbofuran 03 % CG | pest Nematode | p10
+Citrus (Acid Lime),fssai_mrl_food,1,MRL Imidacloprid 1 (group: )
+Citrus (Orange),fssai_mrl_food,1,MRL Carbaryl 15 (group: )
+Citrus (Soil drench),label_claim:fungicide,1,"Metalaxyl M 3.3%+ Chlorothalonil 33.1% SC | pest Phytopthora disease viz, Foot rot/gummosis, Root rot, Crown  | p74"
+Citrus (Sweet Orange),fssai_mrl_food,1,MRL Diuron 1 (group: )
+Citrus (sweet orange),label_claim:herbicide,1,"Diuron 80% WP | pest Cyperus iria, Tribulus Terristris, Digera arvensis, Commelin | p13"
+Citrus fruits,fssai_mrl_food,2,MRL Monocrotophos 0.2 (group: )
+"Citrus, Rubber, Paddy (Rice), Tea, Vegetables",label_claim:insecticide,1,"Metaldehyde 2.5% DP | pest Snails, Slugs, Giant, African snails | p40"
+Clean surface water,label_claim:insecticide:non_food_section,2,"Novaluron 10 % EC | pest Anopheles stephensi, Aedes aegypti | p91"
+"Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks, and plastic containers",label_claim:insecticide:non_food_section,2,Spinosad 20.62% w/w EC | pest Aedes aegypti | p92
+Clean water/Domestic containers,label_claim:insecticide:non_food_section,1,Pyriproxyfen 00.50 % GR | pest 10 (0.01ppm) | p91
+Cluster Beans,label_claim:fungicide,1,Carbendazim 50%WP | pest Powdery mildew | p6
+Cluster bean,label_claim:herbicide,2,"Propaquizafop 10% EC | pest Echinochloa colonum, Digitaria sanguinalis, Dactyloctenium a | p39"
+Clusterbean,label_claim:herbicide,1,Propaquizafop 2.5% + Imazethapyr 3.75% w/w ME | pest Monocot weeds Cyperus rotundus Digitaria sanguinalis Broad l | p72
+"Cockroach (Periplanata americana, Blatella germanica)",label_claim:insecticide:non_food_section,1,Clothianidin 50% WDG | pest 60 | p94
+"Cockroach, Houseflies, Mosquitoes",label_claim:insecticide:non_food_section,1,Deltamethrin 02.50 % + D-trans allethrin 02 % w/w EC | pest 12.5 - 25.0 + 10 - 20 | p98
+Cockroaches,label_claim:insecticide:non_food_section,2,Cyphenothrin 5 % EC | pest 5.0 | p95
+"Cockroaches, Adult mosquitoes, Adult houseflies",label_claim:insecticide:non_food_section,1,Alphacypermethrin 0.1 % w/w (RTU) | pest  | p93
+"Cockroaches, House flies, Mosquitoes",label_claim:insecticide:non_food_section,1,Deltamethrin 00.05 % + Allethrin 00.04 % w/w EC | pest 12.5 - 25.0 | p98
+Coconut,fssai_mrl_food;label_claim:bio_insecticide;label_claim:fungicide;label_claim:insecticide,6,Fenpyroximate 05 % EC | pest Eriophyid mites | p28
+Coconut Water,fssai_mrl_food,1,MRL Fenpyroximate 0.02 (group: )
+Coconut/ Bamboo,label_claim:insecticide,2,Bromadiolone 00.25 % CB | pest Indian house rat | p8
+Coffee,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,17,Oxydemeton-methyl 25 % EC | pest Green bug | p42
+Coffee (Arabica),label_claim:pgr,1,Ethephon 39 % SL | pest  | p4
+Coffee (Raw beans),fssai_mrl_food,1,MRL Monocrotophos 0.1 (group: )
+Coffee (Robusta),label_claim:pgr,1,Ethephon 39 % SL | pest  | p4
+Corn,fssai_mrl_food;label_claim:fungicide,6,Pyraclostrobin 20% WG | pest Turcicum leaf blight | p26
+Cotton,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,253,Acephate 75 % SP | pest Jassids | p2
+Cotton (American),label_claim:pgr,1,Chlormequat Chloride 50% SL | pest Square formation of early flowering (one spray) | p3
+Cotton (Deshi),label_claim:pgr,1,Chlormequat Chloride 50% SL | pest Square formation of early flowering (one spray) | p3
+Cotton (Gossypium),label_claim:herbicide,1,Pyrithiobac Sodium 10% EC | pest Trianthema Spp Amaranthus Spp Chenopodium Spp Digera Spp Cel | p40
+Cotton (Post-emergence directed inter row application at 2-3 leaf stage of weeds),label_claim:herbicide,1,"Paraquat dichloride 24% SL | pest Digera arvensis, Cyperus iria, Trianthema monogyna, Corchoru | p33"
+Cotton (Soil drench),label_claim:insecticide,1,"Clothianidin 50 % WDG | pest Jassids, Aphids, Thrips, Whitefly | p17"
+Cotton seed,fssai_mrl_food,24,MRL Alachlor 0.05 (group: )
+Cotton seed (whole),fssai_mrl_food,1,MRL Carbaryl 1 (group: )
+Cotton seed Oil,fssai_mrl_food,30,MRL Acetamiprid 0.1 (group: )
+Cotton seed Oil (raw),fssai_mrl_food,1,MRL Monocrotophos 0.05 (group: )
+Cotton seed and Cotton seed Oil,fssai_mrl_food,1,MRL Sulfoxaflor 0.4 (group: )
+Cotton seed oil,fssai_mrl_food,7,MRL Emamectin Benzoate 0.02 (group: )
+Cotton seed oil (crude),fssai_mrl_food,1,MRL Chlorpyriphos 0.05 (group: )
+Cotton seed oil (edible refined),fssai_mrl_food,1,MRL Paraquat dichloride (Determined as Paraq 0.05 (group: )
+Cotton seed or Cotton seed Oil,fssai_mrl_food,1,MRL Cyantranilipole 1.5 (group: )
+Cotton seed or Cotton seed oil,fssai_mrl_food,1,MRL Quizalofop-P-tefuryl 0.05* (group: )
+Cottonseed,fssai_mrl_food,7,MRL Acephate (expressed as mixture of Metham 2 (group: )
+Cottonseed Oil,fssai_mrl_food,4,MRL Cypermethrin (sum of isomers) (Fat solub 0.01 (group: )
+Cottonseed oil,fssai_mrl_food,2,MRL Fenpropathrin 3 (group: )
+Cow Pea,label_claim:fungicide,4,Carbendazim 50%WP | pest Leaf Spot | p6
+Cowpea,label_claim:bio_fungicide,2,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914) | pest Root Rot | p12
+"Cowpea, Guar, Pea",label_claim:fungicide,1,Sulphur 80%WG | pest Powdery mildew | p36
+"Cowpea, Moong/Urid",label_claim:fungicide,1,Sulphur 80% WP | pest Powdery mildew | p35
+Crop & Non-Crop area,label_claim:insecticide,1,Aluminum Phosphide 06 % Tablet | pest Field rodents | p5
+Cucumber,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:insecticide,48,Afidopyropen 50 g/L DC | pest Whitefly | p3
+Cucumber and Squash,fssai_mrl_food,1,MRL Ethion(Residues to be determined as ethi 0.5 (group: )
+Cucurbits,label_claim:fungicide,5,Carbendazim 50%WP | pest Powdery mildew | p6
+Culex,label_claim:bio_insecticide:non_food_section,8,"Bacillus thuringiensis var. israelensis , Serotype H-14 (VECTOBAC 12 AS) Potency 1200 ITU / MG (VCRC Serotype H-14 strain | pest Drains, Cesspits Casuarina pits, Disused wells | p15"
+Culex species,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis 12% AS (Vectobac) | pest Polluted water, cess pits, cement tanks, stagnant and flowin | p18"
+Cumin,fssai_mrl_food;label_claim:bio_fungicide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,31,"Carbosulfan 25% EC | pest Aphid, Thrips | p11"
+Cumin & Coriander,label_claim:fungicide,1,Sulphur 85% DP | pest Powdery mildew | p36
+Cyclops Sp,label_claim:insecticide:non_food_section,1,"Temephos 1% granules | pest Ponds, Step wells | p93"
+Direct Seeded Rice,label_claim:herbicide,4,"Propanil 80% w/w DF | pest Echinochloa colonum (wild rice), Echinochloa crusgalli (barn | p40"
+Direct seeded Imazethapyr- Herbicide Tolerant Rice,label_claim:herbicide,1,"Imazethapyr 10% SL | pest Echinochloa colona, Cyperus iria | p25"
+Direct seeded Rice,label_claim:herbicide,2,"Metamifop 10% EC | pest Barnyard grass (Echinocloa spp), Sacchiolepis Dactyloctenium | p26"
+Direct seeded Rice (10-15 DAS),label_claim:herbicide,1,Carfentrazone ethyl 40% DF | pest Ludwigia parviflora Digera arevensis Phyllanthus niruri Spil | p6
+Direct seeded paddy,label_claim:herbicide,1,"Pyribenzoxim 5% EC w/w | pest Alternanthera sessilis, Cyperus iria, Echinochloa colona, Pa | p40"
+Direct seeded rice,label_claim:fungicide;label_claim:herbicide,4,Sedaxane 12.61% w/w + Azoxystrobin 3.15% w/w + Thiamethoxam 22.06% w/w | pest Sheath Blight Leaf Blast Brown spot Green Leaf Hopper Thrips | p83
+"Domestic clean / potable waters, Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks and plastic containers",label_claim:insecticide:non_food_section,1,SPINOSAD 7.48% w/w TABLET | pest Aedes aegypti | p92
+Drains with polluted stagnant or flowing very slowly,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Dried Chilli,fssai_mrl_food,48,MRL Acetamiprid 20 (group: )
+Dried chilli,fssai_mrl_food,1,MRL Oxydemeton-Methyl 20 (group: )
+Dried fruits,fssai_mrl_food,1,MRL Malathion (Malathion to be determined an 8 (group: )
+Dry Chilli,fssai_mrl_food,4,MRL Tebuconazole 4 (group: )
+Dry Chilly,fssai_mrl_food,1,MRL Trifloxystrobin 4 (group: )
+"Dry Fruits, Nuts Spices & Oil Seeds",label_claim:insecticide,1,Methyl Bromide 98 % w/w | pest Rust Red Flour Beetle | p40
+Dry chilli,fssai_mrl_food,3,MRL Dithiocarbamates(the residue tolerance l 10 (group: )
+Dry fruits,fssai_mrl_food,3,MRL Sum of benomyl and carbendazim expressed 0.1 (group: )
+Edible oil (Refined),fssai_mrl_food,1,MRL Trichlorfon 0.05 (group: )
+Edible oils,fssai_mrl_food,1,MRL Phenthoate 0.01 (group: )
+Eggs,fssai_mrl_food,9,"MRL 2,4-Dichlorophenoxy Acetic Acid 0.05 (shell free basis) (group: )"
+Empty Godowns & Sheds,label_claim:insecticide,1,"Aluminum Phosphide 56 % (3g Tablet, 10g Pouch) | pest Rice Moth, Almond Moth, Mites, Fruit Fly, Granary Weevil, Ca | p4"
+"Field rats/Bandicoot rats (Bandoicota bengalensis; B. indica) Indian house rat / Black, Indian house rat/black rat/roof rat (Rattus rattus; R. meltade),",label_claim:insecticide,1,Brodifacoum 0.005 %w/w BB | pest One bait of 0.005% ( a block of 20 gm each) per baiting stat | p7
+Fish,fssai_mrl_food,2,MRL Carbaryl 0.2 (group: )
+Flood prone polluted cesspits and ditches,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Floricultur e (Carnation & Gerbera),label_claim:insecticide,1,Dazomet | pest Root-knot nematode | p21
+"Flour Suji meals and Crushed grain (Animal & poultry feed), Split Pulses Dals)",label_claim:insecticide,1,"Aluminum Phosphide 15 % (12g Tablet) | pest Saw Toothed Grain, Beetle , Rice Moth, Almond Moth, long hea | p5"
+"Flying insect- Mosquitoes, Files, Cockroaches , Bed bugs, Flash, Ticks crickets , Woodlice , Mite, Silver fish, Spider, Ants etc.",label_claim:insecticide:non_food_section,1,Propoxur 20 % EC | pest 200 | p104
+Food Grains,fssai_mrl_food,1,"MRL Phorate (sum of Phorate, its oxygen anal 0.05 (group: )"
+Food grains,fssai_mrl_food;fssai_mrl_group,9,MRL Sum of benomyl and carbendazim expressed 0.5 (group: )
+Food grains except Rice,fssai_mrl_food,1,MRL Pirimiphos-methyl 7 (group: )
+For house hold use Cockroach Housefly Mosquitoes,label_claim:insecticide:non_food_section,1,Cyfluthrin 10 % WP | pest  | p95
+For public health use for controlling mosquitoes transmit malaria (Anopheles culicifacies),label_claim:insecticide:non_food_section,2,Lambda Cyhalothrin 9.7% w/w (10% W/V) CS | pest 25 | p90
+"For rodent control in field , storage and crops like rice, soybean and coconut)",label_claim:insecticide,1,"Flocoumafen 0.005% Block Bait (Strom) | pest Rattus rattus, Bandicota bengalensis, Tatera indica, Mus mus | p31"
+For rodent control in field and residential premises (to be used under the supervision of trained personal),label_claim:insecticide,1,"Zinc Phosphide 80 % Powder | pest Rattus rattus, Bandicota bengalensis, Rattus meltade , Tater | p54"
+French bean,label_claim:insecticide,5,Carbofuran 03 % CG | pest White grub | p10
+Fruit,fssai_mrl_food,1,MRL Copper Oxychloride(Copper determined as  $ (group: )
+Fruit and Vegetables,fssai_mrl_group,0,
+Fruits,fssai_mrl_food;fssai_mrl_group,6,"MRL 2,4-Dichlorophenoxy Acetic Acid 2 (group: )"
+Fruits & Vegetables,fssai_mrl_food,1,MRL Carbofuran (sum of carbofuran and 3-hydr 0.10 (group: )
+Fruits and Vegetables,fssai_mrl_food,3,"MRL Dicofol (sum of o,p' and p,p' isomers) 5 (group: )"
+Garlic,label_claim:fungicide,1,Thiophanate methyl 450 g/l + Pyraclostrobin 50 g/l FS | pest  | p89
+Gerbera,label_claim:bio_insecticide,1,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888) | pest Meloidogyne incognita | p10
+German Cockroach (Blattella germanica),label_claim:insecticide:non_food_section,1,Benzoate 00.10 % w/w Gel | pest 0.001 g a.i./m2 | p99
+Gherkin,fssai_mrl_food;label_claim:fungicide;label_claim:insecticide,8,Flubendiamide 39.35 % w/w SC | pest Fruit borer | p33
+Gherkins,label_claim:insecticide,1,"Cyantraniliprole 10.26 % OD | pest Leaf miner (Liriomyza trifolii), Red pumpkin beetle (Aulacop | p18"
+Ginger,label_claim:fungicide,1,Metalaxyl-M 31.8% ES | pest Rhizome rot | p20
+Ginger (Soil drench),label_claim:fungicide,1,Metalaxyl M 3.3%+ Chlorothalonil 33.1% SC | pest Rhizome rot | p74
+Godown fumigation,label_claim:insecticide,2,"Ethylene dichloride + Carbon tetrachloride (3:1) | pest Rice weevil, Lesser grain | p26"
+"Godowns, Residential Premises, Public halls",label_claim:insecticide,1,"Barium Carbonate 1% P | pest Rats, Mice, Field Rodents | p5"
+Gram,fssai_mrl_food;label_claim:bio_insecticide;label_claim:insecticide,10,Bromadiolone 00.005 % RB | pest  | p8
+Grape,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide;label_claim:pgr,59,Amisulbrom 20% SC | pest Downy mildew (Plasmopara viticola) | p2
+Grape (Seedless),label_claim:pgr,1,Gibberellic Acid Technical (90% w/w) | pest Two blanket spray at Ist full bloom & 2nd at post bloom stag | p5
+Grape fruit,label_claim:pgr,1,Gibberellic Acid Technical (90% w/w) | pest a) At full bloom (for fruit set)-single spray b) Ist week of | p5
+Grapes,fssai_mrl_food;label_claim:bio_fungicide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,131,Abamectin 01.90 % EC | pest Mites | p2
+Grapes (Post-emergence directed inter row application at 2-3 leaf stage of weeds),label_claim:herbicide,1,Paraquat dichloride 24% SL | pest Cyperus rotundus Cynodon dactylon Convolvulus sp. Portulaca  | p34
+Grapes (Soil drench),label_claim:insecticide,1,"Clothianidin 50 % WDG | pest Thrips, Jassids and Mealy Bugs | p17"
+Grapes 1st spray: 2nd Spray: 3rd Spray:,label_claim:pgr,1,Chlormequat Chloride 50% SL | pest 3-5 leaf stage after April pruning 5-7 leaf stage after Apri | p3
+Grapes – Foliar application,label_claim:insecticide,1,"Thiamethoxam 25 % WG | pest Mealy bug, Thrips, Flea beetle | p53"
+Grapes –Soil drench,label_claim:insecticide,1,"Thiamethoxam 25 % WG | pest Mealy bug, Thrips, Flea beetle | p53"
+Green Pea,label_claim:insecticide,1,"Imidacloprid 48 % FS (dosage per 100 kg of seeds) | pest Aphids, Jassids | p35"
+Green Tea,fssai_mrl_food,2,MRL Fenpyroximate 2 (group: )
+Green gram,fssai_mrl_food;label_claim:herbicide;label_claim:insecticide,13,"Chlorantraniliprole 18.50 % SC | pest Pod borers (Helicoverpa armigera, Spodoptera litura and Maru | p12"
+Green pea,label_claim:fungicide,1,Tebuconazole 50% + Trifloxystrobin 25% WG | pest Powdery mildew | p87
+Green tea,fssai_mrl_food,1,MRL Fenpropathrin 2 (group: )
+Greengram,label_claim:fungicide,1,Metiram 55% + Pyraclostrobin 5% WG | pest Cercospora leaf spot | p76
+Ground nut,fssai_mrl_food;label_claim:fungicide;label_claim:insecticide,11,"Oxydemeton-methyl 25 % EC | pest Aphid, Leaf minor | p41"
+Ground nut (Seed Treatment),label_claim:insecticide,1,"Pyraclostrobin 3.5% + Thiram 15.0% + Clothianidin 22.5% FS | pest Aphids, Jassids, termites and white grub | p83"
+Ground nut cake,fssai_mrl_food,1,MRL Pyraclostrobin 0.05* (group: )
+Ground nut oil,fssai_mrl_food,3,MRL Epoxyconazole 0.05* (group: )
+Ground nut seed,fssai_mrl_food,1,MRL Hexaconazole 0.02 (group: )
+Groundnut,fssai_mrl_food;label_claim:bio_fungicide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,123,Carbofuran 03 % CG | pest Pod borer | p10
+Groundnut (1-2 Leaf stage of weeds or 7-14 days after sowing),label_claim:herbicide,1,Imazethapyr 10% SL | pest Echinochloa colonum Euphorbia hirta Commelina benghalensis D | p24
+Groundnut (Pre- emergence),label_claim:herbicide,1,"Diclosulam 0.9% + Pendimethalin 35% SE | pest Grasses: Echinochloa colona, Dactyloctenium aegyptium, Digit | p52"
+Groundnut (Seed Treatment),label_claim:fungicide,1,"Carbendazim 12%+ Mancozeb 63% WP | pest Tikka leaf spot, Collar rot and dry root rot | p56"
+Groundnut (Soil Drench),label_claim:insecticide,1,Clothianidin 50 % WDG | pest White Grubs | p17
+Groundnut Oil,fssai_mrl_food,4,MRL Chlorantraniliprole 0.03* (group: )
+Groundnut Seed,fssai_mrl_food,1,MRL Imidacloprid 1 (group: )
+Groundnut cake,fssai_mrl_food,1,MRL Epoxyconazole 0.05* (group: )
+Groundnut oil,fssai_mrl_food,6,MRL Emamectin Benzoate 0.05 (group: )
+Groundnut seed,fssai_mrl_food,6,MRL Metiram as CS2 0.1 (group: )
+Groundnut seed oil,fssai_mrl_food,1,MRL Metiram as CS2 0.1 (group: )
+Groundnut seeds,fssai_mrl_food,1,MRL Dichlorvos (DDVP) (content of di- chloro 0.05 (group: )
+"Groundnut, Sugarcane",label_claim:insecticide,2,"Bromadiolone 00.25 % CB | pest Field Rat, Large Bandicota | p8"
+Guava,fssai_mrl_food;label_claim:fungicide,3,Mancozeb 75% WP | pest Fruit rot | p19
+House fly maggot,label_claim:insecticide:non_food_section,1,Diflubenzuron 20 % + Deltamethrin 02% SC | pest Poultry Manure & kitchen garbage | p97
+House fly maggots control,label_claim:insecticide:non_food_section,1,"Diflubenzuron 25 % WP | pest In poultry manure garbage, filth & dumping areas | p98"
+House hold,label_claim:insecticide:non_food_section,5,Fipronil 00.05 % GEL | pest Common name of the pest | p100
+Houseflies (Musca domestica) Mosquito (Anopheles spp.),label_claim:insecticide:non_food_section,1,Outdoor | pest 0.375 – 0.5 g a. i. per Litre water (15 – 20 mg. a. i. per s | p103
+Housefly,label_claim:insecticide:non_food_section,1,"Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC | pest Houses, Factories, Offices, Market places, Restaurants, Hote | p101"
+"Housefly, Adult mosquitoes",label_claim:insecticide:non_food_section,2,Cyphenothrin 5 % EC | pest 0.2 | p95
+Household,label_claim:insecticide:non_food_section,1,Metofluthrin 0.32 % Liquid Vaporizer (with 1% perfume) | pest  | p104
+Imazapic and Imazapyr – Hebicide Tolerant Rice,label_claim:herbicide,1,"Imazapic 17.5% + Imazapyr 52.5% WG | pest Echinochloa colona, Cynodon dactylon | p61"
+Imazapic and Imazapyr – Herbicide Tolerant Mustard,label_claim:herbicide,1,"Imazapic 17.5% + Imazapyr 52.5% WG | pest Chenopodium album, Argemone mexicana, Orobanche aegyptiaca | p61"
+Imazethapyr - Herbicide Tolerant Wheat,label_claim:herbicide,1,"Imazethapyr 10% SL | pest Phalaris minor, Malva parviflora, Chenopodium album, Rumex d | p25"
+Impregnation of bed nets,label_claim:insecticide:non_food_section,1,Lambda-cyhalothrin 02.43 % CS | pest 10.0 | p101
+Indoor,label_claim:insecticide,2,Coumatetralyl 0.75 % w/w Gel | pest Mice | p18
+Indoor or outdoor,label_claim:insecticide,2,"Coumatetralyl 0.75 % w/w Gel | pest Rats (Rattus rattus, Rattus norvegicus, Bandicota bengalensi | p17"
+Jowar,label_claim:fungicide,4,Mancozeb 75% WP | pest Leafspot | p18
+Jute,label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,6,Carbofuran 03 % CG | pest Nematodes | p10
+Kidney bean,label_claim:fungicide,1,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC | pest Leaf spot | p63
+"Lesser grain borer Rice moth, Saw toothed grain beetle, Red flour beetle, Khapra beetle, Almond moth",label_claim:insecticide:non_food_section,1,Deltamethrin 02.50 % WP | pest Grain and seeds in stacks | p97
+Maize,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,109,Broflanilide 20% SC | pest Fall Army Worm | p8
+Maize (Post-emergence directed inter row application at 2-3 leaf stage of weeds),label_claim:herbicide,1,"Paraquat dichloride 24% SL | pest Cyperus iria, Cyperus rotundus, Commelina benghalensis, Amar | p34"
+Maize [pre-plant (minimum tillage) before sowing],label_claim:herbicide,1,"Paraquat dichloride 24% SL | pest Cyperus rotundus, Commelina benghalensis, Trianthema monogyn | p34"
+Maize cob (kernels),fssai_mrl_food,1,MRL Carbaryl 1 (group: )
+Mandarin,label_claim:fungicide,1,"Carbendazim 12%+ Mancozeb 63% WP | pest Twig blight, Sooty mould, Anthracnose fruit rot and Anthracn | p56"
+Mandarins,label_claim:insecticide,1,Carbofuran 03 % CG | pest Soft greens scale | p11
+Mango,fssai_mrl_food;label_claim:fungicide;label_claim:insecticide;label_claim:pgr,66,Buprofezin 25 % SC | pest Hoppers | p10
+Meat & Poultry,fssai_mrl_food,4,MRL Carbendazim 0.1(Carcass fat basis) (group: )
+Meat and Meat products,fssai_mrl_food,29,MRL Acephate (expressed as mixture of Metham 0.05 (group: )
+Meat and Poultry,fssai_mrl_food,8,"MRL 2,4-Dichlorophenoxy Acetic Acid 0.2 (group: )"
+Meat and Poultry (carcass fat),fssai_mrl_food,1,MRL Chlorpyriphos 0.1 (group: )
+Meat and poultry,fssai_mrl_food,1,MRL Edifenphos 0.02 (carcass fat basis) (group: )
+Melons,fssai_mrl_food,1,"MRL Captan Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15 (group: Fruit and Vegetables)"
+Mentha,fssai_mrl_food;label_claim:herbicide,3,Haloxyfop R Methyl 10.5% w/w EC | pest Echinochloa colona Dactyloctenium aegyptium Digitaria sangui | p24
+"Mild Products: De-oiled Cakes, Rice Bran Flour, Grain Animal & Poultry Food Split Pulses (Dal) & other Processed Food",label_claim:insecticide,1,"Aluminum Phosphide 56 % (3g Tablet, 10g Pouch) | pest Long Headed Floor Beetle, Coffee Borer, Dried Fruit Beetle,  | p4"
+Milk and Milk products,fssai_mrl_food,54,"MRL 2,4-Dichlorophenoxy Acetic Acid 0.05 (group: )"
+Milk and Milk products (whole),fssai_mrl_food,1,MRL Paraquat dichloride (Determined as Paraq 0.01 (group: )
+Milled Food grains,fssai_mrl_food,1,MRL Deltamethrin (Decamethrin) Milled Food grains- 0.2 and Wheat Flour-0.3 (group: Milled food grains)
+Milled Products: Flour,label_claim:insecticide,1,"Methyl Bromide 98 % w/w | pest Khapra Beetle, Rust Red Flour Beetle, Lesser grain borer | p40"
+Milled food grains,fssai_mrl_food;fssai_mrl_group,16,"MRL 2,4-Dichlorophenoxy Acetic Acid 0.01 (group: )"
+Milled food grains except rice,fssai_mrl_food,1,MRL Pirimiphos-methyl 1 (group: )
+"Milled products: De-oiled cakes, Rice bran",label_claim:insecticide,1,Aluminum Phosphide 15 % (12g Tablet) | pest Rust red flower beetle | p5
+Milled wheat grains,fssai_mrl_food,1,MRL Cypermethrin (sum of isomers) (Fat solub 0.01 (group: )
+"Millets, pulses, dry fruits, nuts, spices & oilseeds (Air tight cover or godowns)",label_claim:insecticide,1,"Aluminum Phosphide 15 % (12g Tablet) | pest Lesser Grain Borer, Khapra Beetle, Saw Toothed Grain Beetle, | p5"
+Moong,label_claim:fungicide,2,Carbendazim 50%WP | pest Powdery mildew | p6
+Mosquito,label_claim:insecticide:non_food_section,3,"Temephos 1% granules | pest Highly polluted (Drains, Cesspits) | p93"
+Mosquito breeding surface,label_claim:insecticide:non_food_section,1,Pirimiphos methyl 50 % EC | pest Mosquito larvae | p92
+Mosquito larvae,label_claim:bio_insecticide:non_food_section;label_claim:insecticide:non_food_section,4,"Diflubenzuron 02 % GR | pest Water bodies (Cess pits, Drains, Disused wells and Pools) | p90"
+"Mosquito larval treatment area, ponds, swamps, drainage, ditches, canals and other, Breeding areas.",label_claim:insecticide:non_food_section,1,Temephos 50 % EC | pest Mosquitoes larvae | p93
+Mosquito spp.,label_claim:bio_insecticide:non_food_section,3,"Bacillus thuringiensis var. israelensis 00.50%WP | pest Anopheles, Culex and Aedes (Habitat-Cement tank, Coolers, Dr | p18"
+"Mosquito, housefly, cockroach",label_claim:insecticide:non_food_section,1,Lambda-cyhalothrin 10 % WP | pest For household use | p91
+Mosquitoes,label_claim:insecticide:non_food_section,1,Lambda-cyhalothrin 10 % WP | pest For public health only | p91
+Mosquitoes & files,label_claim:insecticide:non_food_section,1,Fenitrothion 40 % WP | pest 400 | p90
+"Mosquitoes (Aedes aegypti, Anopheles stephensi, Culex quinquefasciatus) Housefly (Musca domestica) Cockroaches (Periplanata americana, blatella germinica), Bed Bugs (Cimex hemipterus)",label_claim:insecticide,3,Deltamethrin 25% WDG | pest Low | p23
+"Mosquitoes (Aedes aegypti, Anopheles stephensi, Culex quinquefasciatus); Housefly (Musca domestica), Cockroaches (Periplaneta americana, Blattella germanica) and Bed bugs (Cimex hemipterus)",label_claim:insecticide:non_food_section,2,Lambda Cyhalothrin 9.7% w/w (10% W/V) CS | pest Moderate | p91
+Mosquitoes larvae,label_claim:insecticide:non_food_section,4,Diflubenzuron 02 % Tablets | pest Unused Coolers | p97
+Mulberry,label_claim:pgr,1,Gibberellic Acid 0.001% L | pest First spray: 15-20 days after harvest | p6
+Mustard,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,15,Carbofuran 03 % CG | pest Mustard leaf miner | p11
+Mustard Seed,fssai_mrl_food,2,MRL Metalaxyl-M 0.01 (group: )
+Mustard oil,fssai_mrl_food,1,MRL Oxydemeton-Methyl 0.01 (group: )
+Mustard seed,fssai_mrl_food,3,MRL Mancozeb 0.1 (group: )
+Mustard seed oil,fssai_mrl_food,1,MRL Quinalphos 0.1 (group: )
+Mustard seed or Mustard Oil,fssai_mrl_food,1,MRL Dichlorvos (DDVP) (content of di- chloro 0.01 (group: )
+Mustard seed or Mustard oil,fssai_mrl_food,1,MRL Methyl Parathion (combined residues of m 0.01 (group: )
+Non Crop area,label_claim:herbicide,1,Oxyfluorfen 2.5% + Isopropyl amine salt of Glyphosate 41% w/w SC | pest Digitaria sanguinalis (Crab grass) | p65
+Non Cropped Areas,label_claim:herbicide,1,Saflufenacil 70.0% w/w WG | pest Cyperus rotundus Dactyloctanium aegyptium Eleusine indca Cyn | p42
+Non crop area,label_claim:herbicide,1,"Pyrithiobac Sodium 4.5 w/w % + Glyphosate 60% w/w SG | pest Echinochloa colonum, Cynodon dactylon, Cyperus rotundus, Tri | p74"
+Non crop land,label_claim:herbicide,2,"2,4-D Sodium Salt 95% SP {Earlier Registered as 2,4-D Sodium Salt Technical (having 2,4-D acid 80 % w/w) or 2,4-D Sodium Salt 80%WP)} | pest Parthenium hysterophorus, Cyperus rotundus, Solanum elaeagni | p10"
+Non cropped area,label_claim:herbicide,1,"Glyphosate Potassium Salt 41.60 % w/w SL (Equivalent to 54% w/v) | pest Digitaria sanguinalis (Crab grass), Cynodon dactylon (Bermud | p23"
+Non-Crop Area,label_claim:herbicide,1,Glyphosate 54% SL (IPA Salt) | pest Ageratum conyzoides Alternenthera enticul Commilina spp Cype | p22
+Non-Crop area,label_claim:herbicide,3,"Glyphosate 20.2% SL IPA salt | pest Phyllanthus niruri, Ageratum conyzoides, Parthenium hysterop | p20"
+Non-crop area,label_claim:herbicide,6,Glufosinate Ammonium 13.5% SL (15% w/w) | pest Cynodon dactylon Dactyloctenium aegyptium Digitaria sanguina | p20
+Non-cropped area,label_claim:herbicide,2,Glyphosate 41% SL IPA Salt | pest Sorghum halepense and other dicot & monocot weeds in general | p21
+"Non-porous surfaces – Mosquitoes, House flies & Cockroaches",label_claim:insecticide:non_food_section,1,Lambda-cyhalothrin 02.43 % CS | pest  | p102
+NonCrop Area,label_claim:herbicide,1,"Glufosinate Ammonium 13.5% SL (15% w/v) | pest Cyperus rotundus, Parthenium hysterophorus | p19"
+Nursery paddy,label_claim:herbicide,1,"Pyribenzoxim 5% EC w/w | pest Cyperus iria, Echinochloa colona, Eclipta prostrata | p40"
+Oil seeds,fssai_mrl_food,3,MRL Carbofuran (sum of carbofuran and 3-hydr 0.10 (group: )
+Oil seeds except groundnut,fssai_mrl_food,1,MRL Cypermethrin (sum of isomers) (Fat solub 0.2 (group: )
+Oilseeds,fssai_mrl_food,1,MRL Phenthoate 0.03 (group: )
+Okra,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:insecticide;label_claim:pgr,62,"Broflanilide 20% SC | pest Fruit borer (Helicoverpa armigera), Thrips (Thrips tabaci) a | p8"
+Okra (Bhindi),label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:insecticide,25,Acetamiprid 20 % SP | pest Aphids | p3
+Okra (seed treatment),label_claim:insecticide,1,Azoxystrobin 1.3% + Tebuconazole 0.22% + Thiamethoxam 25.9% FS | pest Aphids and Jassids | p57
+Okra and leafy vegetables,fssai_mrl_food,1,MRL Carbaryl 10 (group: )
+Onion,fssai_mrl_food;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,61,Chlorpyrifos 20 % EC | pest Root grub | p16
+Onions,fssai_mrl_food,1,"MRL Chlorpyriphos Potato-2.0, Onions 0.01 (group: Potatoes and Onions)"
+Opium,label_claim:fungicide,1,Sulphur40%SC | pest Powdery mildew | p35
+Ornamental fountains,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Other Vegetables,fssai_mrl_food,1,MRL Ethion(Residues to be determined as ethi 1 (group: )
+Other fruits,fssai_mrl_food;fssai_mrl_group,5,MRL Sum of benomyl and carbendazim expressed 5 (group: )
+Other processed food and Empty Godowns & Sheds (under air tight condition),label_claim:insecticide,1,Aluminum Phosphide 15 % (12g Tablet) | pest All insect pests. | p5
+Other vegetables,fssai_mrl_food,6,MRL Carbaryl 5 (group: )
+Paddy,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,74,Chlorpyrifos 19% ME | pest Stem Borer | p16
+Paddy ( Rice),label_claim:insecticide,1,Emamectin Benzoate 1.25% + Lambda Cyhalothrin 1.5% + Bifenthrin 4.5% EC | pest Stem borer and leaf folder | p70
+Paddy (Direct seeded Rice),label_claim:herbicide,1,"Pretilachlor 30.0% + Pyrazosulfuron Ethyl 0.75% WG | pest Echinochloa colona, Eleusine indica, Leptochloa chinensis, E | p71"
+Paddy (Rice),label_claim:fungicide;label_claim:insecticide,69,"Acephate 97 % DF | pest Yellow stem borer, Leaf folder, Plant hoppers, Green leaf ho | p2"
+Paddy (Transplanted rice),label_claim:herbicide,2,"Bispyribac Sodium 9.5% + Penoxsulam 7.8% w/v SC | pest Echinochloa colonum, Echinochloa crusgalli, Cynodon dactylon | p48"
+Paddy (Transplanted),label_claim:herbicide,1,Flufenacet 60% DF | pest Echinochloa crusgalli Echinochloa colonum Cyperus iria | p17
+Paddy (transplanted),label_claim:herbicide,1,"Butachlor 50% EC | pest Cyperus difformis Cyperus iria Echinochloa crusgalli, Echino | p5"
+Paddy Sheath,label_claim:fungicide,1,Cyproconazole 12.5% + Tebuconazole 12.5% SC | pest Blight | p60
+Paddy fields,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Paddy(Rice),label_claim:fungicide;label_claim:insecticide,3,Imidacloprid 00.30 % GR | pest Stem borer | p36
+Papaya,fssai_mrl_food;label_claim:bio_insecticide;label_claim:fungicide,4,Thiophanate Methyl 70%WP | pest Powdery mildew | p40
+Pea,fssai_mrl_food;label_claim:bio_fungicide;label_claim:fungicide;label_claim:insecticide,10,Carbofuran 03 % CG | pest Shoot fly & Aphid | p11
+Pea (Seed Treatment),label_claim:fungicide,1,"Carbendazim 12%+ Mancozeb 63% WP | pest Rhizoctonia seedling blight, Ascochyta foot rot, Fusarium wi | p56"
+Peach,label_claim:fungicide;label_claim:insecticide,2,Carbofuran 03 % CG | pest Leaf curl aphid | p11
+Peaches,fssai_mrl_food;label_claim:insecticide,2,Oxydemeton-methyl 25 % EC | pest Leaf curl aphids | p42
+Pear,label_claim:fungicide,1,Lime Sulphur 22% SC | pest Black spot | p17
+Pearl Millet (Bajra),fssai_mrl_food,1,MRL Metalaxyl 0.05 (group: )
+Pearl millet,label_claim:fungicide;label_claim:insecticide,3,Imidacloprid 48 % FS (dosage per 100 kg of seeds) | pest Shoot fly and termites | p35
+Pearlmillet,label_claim:fungicide,1,Metalaxy l8%+ Mancozeb 64%WP | pest Downy mildew | p75
+Pears,fssai_mrl_food,1,MRL Phosalone 2 (group: )
+Peas,label_claim:fungicide,2,Carbendazim 50%WP | pest Powdery mildew | p6
+Pepper,fssai_mrl_food,1,MRL Copper Oxychloride(Copper determined as  $ (group: )
+Pest,label_claim:insecticide;label_claim:insecticide:non_food_section,4,Brodifacoum 0.005 %w/w BB | pest Dose rate | p7
+"Pharaoh ant (Monomorium pharaonis), Small black ant (Monomorium indicum), Crazy ant (Paratrechina longicomis), Ghost ant (Tapinoma melanocephalum)",label_claim:insecticide:non_food_section,1,Imidacloprid 00.03 % w/w Gel | pest  | p101
+Pigeon Pea,fssai_mrl_food;label_claim:bio_insecticide;label_claim:insecticide;label_claim:pgr,6,Thiodicarb 75 % WP | pest Pod Borer | p50
+Pigeon pea,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,27,Chlorantraniliprole 18.50 % SC | pest Gram Pod borer and Pod Fly | p12
+Pigeon pea (Red Gram/Arhar/Tu r),label_claim:insecticide,1,Novaluron 05.25 % + Indoxacarb 04.50 % SC | pest Pod borer complex (Helicoverpa armigera & Melanogromyza abtu | p80
+Pigeon pea (Tur),label_claim:pgr,1,Forchlorfenuron 0.12% EC w/w | pest Single directed spray at the time of 100% flowering | p5
+Pigeon pea (Tur/Arhar),label_claim:insecticide,1,Flubendiamide 20 % WG | pest Pod borer | p32
+Pigeon pea or Redgram (Arhar/Tur),label_claim:insecticide,1,Ethion 50 % EC | pest Pod borer | p26
+Pigeon pea seeds,fssai_mrl_food,1,MRL Methomyl 0.05 (group: )
+Pine apple,fssai_mrl_food,2,MRL Alpha cypermethrin 0.5 (group: )
+Pineapple,fssai_mrl_food;label_claim:pgr,4,Alpha Naphthyl Acetic Acid 4.5% SL (Na salt) | pest (a) To induce flowering and uniform growth (b) To increase f | p2
+Pits and ditches,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Plum,fssai_mrl_food;label_claim:fungicide,2,Lime Sulphur 22% SC | pest Black spot | p17
+Plywood,label_claim:insecticide,2,"Pre and post construction: Bifenthrin 2.5% EC shall be applied at 0.05% a.i. conc. i.e. 20.0 ml formulated product diluted in 1 liter of water for the control of termites in building during pre and post construction. Treatment should be as per IS 6313 (Part 2):2001 for pre construction chemical treatment and IS 6313 (Part-3): 2001 for post construction treatment of the existing building. Recommendation for use of control of Wood borer (Powder Post Beetle) in plywood, veneer and wood | pest Glue Line Poisoning | p7"
+Pokhars small kaccha or cement tanks with low walls,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Polluted surface water,label_claim:insecticide:non_food_section,1,"Novaluron 10 % EC | pest Culex quinquefasciatus, Anopheles subpictus | p91"
+Polluted water,label_claim:insecticide:non_food_section,1,Novaluron 10 % EC | pest Culex quinquefasciatus Anopheles subpictus | p104
+"Polluted water stagnant, drains cement lined “U” shaped drains, slow running / stagnant drains and waste water drains",label_claim:insecticide:non_food_section,2,Spinosad 20.62% w/w EC | pest Culex quinquefasciatus | p92
+Polluted/ Peri-domestic breeding habitat,label_claim:insecticide:non_food_section,1,Pyriproxyfen 00.50 % GR | pest 20 (0.02ppm) | p91
+Pome fruit,fssai_mrl_food,1,"MRL Phosalone Apple-5.0, Pome fruit- 2.0 and other fruits- 2.0 (group: Other fruits)"
+Pomefruit,fssai_mrl_food,1,"MRL Chlorpyriphos Stawberry-0.03, Plum- 0.5, Pomefruit-1.0 and other Fruits 0.5 (group: Fruits)"
+Pomegranate,fssai_mrl_food;label_claim:fungicide;label_claim:insecticide;label_claim:pgr,36,Broflanilide 20% SC | pest Thrips & Fruit borer | p8
+Pomegranate Juice,fssai_mrl_food,1,MRL Cyantranilipole 0.01 (group: )
+Pomegranate seed,fssai_mrl_food,1,MRL Cyantranilipole 0.01 (group: )
+Porous surfaces – Mosquitoes House flies & Cockroaches,label_claim:insecticide:non_food_section,1,Lambda-cyhalothrin 02.43 % CS | pest  | p102
+Post-construction (Building),label_claim:insecticide,1,Fipronil 02.92 % EC | pest Termite | p30
+Potato,fssai_mrl_food;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,132,Carbofuran 03 % CG | pest Aphid | p10
+Potato (Post-emergence overall / inter-row application at 5-10 % emergence),label_claim:herbicide,1,Paraquat dichloride 24% SL | pest Chenopodium sp. Anagallis arvensis Trianthema monogyna Cyper | p33
+Potato tuber,label_claim:fungicide,1,Pencycuron 22.9% SC | pest Black scurf | p23
+"Potato, Carrots and Sugar beets",fssai_mrl_food,1,MRL Thiometon(Residues determined as thiomet 0.05 (group: )
+Potatoes and Onions,fssai_mrl_group,0,
+Poultry Farm,label_claim:insecticide,2,"Bromadiolone 00.25 % CB | pest Indian house rat, House mouse | p8"
+Pre-construction (Building),label_claim:insecticide,1,Fipronil 02.92 % EC | pest Termite | p30
+Public health,label_claim:insecticide,1,Deltamethrin 02.50 % WP | pest Mosquito | p22
+Puddled direct seeded rice,label_claim:herbicide,1,Florpyrauxifen-benzyl 2.7% w/w EC | pest Eichhornia crassipes | p15
+Pulses (Black gram /Greengram),label_claim:fungicide,1,Penconazole 10% EC | pest Powdery mildew | p23
+"Pulses (Cowpea, Mung bean, Urdbean)",label_claim:bio_fungicide,1,Trichoderma viride 1.0% WP | pest Root rot | p10
+Ragi,label_claim:fungicide,1,Zineb 75%WP | pest Blast | p42
+Rape seed,fssai_mrl_food,1,MRL Iprodione 0.5 (group: )
+Rapeseed or Mustard Oil (crude),fssai_mrl_food,1,MRL Phosalone 0.05 (group: )
+Rapeseed/ Mustard,label_claim:fungicide,1,Iprodione 50% WP | pest Alternaria blight | p15
+Ready to use,label_claim:insecticide:non_food_section,7,"Cyfluthrin 05 % EW | pest Cockroaches, House flies, mosquitoes, in- house. Bed net imp | p96"
+Ready to use Impregnated Bed Net,label_claim:insecticide:non_food_section,1,2 Alphacypermethrin Impregnated long lasting nets 00.667 % w/w (200 mg/m ) (For Import only) | pest  | p89
+Ready to use house hold,label_claim:insecticide:non_food_section,2,Transfluthrin 1 % w/w + Cypermethrin 0.2 % w/w Spray | pest  | p96
+Ready to use household insecticide,label_claim:insecticide:non_food_section,21,Allethrin 00.20 % Coil Adult Mosquitoes | pest  | p94
+Ready to use household insecticide.,label_claim:insecticide:non_food_section,19,Cypermethrin 03 % Smoke Generator | pest  | p96
+Ready to use household insecticides,label_claim:insecticide:non_food_section,8,Alphacypermethrin 00.50 % Chalk | pest  | p93
+Ready to use insecticide Impregnated Bed net,label_claim:insecticide:non_food_section,1,2 Deltamethrin impregnated Bed Net 55 mg/m (For Import only) | pest  | p90
+Ready to use insecticides,label_claim:insecticide:non_food_section,1,Permethrin 2% w/w Aerosol (To be used in Aircraft only) | pest  | p104
+"Recommended for the control of Cockroaches, Houseflies, Mosquitoes and Ants in houses.",label_claim:insecticide:non_food_section,1,Deltamethrin 1.0% SB (Anti- Insect Enamel) (Insecticidal Paint formulation) | pest  | p96
+Red Gram,fssai_mrl_food;label_claim:insecticide,6,"Chlorantraniliprole 18.50 % SC | pest Gram Pod borer (Helicoverpa armigera), Pod fly (Melanogromyz | p13"
+Red Gram (Arhar/Tur),label_claim:insecticide,1,Deltamethrin 02.80 % EC | pest Pod Borer & Pod Fly | p23
+Red Gram (Tur or Arhar),label_claim:bio_insecticide,1,Azadirachtin 00.03% WSP (300 PPM) Neem Oil Based | pest Pod borer (Melanagromyza sp.) | p2
+Red gram,fssai_mrl_food;label_claim:bio_insecticide;label_claim:herbicide;label_claim:insecticide,14,Broflanilide 300 g/l SC | pest Helicoverpa armigera & Maruca vitrata | p7
+Red gram (Arhar/Tur),label_claim:insecticide,1,Emamectin benzoate 05 % SG | pest Pod borer | p25
+Red gram (Tur or Arhar),label_claim:insecticide,1,Benfuracarb 40 % EC | pest Pod borer | p6
+Redgram,label_claim:insecticide,1,"Fluxametamide 10% w/w EC | pest Spotted pod Borer, Pod Borer | p34"
+Renofluthrin 0.025% w/w Mosquito Coil,label_claim:insecticide:non_food_section,1,"Prallethrin 02.40 % w/w Liquid Vaporizer | pest Used to control adult mosquitoes of Aedes aegypti, Anopheles | p106"
+Renofluthrin 1.0% W/W Incense Stick,label_claim:insecticide:non_food_section,1,"Prallethrin 02.40 % w/w Liquid Vaporizer | pest For the control of mosquito species Anopheles stephensi, Aed | p106"
+Renofluthrin 1.5% W/W Liquid vaporizer,label_claim:insecticide:non_food_section,1,"Prallethrin 02.40 % w/w Liquid Vaporizer | pest For the control of mosquito species Anopheles stephensi, Aed | p106"
+Residential premises,label_claim:insecticide,2,"Bromadiolone 00.25 % CB | pest Field Rat, Large Bandicota | p8"
+Rice,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,244,"Benzpyrimoxan 10% SC | pest Brown Plant Hopper, White Backed Plant Hopper | p6"
+Rice (Direct Seeded Rice),label_claim:herbicide,3,Penoxsulam 2.67% OD | pest Grasses | p37
+Rice (Direct Seeded),label_claim:herbicide,2,"Azimsulfuron 50% DF | pest Enchinochloa colonum, E. crusgalli, Cyperus spp., Fimbristyl | p3"
+Rice (Direct seeded Rice),label_claim:herbicide,2,Penoxsulam 1% + Pendimethalin 24% w/w SE | pest Grasses: Echinochloa colona Sedges: Cyperus iria Broad leaf  | p69
+Rice (Direct seeded),label_claim:herbicide,2,Cyhalofop Butyl 10% EC | pest (Echinochloa spp.) Barnyard grass | p8
+Rice (Direct seeded) (10-15 DAS),label_claim:herbicide,1,"Bispyribac Sodium 10% SC | pest Fimbristylis miliacea, Eclipta alba, Ludwigia parviflora, Mo | p5"
+Rice (Direct sown as pre-emergence),label_claim:herbicide,1,"Oxyfluorfen 23.5% EC | pest Echinochloa sp. Cyperus iria, Eclipta alba, | p32"
+Rice (Direct sown puddled or Transplanted),label_claim:herbicide,1,Oxyfluorfen 0.35% GR | pest Echinochloa sp. Cyperus difformis Cyperus iria Eclipta alba  | p32
+Rice (Nursery),label_claim:herbicide,1,"Penoxsulam 21.7 % SC | pest Cyperus difformis, Eclipta alba | p37"
+Rice (Nursery) (10-12 DAS),label_claim:herbicide,1,Bispyribac Sodium 10% SC | pest Echinochloa crusgalli Echinochloa colonum | p4
+Rice (Paddy),label_claim:bio_insecticide;label_claim:fungicide;label_claim:insecticide,70,"Acephate 75 % SP | pest Yellow stem borer, Leaf folder, Plant Hoppers, Green leaf ho | p2"
+Rice (Paddy) &cotton,label_claim:fungicide,1,Thiram75%WS | pest Seed born disease | p41
+Rice (Transplanted & Direct Seeded),label_claim:herbicide,1,Fenoxaprop-p-ethyl 6.7% w/w EC | pest Echinochloa sp. | p15
+Rice (Transplanted & Direct sown puddled),label_claim:herbicide,1,"Pendimethalin 5 % G | pest Echinochloa colona, E. crusgalli, Fimbristylis miliacea, Mar | p35"
+Rice (Transplanted & direct sown Upland),label_claim:herbicide,1,"Pendimethalin 30% EC | pest Echinochloa colona, Echinochloa crusgalli, Fimbristylis mili | p35"
+Rice (Transplanted Rice),label_claim:herbicide,4,Penoxsulam 2.67% OD | pest Grasses | p37
+Rice (Transplanted),label_claim:herbicide,6,"Azimsulfuron 50% DF | pest Enchinochloa colonum, E. crusgalli, Cyperus spp., Fimbristyl | p3"
+Rice (Transplanted) (10-14 DAP),label_claim:herbicide,1,"Bispyribac Sodium 10% SC | pest Ischaemum rugosum Cyperus difformis, Cyperus iria | p4"
+Rice (transplanted),label_claim:herbicide,1,"Metsulfuron Methyl 20% WP | pest Cyperus rotundus, Spheanochlea spp., Fimbristylis sp. Ludwig | p30"
+Rice (transplanted) (5-10 DAT),label_claim:herbicide,1,"Chlorimuron Ethyl 25% WP + Surfactant | pest Echinochloa crusgalli, Eclipta alba, Commelina benghalensis, | p6"
+Rice - Direct seeded,label_claim:herbicide,1,"Triafamone 18.52% w/w SC | pest Echinochloa colona, Echinochloa crusgalli, Cyperus difformis | p45"
+Rice Nursery,label_claim:insecticide,1,"Chlorantraniliprole 08.80 % + Thiamethoxam 17.50 % w/w SC | pest Stem borer, Leaf folder, Green leaf Hopper | p65"
+Rice [pre-plant (minimum tillage) before sowing/transplanting for controlling standing weeds],label_claim:herbicide,1,"Paraquat dichloride 24% SL | pest Echinochloa crusgalli, Cyperus iria, Ageratum conyzoides, Co | p34"
+Rice bran,fssai_mrl_food,1,MRL Edifenphos 1 (group: )
+Rice weevil,label_claim:insecticide:non_food_section,2,Deltamethrin 02.50 % WP | pest Grain and seeds in stacks | p97
+Rice-Nursery (Soil Drenching),label_claim:insecticide,1,"Thiamethoxam 25 % WG | pest Green leaf hopper, Thrips, Whorl Maggot | p53"
+Ridgegourd,label_claim:insecticide,1,Cyantraniliprole 10.26 % OD | pest Thrips- Thrips palmi White fly- Bemisia tabaci Aphids- Aphis | p19
+River bed pool,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Rodents Burrows,label_claim:insecticide,1,"Aluminum Phosphide 56 % (3g Tablet, 10g Pouch) | pest Rodents | p4"
+Rose,label_claim:fungicide;label_claim:insecticide,16,Acequinocyl 15% w/v SC | pest Two spotted mites (Tetranychus urticae) | p2
+Rose (Ornamental),label_claim:insecticide,1,Abamectin 01.90 % EC | pest Red spider mites (Tetranychus urticae) | p2
+Roses,label_claim:fungicide,1,Sulphur40%SC | pest Powdery mildew | p35
+Rubber,label_claim:fungicide;label_claim:herbicide;label_claim:pgr,4,Sulphur 85% DP | pest Powdery mildew | p36
+Rubber (Post-emergence directed inter row application at 2-3 leaf stage of weeds),label_claim:herbicide,1,"Paraquat dichloride 24% SL | pest Digitaria sp., Eragrostis sp., Fimbristylis sp. | p33"
+Rye,fssai_mrl_food,1,"MRL Oxydemeton-Methyl Wheat-0.02, Rye-0.02 and other Food grains- 0.02 (group: Food grains)"
+Safflower,label_claim:insecticide,4,Acephate 75 % SP | pest Aphids | p2
+Safflower seed,fssai_mrl_food,1,MRL Acephate (expressed as mixture of Metham 2 (group: )
+Semi polluted pits,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Septic tanks,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg | pest  | p17"
+Sesamum,fssai_mrl_food;label_claim:herbicide;label_claim:insecticide,4,Oxydemeton-methyl 25 % EC | pest Leaf hopper | p41
+Sorghum,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,23,Carbofuran 03 % CG | pest Shoot fly | p10
+Soya bean,fssai_mrl_food;label_claim:fungicide,31,Propiconazole 25% EC | pest Rust(Phakopsora pachyrhizi) | p25
+Soya bean Cake,fssai_mrl_food,1,MRL Kresoxim Methyl 0.02* (group: )
+Soya bean Oil,fssai_mrl_food,12,MRL Beta Cyfluthrin 0.01* (group: )
+Soya bean Seed,fssai_mrl_food,2,MRL Ethion(Residues to be determined as ethi 0.01 (group: )
+Soya bean cake,fssai_mrl_food,1,MRL Flubendiamide 0.07 (group: )
+Soya bean deoiled Cake,fssai_mrl_food,2,MRL Haloxyfop-R Methyl 0.02* (group: )
+Soya bean oil,fssai_mrl_food,3,MRL Triazophos 0.05 (group: )
+Soya bean seed,fssai_mrl_food,6,MRL Chlorimuron ethyl 0.01 (group: )
+Soya bean seed oil,fssai_mrl_food,1,MRL Clomazone 0.01 (group: )
+Soyabean,fssai_mrl_food;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,8,"Diafenthiuron 47.80 % SC | pest Whiteflies, mites | p23"
+Soyabean Oil,fssai_mrl_food,1,MRL Pendimethalin 0.05 (group: )
+Soyabean oil,fssai_mrl_food,1,MRL Imazethapyr 0.1 (group: )
+Soybean,label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,110,"Acetamiprid 25% + Bifenthrin 25 % WG | pest Whitefly, girdle beetle, semi looper and tobacco caterpillar | p3"
+Soybean (1-2 Leaf stage of weeds or 7-14 days after sowing),label_claim:herbicide,1,"Imazethapyr 10% SL | pest Echinochloa colonum Brachiaria mutica, Euphorbia hirta Comme | p24"
+Soybean (2-3 leaf stage of weeds),label_claim:herbicide,1,Imazethapyr 70% WG + Surfactant | pest Cyperus routandus Echinochloa spp. Dinebra enticu Digera spp | p25
+Soybean (3-15DAS),label_claim:herbicide,1,"Chlorimuron Ethyl 25% WP + Surfactant | pest Cyperus rotundus, Commelina benghalensis, Celosia argentea,  | p6"
+Soybean (Early POE: 2-3 leaf stage of weeds),label_claim:herbicide,1,Bentazone 480 g/l SL | pest Cyperus rotundus Achalipha indica Commelina bengalansis Echi | p4
+Soybean (Pre- emergence),label_claim:herbicide,1,"Diclosulam 0.9% + Pendimethalin 35% SE | pest Grasses: Echinochloa colona, Dactyloctenium aegyptium, Digit | p52"
+Soybean (Pre- plant incorporation),label_claim:herbicide,1,"Diclosulam 0.9% + Pendimethalin 35% SE | pest Grasses: Echinochloa colona, Dactyloctenium aegyptium, Digit | p52"
+Soybean (Seed Treatment),label_claim:fungicide,1,"Carbendazim 12%+ Mancozeb 63% WP | pest Collar rot, Charcoal rot, Seedling rot, | p56"
+Space spray in houses,label_claim:insecticide:non_food_section,1,"Pirimiphos-methyl 01 % Spray | pest Mosquitoes, houseflies | p105"
+Species,label_claim:insecticide:non_food_section,1,Imidacloprid 00.03 % w/w Gel | pest  | p101
+Spot spray in houses,label_claim:insecticide:non_food_section,1,"Pirimiphos-methyl 01 % Spray | pest Cockroaches , bed bugs, flea etc. | p105"
+Stawberry,fssai_mrl_food,1,"MRL Chlorpyriphos Stawberry-0.03, Plum- 0.5, Pomefruit-1.0 and other Fruits 0.5 (group: Fruits)"
+Stored Grain,label_claim:insecticide,1,"Aluminium Phosphide 77.50 % GR | pest Red Rust Flour Beetle, Lesser Grain Borer, Rice Weevil, Khap | p5"
+"Stored Whole Cereals and Seed Grains Millet, Pulses Dry Fruits, Nuts Spices & Oil Seeds",label_claim:insecticide,1,"Aluminum Phosphide 56 % (3g Tablet, 10g Pouch) | pest Rice Weevil (Sitophilus oryzae), Lesser Grain Borer, Khapra  | p4"
+"Stored Whole Cereals and Seed, Millet, Pulses",label_claim:insecticide,1,"Methyl Bromide 98 % w/w | pest Rice Weevil, Lesser Grain Bore, Khapra Beetle, Rust Red Flou | p40"
+Stored whole cereals Millets Pulses,label_claim:insecticide,1,"Ethylene dichloride + Carbon tetrachloride (3:1) | pest Rice weevil, Lesser grain Borer, Khapra Beetle, Rust red flo | p26"
+Stored whole cereals and seed grains.,label_claim:insecticide,1,"Aluminum Phosphide 15 % (12g Tablet) | pest Rice weevil, Rust red flower beetle | p5"
+Sugar beet,fssai_mrl_food;label_claim:fungicide,5,Carbendazim 50%WP | pest Leafspot | p5
+Sugarbeet,label_claim:herbicide,1,Metamitron 70% SC | pest Sedges & Grasses Cynodon dactylon Cyperus rotundus Dactyloct | p27
+Sugarcane,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,80,Bifenthrin 10 % EC | pest Termites | p6
+Sugarcane (Planted crops),label_claim:pgr,1,Gibberellic Acid 0.001% L | pest a) First spray 40-45 DAP b) Second spray 70-80 DAS | p6
+Sugarcane (Soil drench),label_claim:insecticide,1,Clothianidin 50 % WDG | pest Termite | p17
+Sunflower,label_claim:bio_fungicide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,11,Cypermethrin 10 % EC | pest Bihar hairy caterpillar | p21
+Sunflower Oil,fssai_mrl_food,1,MRL Oxadiargyl 0.05* (group: )
+Sunflower Seed,fssai_mrl_food,2,MRL Imidacloprid 0.5 (group: )
+Sunflower seed,fssai_mrl_food,1,MRL Oxadiargyl 0.05* (group: )
+Sweet cherry,label_claim:pgr,1,Gibberellic Acid Technical (90% w/w) | pest When more than 60% buds opened fully. | p5
+Tapioca,label_claim:fungicide,1,Carbendazim 50%WP | pest Set rot | p5
+Tea,fssai_mrl_food;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,103,Acetamiprid 20 % SP | pest Tea Mosquito bug (Helopeltis theivora) | p3
+Tea & Non-crop area,label_claim:herbicide,1,Glyphosate 71% SG (Ammonium Salt) | pest Acalypha indica Ageratum conyzoides Cychorium intybus Digera | p22
+Tea (Post-emergence directed inter row application at 2-3 leaf stage of weeds),label_claim:herbicide,1,"Paraquat dichloride 24% SL | pest Imperata Setaria sp., Commelina benghalensis, Boerraria hisp | p33"
+Teak,label_claim:bio_insecticide,2,"Bacillus thuringiensis var. kurstaki, serotype H-39, 3B, Strain Z-52 | pest Defoliator (Hyblaea puera), Skeletonizer (Eutectona machaera | p4"
+Termites,label_claim:insecticide:non_food_section,1,Diflubenzuron 0.1% W/W Termite Bait to be used by pest control operators only | pest - | p97
+This is ready to use aerosol insecticide,label_claim:insecticide:non_food_section,1,METOFLUTHRIN 0.14% w/w AEROSOL | pest  | p103
+To be ready to use household insecticide,label_claim:insecticide:non_food_section,2,Zinc Phosphide 01 % bait (Household Product) | pest To control Rats | p107
+Tobacco,label_claim:bio_insecticide;label_claim:fungicide;label_claim:insecticide,14,Chlorpyrifos 20 % EC | pest Ground beetle | p16
+Tobacco (Nursery),label_claim:insecticide,1,"Dazomet | pest Root knot nematode, Stunt nematode, Reni-form nematode | p21"
+Tobacco (on ground),label_claim:fungicide,1,Sulphur 85% DP | pest Powdery mildew | p36
+Tobacco Nursery,label_claim:fungicide,2,Metalaxy l8%+ Mancozeb 64%WP | pest Damping off | p74
+Tomato,fssai_mrl_food;label_claim:bio_fungicide;label_claim:bio_insecticide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,225,Abamectin 01.90 % EC | pest Red spider mites and Leaf Miner | p2
+Tomato / Potato / Cabbage / Cauliflower,label_claim:pgr,1,Gibberellic Acid 0.001% L | pest a) First spray 45 DAS b) Second spray 65 DAS | p6
+Tomato Foliar application,label_claim:insecticide,1,Thiamethoxam 25 % WG | pest Whitefly | p52
+Tomato Soil drench,label_claim:insecticide,1,Thiamethoxam 25 % WG | pest White flies | p53
+Tomato nursery,label_claim:insecticide,1,Dazomet | pest Root knot nematode | p21
+Tomato seedlings,label_claim:fungicide,1,PYRACLOSTROBIN AL 80% WP | pest Damping-off | p13
+Tomato/Chilli es,label_claim:fungicide,1,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP | pest Bacterial Leaf spot | p34
+Transplanted,label_claim:herbicide,1,"Clomazone 20%+2,4-D Ethyl Ester 30% EC | pest Echinochloa colonum, Echinochloa crusgalli, Cyperus iria, Cy | p50"
+Transplanted Paddy,label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,8,TOLFENPYRAD 15% + BIFENTHRIN 7.5% SE | pest Brown plant hopper (Nilaparvata lugens) Green leaf folder (N | p87
+Transplanted Rice,label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,45,Chlorantraniliprole 7.50 % + Thiamethoxam 7.50 % w/w OD | pest Stem borer (Scirpophaga incertulas) Whorl maggot (Hydrellia  | p65
+Transplanted Rice (Paddy),label_claim:herbicide,1,Orthosulfamuron 50% WG | pest Echinochloa spp. (Barnyard grass) Cyperus spp. (Nut grass) S | p31
+Transplanted Rice (Pre- emergence application-3 DAT,label_claim:herbicide,1,"Metsulfuron Methyl 10% + Chlorimuron ethyl 10% WP | pest Cyperus iria, Cyperus difformis, Fimbristlylis miliaceae, Ec | p65"
+Transplanted Rice Pre-emergence (3 DAT),label_claim:herbicide,1,"Bensulfuron Methyl 60% DF | pest Marsilea quadrifoliata Eclipta alba, Ammania baccifera Ludwi | p4"
+Transplanted paddy,label_claim:herbicide,3,"Anilofos 30% EC | pest Echinochloa crusgalli Echinochloa colonum Cyperus difformis, | p2"
+Transplanted rice,label_claim:herbicide,5,Anilophos 2 % G | pest Echinochloa crusgalli Echinochloa colonum Ischaemum rugosum  | p2
+Transplanted rice (Early POE: 2-3 leaf stage of weeds),label_claim:herbicide,1,Bentazone 480 g/l SL | pest Cyperus rotundus Cyperus diformis Ludwigia sps. Eclipla alba | p4
+Transplated Rice (post-em 20 DAT),label_claim:herbicide,1,Bensulfuron Methyl 60% DF | pest Ammania baccifera Cyperus differmis Cyperus iria Eclipta alb | p4
+Tuberose,label_claim:bio_insecticide,1,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888) | pest Meloidogyne incognita | p10
+Turmeric,fssai_mrl_food;label_claim:fungicide,2,"Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC | pest Leaf blotch, leaf spot and Rhizome rot | p47"
+Under Public Health Programme (Adult Mosquitoes),label_claim:insecticide:non_food_section,2,Cyfluthrin 10 % WP | pest - | p89
+Urd bean,label_claim:bio_fungicide,2,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately | pest Root rot (Macrophomina phaseolina) | p13
+Used to control Adult Mosquitoes,label_claim:insecticide:non_food_section,1,D-Allethrin 21.97 % w/w Mosquito Mat. | pest  | p99
+Vegetables,fssai_mrl_food,4,MRL Sum of benomyl and carbendazim expressed 0.5 (group: )
+Veneer,label_claim:insecticide,1,"Pre and post construction: Bifenthrin 2.5% EC shall be applied at 0.05% a.i. conc. i.e. 20.0 ml formulated product diluted in 1 liter of water for the control of termites in building during pre and post construction. Treatment should be as per IS 6313 (Part 2):2001 for pre construction chemical treatment and IS 6313 (Part-3): 2001 for post construction treatment of the existing building. Recommendation for use of control of Wood borer (Powder Post Beetle) in plywood, veneer and wood | pest Dipping | p7"
+"Walls, ceilings floors of Godowns",label_claim:insecticide,1,"Deltamethrin 02.50 % WP | pest Rice weevil, Lesser grain borer, Khapra beetle, Red flour be | p22"
+Walnut,label_claim:fungicide,1,Carbendazim 50%WP | pest Downy leafspot | p6
+Watermelon,fssai_mrl_food;label_claim:fungicide;label_claim:insecticide,8,Cyantraniliprole 10.26 % OD | pest Thrips- Thrips palmi White fly- Bemisia tabaci Aphids- Aphis | p19
+Wheat,fssai_mrl_food;label_claim:bio_fungicide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,154,Bromadiolone 00.005 % RB | pest  | p8
+Wheat & Rice (Grain & seed in stacks),label_claim:insecticide,1,"Deltamethrin 02.50 % WP | pest Rice weevil, Leaser grain borer, Khapra beetle, Red flour be | p22"
+Wheat (25-35 DAS),label_claim:herbicide,1,"Carfentrazone ethyl 40% DF | pest Chenopodium album, Melilotus indica, Melilotus alba, Medicag | p6"
+Wheat (Early POE.16-18 DAS),label_claim:herbicide,1,"Methabenzthiazuron 70% WP | pest Phalaris minor, Avena fatua, Avena ludoviciana, Chenopodium  | p28"
+Wheat (PE –2DAS),label_claim:herbicide,1,"Methabenzthiazuron 70% WP | pest Phalaris minor, Avena fatua, Avena ludoviciana, Poa annua | p27"
+Wheat (Post –EM 30 DAS),label_claim:herbicide,1,"Methabenzthiazuron 70% WP | pest Polypogom monspliensis, Anagallis arvensis, Chenopodium albu | p27"
+"Wheat , Gram",label_claim:insecticide,1,"Bromadiolone 00.25 % CB | pest Field Rat, Indian house rat | p8"
+Wheat Flour,fssai_mrl_food,1,MRL Deltamethrin (Decamethrin) Milled Food grains- 0.2 and Wheat Flour-0.3 (group: Milled food grains)
+Wheat [pre-plant (minimum tillage) before sowing],label_claim:herbicide,1,Paraquat dichloride 24% SL | pest Grassy & Broad leaf weeds | p34
+Wheat grains,fssai_mrl_food,1,MRL Cypermethrin (sum of isomers) (Fat solub 2 (group: )
+Wood,label_claim:insecticide,1,"Pre and post construction: Bifenthrin 2.5% EC shall be applied at 0.05% a.i. conc. i.e. 20.0 ml formulated product diluted in 1 liter of water for the control of termites in building during pre and post construction. Treatment should be as per IS 6313 (Part 2):2001 for pre construction chemical treatment and IS 6313 (Part-3): 2001 for post construction treatment of the existing building. Recommendation for use of control of Wood borer (Powder Post Beetle) in plywood, veneer and wood | pest Dipping /Brushing | p7"
+coffee,fssai_mrl_food,2,MRL Epoxyconazole 0.05* (group: )
+other Food Grains,fssai_mrl_food,1,MRL Dithiocarbamates(the residue tolerance l Wheat-1.0 and other Food Grains-0.2 (group: Food grains)
+other Food grains,fssai_mrl_food,2,"MRL Dichlorvos (DDVP) (content of di- chloro Wheat-7.0, Rice-7.0 and other Food grains-1 (group: Food grains)"
+other Fruits,fssai_mrl_food,1,"MRL Chlorpyriphos Stawberry-0.03, Plum- 0.5, Pomefruit-1.0 and other Fruits 0.5 (group: Fruits)"
+other food grains,fssai_mrl_food,5,"MRL 2,4-Dichlorophenoxy Acetic Acid Maize-0.05, Wheat-2 and Rice-0.1and other food grains- 0.01 (group: Food grains)"
+other fruits,fssai_mrl_food,2,"MRL Captan Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15 (group: Fruit and Vegetables)"
+other vegetables,fssai_mrl_food,1,"MRL Captan Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15 (group: Fruit and Vegetables)"
+species,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Strain Designation- ABIL, Accession No. NAMICC-B01318 (CFU Count- 4.8 x 108) Serotyp H-14, 5% WP Potency 7000 ITU/mg | pest Highly Polluted water- (Underground tanks, Container, Drums  | p18"
+to prevent attack from mosquitoes,label_claim:insecticide:non_food_section,1,Lambda-cyhalothrin 02.43 % CS | pest  | p102
+watermelon,label_claim:insecticide,1,Diafenthiuron 50 % WP | pest Whiteflies and Red spider mites | p24
+wheat,fssai_mrl_food,1,MRL Epoxyconazole 0.01* (group: )
