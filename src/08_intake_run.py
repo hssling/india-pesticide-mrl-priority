@@ -19,7 +19,7 @@ INPUTS = [
     "data/study24/outputs/census_pairs.csv",
     "data/study24/outputs/census_S1_crop_specific.csv",
     "data/study24/outputs/q7_defaults.csv",
-    "data/study24/data/crop_map.csv",
+    "data/codex_crop_groups.csv",
     "data/benchmarks.csv",
     "data/crop_diet_map.csv",
     "data/pesticide_hazard.csv",

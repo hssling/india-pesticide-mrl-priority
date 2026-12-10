@@ -3135,8 +3135,8 @@ X_nodiet_impute,bupirimate,S0_law,7.764006187e-06,0.01552801237,1,0.02852621211,
 X_nodiet_impute,bupirimate,S1_codex_eu,0.0001689299587,0.3378599174,1,0.7776486992,0,0.05,numeric,eu
 X_nodiet_impute,captan,S0_law,0.04294808574,14.31602858,4.293757618e-05,21.01150399,0,0.3,numeric,jmpr
 X_nodiet_impute,captan,S1_codex_eu,0.04294808574,14.31602858,4.293757618e-05,21.01150399,0,0.3,numeric,jmpr
-X_nodiet_impute,carbendazim,S0_law,0.01073378902,53.6689451,0.0003201372176,104.3063206,2,0.02,numeric,eu
-X_nodiet_impute,carbendazim,S1_codex_eu,0.01079907844,53.99539221,0.00636403443,104.4391084,2,0.02,numeric,eu
+X_nodiet_impute,carbendazim,S0_law,0.01078379136,53.91895682,0.0003186528035,104.4329143,2,0.02,numeric,eu
+X_nodiet_impute,carbendazim,S1_codex_eu,0.01084908079,54.24540393,0.006334703223,104.565702,2,0.02,numeric,eu
 X_nodiet_impute,carbofuran,S0_law,0.001437532197,143.7532197,0.0003703703685,164.8476797,36,0.001,numeric,jmpr
 X_nodiet_impute,carbofuran,S1_codex_eu,0.001437532197,143.7532197,0.0003703703685,164.8476797,36,0.001,numeric,jmpr
 X_nodiet_impute,carbon tetrachloride,S0_law,6.960853459e-05,4.640568973,1,6.439971966,0,0.0015,none,ttc
@@ -3363,8 +3363,8 @@ X_nodiet_impute,metaldehyde,S0_law,8.203304164e-05,0.4101652082,1,0.6744583115,0
 X_nodiet_impute,metaldehyde,S1_codex_eu,8.203304164e-05,0.4101652082,1,0.6744583115,0,0.02,numeric,eu
 X_nodiet_impute,metamifop,S0_law,4.490973913e-05,2.993982609,1,6.374157028,0,0.0015,none,ttc
 X_nodiet_impute,metamifop,S1_codex_eu,4.490973913e-05,2.993982609,1,6.374157028,0,0.0015,none,ttc
-X_nodiet_impute,metamitron,S0_law,0,0,,0,0,0.03,numeric,eu
-X_nodiet_impute,metamitron,S1_codex_eu,0,0,,0,0,0.03,numeric,eu
+X_nodiet_impute,metamitron,S0_law,5.000234328e-06,0.01666744776,1,0.03201010096,0,0.03,numeric,eu
+X_nodiet_impute,metamitron,S1_codex_eu,5.000234328e-06,0.01666744776,1,0.03201010096,0,0.03,numeric,eu
 X_nodiet_impute,metazosulfuron,S0_law,4.04477486e-05,2.696516573,1,6.253177718,0,0.0015,none,ttc
 X_nodiet_impute,metazosulfuron,S1_codex_eu,4.04477486e-05,2.696516573,1,6.253177718,0,0.0015,none,ttc
 X_nodiet_impute,methoxyfenozide,S0_law,8.837150988e-05,0.08837150988,1,0.1266159781,0,0.1,numeric,jmpr

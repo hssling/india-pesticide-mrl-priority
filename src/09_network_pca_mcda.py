@@ -30,7 +30,7 @@ SEED = 20261210
 MIN_HOUSEHOLDS = 1000
 INPUTS = [
     "data/study24/outputs/census_pairs.csv", "data/study24/outputs/q7_defaults.csv",
-    "data/study24/data/crop_map.csv", "data/benchmarks.csv", "data/crop_diet_map.csv",
+    "data/codex_crop_groups.csv", "data/benchmarks.csv", "data/crop_diet_map.csv",
     "data/pesticide_hazard.csv", "data/pesticide_adi.csv", "data/registration_breadth.csv",
     "outputs/hces_state_item.csv", "outputs/p2_reach.csv",
 ]

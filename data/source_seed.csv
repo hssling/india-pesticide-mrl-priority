@@ -16,3 +16,4 @@ epa_carc,US EPA OPP Annual Cancer Report 2024 (available through July 2024; EPA-
 irac_moa,IRAC Mode of Action Classification Scheme v11.5 (February 2026),https://irac-online.org/documents/moa-classification./?ext=pdf,script,,pdf
 jmpr_db,WHO JMPR pesticide residue database (index; per-page hashes in data/jmpr_database.csv),https://apps.who.int/pesticide-residues-jmpr-database/Home/Range/All,script,,html
 jmpr_dried_chilli,JMPR 2007 evaluation of dried chilli peppers (generic drying factor 10),https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Evaluation07/Driedchilli.pdf,script,,pdf
+codex_classification,"Codex Classification of Foods and Animal Feeds (CXA 4, 1993 text); crop groups for P4 decisions and no-diet imputation",https://www.fao.org/input/download/standards/41/CXA_004_1993e.pdf,script,,pdf

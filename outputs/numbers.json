@@ -3,7 +3,7 @@
   "data/study24/outputs/census_pairs.csv": "d1db8343568e0486448308026b31e700727e2a1b6198484bbbbaa4f41942cca9",
   "data/study24/outputs/census_S1_crop_specific.csv": "87a2b4ed6cbc6dd8380913b659af65a42ecfd504ab766478ca7011d526e2a215",
   "data/study24/outputs/q7_defaults.csv": "44775580f2556863d3bd3afb39be53c1b0e9402ef5f5e81a1ba45a9178726ea4",
-  "data/study24/data/crop_map.csv": "47db8b0dc5f01685d52bd0a8d70d86ce8393d37ffb137fbadffee95d39e5d181",
+  "data/codex_crop_groups.csv": "fd0b5492d993893f9c647264d7961bcaff3b0f93e806c8022bbdb6ccb15e30a0",
   "data/benchmarks.csv": "853101a7057ecb5b3ee6a38ab03dbf2171be1f60e0b51f5fd1735062eef7642f",
   "data/crop_diet_map.csv": "e94b5ba224b24a5c8051565155fc46e547e1800a716c81423857c6b18255001e",
   "data/pesticide_hazard.csv": "8b025506197326f223960774b6c154b88724cb11b42a512efe6ec562f8eec9e0",
@@ -14,7 +14,7 @@
  "inputs_p4_p6": {
   "data/study24/outputs/census_pairs.csv": "d1db8343568e0486448308026b31e700727e2a1b6198484bbbbaa4f41942cca9",
   "data/study24/outputs/q7_defaults.csv": "44775580f2556863d3bd3afb39be53c1b0e9402ef5f5e81a1ba45a9178726ea4",
-  "data/study24/data/crop_map.csv": "47db8b0dc5f01685d52bd0a8d70d86ce8393d37ffb137fbadffee95d39e5d181",
+  "data/codex_crop_groups.csv": "fd0b5492d993893f9c647264d7961bcaff3b0f93e806c8022bbdb6ccb15e30a0",
   "data/benchmarks.csv": "853101a7057ecb5b3ee6a38ab03dbf2171be1f60e0b51f5fd1735062eef7642f",
   "data/crop_diet_map.csv": "e94b5ba224b24a5c8051565155fc46e547e1800a716c81423857c6b18255001e",
   "data/pesticide_hazard.csv": "8b025506197326f223960774b6c154b88724cb11b42a512efe6ec562f8eec9e0",

@@ -1,0 +1,80 @@
+crop_key,codex_code,codex_group,codex_index_name
+acid lime,FC 0205,FC,"Lime, see also Subgroup 0002 Lemons and Limes"
+apple,FP 0226,FP,Apple
+banana,FI 0327,FI,Banana
+barley,GC 0640,GC,Barley
+bean,VP 0061,VP,"Beans, except broad bean and soya bean"
+ber,FT 0302,FT,"Jujube, Chinese"
+betel leaf,VL 0461,VL,Betel leaves
+bitter gourd,VC 0421,VC,Balsam pear
+black gram,VD 0521,VD,Black gram
+black pepper,HS 0790,HS,"Pepper, Black; White (see note)"
+bottle gourd,VC 0422,VC,Bottle Gourd
+brinjal,VO 0440,VO,Egg plant
+cabbage,VB 0041,VB,"Cabbages, Head"
+capsicum,VO 0445,VO,"Peppers, Sweet (including Pimento or pimiento)"
+cardamom,HS 0775,HS,Cardamom seed
+cashew,TN 0295,TN,Cashew nut
+cassava,VR 0463,VR,Cassava
+cauliflower,VB 0404,VB,"Cauliflower, see also Subgroup Flowerhead brassicas"
+cherry,FS 0013,FS,Cherries
+chickpea,VD 0524,VD,Chick-pea (dry)
+chilli,VO 0444,VO,"Peppers, Chili"
+cluster bean,VP 0525,VP,Cluster bean (young pods)
+coconut,TN 0665,TN,Coconut
+coffee,SB 0716,SB,Coffee beans
+coriander,HS 0779,HS,"Coriander, seed"
+cottonseed,SO 0691,SO,Cotton seed
+cowpea,VD 0527,VD,Cowpea (dry)
+cucumber,VC 0424,VC,Cucumber
+cucurbits,VC 0045,VC,"Fruiting vegetables, Cucurbits"
+cumin,HS 0780,HS,Cumin seed
+finger millet,GC 0646,GC,Millet
+french bean,VP 0526,VP,Common bean (pods and/or immature seeds)
+garlic,VA 0381,VA,Garlic
+gherkin,VC 0425,VC,Gherkin
+ginger,HS 0784,HS,"Ginger, root"
+grape,FB 0269,FB,Grapes
+grapefruit,FC 0203,FC,"Grapefruit, see also Subgroup 0005 Shaddocks or Pomelos"
+green gram,VD 0536,VD,Mung bean (dry)
+groundnut,SO 0697,SO,Peanut
+group:citrus,FC 0001,FC,Citrus fruits
+group:nuts,TN 0085,TN,Tree nuts
+group:oil seeds,SO 0088,SO,Oilseed
+group:spices,HS 0093,HS,Spices
+guava,FT 0336,FT,Guava
+kidney bean,VD 0526,VD,Common bean (dry)
+maize,GC 0645,GC,Maize
+mandarin,FC 0206,FC,"Mandarin, see also Subgroup 0003 Mandarins"
+mango,FI 0345,FI,Mango
+mint,HH 0738,HH,Mints
+mustard,SO 0478,SO,"Mustard seed, Indian"
+okra,VO 0442,VO,Okra
+onion,VA 0385,VA,"Onion, Bulb"
+papaya,FI 0350,FI,Papaya
+pea,VP 0063,VP,Peas (pods and succulent = immature seeds)
+peach,FS 0247,FS,Peach
+pear,FP 0230,FP,Pear
+pearl millet,GC 0646,GC,Millet
+pigeon pea,VD 0537,VD,Pigeon pea (dry)
+pineapple,FI 0353,FI,Pineapple
+plum,FS 0014,FS,Plums (including Prunes)
+pomegranate,FI 0355,FI,Pomegranate
+poppy,SO 0698,SO,Poppy seed
+potato,VR 0589,VR,Potato
+rice,GC 0649,GC,Rice
+ridge gourd,VC 0427,VC,"Loofah, Angled"
+safflower,SO 0699,SO,Safflower seed
+sesame,SO 0700,SO,Sesame seed
+sorghum,GC 0651,GC,Sorghum
+soybean,VD 0541,VD,Soya bean (dry)
+sugar beet,VR 0596,VR,Sugar beet
+sugarcane,GS 0659,GS,Sugar cane
+sunflower,SO 0702,SO,Sunflower seed
+sweet orange,,FC,"Orange, Sweet"
+tea,DT 1114,DT,"Tea, Green, Black (black, fermented and dried)"
+tomato,VO 0448,VO,Tomato
+turmeric,HS 0794,HS,"Turmeric, root"
+walnut,TN 0678,TN,Walnuts
+watermelon,VC 0432,VC,Watermelon
+wheat,GC 0654,GC,Wheat
