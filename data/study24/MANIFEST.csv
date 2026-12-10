@@ -1,5 +1,6 @@
 path,source_path,tag,sha256
 outputs/census_pairs.csv,outputs/census_pairs.csv,v1.0.1,d1db8343568e0486448308026b31e700727e2a1b6198484bbbbaa4f41942cca9
+outputs/census_S1_crop_specific.csv,outputs/census_S1_crop_specific.csv,v1.0.1,87a2b4ed6cbc6dd8380913b659af65a42ecfd504ab766478ca7011d526e2a215
 outputs/q4_codex.csv,outputs/q4_codex.csv,v1.0.1,c1b2c6f0c722fb04932e83a4e77258932a057657454bd9e04905562f853c9c72
 outputs/q7_defaults.csv,outputs/q7_defaults.csv,v1.0.1,44775580f2556863d3bd3afb39be53c1b0e9402ef5f5e81a1ba45a9178726ea4
 outputs/q3_pesticides.csv,outputs/q3_pesticides.csv,v1.0.1,d2664d9161f87bd3f77db2c2ad2f80da5b3c6e5b3950cb55b772348d8b5f109d

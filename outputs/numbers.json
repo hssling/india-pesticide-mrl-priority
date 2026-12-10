@@ -1,0 +1,14 @@
+{
+ "inputs": {
+  "data/study24/outputs/census_pairs.csv": "d1db8343568e0486448308026b31e700727e2a1b6198484bbbbaa4f41942cca9",
+  "data/study24/outputs/census_S1_crop_specific.csv": "87a2b4ed6cbc6dd8380913b659af65a42ecfd504ab766478ca7011d526e2a215",
+  "data/study24/outputs/q7_defaults.csv": "44775580f2556863d3bd3afb39be53c1b0e9402ef5f5e81a1ba45a9178726ea4",
+  "data/study24/data/crop_map.csv": "47db8b0dc5f01685d52bd0a8d70d86ce8393d37ffb137fbadffee95d39e5d181",
+  "data/benchmarks.csv": "853101a7057ecb5b3ee6a38ab03dbf2171be1f60e0b51f5fd1735062eef7642f",
+  "data/crop_diet_map.csv": "e94b5ba224b24a5c8051565155fc46e547e1800a716c81423857c6b18255001e",
+  "data/pesticide_hazard.csv": "8b025506197326f223960774b6c154b88724cb11b42a512efe6ec562f8eec9e0",
+  "data/pesticide_adi.csv": "86bda0ea498c4e2975258b2a6f990f48d1bdd505d479a5ab9241b72087be6b16",
+  "data/pesticide_adi_eu_partial.csv": "3e19af832e409c45635c4f79e4ac36a77b9878bc9239ba567514d3b89a8cb29f",
+  "outputs/hces_state_item.csv": "6330284bfab0b2cb10476dabaa49299510016d2531f24b577f987a2b61181eea"
+ }
+}
