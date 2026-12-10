@@ -924,7 +924,7 @@ L 418.105 284.4
 " style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_10">
-    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="128.532368" y="21.415385" transform="rotate(-0 128.532368 21.415385)">Quick wins: 90 pairs</text>
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="128.532368" y="21.415385" transform="rotate(-0 128.532368 21.415385)">Limit to assess: 90 pairs</text>
    </g>
    <g id="text_11">
     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="128.532368" y="276.107692" transform="rotate(-0 128.532368 276.107692)">Lower priority: 247 pairs</text>

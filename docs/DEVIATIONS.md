@@ -51,6 +51,7 @@ seen when the P4-P6 choices were fixed.
 | 11 Dec 2026 | PCA columns are crops; crops measured by the same survey items form one column. States are clustered by Ward's method on the retained scores, with 2-6 clusters chosen by silhouette width |
 | 11 Dec 2026 | Registration breadth is the number of distinct registered products per pair, mapped with Study 24's name maps and corrections |
 | 11 Dec 2026 | Correction, made after P3-P6 results had been seen: Study 24's crop map holds no Codex crop group (the column is empty), so set-cover decisions were single pairs and `X_nodiet_impute` changed nothing. Groups are now taken from the Codex Classification of Foods and Animal Feeds (CXA 4, 1993 text; `data/codex_crop_groups.csv`). Pair-count decisions for 50%/80% closure changed from 458/732 to 252/526, and hazard-weighted from 5/43 to 5/39; primary P3 values and the P6 ranking did not change |
+| 11 Dec 2026 | After results had been seen: the action-matrix group the plan calls quick wins is labelled "limit to assess", because adopting the Codex rice limits behind several of them would put the screening intake above the ADI. A rank correlation between State rice quantity and the State count is reported as description; it was not in the plan |
 
 ## Pilot sanity checks
 

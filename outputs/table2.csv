@@ -1,4 +1,4 @@
-Rank,Pesticide,Crop,TOPSIS score,Probability of top 20 (random weights),Hazard tier,"Share of ADI from this use, Codex/EU limit (%)",States/UTs where crop is in top fifth,Registered products,Limit available to adopt
+Rank,Pesticide,Crop,TOPSIS score,Probability of top 20 (random weights),Hazard tier,"Share of ADI from this use, Codex/EU limit (%)",States/UTs where crop is in top fifth,Registered products,Codex or EU limit available
 1,Ethiprole,Rice,0.823,0.85,2,242.7,36,2,Yes
 2,Flutriafol,Rice,0.804,0.84,2,161.8,36,2,Yes
 3,Novaluron,Rice,0.797,0.8,1,202.2,36,2,Yes

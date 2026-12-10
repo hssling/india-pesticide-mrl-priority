@@ -105,7 +105,7 @@ def table2() -> pd.DataFrame:
         "Share of ADI from this use, Codex/EU limit (%)": ranked["pct_adi"].round(1),
         "States/UTs where crop is in top fifth": ranked["reach"],
         "Registered products": ranked["n_products"],
-        "Limit available to adopt": np.where(ranked["s1_source"].eq("none"), "No", "Yes"),
+        "Codex or EU limit available": np.where(ranked["s1_source"].eq("none"), "No", "Yes"),
     })
 
 def _side_labels(axis, positions, nodes) -> None:
@@ -243,7 +243,7 @@ def figure_actions() -> None:
         points.update(zip(group.index, zip(x, group["score"])))
         axis.scatter(x, group["score"], s=9, c=colour, marker=marker, alpha=0.55, linewidths=0)
         high, low = group["high_priority"].sum(), (~group["high_priority"]).sum()
-        axis.text(position, 1.03, f"{'Quick wins' if has else 'Needs residue data'}: {high} pairs",
+        axis.text(position, 1.03, f"{'Limit to assess' if has else 'Needs residue data'}: {high} pairs",
                   ha="center", fontweight="bold", fontsize=8.5)
         axis.text(position, -0.045, f"Lower priority: {low} pairs", ha="center", fontsize=7.5, color=MUTED)
     axis.axhline(cut, color=MUTED, lw=0.9, ls="--")
