@@ -1,0 +1,597 @@
+node,kind,community,weighting,modularity
+apple,crop,0,W_primary,0.4991927587
+banana,crop,1,W_primary,0.4991927587
+barley,crop,1,W_primary,0.4991927587
+bean,crop,1,W_primary,0.4991927587
+betel leaf,crop,3,W_primary,0.4991927587
+bitter gourd,crop,1,W_primary,0.4991927587
+black gram,crop,1,W_primary,0.4991927587
+black pepper,crop,0,W_primary,0.4991927587
+brinjal,crop,0,W_primary,0.4991927587
+cabbage,crop,0,W_primary,0.4991927587
+capsicum,crop,1,W_primary,0.4991927587
+cardamom,crop,0,W_primary,0.4991927587
+cashew,crop,0,W_primary,0.4991927587
+cauliflower,crop,0,W_primary,0.4991927587
+cherry,crop,0,W_primary,0.4991927587
+chickpea,crop,1,W_primary,0.4991927587
+chilli,crop,0,W_primary,0.4991927587
+cluster bean,crop,1,W_primary,0.4991927587
+coconut,crop,2,W_primary,0.4991927587
+coffee,crop,1,W_primary,0.4991927587
+coriander,crop,1,W_primary,0.4991927587
+cottonseed,crop,4,W_primary,0.4991927587
+cowpea,crop,1,W_primary,0.4991927587
+cucumber,crop,0,W_primary,0.4991927587
+cucurbits,crop,0,W_primary,0.4991927587
+cumin,crop,5,W_primary,0.4991927587
+french bean,crop,1,W_primary,0.4991927587
+garlic,crop,1,W_primary,0.4991927587
+gherkin,crop,2,W_primary,0.4991927587
+ginger,crop,0,W_primary,0.4991927587
+grape,crop,0,W_primary,0.4991927587
+grapefruit,crop,1,W_primary,0.4991927587
+green gram,crop,0,W_primary,0.4991927587
+groundnut,crop,1,W_primary,0.4991927587
+group:citrus,crop,1,W_primary,0.4991927587
+group:dry fruits,crop,6,W_primary,0.4991927587
+group:food grains,crop,6,W_primary,0.4991927587
+group:nuts,crop,6,W_primary,0.4991927587
+group:oil seeds,crop,6,W_primary,0.4991927587
+group:processed food,crop,7,W_primary,0.4991927587
+group:spices,crop,6,W_primary,0.4991927587
+group:vegetables,crop,8,W_primary,0.4991927587
+kidney bean,crop,1,W_primary,0.4991927587
+maize,crop,0,W_primary,0.4991927587
+mango,crop,1,W_primary,0.4991927587
+mint,crop,9,W_primary,0.4991927587
+mustard,crop,1,W_primary,0.4991927587
+okra,crop,0,W_primary,0.4991927587
+onion,crop,4,W_primary,0.4991927587
+pea,crop,1,W_primary,0.4991927587
+peach,crop,1,W_primary,0.4991927587
+pear,crop,0,W_primary,0.4991927587
+pearl millet,crop,4,W_primary,0.4991927587
+pigeon pea,crop,0,W_primary,0.4991927587
+plum,crop,0,W_primary,0.4991927587
+pomegranate,crop,1,W_primary,0.4991927587
+poppy,crop,1,W_primary,0.4991927587
+potato,crop,1,W_primary,0.4991927587
+rice,crop,5,W_primary,0.4991927587
+ridge gourd,crop,1,W_primary,0.4991927587
+safflower,crop,1,W_primary,0.4991927587
+sesame,crop,1,W_primary,0.4991927587
+sorghum,crop,1,W_primary,0.4991927587
+soybean,crop,0,W_primary,0.4991927587
+sugar beet,crop,10,W_primary,0.4991927587
+sugarcane,crop,2,W_primary,0.4991927587
+sunflower,crop,0,W_primary,0.4991927587
+tea,crop,1,W_primary,0.4991927587
+tomato,crop,0,W_primary,0.4991927587
+turmeric,crop,4,W_primary,0.4991927587
+watermelon,crop,0,W_primary,0.4991927587
+wheat,crop,1,W_primary,0.4991927587
+1-methylcyclopropene,pesticide,0,W_primary,0.4991927587
+6-benzyladenine,pesticide,0,W_primary,0.4991927587
+abamectin,pesticide,0,W_primary,0.4991927587
+acephate,pesticide,2,W_primary,0.4991927587
+acetamiprid,pesticide,0,W_primary,0.4991927587
+aclonifen,pesticide,1,W_primary,0.4991927587
+acynonapyr,pesticide,1,W_primary,0.4991927587
+afidopyropen,pesticide,0,W_primary,0.4991927587
+aluminium phosphide,pesticide,6,W_primary,0.4991927587
+amisulbrom,pesticide,0,W_primary,0.4991927587
+aureofungin,pesticide,5,W_primary,0.4991927587
+azoxystrobin,pesticide,0,W_primary,0.4991927587
+beflubutamid,pesticide,5,W_primary,0.4991927587
+benalaxyl,pesticide,0,W_primary,0.4991927587
+benalaxyl-m,pesticide,0,W_primary,0.4991927587
+benzpyrimoxan,pesticide,5,W_primary,0.4991927587
+beta-cyfluthrin,pesticide,0,W_primary,0.4991927587
+bifenazate,pesticide,0,W_primary,0.4991927587
+bifenthrin,pesticide,0,W_primary,0.4991927587
+bixlozone,pesticide,1,W_primary,0.4991927587
+boscalid,pesticide,4,W_primary,0.4991927587
+broflanilide,pesticide,0,W_primary,0.4991927587
+bromadiolone,pesticide,2,W_primary,0.4991927587
+bupirimate,pesticide,0,W_primary,0.4991927587
+captan,pesticide,5,W_primary,0.4991927587
+carbendazim,pesticide,0,W_primary,0.4991927587
+carbofuran,pesticide,1,W_primary,0.4991927587
+carbon tetrachloride,pesticide,6,W_primary,0.4991927587
+carbosulfan,pesticide,4,W_primary,0.4991927587
+carboxin,pesticide,1,W_primary,0.4991927587
+cartap hydrochloride,pesticide,0,W_primary,0.4991927587
+chlorantraniliprole,pesticide,0,W_primary,0.4991927587
+chlorfenapyr,pesticide,0,W_primary,0.4991927587
+chlorfluazuron,pesticide,0,W_primary,0.4991927587
+chlorimuron-ethyl,pesticide,2,W_primary,0.4991927587
+chlorothalonil,pesticide,0,W_primary,0.4991927587
+chlorpyrifos,pesticide,2,W_primary,0.4991927587
+clethodim,pesticide,0,W_primary,0.4991927587
+clodinafop-propargyl,pesticide,1,W_primary,0.4991927587
+clomazone,pesticide,2,W_primary,0.4991927587
+clothianidin,pesticide,0,W_primary,0.4991927587
+copper hydroxide,pesticide,5,W_primary,0.4991927587
+copper oxychloride,pesticide,1,W_primary,0.4991927587
+copper sulfate,pesticide,1,W_primary,0.4991927587
+copper sulfate tribasic,pesticide,5,W_primary,0.4991927587
+cyanamide,pesticide,0,W_primary,0.4991927587
+cyantraniliprole,pesticide,1,W_primary,0.4991927587
+cyclanilide,pesticide,4,W_primary,0.4991927587
+cyclaniliprole,pesticide,2,W_primary,0.4991927587
+cyclobutrifluram,pesticide,5,W_primary,0.4991927587
+cyenopyrafen,pesticide,0,W_primary,0.4991927587
+cyflufenamid,pesticide,0,W_primary,0.4991927587
+cypermethrin,pesticide,0,W_primary,0.4991927587
+cyproconazole,pesticide,1,W_primary,0.4991927587
+dazomet,pesticide,0,W_primary,0.4991927587
+deltamethrin,pesticide,4,W_primary,0.4991927587
+diafenthiuron,pesticide,1,W_primary,0.4991927587
+dicamba,pesticide,1,W_primary,0.4991927587
+diclosulam,pesticide,2,W_primary,0.4991927587
+difenoconazole,pesticide,4,W_primary,0.4991927587
+diflovidazin,pesticide,0,W_primary,0.4991927587
+diflufenican,pesticide,1,W_primary,0.4991927587
+dimethenamid-p,pesticide,0,W_primary,0.4991927587
+dimethoate,pesticide,4,W_primary,0.4991927587
+dimpropyridaz,pesticide,0,W_primary,0.4991927587
+dinotefuran,pesticide,0,W_primary,0.4991927587
+emamectin benzoate,pesticide,0,W_primary,0.4991927587
+epoxiconazole,pesticide,1,W_primary,0.4991927587
+ethaboxam,pesticide,1,W_primary,0.4991927587
+ethalfluralin,pesticide,1,W_primary,0.4991927587
+ethephon,pesticide,0,W_primary,0.4991927587
+ethiprole,pesticide,5,W_primary,0.4991927587
+ethoxysulfuron,pesticide,2,W_primary,0.4991927587
+ethylene dichloride,pesticide,6,W_primary,0.4991927587
+etoxazole,pesticide,0,W_primary,0.4991927587
+fenazaquin,pesticide,4,W_primary,0.4991927587
+fenmezoditiaz,pesticide,5,W_primary,0.4991927587
+fenpyroximate,pesticide,0,W_primary,0.4991927587
+fipronil,pesticide,0,W_primary,0.4991927587
+flazasulfuron,pesticide,2,W_primary,0.4991927587
+flocoumafen,pesticide,5,W_primary,0.4991927587
+flometoquin,pesticide,0,W_primary,0.4991927587
+flonicamid,pesticide,0,W_primary,0.4991927587
+florasulam,pesticide,1,W_primary,0.4991927587
+florpyrauxifen-benzyl,pesticide,11,W_primary,0.4991927587
+flubendiamide,pesticide,2,W_primary,0.4991927587
+fludioxonil,pesticide,1,W_primary,0.4991927587
+fluensulfone,pesticide,0,W_primary,0.4991927587
+fluindapyr,pesticide,5,W_primary,0.4991927587
+flumioxazin,pesticide,1,W_primary,0.4991927587
+fluopicolide,pesticide,4,W_primary,0.4991927587
+fluopyram,pesticide,5,W_primary,0.4991927587
+fluoxapiprolin,pesticide,12,W_primary,0.4991927587
+flupyradifurone,pesticide,1,W_primary,0.4991927587
+flupyrimin,pesticide,5,W_primary,0.4991927587
+fluroxypyr-meptyl,pesticide,1,W_primary,0.4991927587
+fluthiacet-methyl,pesticide,0,W_primary,0.4991927587
+flutriafol,pesticide,5,W_primary,0.4991927587
+fluxametamide,pesticide,0,W_primary,0.4991927587
+fluxapyroxad,pesticide,1,W_primary,0.4991927587
+fomesafen,pesticide,0,W_primary,0.4991927587
+forchlorfenuron,pesticide,0,W_primary,0.4991927587
+gibberellic acid,pesticide,1,W_primary,0.4991927587
+glufosinate-ammonium,pesticide,0,W_primary,0.4991927587
+glyphosate,pesticide,0,W_primary,0.4991927587
+halauxifen-methyl,pesticide,1,W_primary,0.4991927587
+haloxyfop-p-methyl,pesticide,4,W_primary,0.4991927587
+hexaconazole,pesticide,1,W_primary,0.4991927587
+hexythiazox,pesticide,0,W_primary,0.4991927587
+imazamox,pesticide,0,W_primary,0.4991927587
+imazapic,pesticide,5,W_primary,0.4991927587
+imazapyr,pesticide,5,W_primary,0.4991927587
+imazethapyr,pesticide,5,W_primary,0.4991927587
+imazosulfuron,pesticide,5,W_primary,0.4991927587
+imidacloprid,pesticide,1,W_primary,0.4991927587
+indaziflam,pesticide,1,W_primary,0.4991927587
+indoxacarb,pesticide,1,W_primary,0.4991927587
+inpyrfluxam,pesticide,5,W_primary,0.4991927587
+ipconazole,pesticide,4,W_primary,0.4991927587
+ipfencarbazone,pesticide,5,W_primary,0.4991927587
+ipflufenoquin,pesticide,5,W_primary,0.4991927587
+iprobenfos,pesticide,1,W_primary,0.4991927587
+iprovalicarb,pesticide,0,W_primary,0.4991927587
+isocycloseram,pesticide,0,W_primary,0.4991927587
+isopyrazam,pesticide,5,W_primary,0.4991927587
+kasugamycin,pesticide,1,W_primary,0.4991927587
+kresoxim-methyl,pesticide,0,W_primary,0.4991927587
+lambda-cyhalothrin,pesticide,0,W_primary,0.4991927587
+lime sulfur,pesticide,0,W_primary,0.4991927587
+lufenuron,pesticide,0,W_primary,0.4991927587
+mancozeb,pesticide,0,W_primary,0.4991927587
+mandipropamid,pesticide,0,W_primary,0.4991927587
+mefentrifluconazole,pesticide,5,W_primary,0.4991927587
+mepiquat chloride,pesticide,1,W_primary,0.4991927587
+meptyldinocap,pesticide,0,W_primary,0.4991927587
+mesotrione,pesticide,2,W_primary,0.4991927587
+metalaxyl,pesticide,0,W_primary,0.4991927587
+metalaxyl-m,pesticide,1,W_primary,0.4991927587
+metaldehyde,pesticide,8,W_primary,0.4991927587
+metamifop,pesticide,5,W_primary,0.4991927587
+metamitron,pesticide,13,W_primary,0.4991927587
+metazosulfuron,pesticide,5,W_primary,0.4991927587
+methoxyfenozide,pesticide,0,W_primary,0.4991927587
+methyl bromide,pesticide,6,W_primary,0.4991927587
+metiram,pesticide,1,W_primary,0.4991927587
+metolachlor,pesticide,4,W_primary,0.4991927587
+metrafenone,pesticide,0,W_primary,0.4991927587
+metribuzin,pesticide,0,W_primary,0.4991927587
+nitenpyram,pesticide,5,W_primary,0.4991927587
+nitrobenzene,pesticide,5,W_primary,0.4991927587
+novaluron,pesticide,5,W_primary,0.4991927587
+oxadiargyl,pesticide,0,W_primary,0.4991927587
+oxathiapiprolin,pesticide,0,W_primary,0.4991927587
+oxydemeton-methyl,pesticide,1,W_primary,0.4991927587
+oxyfluorfen,pesticide,4,W_primary,0.4991927587
+paclobutrazol,pesticide,5,W_primary,0.4991927587
+paraquat,pesticide,1,W_primary,0.4991927587
+penconazole,pesticide,0,W_primary,0.4991927587
+pencycuron,pesticide,1,W_primary,0.4991927587
+pendimethalin,pesticide,1,W_primary,0.4991927587
+penflufen,pesticide,5,W_primary,0.4991927587
+permethrin,pesticide,0,W_primary,0.4991927587
+phenthoate,pesticide,0,W_primary,0.4991927587
+phosalone,pesticide,1,W_primary,0.4991927587
+phosmet,pesticide,0,W_primary,0.4991927587
+picarbutrazox,pesticide,1,W_primary,0.4991927587
+picoxystrobin,pesticide,4,W_primary,0.4991927587
+polyoxorim-zinc,pesticide,5,W_primary,0.4991927587
+prochloraz,pesticide,5,W_primary,0.4991927587
+profenofos,pesticide,0,W_primary,0.4991927587
+propamocarb hydrochloride,pesticide,4,W_primary,0.4991927587
+propaquizafop,pesticide,4,W_primary,0.4991927587
+propargite,pesticide,0,W_primary,0.4991927587
+propiconazole,pesticide,1,W_primary,0.4991927587
+propineb,pesticide,4,W_primary,0.4991927587
+propyrisulfuron,pesticide,5,W_primary,0.4991927587
+pydiflumetofen,pesticide,1,W_primary,0.4991927587
+pymetrozine,pesticide,1,W_primary,0.4991927587
+pyraclostrobin,pesticide,1,W_primary,0.4991927587
+pyraflufen-ethyl,pesticide,4,W_primary,0.4991927587
+pyrazosulfuron-ethyl,pesticide,2,W_primary,0.4991927587
+pyribenzoxim,pesticide,5,W_primary,0.4991927587
+pyridaben,pesticide,0,W_primary,0.4991927587
+pyridalyl,pesticide,0,W_primary,0.4991927587
+pyrifluquinazon,pesticide,4,W_primary,0.4991927587
+pyriftalid,pesticide,5,W_primary,0.4991927587
+pyriofenone,pesticide,0,W_primary,0.4991927587
+pyriproxyfen,pesticide,0,W_primary,0.4991927587
+pyroxasulfone,pesticide,2,W_primary,0.4991927587
+quinalphos,pesticide,1,W_primary,0.4991927587
+quinclorac,pesticide,5,W_primary,0.4991927587
+saflufenacil,pesticide,1,W_primary,0.4991927587
+sedaxane,pesticide,1,W_primary,0.4991927587
+spinetoram,pesticide,0,W_primary,0.4991927587
+spinosad,pesticide,0,W_primary,0.4991927587
+spiropidion,pesticide,0,W_primary,0.4991927587
+spirotetramat,pesticide,0,W_primary,0.4991927587
+streptomycin,pesticide,1,W_primary,0.4991927587
+sulfentrazone,pesticide,2,W_primary,0.4991927587
+sulfur,pesticide,1,W_primary,0.4991927587
+tebuconazole,pesticide,1,W_primary,0.4991927587
+tebufenpyrad,pesticide,0,W_primary,0.4991927587
+tembotrione,pesticide,2,W_primary,0.4991927587
+tetraconazole,pesticide,0,W_primary,0.4991927587
+tetracycline,pesticide,1,W_primary,0.4991927587
+tetraniliprole,pesticide,0,W_primary,0.4991927587
+thiamethoxam,pesticide,0,W_primary,0.4991927587
+thifluzamide,pesticide,1,W_primary,0.4991927587
+thiophanate-methyl,pesticide,0,W_primary,0.4991927587
+thiram,pesticide,4,W_primary,0.4991927587
+tolfenpyrad,pesticide,0,W_primary,0.4991927587
+tolpyralate,pesticide,0,W_primary,0.4991927587
+topramezone,pesticide,2,W_primary,0.4991927587
+triacontanol,pesticide,1,W_primary,0.4991927587
+triafamone,pesticide,5,W_primary,0.4991927587
+triasulfuron,pesticide,1,W_primary,0.4991927587
+tricyclazole,pesticide,0,W_primary,0.4991927587
+trifloxystrobin,pesticide,5,W_primary,0.4991927587
+trifloxysulfuron-sodium,pesticide,2,W_primary,0.4991927587
+triflumezopyrim,pesticide,5,W_primary,0.4991927587
+triflumizole,pesticide,0,W_primary,0.4991927587
+triticonazole,pesticide,1,W_primary,0.4991927587
+valifenalate,pesticide,0,W_primary,0.4991927587
+zineb,pesticide,0,W_primary,0.4991927587
+ziram,pesticide,0,W_primary,0.4991927587
+zoxamide,pesticide,0,W_primary,0.4991927587
+apple,crop,0,W_hazard_139,0.5434580031
+banana,crop,1,W_hazard_139,0.5434580031
+barley,crop,1,W_hazard_139,0.5434580031
+bean,crop,1,W_hazard_139,0.5434580031
+betel leaf,crop,2,W_hazard_139,0.5434580031
+bitter gourd,crop,1,W_hazard_139,0.5434580031
+black gram,crop,1,W_hazard_139,0.5434580031
+black pepper,crop,0,W_hazard_139,0.5434580031
+brinjal,crop,0,W_hazard_139,0.5434580031
+cabbage,crop,3,W_hazard_139,0.5434580031
+capsicum,crop,1,W_hazard_139,0.5434580031
+cardamom,crop,3,W_hazard_139,0.5434580031
+cashew,crop,0,W_hazard_139,0.5434580031
+cauliflower,crop,0,W_hazard_139,0.5434580031
+cherry,crop,0,W_hazard_139,0.5434580031
+chickpea,crop,1,W_hazard_139,0.5434580031
+chilli,crop,0,W_hazard_139,0.5434580031
+cluster bean,crop,4,W_hazard_139,0.5434580031
+coconut,crop,4,W_hazard_139,0.5434580031
+coffee,crop,1,W_hazard_139,0.5434580031
+coriander,crop,4,W_hazard_139,0.5434580031
+cottonseed,crop,5,W_hazard_139,0.5434580031
+cowpea,crop,4,W_hazard_139,0.5434580031
+cucumber,crop,0,W_hazard_139,0.5434580031
+cucurbits,crop,0,W_hazard_139,0.5434580031
+cumin,crop,6,W_hazard_139,0.5434580031
+french bean,crop,4,W_hazard_139,0.5434580031
+garlic,crop,1,W_hazard_139,0.5434580031
+gherkin,crop,4,W_hazard_139,0.5434580031
+ginger,crop,0,W_hazard_139,0.5434580031
+grape,crop,0,W_hazard_139,0.5434580031
+grapefruit,crop,4,W_hazard_139,0.5434580031
+green gram,crop,0,W_hazard_139,0.5434580031
+groundnut,crop,1,W_hazard_139,0.5434580031
+group:citrus,crop,1,W_hazard_139,0.5434580031
+group:dry fruits,crop,7,W_hazard_139,0.5434580031
+group:food grains,crop,7,W_hazard_139,0.5434580031
+group:nuts,crop,7,W_hazard_139,0.5434580031
+group:oil seeds,crop,7,W_hazard_139,0.5434580031
+group:processed food,crop,8,W_hazard_139,0.5434580031
+group:spices,crop,7,W_hazard_139,0.5434580031
+group:vegetables,crop,9,W_hazard_139,0.5434580031
+kidney bean,crop,1,W_hazard_139,0.5434580031
+maize,crop,4,W_hazard_139,0.5434580031
+mango,crop,1,W_hazard_139,0.5434580031
+mint,crop,10,W_hazard_139,0.5434580031
+mustard,crop,1,W_hazard_139,0.5434580031
+okra,crop,1,W_hazard_139,0.5434580031
+onion,crop,5,W_hazard_139,0.5434580031
+pea,crop,1,W_hazard_139,0.5434580031
+peach,crop,1,W_hazard_139,0.5434580031
+pear,crop,0,W_hazard_139,0.5434580031
+pearl millet,crop,5,W_hazard_139,0.5434580031
+pigeon pea,crop,0,W_hazard_139,0.5434580031
+plum,crop,0,W_hazard_139,0.5434580031
+pomegranate,crop,4,W_hazard_139,0.5434580031
+poppy,crop,4,W_hazard_139,0.5434580031
+potato,crop,1,W_hazard_139,0.5434580031
+rice,crop,6,W_hazard_139,0.5434580031
+ridge gourd,crop,1,W_hazard_139,0.5434580031
+safflower,crop,4,W_hazard_139,0.5434580031
+sesame,crop,1,W_hazard_139,0.5434580031
+sorghum,crop,1,W_hazard_139,0.5434580031
+soybean,crop,1,W_hazard_139,0.5434580031
+sugar beet,crop,11,W_hazard_139,0.5434580031
+sugarcane,crop,4,W_hazard_139,0.5434580031
+sunflower,crop,0,W_hazard_139,0.5434580031
+tea,crop,1,W_hazard_139,0.5434580031
+tomato,crop,0,W_hazard_139,0.5434580031
+turmeric,crop,5,W_hazard_139,0.5434580031
+watermelon,crop,1,W_hazard_139,0.5434580031
+wheat,crop,4,W_hazard_139,0.5434580031
+1-methylcyclopropene,pesticide,0,W_hazard_139,0.5434580031
+6-benzyladenine,pesticide,0,W_hazard_139,0.5434580031
+abamectin,pesticide,0,W_hazard_139,0.5434580031
+acephate,pesticide,4,W_hazard_139,0.5434580031
+acetamiprid,pesticide,0,W_hazard_139,0.5434580031
+aclonifen,pesticide,4,W_hazard_139,0.5434580031
+acynonapyr,pesticide,1,W_hazard_139,0.5434580031
+afidopyropen,pesticide,0,W_hazard_139,0.5434580031
+aluminium phosphide,pesticide,7,W_hazard_139,0.5434580031
+amisulbrom,pesticide,0,W_hazard_139,0.5434580031
+aureofungin,pesticide,6,W_hazard_139,0.5434580031
+azoxystrobin,pesticide,1,W_hazard_139,0.5434580031
+beflubutamid,pesticide,6,W_hazard_139,0.5434580031
+benalaxyl,pesticide,0,W_hazard_139,0.5434580031
+benalaxyl-m,pesticide,0,W_hazard_139,0.5434580031
+benzpyrimoxan,pesticide,6,W_hazard_139,0.5434580031
+beta-cyfluthrin,pesticide,0,W_hazard_139,0.5434580031
+bifenazate,pesticide,0,W_hazard_139,0.5434580031
+bifenthrin,pesticide,0,W_hazard_139,0.5434580031
+bixlozone,pesticide,4,W_hazard_139,0.5434580031
+boscalid,pesticide,5,W_hazard_139,0.5434580031
+broflanilide,pesticide,3,W_hazard_139,0.5434580031
+bromadiolone,pesticide,4,W_hazard_139,0.5434580031
+bupirimate,pesticide,0,W_hazard_139,0.5434580031
+captan,pesticide,6,W_hazard_139,0.5434580031
+carbendazim,pesticide,1,W_hazard_139,0.5434580031
+carbofuran,pesticide,1,W_hazard_139,0.5434580031
+carbon tetrachloride,pesticide,7,W_hazard_139,0.5434580031
+carbosulfan,pesticide,5,W_hazard_139,0.5434580031
+carboxin,pesticide,4,W_hazard_139,0.5434580031
+cartap hydrochloride,pesticide,1,W_hazard_139,0.5434580031
+chlorantraniliprole,pesticide,0,W_hazard_139,0.5434580031
+chlorfenapyr,pesticide,1,W_hazard_139,0.5434580031
+chlorfluazuron,pesticide,0,W_hazard_139,0.5434580031
+chlorimuron-ethyl,pesticide,4,W_hazard_139,0.5434580031
+chlorothalonil,pesticide,0,W_hazard_139,0.5434580031
+chlorpyrifos,pesticide,4,W_hazard_139,0.5434580031
+clethodim,pesticide,1,W_hazard_139,0.5434580031
+clodinafop-propargyl,pesticide,1,W_hazard_139,0.5434580031
+clomazone,pesticide,4,W_hazard_139,0.5434580031
+clothianidin,pesticide,0,W_hazard_139,0.5434580031
+copper hydroxide,pesticide,6,W_hazard_139,0.5434580031
+copper oxychloride,pesticide,1,W_hazard_139,0.5434580031
+copper sulfate,pesticide,6,W_hazard_139,0.5434580031
+copper sulfate tribasic,pesticide,6,W_hazard_139,0.5434580031
+cyanamide,pesticide,0,W_hazard_139,0.5434580031
+cyantraniliprole,pesticide,1,W_hazard_139,0.5434580031
+cyclanilide,pesticide,5,W_hazard_139,0.5434580031
+cyclaniliprole,pesticide,4,W_hazard_139,0.5434580031
+cyclobutrifluram,pesticide,6,W_hazard_139,0.5434580031
+cyenopyrafen,pesticide,0,W_hazard_139,0.5434580031
+cyflufenamid,pesticide,0,W_hazard_139,0.5434580031
+cypermethrin,pesticide,4,W_hazard_139,0.5434580031
+cyproconazole,pesticide,4,W_hazard_139,0.5434580031
+dazomet,pesticide,0,W_hazard_139,0.5434580031
+deltamethrin,pesticide,5,W_hazard_139,0.5434580031
+diafenthiuron,pesticide,1,W_hazard_139,0.5434580031
+dicamba,pesticide,4,W_hazard_139,0.5434580031
+diclosulam,pesticide,4,W_hazard_139,0.5434580031
+difenoconazole,pesticide,5,W_hazard_139,0.5434580031
+diflovidazin,pesticide,0,W_hazard_139,0.5434580031
+diflufenican,pesticide,4,W_hazard_139,0.5434580031
+dimethenamid-p,pesticide,4,W_hazard_139,0.5434580031
+dimethoate,pesticide,5,W_hazard_139,0.5434580031
+dimpropyridaz,pesticide,0,W_hazard_139,0.5434580031
+dinotefuran,pesticide,0,W_hazard_139,0.5434580031
+emamectin benzoate,pesticide,0,W_hazard_139,0.5434580031
+epoxiconazole,pesticide,1,W_hazard_139,0.5434580031
+ethaboxam,pesticide,1,W_hazard_139,0.5434580031
+ethalfluralin,pesticide,1,W_hazard_139,0.5434580031
+ethephon,pesticide,0,W_hazard_139,0.5434580031
+ethiprole,pesticide,6,W_hazard_139,0.5434580031
+ethoxysulfuron,pesticide,4,W_hazard_139,0.5434580031
+ethylene dichloride,pesticide,7,W_hazard_139,0.5434580031
+etoxazole,pesticide,0,W_hazard_139,0.5434580031
+fenazaquin,pesticide,5,W_hazard_139,0.5434580031
+fenmezoditiaz,pesticide,6,W_hazard_139,0.5434580031
+fenpyroximate,pesticide,0,W_hazard_139,0.5434580031
+fipronil,pesticide,1,W_hazard_139,0.5434580031
+flazasulfuron,pesticide,4,W_hazard_139,0.5434580031
+flocoumafen,pesticide,6,W_hazard_139,0.5434580031
+flometoquin,pesticide,0,W_hazard_139,0.5434580031
+flonicamid,pesticide,0,W_hazard_139,0.5434580031
+florasulam,pesticide,4,W_hazard_139,0.5434580031
+florpyrauxifen-benzyl,pesticide,12,W_hazard_139,0.5434580031
+flubendiamide,pesticide,4,W_hazard_139,0.5434580031
+fludioxonil,pesticide,1,W_hazard_139,0.5434580031
+fluensulfone,pesticide,0,W_hazard_139,0.5434580031
+fluindapyr,pesticide,6,W_hazard_139,0.5434580031
+flumioxazin,pesticide,4,W_hazard_139,0.5434580031
+fluopicolide,pesticide,5,W_hazard_139,0.5434580031
+fluopyram,pesticide,6,W_hazard_139,0.5434580031
+fluoxapiprolin,pesticide,13,W_hazard_139,0.5434580031
+flupyradifurone,pesticide,1,W_hazard_139,0.5434580031
+flupyrimin,pesticide,6,W_hazard_139,0.5434580031
+fluroxypyr-meptyl,pesticide,4,W_hazard_139,0.5434580031
+fluthiacet-methyl,pesticide,1,W_hazard_139,0.5434580031
+flutriafol,pesticide,6,W_hazard_139,0.5434580031
+fluxametamide,pesticide,0,W_hazard_139,0.5434580031
+fluxapyroxad,pesticide,1,W_hazard_139,0.5434580031
+fomesafen,pesticide,1,W_hazard_139,0.5434580031
+forchlorfenuron,pesticide,0,W_hazard_139,0.5434580031
+gibberellic acid,pesticide,4,W_hazard_139,0.5434580031
+glufosinate-ammonium,pesticide,0,W_hazard_139,0.5434580031
+glyphosate,pesticide,0,W_hazard_139,0.5434580031
+halauxifen-methyl,pesticide,4,W_hazard_139,0.5434580031
+haloxyfop-p-methyl,pesticide,5,W_hazard_139,0.5434580031
+hexaconazole,pesticide,4,W_hazard_139,0.5434580031
+hexythiazox,pesticide,0,W_hazard_139,0.5434580031
+imazamox,pesticide,1,W_hazard_139,0.5434580031
+imazapic,pesticide,6,W_hazard_139,0.5434580031
+imazapyr,pesticide,6,W_hazard_139,0.5434580031
+imazethapyr,pesticide,6,W_hazard_139,0.5434580031
+imazosulfuron,pesticide,6,W_hazard_139,0.5434580031
+imidacloprid,pesticide,1,W_hazard_139,0.5434580031
+indaziflam,pesticide,1,W_hazard_139,0.5434580031
+indoxacarb,pesticide,1,W_hazard_139,0.5434580031
+inpyrfluxam,pesticide,6,W_hazard_139,0.5434580031
+ipconazole,pesticide,1,W_hazard_139,0.5434580031
+ipfencarbazone,pesticide,6,W_hazard_139,0.5434580031
+ipflufenoquin,pesticide,6,W_hazard_139,0.5434580031
+iprobenfos,pesticide,1,W_hazard_139,0.5434580031
+iprovalicarb,pesticide,0,W_hazard_139,0.5434580031
+isocycloseram,pesticide,3,W_hazard_139,0.5434580031
+isopyrazam,pesticide,6,W_hazard_139,0.5434580031
+kasugamycin,pesticide,1,W_hazard_139,0.5434580031
+kresoxim-methyl,pesticide,0,W_hazard_139,0.5434580031
+lambda-cyhalothrin,pesticide,3,W_hazard_139,0.5434580031
+lime sulfur,pesticide,0,W_hazard_139,0.5434580031
+lufenuron,pesticide,0,W_hazard_139,0.5434580031
+mancozeb,pesticide,0,W_hazard_139,0.5434580031
+mandipropamid,pesticide,1,W_hazard_139,0.5434580031
+mefentrifluconazole,pesticide,6,W_hazard_139,0.5434580031
+mepiquat chloride,pesticide,4,W_hazard_139,0.5434580031
+meptyldinocap,pesticide,0,W_hazard_139,0.5434580031
+mesotrione,pesticide,4,W_hazard_139,0.5434580031
+metalaxyl,pesticide,0,W_hazard_139,0.5434580031
+metalaxyl-m,pesticide,1,W_hazard_139,0.5434580031
+metaldehyde,pesticide,9,W_hazard_139,0.5434580031
+metamifop,pesticide,6,W_hazard_139,0.5434580031
+metamitron,pesticide,14,W_hazard_139,0.5434580031
+metazosulfuron,pesticide,6,W_hazard_139,0.5434580031
+methoxyfenozide,pesticide,3,W_hazard_139,0.5434580031
+methyl bromide,pesticide,7,W_hazard_139,0.5434580031
+metiram,pesticide,1,W_hazard_139,0.5434580031
+metolachlor,pesticide,5,W_hazard_139,0.5434580031
+metrafenone,pesticide,0,W_hazard_139,0.5434580031
+metribuzin,pesticide,1,W_hazard_139,0.5434580031
+nitenpyram,pesticide,6,W_hazard_139,0.5434580031
+nitrobenzene,pesticide,6,W_hazard_139,0.5434580031
+novaluron,pesticide,6,W_hazard_139,0.5434580031
+oxadiargyl,pesticide,3,W_hazard_139,0.5434580031
+oxathiapiprolin,pesticide,0,W_hazard_139,0.5434580031
+oxydemeton-methyl,pesticide,1,W_hazard_139,0.5434580031
+oxyfluorfen,pesticide,5,W_hazard_139,0.5434580031
+paclobutrazol,pesticide,6,W_hazard_139,0.5434580031
+paraquat,pesticide,1,W_hazard_139,0.5434580031
+penconazole,pesticide,0,W_hazard_139,0.5434580031
+pencycuron,pesticide,1,W_hazard_139,0.5434580031
+pendimethalin,pesticide,1,W_hazard_139,0.5434580031
+penflufen,pesticide,1,W_hazard_139,0.5434580031
+permethrin,pesticide,4,W_hazard_139,0.5434580031
+phenthoate,pesticide,0,W_hazard_139,0.5434580031
+phosalone,pesticide,1,W_hazard_139,0.5434580031
+phosmet,pesticide,0,W_hazard_139,0.5434580031
+picarbutrazox,pesticide,1,W_hazard_139,0.5434580031
+picoxystrobin,pesticide,5,W_hazard_139,0.5434580031
+polyoxorim-zinc,pesticide,6,W_hazard_139,0.5434580031
+prochloraz,pesticide,6,W_hazard_139,0.5434580031
+profenofos,pesticide,0,W_hazard_139,0.5434580031
+propamocarb hydrochloride,pesticide,5,W_hazard_139,0.5434580031
+propaquizafop,pesticide,5,W_hazard_139,0.5434580031
+propargite,pesticide,0,W_hazard_139,0.5434580031
+propiconazole,pesticide,1,W_hazard_139,0.5434580031
+propineb,pesticide,5,W_hazard_139,0.5434580031
+propyrisulfuron,pesticide,6,W_hazard_139,0.5434580031
+pydiflumetofen,pesticide,4,W_hazard_139,0.5434580031
+pymetrozine,pesticide,1,W_hazard_139,0.5434580031
+pyraclostrobin,pesticide,1,W_hazard_139,0.5434580031
+pyraflufen-ethyl,pesticide,5,W_hazard_139,0.5434580031
+pyrazosulfuron-ethyl,pesticide,4,W_hazard_139,0.5434580031
+pyribenzoxim,pesticide,6,W_hazard_139,0.5434580031
+pyridaben,pesticide,0,W_hazard_139,0.5434580031
+pyridalyl,pesticide,4,W_hazard_139,0.5434580031
+pyrifluquinazon,pesticide,5,W_hazard_139,0.5434580031
+pyriftalid,pesticide,6,W_hazard_139,0.5434580031
+pyriofenone,pesticide,0,W_hazard_139,0.5434580031
+pyriproxyfen,pesticide,1,W_hazard_139,0.5434580031
+pyroxasulfone,pesticide,4,W_hazard_139,0.5434580031
+quinalphos,pesticide,4,W_hazard_139,0.5434580031
+quinclorac,pesticide,6,W_hazard_139,0.5434580031
+saflufenacil,pesticide,1,W_hazard_139,0.5434580031
+sedaxane,pesticide,1,W_hazard_139,0.5434580031
+spinetoram,pesticide,0,W_hazard_139,0.5434580031
+spinosad,pesticide,0,W_hazard_139,0.5434580031
+spiropidion,pesticide,0,W_hazard_139,0.5434580031
+spirotetramat,pesticide,0,W_hazard_139,0.5434580031
+streptomycin,pesticide,1,W_hazard_139,0.5434580031
+sulfentrazone,pesticide,4,W_hazard_139,0.5434580031
+sulfur,pesticide,4,W_hazard_139,0.5434580031
+tebuconazole,pesticide,1,W_hazard_139,0.5434580031
+tebufenpyrad,pesticide,0,W_hazard_139,0.5434580031
+tembotrione,pesticide,4,W_hazard_139,0.5434580031
+tetraconazole,pesticide,0,W_hazard_139,0.5434580031
+tetracycline,pesticide,1,W_hazard_139,0.5434580031
+tetraniliprole,pesticide,3,W_hazard_139,0.5434580031
+thiamethoxam,pesticide,0,W_hazard_139,0.5434580031
+thifluzamide,pesticide,1,W_hazard_139,0.5434580031
+thiophanate-methyl,pesticide,0,W_hazard_139,0.5434580031
+thiram,pesticide,5,W_hazard_139,0.5434580031
+tolfenpyrad,pesticide,0,W_hazard_139,0.5434580031
+tolpyralate,pesticide,4,W_hazard_139,0.5434580031
+topramezone,pesticide,4,W_hazard_139,0.5434580031
+triacontanol,pesticide,1,W_hazard_139,0.5434580031
+triafamone,pesticide,6,W_hazard_139,0.5434580031
+triasulfuron,pesticide,1,W_hazard_139,0.5434580031
+tricyclazole,pesticide,0,W_hazard_139,0.5434580031
+trifloxystrobin,pesticide,6,W_hazard_139,0.5434580031
+trifloxysulfuron-sodium,pesticide,4,W_hazard_139,0.5434580031
+triflumezopyrim,pesticide,6,W_hazard_139,0.5434580031
+triflumizole,pesticide,0,W_hazard_139,0.5434580031
+triticonazole,pesticide,4,W_hazard_139,0.5434580031
+valifenalate,pesticide,0,W_hazard_139,0.5434580031
+zineb,pesticide,0,W_hazard_139,0.5434580031
+ziram,pesticide,0,W_hazard_139,0.5434580031
+zoxamide,pesticide,0,W_hazard_139,0.5434580031

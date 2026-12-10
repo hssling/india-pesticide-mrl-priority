@@ -1,0 +1,1942 @@
+pesticide_key,crop_key,n_products
+1-methylcyclopropene,apple,2
+1-naphthylacetic acid,chilli,1
+1-naphthylacetic acid,cottonseed,1
+1-naphthylacetic acid,grape,1
+1-naphthylacetic acid,mango,1
+1-naphthylacetic acid,pineapple,1
+1-naphthylacetic acid,tomato,1
+"2,4-d",aquatic weeds,3
+"2,4-d",grape,1
+"2,4-d",group:citrus,1
+"2,4-d",maize,6
+"2,4-d",non-crop area,1
+"2,4-d",potato,2
+"2,4-d",rice,7
+"2,4-d",sorghum,4
+"2,4-d",sugarcane,8
+"2,4-d",tea,1
+"2,4-d",wheat,6
+6-benzyladenine,apple,1
+abamectin,apple,1
+abamectin,brinjal,1
+abamectin,chilli,5
+abamectin,grape,1
+abamectin,okra,1
+abamectin,ornamental,1
+abamectin,tea,1
+abamectin,tomato,2
+acephate,cardamom,1
+acephate,chilli,3
+acephate,cottonseed,11
+acephate,maize,1
+acephate,okra,1
+acephate,rice,10
+acephate,safflower,1
+acephate,sugarcane,1
+acequinocyl,ornamental,1
+acetamiprid,cabbage,2
+acetamiprid,chilli,4
+acetamiprid,cottonseed,7
+acetamiprid,maize,1
+acetamiprid,okra,1
+acetamiprid,public health/household,1
+acetamiprid,rice,3
+acetamiprid,soybean,1
+acetamiprid,tea,1
+acetamiprid,tomato,2
+aclonifen,wheat,2
+acynonapyr,tea,1
+afidopyropen,brinjal,1
+afidopyropen,cottonseed,1
+afidopyropen,cucumber,1
+allethrin,household,8
+allethrin,public health/household,1
+alpha-cypermethrin,cottonseed,3
+alpha-cypermethrin,household,2
+alpha-cypermethrin,public health,1
+alpha-cypermethrin,public health/household,1
+aluminium phosphide,empty godowns,1
+aluminium phosphide,group:dry fruits,2
+aluminium phosphide,group:food grains,3
+aluminium phosphide,group:nuts,2
+aluminium phosphide,group:oil seeds,2
+aluminium phosphide,group:processed food,2
+aluminium phosphide,group:spices,2
+aluminium phosphide,non-crop area,1
+aluminium phosphide,rice,2
+aluminium phosphide,rodent control site,1
+ametoctradin,cucumber,1
+ametoctradin,grape,1
+ametoctradin,potato,1
+ametoctradin,tomato,2
+ametryn,sugarcane,2
+amisulbrom,grape,3
+amisulbrom,potato,2
+ampelomyces quisqualis,chilli,1
+ampelomyces quisqualis,cucumber,1
+ampelomyces quisqualis,grape,2
+ampelomyces quisqualis,okra,1
+anilofos,rice,4
+atrazine,maize,7
+atrazine,sugarcane,4
+aureofungin,apple,1
+aureofungin,grape,1
+aureofungin,group:citrus,1
+aureofungin,potato,1
+aureofungin,rice,1
+azadirachtin,brinjal,2
+azadirachtin,cabbage,1
+azadirachtin,cauliflower,1
+azadirachtin,chickpea,1
+azadirachtin,cottonseed,5
+azadirachtin,jute,1
+azadirachtin,okra,3
+azadirachtin,pigeon pea,1
+azadirachtin,public health,1
+azadirachtin,rice,3
+azadirachtin,tea,2
+azadirachtin,tobacco,1
+azadirachtin,tomato,2
+azimsulfuron,rice,1
+azoxystrobin,apple,1
+azoxystrobin,banana,2
+azoxystrobin,black gram,4
+azoxystrobin,cauliflower,1
+azoxystrobin,chilli,17
+azoxystrobin,coffee,1
+azoxystrobin,cottonseed,2
+azoxystrobin,cucumber,4
+azoxystrobin,cumin,1
+azoxystrobin,grape,9
+azoxystrobin,groundnut,4
+azoxystrobin,maize,3
+azoxystrobin,mango,1
+azoxystrobin,okra,1
+azoxystrobin,onion,3
+azoxystrobin,pomegranate,2
+azoxystrobin,potato,6
+azoxystrobin,rice,25
+azoxystrobin,soybean,5
+azoxystrobin,sugarcane,1
+azoxystrobin,tomato,10
+azoxystrobin,turmeric,1
+azoxystrobin,watermelon,1
+azoxystrobin,wheat,6
+bacillus firmus,tomato,1
+bacillus sphaericus,public health,2
+bacillus subtilis,banana,1
+bacillus subtilis,cucumber,1
+bacillus subtilis,grape,1
+bacillus subtilis,rice,1
+bacillus subtilis,tomato,1
+bacillus thuringiensis var. galleriae,cabbage,1
+bacillus thuringiensis var. galleriae,cauliflower,1
+bacillus thuringiensis var. galleriae,chilli,1
+bacillus thuringiensis var. galleriae,cottonseed,1
+bacillus thuringiensis var. galleriae,okra,1
+bacillus thuringiensis var. galleriae,rice,1
+bacillus thuringiensis var. galleriae,tomato,1
+bacillus thuringiensis var. israelensis,mosquito breeding habitat,1
+bacillus thuringiensis var. israelensis,public health,10
+bacillus thuringiensis var. israelensis,unresolved,1
+bacillus thuringiensis var. kurstaki,cabbage,2
+bacillus thuringiensis var. kurstaki,castor,3
+bacillus thuringiensis var. kurstaki,cauliflower,1
+bacillus thuringiensis var. kurstaki,chickpea,4
+bacillus thuringiensis var. kurstaki,cottonseed,5
+bacillus thuringiensis var. kurstaki,pigeon pea,5
+bacillus thuringiensis var. kurstaki,rice,2
+bacillus thuringiensis var. kurstaki,soybean,2
+bacillus thuringiensis var. kurstaki,tea,1
+bacillus thuringiensis var. kurstaki,teak,2
+bacillus thuringiensis var. kurstaki,tobacco,2
+barium carbonate,rodent control site,1
+beauveria bassiana,cabbage,3
+beauveria bassiana,chickpea,3
+beauveria bassiana,cottonseed,3
+beauveria bassiana,maize,1
+beauveria bassiana,okra,1
+beauveria bassiana,rice,5
+beauveria bassiana,tomato,3
+beflubutamid,rice,2
+benalaxyl,cucumber,1
+benalaxyl-m,grape,1
+benfuracarb,pigeon pea,1
+benfuracarb,rice,1
+bensulfuron-methyl,rice,4
+bentazone,rice,1
+bentazone,soybean,1
+benzpyrimoxan,rice,5
+beta-cyfluthrin,brinjal,1
+beta-cyfluthrin,cashew,1
+beta-cyfluthrin,chilli,1
+beta-cyfluthrin,cottonseed,2
+beta-cyfluthrin,cucumber,1
+beta-cyfluthrin,public health,1
+beta-cyfluthrin,public health/household,1
+beta-cyfluthrin,soybean,1
+beta-cyfluthrin,tea,1
+beta-cyfluthrin,wheat,1
+bifenazate,grape,1
+bifenazate,ornamental,2
+bifenthrin,apple,1
+bifenthrin,brinjal,2
+bifenthrin,chilli,3
+bifenthrin,cottonseed,9
+bifenthrin,green gram,1
+bifenthrin,groundnut,2
+bifenthrin,household,1
+bifenthrin,okra,1
+bifenthrin,public health,1
+bifenthrin,public health/household,1
+bifenthrin,rice,6
+bifenthrin,soybean,3
+bifenthrin,sugarcane,2
+bifenthrin,tea,2
+bifenthrin,tomato,3
+bifenthrin,wood,1
+bioallethrin,household,3
+bioallethrin,public health/household,1
+bispyribac-sodium,rice,9
+bitertanol,groundnut,1
+bitertanol,wheat,1
+bixlozone,rice,1
+bixlozone,wheat,1
+boscalid,apple,1
+boscalid,chilli,3
+boscalid,grape,3
+boscalid,onion,1
+boscalid,tomato,2
+brodifacoum,rodent control site,1
+brodifacoum,unresolved,1
+broflanilide,brinjal,2
+broflanilide,cabbage,1
+broflanilide,chilli,2
+broflanilide,cottonseed,1
+broflanilide,maize,1
+broflanilide,okra,1
+broflanilide,pigeon pea,1
+broflanilide,pomegranate,1
+broflanilide,soybean,2
+broflanilide,tomato,2
+bromadiolone,chickpea,2
+bromadiolone,coconut,2
+bromadiolone,groundnut,2
+bromadiolone,rice,2
+bromadiolone,rodent control site,2
+bromadiolone,sugarcane,2
+bromadiolone,wheat,2
+bupirimate,apple,1
+bupirimate,chilli,1
+bupirimate,grape,1
+bupirimate,ornamental,1
+bupirimate,watermelon,1
+buprofezin,chilli,3
+buprofezin,cottonseed,7
+buprofezin,grape,1
+buprofezin,mango,1
+buprofezin,okra,2
+buprofezin,rice,15
+butachlor,rice,4
+captan,apple,4
+captan,bean,1
+captan,black gram,1
+captan,brinjal,1
+captan,cabbage,2
+captan,cauliflower,1
+captan,cherry,2
+captan,chilli,5
+captan,cumin,1
+captan,grape,2
+captan,group:citrus,1
+captan,ornamental,1
+captan,pomegranate,1
+captan,potato,4
+captan,rice,2
+captan,tomato,4
+carbendazim,apple,3
+carbendazim,barley,1
+carbendazim,ber,1
+carbendazim,black gram,1
+carbendazim,brinjal,1
+carbendazim,cassava,1
+carbendazim,chickpea,1
+carbendazim,chilli,4
+carbendazim,cluster bean,1
+carbendazim,cottonseed,2
+carbendazim,cowpea,1
+carbendazim,cucurbits,1
+carbendazim,grape,4
+carbendazim,green gram,1
+carbendazim,groundnut,6
+carbendazim,jute,1
+carbendazim,maize,2
+carbendazim,mandarin,1
+carbendazim,mango,2
+carbendazim,onion,1
+carbendazim,ornamental,1
+carbendazim,pea,2
+carbendazim,potato,2
+carbendazim,rice,9
+carbendazim,soybean,3
+carbendazim,sugar beet,1
+carbendazim,tea,1
+carbendazim,tobacco,1
+carbendazim,walnut,1
+carbendazim,wheat,2
+carbofuran,apple,1
+carbofuran,banana,1
+carbofuran,barley,1
+carbofuran,brinjal,1
+carbofuran,cabbage,1
+carbofuran,chilli,1
+carbofuran,french bean,1
+carbofuran,groundnut,1
+carbofuran,group:citrus,1
+carbofuran,jute,1
+carbofuran,maize,1
+carbofuran,mandarin,1
+carbofuran,mustard,1
+carbofuran,okra,1
+carbofuran,pea,1
+carbofuran,peach,1
+carbofuran,pearl millet,1
+carbofuran,potato,1
+carbofuran,rice,1
+carbofuran,sorghum,1
+carbofuran,soybean,1
+carbofuran,sugarcane,1
+carbofuran,tea,1
+carbofuran,tomato,1
+carbofuran,wheat,1
+carbon tetrachloride,group:food grains,1
+carbosulfan,brinjal,1
+carbosulfan,chilli,1
+carbosulfan,cottonseed,2
+carbosulfan,cumin,1
+carbosulfan,rice,2
+carboxin,barley,1
+carboxin,cottonseed,2
+carboxin,groundnut,1
+carboxin,pigeon pea,1
+carboxin,potato,1
+carboxin,soybean,1
+carboxin,wheat,4
+carfentrazone-ethyl,non-crop area,1
+carfentrazone-ethyl,rice,1
+carfentrazone-ethyl,tea,1
+carfentrazone-ethyl,wheat,4
+carpropamid,rice,1
+cartap hydrochloride,rice,6
+cartap hydrochloride,soybean,1
+chlorantraniliprole,bitter gourd,1
+chlorantraniliprole,black gram,2
+chlorantraniliprole,brinjal,3
+chlorantraniliprole,cabbage,4
+chlorantraniliprole,chickpea,3
+chlorantraniliprole,chilli,10
+chlorantraniliprole,cottonseed,4
+chlorantraniliprole,grape,1
+chlorantraniliprole,green gram,2
+chlorantraniliprole,groundnut,4
+chlorantraniliprole,maize,8
+chlorantraniliprole,okra,3
+chlorantraniliprole,pigeon pea,3
+chlorantraniliprole,pomegranate,1
+chlorantraniliprole,rice,20
+chlorantraniliprole,soybean,4
+chlorantraniliprole,sugarcane,4
+chlorantraniliprole,tomato,10
+chlorfenapyr,brinjal,1
+chlorfenapyr,cabbage,1
+chlorfenapyr,chickpea,1
+chlorfenapyr,chilli,2
+chlorfenapyr,cottonseed,1
+chlorfenapyr,pigeon pea,1
+chlorfenapyr,soybean,1
+chlorfluazuron,cabbage,1
+chlorfluazuron,chilli,1
+chlorfluazuron,cottonseed,1
+chlorfluazuron,soybean,1
+chlorfluazuron,tomato,1
+chlorimuron-ethyl,rice,5
+chlorimuron-ethyl,soybean,4
+chlorimuron-ethyl,sugarcane,1
+chlormequat chloride,brinjal,1
+chlormequat chloride,cottonseed,1
+chlormequat chloride,grape,1
+chlormequat chloride,potato,1
+chlorothalonil,apple,2
+chlorothalonil,cauliflower,2
+chlorothalonil,chilli,3
+chlorothalonil,cucumber,1
+chlorothalonil,cumin,1
+chlorothalonil,ginger,1
+chlorothalonil,grape,3
+chlorothalonil,groundnut,3
+chlorothalonil,group:citrus,1
+chlorothalonil,onion,1
+chlorothalonil,ornamental,1
+chlorothalonil,potato,5
+chlorothalonil,tomato,4
+chlorothalonil,watermelon,2
+chlorpropham,potato,3
+chlorpyrifos,apple,1
+chlorpyrifos,bean,1
+chlorpyrifos,ber,1
+chlorpyrifos,brinjal,2
+chlorpyrifos,cabbage,2
+chlorpyrifos,chickpea,3
+chlorpyrifos,cottonseed,4
+chlorpyrifos,groundnut,1
+chlorpyrifos,group:citrus,1
+chlorpyrifos,household,1
+chlorpyrifos,mustard,1
+chlorpyrifos,okra,1
+chlorpyrifos,onion,1
+chlorpyrifos,rice,8
+chlorpyrifos,sugarcane,1
+chlorpyrifos,tobacco,1
+chlorpyrifos-methyl,unresolved,1
+chromafenozide,rice,1
+cinmethylin,rice,1
+clethodim,cottonseed,1
+clethodim,onion,1
+clethodim,soybean,2
+clodinafop-propargyl,black gram,1
+clodinafop-propargyl,green gram,3
+clodinafop-propargyl,groundnut,1
+clodinafop-propargyl,onion,2
+clodinafop-propargyl,potato,1
+clodinafop-propargyl,soybean,2
+clodinafop-propargyl,tomato,1
+clodinafop-propargyl,wheat,7
+clomazone,rice,2
+clomazone,soybean,2
+clomazone,sugarcane,3
+clothianidin,brinjal,1
+clothianidin,chilli,1
+clothianidin,cottonseed,3
+clothianidin,grape,1
+clothianidin,groundnut,5
+clothianidin,okra,1
+clothianidin,public health/household,1
+clothianidin,rice,3
+clothianidin,sugarcane,3
+clothianidin,tea,1
+copper hydroxide,chilli,2
+copper hydroxide,cucumber,1
+copper hydroxide,grape,2
+copper hydroxide,potato,1
+copper hydroxide,rice,3
+copper hydroxide,tea,1
+copper hydroxide,tomato,1
+copper oxychloride,banana,1
+copper oxychloride,betel leaf,1
+copper oxychloride,cardamom,1
+copper oxychloride,chilli,1
+copper oxychloride,coconut,1
+copper oxychloride,coffee,1
+copper oxychloride,cucumber,1
+copper oxychloride,grape,4
+copper oxychloride,group:citrus,1
+copper oxychloride,mango,1
+copper oxychloride,pomegranate,1
+copper oxychloride,potato,3
+copper oxychloride,rice,1
+copper oxychloride,tobacco,1
+copper oxychloride,tomato,3
+copper sulfate,apple,2
+copper sulfate,chilli,2
+copper sulfate,cucumber,1
+copper sulfate,grape,3
+copper sulfate,group:citrus,1
+copper sulfate,pomegranate,2
+copper sulfate,potato,1
+copper sulfate,rice,1
+copper sulfate,tomato,1
+copper sulfate tribasic,chilli,1
+copper sulfate tribasic,cucumber,1
+copper sulfate tribasic,grape,1
+copper sulfate tribasic,rice,1
+coumatetralyl,rodent control site,2
+cyanamide,apple,1
+cyanamide,grape,3
+cyanamide,sugarcane,1
+cyantraniliprole,bitter gourd,1
+cyantraniliprole,brinjal,1
+cyantraniliprole,cabbage,1
+cyantraniliprole,capsicum,2
+cyantraniliprole,chilli,4
+cyantraniliprole,cottonseed,3
+cyantraniliprole,cucumber,1
+cyantraniliprole,gherkin,1
+cyantraniliprole,grape,1
+cyantraniliprole,group:citrus,1
+cyantraniliprole,maize,3
+cyantraniliprole,okra,1
+cyantraniliprole,pomegranate,1
+cyantraniliprole,potato,1
+cyantraniliprole,rice,2
+cyantraniliprole,ridge gourd,1
+cyantraniliprole,tomato,3
+cyantraniliprole,watermelon,2
+cyazofamid,grape,3
+cyazofamid,potato,4
+cyazofamid,tomato,3
+cyclanilide,cottonseed,1
+cyclaniliprole,chickpea,1
+cyclaniliprole,maize,1
+cyclaniliprole,rice,1
+cyclaniliprole,soybean,1
+cyclaniliprole,sugarcane,1
+cyclobutrifluram,banana,1
+cyclobutrifluram,cucumber,1
+cyclobutrifluram,groundnut,1
+cyclobutrifluram,okra,1
+cyclobutrifluram,rice,1
+cyclobutrifluram,tomato,1
+cyenopyrafen,apple,1
+cyenopyrafen,brinjal,1
+cyenopyrafen,chilli,1
+cyenopyrafen,ornamental,1
+cyflufenamid,black gram,1
+cyflufenamid,chilli,1
+cyflufenamid,grape,1
+cyflumetofen,tea,1
+cyfluthrin,household,3
+cyfluthrin,public health/household,1
+cyhalofop-butyl,rice,3
+cymbopogon,chilli,1
+cymoxanil,cucumber,2
+cymoxanil,gherkin,1
+cymoxanil,grape,6
+cymoxanil,group:citrus,1
+cymoxanil,potato,4
+cymoxanil,tomato,3
+cypermethrin,brinjal,6
+cypermethrin,cabbage,2
+cypermethrin,chilli,1
+cypermethrin,cottonseed,9
+cypermethrin,household,6
+cypermethrin,maize,1
+cypermethrin,okra,3
+cypermethrin,rice,4
+cypermethrin,sugarcane,1
+cypermethrin,sunflower,1
+cypermethrin,wheat,1
+cyphenothrin,household,1
+cyphenothrin,public health/household,2
+cyphenothrin,unresolved,1
+cyproconazole,banana,1
+cyproconazole,black gram,2
+cyproconazole,chilli,1
+cyproconazole,cottonseed,1
+cyproconazole,groundnut,1
+cyproconazole,maize,1
+cyproconazole,rice,3
+cyproconazole,soybean,1
+cyproconazole,wheat,1
+d-allethrin,public health/household,1
+dazomet,ornamental,1
+dazomet,tobacco,1
+dazomet,tomato,1
+ddt,public health,1
+deltamethrin,brinjal,1
+deltamethrin,chickpea,1
+deltamethrin,chilli,4
+deltamethrin,cottonseed,4
+deltamethrin,cucumber,1
+deltamethrin,empty godowns,1
+deltamethrin,groundnut,1
+deltamethrin,group:food grains,1
+deltamethrin,household,4
+deltamethrin,mango,1
+deltamethrin,okra,2
+deltamethrin,onion,1
+deltamethrin,pigeon pea,1
+deltamethrin,public health,5
+deltamethrin,public health/household,4
+deltamethrin,rice,5
+deltamethrin,tea,2
+deltamethrin,tomato,3
+deltamethrin,wheat,1
+diafenthiuron,brinjal,4
+diafenthiuron,cabbage,1
+diafenthiuron,cardamom,1
+diafenthiuron,chilli,9
+diafenthiuron,cottonseed,12
+diafenthiuron,group:citrus,1
+diafenthiuron,okra,1
+diafenthiuron,potato,1
+diafenthiuron,soybean,1
+diafenthiuron,tomato,2
+diafenthiuron,watermelon,1
+dicamba,maize,1
+dicamba,wheat,1
+diclofop-methyl,wheat,1
+diclosulam,groundnut,2
+diclosulam,soybean,3
+diclosulam,sugarcane,1
+difenoconazole,apple,6
+difenoconazole,banana,2
+difenoconazole,black gram,2
+difenoconazole,chilli,6
+difenoconazole,coffee,1
+difenoconazole,cottonseed,2
+difenoconazole,cucumber,1
+difenoconazole,cumin,1
+difenoconazole,grape,4
+difenoconazole,groundnut,5
+difenoconazole,maize,1
+difenoconazole,mango,1
+difenoconazole,onion,3
+difenoconazole,ornamental,1
+difenoconazole,pomegranate,2
+difenoconazole,rice,10
+difenoconazole,soybean,3
+difenoconazole,sugarcane,1
+difenoconazole,tomato,6
+difenoconazole,turmeric,1
+difenoconazole,wheat,3
+diflovidazin,brinjal,1
+diflovidazin,tea,1
+diflubenzuron,building,1
+diflubenzuron,cottonseed,1
+diflubenzuron,public health,1
+diflubenzuron,public health/household,3
+diflufenican,wheat,2
+dimethenamid-p,maize,2
+dimethoate,brinjal,2
+dimethoate,castor,1
+dimethoate,cauliflower,1
+dimethoate,cottonseed,1
+dimethoate,maize,1
+dimethoate,mustard,1
+dimethoate,okra,1
+dimethoate,ornamental,1
+dimethoate,pearl millet,1
+dimethoate,potato,1
+dimethoate,safflower,1
+dimethoate,sorghum,1
+dimethomorph,cucumber,3
+dimethomorph,grape,5
+dimethomorph,potato,5
+dimethomorph,tomato,4
+dimpropyridaz,brinjal,1
+dimpropyridaz,chilli,1
+dimpropyridaz,cottonseed,1
+dimpropyridaz,cucumber,1
+dimpropyridaz,tomato,1
+dinocap,mango,1
+dinocap,ornamental,1
+dinotefuran,brinjal,3
+dinotefuran,chilli,2
+dinotefuran,cottonseed,5
+dinotefuran,household,1
+dinotefuran,rice,10
+dithianon,apple,1
+diuron,banana,1
+diuron,cottonseed,1
+diuron,grape,1
+diuron,maize,1
+diuron,non-crop area,1
+diuron,rubber,1
+diuron,sugarcane,2
+diuron,sweet orange,1
+dodine,apple,2
+edifenphos,rice,1
+emamectin benzoate,brinjal,6
+emamectin benzoate,cabbage,2
+emamectin benzoate,cauliflower,2
+emamectin benzoate,chickpea,3
+emamectin benzoate,chilli,13
+emamectin benzoate,cottonseed,4
+emamectin benzoate,grape,1
+emamectin benzoate,green gram,1
+emamectin benzoate,maize,7
+emamectin benzoate,okra,2
+emamectin benzoate,pigeon pea,2
+emamectin benzoate,rice,6
+emamectin benzoate,soybean,3
+emamectin benzoate,tea,3
+emamectin benzoate,tomato,2
+epoxiconazole,banana,1
+epoxiconazole,coffee,1
+epoxiconazole,cumin,1
+epoxiconazole,groundnut,1
+epoxiconazole,maize,1
+epoxiconazole,rice,2
+epoxiconazole,soybean,1
+epoxiconazole,wheat,2
+ethaboxam,grape,1
+ethaboxam,potato,1
+ethalfluralin,cottonseed,1
+ethalfluralin,potato,1
+ethalfluralin,soybean,1
+ethephon,banana,1
+ethephon,coffee,1
+ethephon,grape,1
+ethephon,mango,3
+ethephon,pineapple,1
+ethephon,pomegranate,1
+ethephon,rubber,2
+ethephon,tomato,1
+ethion,chickpea,1
+ethion,chilli,2
+ethion,cottonseed,2
+ethion,pigeon pea,1
+ethion,rice,1
+ethion,soybean,1
+ethion,tea,1
+ethiprole,rice,2
+ethoxysulfuron,rice,2
+ethoxysulfuron,sugarcane,1
+ethylene dichloride,group:food grains,1
+etofenprox,rice,1
+etoxazole,apple,1
+etoxazole,brinjal,2
+etoxazole,tea,2
+famoxadone,gherkin,1
+famoxadone,grape,1
+famoxadone,potato,1
+famoxadone,tomato,1
+fenamidone,gherkin,1
+fenamidone,grape,2
+fenamidone,potato,1
+fenazaquin,apple,2
+fenazaquin,brinjal,2
+fenazaquin,chilli,2
+fenazaquin,cottonseed,1
+fenazaquin,okra,2
+fenazaquin,tea,3
+fenazaquin,tomato,3
+fenitrothion,public health/household,2
+fenmezoditiaz,rice,1
+fenobucarb,rice,3
+fenoxaprop-p-ethyl,black gram,1
+fenoxaprop-p-ethyl,cottonseed,1
+fenoxaprop-p-ethyl,groundnut,1
+fenoxaprop-p-ethyl,jute,1
+fenoxaprop-p-ethyl,onion,1
+fenoxaprop-p-ethyl,rice,6
+fenoxaprop-p-ethyl,soybean,3
+fenoxaprop-p-ethyl,wheat,2
+fenpropathrin,brinjal,2
+fenpropathrin,chilli,2
+fenpropathrin,cottonseed,4
+fenpropathrin,okra,2
+fenpropathrin,rice,2
+fenpropathrin,tea,1
+fenpyroximate,brinjal,1
+fenpyroximate,chilli,4
+fenpyroximate,coconut,1
+fenpyroximate,cottonseed,1
+fenpyroximate,tea,2
+fenvalerate,brinjal,1
+fenvalerate,cauliflower,1
+fenvalerate,cottonseed,4
+fenvalerate,okra,1
+fipronil,building,1
+fipronil,cabbage,3
+fipronil,chilli,17
+fipronil,cottonseed,14
+fipronil,grape,1
+fipronil,groundnut,2
+fipronil,household,2
+fipronil,okra,1
+fipronil,onion,2
+fipronil,rice,30
+fipronil,soybean,1
+fipronil,sugarcane,7
+fipronil,tomato,3
+fipronil,wheat,2
+flazasulfuron,sugarcane,1
+flocoumafen,coconut,1
+flocoumafen,rice,1
+flocoumafen,soybean,1
+flometoquin,cabbage,1
+flometoquin,chilli,1
+flonicamid,brinjal,1
+flonicamid,chilli,2
+flonicamid,cottonseed,4
+flonicamid,mango,1
+flonicamid,okra,1
+flonicamid,potato,1
+flonicamid,rice,2
+flonicamid,soybean,1
+flonicamid,tomato,2
+florasulam,wheat,1
+florpyrauxifen-benzyl,rice,5
+fluazifop-p-butyl,cottonseed,1
+fluazifop-p-butyl,groundnut,2
+fluazifop-p-butyl,soybean,2
+flubendiamide,black gram,2
+flubendiamide,brinjal,2
+flubendiamide,cabbage,2
+flubendiamide,cardamom,1
+flubendiamide,chickpea,3
+flubendiamide,chilli,6
+flubendiamide,cottonseed,2
+flubendiamide,cucumber,1
+flubendiamide,gherkin,1
+flubendiamide,groundnut,3
+flubendiamide,maize,2
+flubendiamide,okra,1
+flubendiamide,pigeon pea,2
+flubendiamide,rice,10
+flubendiamide,soybean,3
+flubendiamide,sugarcane,1
+flubendiamide,tea,2
+flubendiamide,tomato,6
+flucetosulfuron,rice,1
+fluchloralin,cottonseed,1
+fluchloralin,soybean,1
+fludioxonil,apple,1
+fludioxonil,chickpea,1
+fludioxonil,cottonseed,2
+fludioxonil,group:citrus,1
+fludioxonil,maize,1
+fludioxonil,mango,1
+fludioxonil,potato,1
+fludioxonil,soybean,1
+fludioxonil,wheat,3
+fluensulfone,cucumber,1
+fluensulfone,okra,1
+fluensulfone,pomegranate,1
+fluensulfone,tomato,1
+flufenacet,rice,1
+flufenoxuron,ornamental,1
+fluindapyr,rice,1
+flumioxazin,chickpea,1
+flumioxazin,groundnut,1
+flumioxazin,soybean,1
+flumioxazin,sugarcane,1
+flumioxazin,wheat,1
+fluopicolide,cardamom,1
+fluopicolide,cucumber,2
+fluopicolide,grape,4
+fluopicolide,onion,1
+fluopicolide,potato,3
+fluopicolide,tomato,2
+fluopyram,apple,2
+fluopyram,chilli,2
+fluopyram,cucumber,1
+fluopyram,grape,2
+fluopyram,kidney bean,1
+fluopyram,mango,1
+fluopyram,okra,1
+fluopyram,onion,2
+fluopyram,ornamental,1
+fluopyram,pomegranate,1
+fluopyram,rice,2
+fluopyram,tomato,1
+fluoxapiprolin,cucumber,2
+fluoxapiprolin,grape,2
+fluoxapiprolin,potato,1
+fluoxapiprolin,tomato,2
+flupyradifurone,okra,1
+flupyradifurone,tea,1
+flupyrimin,rice,2
+fluroxypyr-meptyl,onion,1
+fluroxypyr-meptyl,wheat,2
+flusilazole,apple,1
+flusilazole,chilli,2
+flusilazole,groundnut,1
+flusilazole,rice,2
+fluthiacet-methyl,soybean,2
+flutriafol,rice,2
+fluvalinate,cottonseed,1
+fluxametamide,brinjal,3
+fluxametamide,cabbage,1
+fluxametamide,chilli,4
+fluxametamide,okra,1
+fluxametamide,pigeon pea,1
+fluxametamide,tomato,2
+fluxapyroxad,apple,2
+fluxapyroxad,banana,1
+fluxapyroxad,chilli,3
+fluxapyroxad,coffee,1
+fluxapyroxad,cottonseed,2
+fluxapyroxad,cucumber,2
+fluxapyroxad,cumin,1
+fluxapyroxad,grape,3
+fluxapyroxad,groundnut,3
+fluxapyroxad,maize,1
+fluxapyroxad,mango,1
+fluxapyroxad,onion,1
+fluxapyroxad,pomegranate,1
+fluxapyroxad,rice,3
+fluxapyroxad,sorghum,1
+fluxapyroxad,soybean,3
+fluxapyroxad,tomato,2
+fluxapyroxad,wheat,1
+fomesafen,black gram,2
+fomesafen,green gram,3
+fomesafen,groundnut,2
+fomesafen,soybean,5
+forchlorfenuron,grape,2
+forchlorfenuron,pigeon pea,1
+fosetyl-aluminium,cardamom,1
+fosetyl-aluminium,grape,2
+gibberellic acid,apple,2
+gibberellic acid,banana,1
+gibberellic acid,brinjal,2
+gibberellic acid,cabbage,1
+gibberellic acid,cauliflower,1
+gibberellic acid,cherry,1
+gibberellic acid,cottonseed,2
+gibberellic acid,grape,3
+gibberellic acid,grapefruit,1
+gibberellic acid,groundnut,1
+gibberellic acid,maize,1
+gibberellic acid,okra,1
+gibberellic acid,onion,1
+gibberellic acid,potato,1
+gibberellic acid,rice,3
+gibberellic acid,sericulture mulberry,1
+gibberellic acid,sugarcane,1
+gibberellic acid,tea,1
+gibberellic acid,tomato,2
+gibberellic acid,wheat,1
+glufosinate-ammonium,cottonseed,2
+glufosinate-ammonium,grape,2
+glufosinate-ammonium,non-crop area,5
+glufosinate-ammonium,tea,2
+glyphosate,grape,2
+glyphosate,non-crop area,12
+glyphosate,tea,6
+gossyplure,cottonseed,2
+halauxifen-methyl,wheat,2
+halosulfuron-methyl,bottle gourd,1
+halosulfuron-methyl,maize,3
+halosulfuron-methyl,sugarcane,3
+haloxyfop-p-methyl,black gram,2
+haloxyfop-p-methyl,cottonseed,1
+haloxyfop-p-methyl,green gram,1
+haloxyfop-p-methyl,groundnut,1
+haloxyfop-p-methyl,mint,1
+haloxyfop-p-methyl,onion,1
+haloxyfop-p-methyl,soybean,3
+helicoverpa armigera nucleopolyhedrovirus,chickpea,6
+helicoverpa armigera nucleopolyhedrovirus,cottonseed,2
+helicoverpa armigera nucleopolyhedrovirus,pigeon pea,5
+helicoverpa armigera nucleopolyhedrovirus,tomato,3
+hexaconazole,apple,5
+hexaconazole,black gram,1
+hexaconazole,chilli,9
+hexaconazole,coffee,1
+hexaconazole,cottonseed,1
+hexaconazole,cumin,2
+hexaconazole,grape,4
+hexaconazole,groundnut,7
+hexaconazole,maize,1
+hexaconazole,mango,3
+hexaconazole,pomegranate,1
+hexaconazole,potato,2
+hexaconazole,rice,16
+hexaconazole,soybean,2
+hexaconazole,tea,2
+hexaconazole,tomato,3
+hexaconazole,wheat,2
+hexazinone,sugarcane,1
+hexythiazox,apple,2
+hexythiazox,brinjal,2
+hexythiazox,chilli,5
+hexythiazox,grape,1
+hexythiazox,okra,1
+hexythiazox,ornamental,1
+hexythiazox,tea,2
+imazamox,cluster bean,1
+imazamox,groundnut,2
+imazamox,pigeon pea,1
+imazamox,soybean,2
+imazapic,mustard,1
+imazapic,rice,1
+imazapyr,mustard,1
+imazapyr,rice,1
+imazethapyr,black gram,2
+imazethapyr,cluster bean,2
+imazethapyr,green gram,1
+imazethapyr,groundnut,5
+imazethapyr,pigeon pea,2
+imazethapyr,rice,1
+imazethapyr,soybean,9
+imazethapyr,wheat,1
+imazosulfuron,rice,1
+imidacloprid,black gram,1
+imidacloprid,brinjal,2
+imidacloprid,cashew,1
+imidacloprid,chickpea,1
+imidacloprid,chilli,7
+imidacloprid,cottonseed,12
+imidacloprid,cucumber,2
+imidacloprid,cumin,1
+imidacloprid,grape,2
+imidacloprid,groundnut,5
+imidacloprid,group:citrus,1
+imidacloprid,household,1
+imidacloprid,maize,1
+imidacloprid,mango,2
+imidacloprid,mustard,1
+imidacloprid,okra,5
+imidacloprid,pea,1
+imidacloprid,pearl millet,2
+imidacloprid,potato,2
+imidacloprid,public health,1
+imidacloprid,public health/household,2
+imidacloprid,rice,10
+imidacloprid,sorghum,2
+imidacloprid,soybean,2
+imidacloprid,sugarcane,4
+imidacloprid,sunflower,3
+imidacloprid,tea,2
+imidacloprid,tomato,2
+imidacloprid,unresolved,1
+imidacloprid,wheat,5
+imiprothrin,household,4
+indaziflam,grape,1
+indaziflam,tea,1
+indoxacarb,black gram,1
+indoxacarb,cabbage,3
+indoxacarb,chickpea,3
+indoxacarb,chilli,4
+indoxacarb,cottonseed,4
+indoxacarb,groundnut,1
+indoxacarb,pigeon pea,3
+indoxacarb,rice,5
+indoxacarb,soybean,3
+indoxacarb,tomato,3
+inpyrfluxam,rice,1
+iodosulfuron-methyl-sodium,wheat,1
+ipconazole,cottonseed,1
+ipconazole,groundnut,1
+ipconazole,maize,1
+ipconazole,soybean,1
+ipfencarbazone,rice,1
+ipflufenoquin,rice,2
+iprobenfos,chilli,1
+iprobenfos,grape,1
+iprobenfos,onion,1
+iprobenfos,pomegranate,1
+iprobenfos,potato,1
+iprobenfos,rice,2
+iprobenfos,tomato,1
+iprodione,grape,1
+iprodione,mustard,1
+iprodione,rice,2
+iprodione,tomato,1
+iprovalicarb,cucumber,1
+iprovalicarb,grape,2
+iprovalicarb,pomegranate,1
+iprovalicarb,potato,2
+iprovalicarb,tomato,2
+isaria fumosorosea,coconut,1
+isocycloseram,brinjal,1
+isocycloseram,cabbage,1
+isocycloseram,chilli,1
+isocycloseram,cottonseed,1
+isocycloseram,groundnut,1
+isocycloseram,maize,1
+isocycloseram,pigeon pea,1
+isocycloseram,rice,1
+isocycloseram,soybean,1
+isoprothiolane,rice,7
+isoproturon,wheat,2
+isopyrazam,rice,2
+kasugamycin,cabbage,1
+kasugamycin,chilli,1
+kasugamycin,grape,1
+kasugamycin,pomegranate,1
+kasugamycin,potato,2
+kasugamycin,rice,4
+kasugamycin,tomato,2
+kresoxim-methyl,apple,1
+kresoxim-methyl,chilli,3
+kresoxim-methyl,cottonseed,1
+kresoxim-methyl,cumin,1
+kresoxim-methyl,grape,2
+kresoxim-methyl,groundnut,1
+kresoxim-methyl,maize,1
+kresoxim-methyl,potato,2
+kresoxim-methyl,rice,5
+kresoxim-methyl,soybean,2
+kresoxim-methyl,tea,1
+kresoxim-methyl,tomato,3
+kresoxim-methyl,wheat,1
+lambda-cyhalothrin,black gram,1
+lambda-cyhalothrin,brinjal,3
+lambda-cyhalothrin,cabbage,2
+lambda-cyhalothrin,cardamom,1
+lambda-cyhalothrin,chickpea,1
+lambda-cyhalothrin,chilli,7
+lambda-cyhalothrin,cottonseed,7
+lambda-cyhalothrin,grape,2
+lambda-cyhalothrin,groundnut,3
+lambda-cyhalothrin,group:citrus,1
+lambda-cyhalothrin,household,2
+lambda-cyhalothrin,maize,2
+lambda-cyhalothrin,mango,2
+lambda-cyhalothrin,okra,3
+lambda-cyhalothrin,onion,2
+lambda-cyhalothrin,pigeon pea,3
+lambda-cyhalothrin,pomegranate,2
+lambda-cyhalothrin,public health/household,3
+lambda-cyhalothrin,rice,8
+lambda-cyhalothrin,soybean,3
+lambda-cyhalothrin,tea,1
+lambda-cyhalothrin,tomato,6
+lambda-cyhalothrin,unresolved,1
+lecanicillium lecanii,brinjal,1
+lecanicillium lecanii,cabbage,1
+lecanicillium lecanii,cottonseed,1
+lecanicillium lecanii,group:citrus,1
+lecanicillium lecanii,onion,1
+lecanicillium lecanii,rice,1
+lecanicillium lecanii,tomato,1
+lime sulfur,apple,1
+lime sulfur,bean,1
+lime sulfur,cherry,1
+lime sulfur,grape,1
+lime sulfur,ornamental,1
+lime sulfur,peach,1
+lime sulfur,pear,1
+lime sulfur,plum,1
+lufenuron,black gram,1
+lufenuron,brinjal,1
+lufenuron,cabbage,1
+lufenuron,cauliflower,2
+lufenuron,chilli,4
+lufenuron,cottonseed,2
+lufenuron,maize,3
+lufenuron,pigeon pea,1
+lufenuron,rice,1
+lufenuron,soybean,1
+lufenuron,tea,1
+lufenuron,tomato,2
+malathion,cabbage,1
+malathion,household,1
+malathion,rice,2
+malathion,unresolved,1
+mancozeb,apple,6
+mancozeb,banana,1
+mancozeb,black gram,2
+mancozeb,black pepper,2
+mancozeb,cauliflower,1
+mancozeb,chickpea,1
+mancozeb,chilli,9
+mancozeb,cottonseed,1
+mancozeb,cucumber,6
+mancozeb,cumin,1
+mancozeb,gherkin,1
+mancozeb,grape,18
+mancozeb,groundnut,7
+mancozeb,group:citrus,2
+mancozeb,guava,1
+mancozeb,maize,3
+mancozeb,mandarin,1
+mancozeb,mango,2
+mancozeb,mustard,2
+mancozeb,onion,3
+mancozeb,pea,1
+mancozeb,pearl millet,1
+mancozeb,pomegranate,3
+mancozeb,potato,18
+mancozeb,rice,13
+mancozeb,sorghum,1
+mancozeb,soybean,4
+mancozeb,tea,1
+mancozeb,tobacco,1
+mancozeb,tomato,13
+mancozeb,wheat,2
+mandipropamid,bitter gourd,1
+mandipropamid,cucumber,2
+mandipropamid,grape,2
+mandipropamid,potato,1
+mandipropamid,tomato,1
+mandipropamid,watermelon,1
+mcpa,rice,1
+mcpa,wheat,1
+mefentrifluconazole,chilli,1
+mefentrifluconazole,cottonseed,1
+mefentrifluconazole,groundnut,2
+mefentrifluconazole,maize,1
+mefentrifluconazole,rice,2
+mefentrifluconazole,soybean,2
+mefentrifluconazole,tomato,1
+mepiquat chloride,brinjal,1
+mepiquat chloride,chickpea,1
+mepiquat chloride,cottonseed,2
+mepiquat chloride,cumin,1
+mepiquat chloride,groundnut,1
+mepiquat chloride,okra,1
+mepiquat chloride,onion,1
+mepiquat chloride,potato,1
+mepiquat chloride,rice,2
+mepiquat chloride,soybean,1
+mepiquat chloride,wheat,1
+meptyldinocap,chilli,1
+meptyldinocap,grape,1
+meptyldinocap,mango,1
+meptyldinocap,pea,1
+mesosulfuron-methyl,wheat,1
+mesotrione,maize,6
+mesotrione,sugarcane,4
+metaflumizone,cabbage,1
+metalaxyl,black pepper,1
+metalaxyl,cottonseed,1
+metalaxyl,grape,1
+metalaxyl,groundnut,1
+metalaxyl,maize,2
+metalaxyl,mustard,2
+metalaxyl,pearl millet,2
+metalaxyl,potato,2
+metalaxyl,sorghum,1
+metalaxyl,soybean,1
+metalaxyl,sunflower,1
+metalaxyl,tobacco,1
+metalaxyl,tomato,2
+metalaxyl-m,black pepper,2
+metalaxyl-m,chilli,2
+metalaxyl-m,ginger,2
+metalaxyl-m,grape,2
+metalaxyl-m,group:citrus,2
+metalaxyl-m,maize,2
+metalaxyl-m,mustard,2
+metalaxyl-m,onion,1
+metalaxyl-m,pearl millet,1
+metalaxyl-m,pomegranate,1
+metalaxyl-m,potato,3
+metalaxyl-m,sorghum,1
+metalaxyl-m,sunflower,1
+metalaxyl-m,tomato,2
+metaldehyde,group:citrus,1
+metaldehyde,group:vegetables,1
+metaldehyde,rice,1
+metaldehyde,tea,1
+metamifop,groundnut,1
+metamifop,rice,1
+metamifop,soybean,1
+metamitron,sugar beet,1
+metarhizium anisopliae,brinjal,2
+metarhizium anisopliae,chickpea,1
+metarhizium anisopliae,okra,1
+metarhizium anisopliae,potato,1
+metarhizium anisopliae,rice,2
+metazosulfuron,rice,1
+methabenzthiazuron,wheat,1
+methoxyfenozide,black gram,1
+methoxyfenozide,cabbage,1
+methoxyfenozide,cauliflower,1
+methoxyfenozide,chickpea,1
+methoxyfenozide,chilli,1
+methoxyfenozide,groundnut,2
+methoxyfenozide,rice,2
+methoxyfenozide,sugarcane,1
+methyl bromide,group:dry fruits,1
+methyl bromide,group:food grains,1
+methyl bromide,group:nuts,1
+methyl bromide,group:oil seeds,1
+methyl bromide,group:spices,1
+metiram,apple,2
+metiram,banana,1
+metiram,bitter gourd,1
+metiram,black gram,2
+metiram,chilli,2
+metiram,cottonseed,2
+metiram,cucumber,3
+metiram,cumin,1
+metiram,grape,3
+metiram,green gram,1
+metiram,groundnut,2
+metiram,mango,1
+metiram,onion,2
+metiram,pomegranate,2
+metiram,potato,3
+metiram,rice,1
+metiram,soybean,1
+metiram,tomato,4
+metofluthrin,household,5
+metolachlor,cottonseed,3
+metolachlor,grape,1
+metolachlor,maize,2
+metolachlor,non-crop area,1
+metolachlor,soybean,2
+metrafenone,apple,1
+metrafenone,chilli,1
+metrafenone,cucumber,1
+metrafenone,grape,1
+metrafenone,mango,1
+metribuzin,pigeon pea,1
+metribuzin,potato,3
+metribuzin,soybean,1
+metribuzin,sugarcane,8
+metribuzin,tomato,3
+metribuzin,wheat,12
+metsulfuron-methyl,rice,6
+metsulfuron-methyl,sugarcane,2
+metsulfuron-methyl,wheat,6
+milbemectin,chilli,1
+milbemectin,ornamental,1
+monocrotophos,cottonseed,1
+myclobutanil,apple,1
+myclobutanil,chilli,2
+myclobutanil,grape,1
+nitenpyram,cottonseed,2
+nitenpyram,rice,2
+nitrobenzene,rice,1
+nitrobenzene,tomato,1
+novaluron,black gram,1
+novaluron,brinjal,2
+novaluron,cabbage,4
+novaluron,chickpea,4
+novaluron,chilli,5
+novaluron,clean water containers,1
+novaluron,cottonseed,2
+novaluron,groundnut,1
+novaluron,maize,2
+novaluron,pigeon pea,3
+novaluron,public health,1
+novaluron,rice,2
+novaluron,soybean,1
+novaluron,tomato,4
+orthosulfamuron,rice,2
+oxadiargyl,cabbage,1
+oxadiargyl,cumin,1
+oxadiargyl,mustard,1
+oxadiargyl,rice,3
+oxadiargyl,sunflower,1
+oxadiazon,rice,2
+oxathiapiprolin,black pepper,1
+oxathiapiprolin,cucumber,1
+oxathiapiprolin,grape,4
+oxathiapiprolin,group:citrus,1
+oxathiapiprolin,potato,3
+oxathiapiprolin,tomato,2
+oxydemeton-methyl,apple,1
+oxydemeton-methyl,banana,1
+oxydemeton-methyl,chilli,1
+oxydemeton-methyl,coffee,1
+oxydemeton-methyl,cottonseed,1
+oxydemeton-methyl,groundnut,1
+oxydemeton-methyl,maize,1
+oxydemeton-methyl,mango,1
+oxydemeton-methyl,mustard,1
+oxydemeton-methyl,okra,1
+oxydemeton-methyl,onion,1
+oxydemeton-methyl,peach,1
+oxydemeton-methyl,potato,1
+oxydemeton-methyl,rice,1
+oxydemeton-methyl,sesame,1
+oxydemeton-methyl,sorghum,1
+oxydemeton-methyl,tobacco,1
+oxydemeton-methyl,tomato,1
+oxyfluorfen,cottonseed,1
+oxyfluorfen,mint,1
+oxyfluorfen,non-crop area,2
+oxyfluorfen,onion,8
+oxyfluorfen,rice,3
+oxyfluorfen,tea,4
+paclobutrazol,apple,1
+paclobutrazol,cottonseed,1
+paclobutrazol,groundnut,1
+paclobutrazol,mango,3
+paclobutrazol,pigeon pea,1
+paclobutrazol,pomegranate,1
+paclobutrazol,rice,1
+paclobutrazol,soybean,1
+paecilomyces lilacinus,brinjal,1
+paecilomyces lilacinus,chilli,1
+paecilomyces lilacinus,cucumber,1
+paecilomyces lilacinus,tomato,1
+paraquat,apple,1
+paraquat,aquatic weeds,1
+paraquat,coffee,1
+paraquat,cottonseed,1
+paraquat,grape,1
+paraquat,maize,1
+paraquat,non-crop area,1
+paraquat,potato,1
+paraquat,rice,2
+paraquat,rubber,1
+paraquat,tea,2
+paraquat,wheat,1
+penconazole,apple,1
+penconazole,black gram,1
+penconazole,grape,1
+penconazole,green gram,1
+penconazole,mango,2
+pencycuron,potato,1
+pencycuron,rice,1
+pendimethalin,chickpea,1
+pendimethalin,chilli,1
+pendimethalin,cottonseed,3
+pendimethalin,cumin,1
+pendimethalin,groundnut,2
+pendimethalin,mustard,1
+pendimethalin,onion,2
+pendimethalin,pigeon pea,2
+pendimethalin,potato,1
+pendimethalin,rice,5
+pendimethalin,soybean,4
+pendimethalin,tomato,1
+pendimethalin,wheat,3
+penflufen,chickpea,1
+penflufen,groundnut,1
+penflufen,potato,1
+penflufen,rice,3
+penflufen,soybean,1
+penoxsulam,rice,13
+permethrin,cottonseed,1
+permethrin,household,3
+permethrin,maize,1
+phenthoate,chilli,1
+phenthoate,groundnut,1
+phenthoate,rice,2
+phenthoate,safflower,1
+phenthoate,sorghum,1
+phosalone,barley,1
+phosalone,brinjal,1
+phosalone,cabbage,1
+phosalone,jute,1
+phosalone,sorghum,2
+phosalone,tea,1
+phosalone,tomato,1
+phosmet,apple,1
+phosmet,chilli,1
+phosmet,cottonseed,1
+phosmet,rice,1
+picarbutrazox,grape,1
+picarbutrazox,potato,1
+picarbutrazox,tomato,1
+picoxystrobin,chilli,1
+picoxystrobin,cottonseed,1
+picoxystrobin,cumin,1
+picoxystrobin,grape,1
+picoxystrobin,maize,1
+picoxystrobin,onion,1
+picoxystrobin,potato,1
+picoxystrobin,rice,6
+picoxystrobin,soybean,2
+picoxystrobin,tomato,1
+picoxystrobin,wheat,1
+pinoxaden,wheat,1
+piperonyl butoxide,public health,1
+pirimiphos-methyl,household,1
+pirimiphos-methyl,public health/household,1
+polyoxorim-zinc,chilli,1
+polyoxorim-zinc,grape,1
+polyoxorim-zinc,rice,1
+prallethrin,household,9
+prallethrin,public health/household,1
+pretilachlor,rice,19
+prochloraz,black gram,1
+prochloraz,chickpea,1
+prochloraz,chilli,2
+prochloraz,groundnut,2
+prochloraz,rice,4
+profenofos,brinjal,1
+profenofos,chilli,3
+profenofos,cottonseed,5
+profenofos,maize,1
+profenofos,onion,1
+profenofos,rice,1
+profenofos,soybean,1
+profenofos,sugarcane,1
+prohexadione-calcium,apple,1
+propamocarb hydrochloride,onion,1
+propamocarb hydrochloride,potato,1
+propamocarb hydrochloride,tomato,1
+propanil,rice,4
+propaquizafop,black gram,4
+propaquizafop,chickpea,1
+propaquizafop,chilli,1
+propaquizafop,cluster bean,2
+propaquizafop,cottonseed,1
+propaquizafop,green gram,2
+propaquizafop,groundnut,2
+propaquizafop,jute,1
+propaquizafop,onion,2
+propaquizafop,sesame,1
+propaquizafop,soybean,2
+propaquizafop,tomato,1
+propargite,apple,2
+propargite,brinjal,2
+propargite,chilli,3
+propargite,okra,1
+propargite,tea,2
+propargite,tomato,1
+propetamphos,household,1
+propiconazole,banana,1
+propiconazole,black gram,1
+propiconazole,cottonseed,4
+propiconazole,groundnut,3
+propiconazole,maize,1
+propiconazole,mango,1
+propiconazole,onion,1
+propiconazole,rice,8
+propiconazole,soybean,5
+propiconazole,tea,1
+propiconazole,wheat,6
+propineb,apple,2
+propineb,chilli,3
+propineb,cottonseed,1
+propineb,grape,4
+propineb,pomegranate,2
+propineb,potato,3
+propineb,rice,4
+propineb,tomato,3
+propoxur,household,3
+propoxur,public health/household,1
+propyrisulfuron,rice,1
+pseudomonas fluorescens,brinjal,2
+pseudomonas fluorescens,carrot,2
+pseudomonas fluorescens,chilli,1
+pseudomonas fluorescens,cottonseed,1
+pseudomonas fluorescens,groundnut,1
+pseudomonas fluorescens,okra,2
+pseudomonas fluorescens,rice,4
+pseudomonas fluorescens,tomato,6
+pseudomonas fluorescens,wheat,1
+pydiflumetofen,chilli,1
+pydiflumetofen,cottonseed,1
+pydiflumetofen,grape,1
+pydiflumetofen,groundnut,1
+pydiflumetofen,soybean,1
+pydiflumetofen,tomato,1
+pydiflumetofen,wheat,1
+pymetrozine,mango,1
+pymetrozine,rice,15
+pyraclostrobin,apple,3
+pyraclostrobin,banana,4
+pyraclostrobin,bitter gourd,1
+pyraclostrobin,black gram,1
+pyraclostrobin,chilli,7
+pyraclostrobin,coffee,2
+pyraclostrobin,cottonseed,4
+pyraclostrobin,cucumber,3
+pyraclostrobin,cumin,3
+pyraclostrobin,garlic,1
+pyraclostrobin,grape,4
+pyraclostrobin,green gram,1
+pyraclostrobin,groundnut,8
+pyraclostrobin,maize,4
+pyraclostrobin,mango,1
+pyraclostrobin,onion,3
+pyraclostrobin,pomegranate,1
+pyraclostrobin,potato,2
+pyraclostrobin,rice,6
+pyraclostrobin,soybean,5
+pyraclostrobin,tomato,8
+pyraclostrobin,wheat,3
+pyraflufen-ethyl,cottonseed,1
+pyrazosulfuron-ethyl,rice,11
+pyrazosulfuron-ethyl,sugarcane,1
+pyrethrins,household,1
+pyribenzoxim,rice,1
+pyridaben,apple,1
+pyridaben,brinjal,2
+pyridaben,chilli,2
+pyridaben,cottonseed,1
+pyridaben,tea,1
+pyridalyl,cabbage,1
+pyridalyl,cottonseed,1
+pyridalyl,maize,1
+pyridalyl,okra,1
+pyrifluquinazon,cottonseed,2
+pyriftalid,rice,1
+pyriofenone,chilli,1
+pyriofenone,grape,2
+pyriproxyfen,brinjal,5
+pyriproxyfen,chilli,8
+pyriproxyfen,clean water containers,1
+pyriproxyfen,cottonseed,8
+pyriproxyfen,green gram,1
+pyriproxyfen,okra,2
+pyriproxyfen,public health,1
+pyriproxyfen,public health/household,1
+pyriproxyfen,soybean,1
+pyrithiobac-sodium,cottonseed,3
+pyrithiobac-sodium,non-crop area,1
+pyroxasulfone,maize,1
+pyroxasulfone,soybean,2
+pyroxasulfone,sugarcane,1
+pyroxasulfone,wheat,4
+quinalphos,apple,1
+quinalphos,banana,1
+quinalphos,black gram,1
+quinalphos,brinjal,1
+quinalphos,cauliflower,1
+quinalphos,chickpea,2
+quinalphos,chilli,3
+quinalphos,cottonseed,3
+quinalphos,french bean,2
+quinalphos,groundnut,3
+quinalphos,group:citrus,1
+quinalphos,mustard,1
+quinalphos,okra,2
+quinalphos,pigeon pea,3
+quinalphos,pomegranate,1
+quinalphos,rice,5
+quinalphos,safflower,1
+quinalphos,sesame,1
+quinalphos,soybean,2
+quinalphos,tea,2
+quinalphos,tomato,2
+quinalphos,wheat,1
+quinclorac,rice,1
+quizalofop-ethyl,black gram,1
+quizalofop-ethyl,cottonseed,2
+quizalofop-ethyl,groundnut,3
+quizalofop-ethyl,onion,3
+quizalofop-ethyl,soybean,7
+quizalofop-p-tefuryl,soybean,1
+s-bioallethrin,household,1
+saflufenacil,maize,1
+saflufenacil,non-crop area,1
+saflufenacil,tea,1
+sedaxane,chickpea,1
+sedaxane,cottonseed,2
+sedaxane,maize,1
+sedaxane,potato,1
+sedaxane,rice,1
+sedaxane,soybean,1
+sedaxane,wheat,3
+sodium p-nitrophenolate,cottonseed,1
+sodium p-nitrophenolate,tomato,1
+spinetoram,black gram,1
+spinetoram,brinjal,1
+spinetoram,cabbage,1
+spinetoram,cauliflower,1
+spinetoram,chickpea,1
+spinetoram,chilli,1
+spinetoram,cottonseed,1
+spinetoram,grape,1
+spinetoram,maize,2
+spinetoram,mango,1
+spinetoram,okra,1
+spinetoram,pigeon pea,1
+spinetoram,rice,4
+spinetoram,soybean,1
+spinetoram,tomato,1
+spinetoram,unresolved,1
+spinosad,brinjal,1
+spinosad,cabbage,1
+spinosad,cauliflower,1
+spinosad,chilli,1
+spinosad,clean water containers,3
+spinosad,cottonseed,1
+spinosad,grape,1
+spinosad,pigeon pea,1
+spinosad,public health,2
+spiromesifen,apple,1
+spiromesifen,brinjal,1
+spiromesifen,chilli,2
+spiromesifen,cottonseed,1
+spiromesifen,okra,1
+spiromesifen,tea,1
+spiromesifen,tomato,1
+spiropidion,cottonseed,1
+spiropidion,tomato,1
+spirotetramat,brinjal,2
+spirotetramat,cabbage,2
+spirotetramat,chilli,2
+spirotetramat,cottonseed,2
+spirotetramat,grape,2
+spirotetramat,group:citrus,1
+spirotetramat,mango,1
+spirotetramat,okra,3
+spirotetramat,tomato,1
+spodoptera litura nucleopolyhedrovirus,tobacco,1
+streptomycin,apple,2
+streptomycin,bean,2
+streptomycin,chilli,1
+streptomycin,cottonseed,1
+streptomycin,group:citrus,2
+streptomycin,potato,2
+streptomycin,rice,2
+streptomycin,tea,2
+streptomycin,tobacco,2
+streptomycin,tomato,2
+sulfentrazone,rice,2
+sulfentrazone,soybean,3
+sulfentrazone,sugarcane,2
+sulfosulfuron,wheat,3
+sulfoxaflor,cottonseed,1
+sulfoxaflor,rice,2
+sulfur,apple,3
+sulfur,bean,1
+sulfur,black gram,2
+sulfur,chilli,7
+sulfur,cluster bean,1
+sulfur,coriander,1
+sulfur,cowpea,3
+sulfur,cumin,3
+sulfur,grape,8
+sulfur,green gram,2
+sulfur,groundnut,4
+sulfur,group:citrus,1
+sulfur,mango,5
+sulfur,okra,1
+sulfur,ornamental,1
+sulfur,pea,5
+sulfur,poppy,1
+sulfur,potato,1
+sulfur,rice,2
+sulfur,rubber,1
+sulfur,sorghum,2
+sulfur,soybean,1
+sulfur,tobacco,1
+sulfur,tomato,2
+sulfur,wheat,2
+tebuconazole,apple,5
+tebuconazole,banana,1
+tebuconazole,black gram,2
+tebuconazole,brinjal,1
+tebuconazole,cabbage,1
+tebuconazole,chickpea,3
+tebuconazole,chilli,13
+tebuconazole,coffee,2
+tebuconazole,cottonseed,1
+tebuconazole,cucumber,1
+tebuconazole,cumin,2
+tebuconazole,grape,4
+tebuconazole,groundnut,8
+tebuconazole,kidney bean,1
+tebuconazole,maize,1
+tebuconazole,mango,4
+tebuconazole,okra,2
+tebuconazole,onion,6
+tebuconazole,ornamental,1
+tebuconazole,pea,1
+tebuconazole,pomegranate,2
+tebuconazole,potato,2
+tebuconazole,rice,22
+tebuconazole,soybean,3
+tebuconazole,tea,1
+tebuconazole,tomato,3
+tebuconazole,wheat,9
+tebufenpyrad,tea,1
+tebufenpyrad,tomato,1
+tembotrione,maize,2
+tembotrione,sugarcane,1
+temephos,public health/household,2
+tetraconazole,cottonseed,1
+tetraconazole,cucumber,1
+tetraconazole,grape,1
+tetraconazole,mango,1
+tetraconazole,tea,1
+tetraconazole,watermelon,1
+tetracycline,apple,2
+tetracycline,bean,2
+tetracycline,chilli,1
+tetracycline,cottonseed,1
+tetracycline,group:citrus,2
+tetracycline,potato,2
+tetracycline,rice,2
+tetracycline,tea,2
+tetracycline,tobacco,2
+tetracycline,tomato,2
+tetraniliprole,brinjal,1
+tetraniliprole,cabbage,1
+tetraniliprole,chilli,1
+tetraniliprole,maize,1
+tetraniliprole,okra,1
+tetraniliprole,rice,5
+tetraniliprole,soybean,1
+tetraniliprole,sugarcane,1
+tetraniliprole,tomato,2
+thiacloprid,apple,1
+thiacloprid,brinjal,2
+thiacloprid,chilli,2
+thiacloprid,cottonseed,1
+thiacloprid,rice,3
+thiacloprid,soybean,1
+thiacloprid,tea,2
+thiamethoxam,brinjal,1
+thiamethoxam,chilli,3
+thiamethoxam,cottonseed,9
+thiamethoxam,cumin,1
+thiamethoxam,grape,1
+thiamethoxam,green gram,1
+thiamethoxam,groundnut,10
+thiamethoxam,group:citrus,2
+thiamethoxam,maize,6
+thiamethoxam,mango,1
+thiamethoxam,mustard,1
+thiamethoxam,okra,6
+thiamethoxam,potato,2
+thiamethoxam,public health/household,1
+thiamethoxam,rice,17
+thiamethoxam,sorghum,1
+thiamethoxam,soybean,7
+thiamethoxam,sugarcane,3
+thiamethoxam,sunflower,2
+thiamethoxam,tea,3
+thiamethoxam,tomato,5
+thiamethoxam,wheat,6
+thifluzamide,potato,2
+thifluzamide,rice,9
+thifluzamide,tomato,2
+thiocyclam hydrogen oxalate,rice,2
+thiodicarb,black gram,1
+thiodicarb,brinjal,1
+thiodicarb,cabbage,1
+thiodicarb,chilli,1
+thiodicarb,cottonseed,1
+thiodicarb,pigeon pea,1
+thiophanate-methyl,apple,1
+thiophanate-methyl,bottle gourd,2
+thiophanate-methyl,chilli,3
+thiophanate-methyl,cottonseed,1
+thiophanate-methyl,garlic,1
+thiophanate-methyl,grape,1
+thiophanate-methyl,groundnut,5
+thiophanate-methyl,maize,1
+thiophanate-methyl,okra,1
+thiophanate-methyl,papaya,1
+thiophanate-methyl,potato,2
+thiophanate-methyl,rice,4
+thiophanate-methyl,soybean,4
+thiophanate-methyl,tomato,4
+thiophanate-methyl,wheat,1
+thiram,barley,1
+thiram,cottonseed,2
+thiram,groundnut,4
+thiram,maize,2
+thiram,pigeon pea,1
+thiram,potato,2
+thiram,rice,1
+thiram,sorghum,1
+thiram,soybean,1
+thiram,wheat,4
+tolfenpyrad,brinjal,1
+tolfenpyrad,cabbage,1
+tolfenpyrad,cauliflower,1
+tolfenpyrad,chilli,4
+tolfenpyrad,cottonseed,2
+tolfenpyrad,cumin,1
+tolfenpyrad,mango,1
+tolfenpyrad,okra,2
+tolfenpyrad,onion,1
+tolfenpyrad,pomegranate,1
+tolfenpyrad,rice,1
+tolpyralate,maize,1
+topramezone,maize,3
+topramezone,sugarcane,1
+transfluthrin,household,11
+tri-allate,wheat,1
+triacontanol,chilli,3
+triacontanol,cottonseed,3
+triacontanol,groundnut,3
+triacontanol,potato,1
+triacontanol,rice,3
+triacontanol,tea,1
+triacontanol,tomato,3
+triadimefon,grape,1
+triadimefon,pea,1
+triadimefon,wheat,1
+triafamone,rice,2
+triasulfuron,tea,1
+triasulfuron,wheat,1
+trichoderma harzianum,acid lime,1
+trichoderma harzianum,banana,1
+trichoderma harzianum,brinjal,3
+trichoderma harzianum,cardamom,1
+trichoderma harzianum,carrot,3
+trichoderma harzianum,chickpea,1
+trichoderma harzianum,maize,1
+trichoderma harzianum,okra,3
+trichoderma harzianum,ornamental,1
+trichoderma harzianum,papaya,1
+trichoderma harzianum,rice,1
+trichoderma harzianum,tomato,4
+trichoderma reesei,banana,1
+trichoderma reesei,cumin,1
+trichoderma viride,black gram,3
+trichoderma viride,brinjal,3
+trichoderma viride,cabbage,1
+trichoderma viride,carrot,2
+trichoderma viride,cauliflower,1
+trichoderma viride,chickpea,2
+trichoderma viride,chilli,4
+trichoderma viride,cowpea,2
+trichoderma viride,green gram,1
+trichoderma viride,groundnut,1
+trichoderma viride,okra,2
+trichoderma viride,pea,1
+trichoderma viride,pigeon pea,3
+trichoderma viride,rice,2
+trichoderma viride,sunflower,1
+trichoderma viride,tomato,6
+trichoderma viride,wheat,1
+tricyclazole,chilli,3
+tricyclazole,rice,11
+tricyclazole,tomato,1
+trifloxystrobin,apple,3
+trifloxystrobin,banana,1
+trifloxystrobin,brinjal,1
+trifloxystrobin,chickpea,2
+trifloxystrobin,chilli,3
+trifloxystrobin,coffee,1
+trifloxystrobin,cottonseed,1
+trifloxystrobin,cumin,2
+trifloxystrobin,grape,2
+trifloxystrobin,groundnut,2
+trifloxystrobin,maize,1
+trifloxystrobin,mango,1
+trifloxystrobin,okra,3
+trifloxystrobin,onion,2
+trifloxystrobin,pea,1
+trifloxystrobin,potato,1
+trifloxystrobin,rice,7
+trifloxystrobin,soybean,2
+trifloxystrobin,tea,1
+trifloxystrobin,tomato,3
+trifloxystrobin,wheat,1
+trifloxysulfuron-sodium,sugarcane,1
+triflumezopyrim,mango,1
+triflumezopyrim,rice,6
+triflumezopyrim,unresolved,1
+triflumizole,chilli,1
+triticonazole,wheat,1
+validamycin,rice,6
+valifenalate,cucumber,1
+valifenalate,grape,1
+valifenalate,potato,1
+valifenalate,tomato,1
+verticillium chlamydosporium,brinjal,1
+verticillium chlamydosporium,carrot,1
+verticillium chlamydosporium,okra,1
+verticillium chlamydosporium,tomato,1
+zinc phosphide,household,1
+zinc phosphide,rodent control site,1
+zinc phosphide,unresolved,1
+zineb,apple,2
+zineb,brinjal,1
+zineb,cauliflower,1
+zineb,cherry,1
+zineb,chilli,1
+zineb,cottonseed,1
+zineb,cucurbits,1
+zineb,cumin,1
+zineb,finger millet,1
+zineb,grape,1
+zineb,group:citrus,1
+zineb,guava,1
+zineb,maize,2
+zineb,mango,1
+zineb,onion,1
+zineb,potato,1
+zineb,rice,2
+zineb,sorghum,1
+zineb,tea,1
+zineb,tobacco,1
+zineb,tomato,1
+zineb,wheat,1
+ziram,apple,1
+ziram,grape,1
+ziram,potato,1
+ziram,tomato,1
+zoxamide,grape,2

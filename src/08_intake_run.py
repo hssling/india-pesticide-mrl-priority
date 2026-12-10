@@ -177,8 +177,10 @@ def main() -> None:
     for name, frame in outputs.items():
         frame.to_csv(ROOT / "outputs" / f"{name}.csv", index=False, lineterminator="\n", float_format="%.10g")
         print(name, len(frame))
-    numbers = {"inputs": input_hashes()}
-    (ROOT / "outputs" / "numbers.json").write_text(json.dumps(numbers, indent=1) + "\n", encoding="utf-8")
+    path = ROOT / "outputs" / "numbers.json"
+    numbers = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    numbers["inputs"] = input_hashes()
+    path.write_text(json.dumps(numbers, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

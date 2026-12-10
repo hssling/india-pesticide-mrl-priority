@@ -12,6 +12,7 @@ data/codex_cxl.csv,data/codex_cxl.csv,v1.0.1,4cd83d5a4c43aa37f25c2a774a9e1d275cd
 data/codex_pesticides.csv,data/codex_pesticides.csv,v1.0.1,11ccb825ea25262d83a77ae540b65b7706c31fbead8db3084d2ffd49bddff9d5
 data/codex_pages.csv,data/codex_pages.csv,v1.0.1,d9a7909f08fac2c3de9fe6a2261c3bdd8060a95bfd23ffb83ffd62a4a7ec31bd
 data/crop_map.csv,data/crop_map.csv,v1.0.1,47db8b0dc5f01685d52bd0a8d70d86ce8393d37ffb137fbadffee95d39e5d181
+data/corrections.csv,data/corrections.csv,v1.0.1,7ce501ff6ca530672928343d5219a4d4027da1a5f4e8097cc6e88659953313dd
 data/pesticide_synonyms.csv,data/pesticide_synonyms.csv,v1.0.1,230f3e035c793df2bb9ba17a36df1c215c3e17e2465112e189775d245e3081a1
 codex_pages/pesticide_index.html,data_raw/codex/pesticide_index.html,v1.0.1,bf247811a3db07d2111754884ac77f9ab3e830df644611f1350a0e2545884e9d
 codex_pages/pest_5f509a14-199b-f111-b8dc-70a8a5613865.html,data_raw/codex/pest_5f509a14-199b-f111-b8dc-70a8a5613865.html,v1.0.1,0e813d224865c05747561fdfaf2fcf9e47fb972d4dae9bf2883393b0dee28668

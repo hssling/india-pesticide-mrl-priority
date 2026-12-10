@@ -1,0 +1,819 @@
+step,cum_share,pesticide,codex_group,measure,weighting
+1,0.2020916221,ethiprole,crop:rice,hazard_weighted_intake,W_primary
+2,0.3368193701,flutriafol,crop:rice,hazard_weighted_intake,W_primary
+3,0.4210242127,novaluron,crop:rice,hazard_weighted_intake,W_primary
+4,0.4883880867,fluopyram,crop:rice,hazard_weighted_intake,W_primary
+5,0.5251786465,haloxyfop-p-methyl,crop:cottonseed,hazard_weighted_intake,W_primary
+6,0.5492037396,ziram,crop:tomato,hazard_weighted_intake,W_primary
+7,0.5702549502,mefentrifluconazole,crop:rice,hazard_weighted_intake,W_primary
+8,0.5913061609,trifloxystrobin,crop:rice,hazard_weighted_intake,W_primary
+9,0.6106750523,chlorothalonil,crop:chilli,hazard_weighted_intake,W_primary
+10,0.6284914443,ziram,crop:apple,hazard_weighted_intake,W_primary
+11,0.6422710518,haloxyfop-p-methyl,crop:onion,hazard_weighted_intake,W_primary
+12,0.6557851667,chlorothalonil,crop:tomato,hazard_weighted_intake,W_primary
+13,0.6665964586,propargite,crop:tomato,hazard_weighted_intake,W_primary
+14,0.6770186002,chlorpyrifos,crop:sugarcane,hazard_weighted_intake,W_primary
+15,0.6848352065,tembotrione,crop:sugarcane,hazard_weighted_intake,W_primary
+16,0.6922940495,ziram,crop:grape,hazard_weighted_intake,W_primary
+17,0.6990304369,emamectin benzoate,crop:rice,hazard_weighted_intake,W_primary
+18,0.7055943611,quinalphos,crop:wheat,hazard_weighted_intake,W_primary
+19,0.7120505862,chlorothalonil,crop:cauliflower,hazard_weighted_intake,W_primary
+20,0.7180791645,boscalid,crop:onion,hazard_weighted_intake,W_primary
+21,0.7236131334,fluopyram,crop:chilli,hazard_weighted_intake,W_primary
+22,0.7290388539,chlorothalonil,crop:onion,hazard_weighted_intake,W_primary
+23,0.7343837715,phosmet,crop:apple,hazard_weighted_intake,W_primary
+24,0.7385940136,quinclorac,crop:rice,hazard_weighted_intake,W_primary
+25,0.7425666638,oxydemeton-methyl,crop:potato,hazard_weighted_intake,W_primary
+26,0.7465050183,flumioxazin,crop:wheat,hazard_weighted_intake,W_primary
+27,0.7503693459,carbon tetrachloride,crop:group:food grains,hazard_weighted_intake,W_primary
+28,0.7542336735,ethylene dichloride,crop:group:food grains,hazard_weighted_intake,W_primary
+29,0.7579283403,imidacloprid,crop:tea,hazard_weighted_intake,W_primary
+30,0.7616176529,cypermethrin,crop:chilli,hazard_weighted_intake,W_primary
+31,0.7653069656,profenofos,crop:chilli,hazard_weighted_intake,W_primary
+32,0.7689107296,mancozeb,crop:tomato,hazard_weighted_intake,W_primary
+33,0.7722789233,bromadiolone,crop:rice,hazard_weighted_intake,W_primary
+34,0.775647117,flocoumafen,crop:rice,hazard_weighted_intake,W_primary
+35,0.7790153107,nitrobenzene,crop:rice,hazard_weighted_intake,W_primary
+36,0.7821419532,bromadiolone,crop:sugarcane,hazard_weighted_intake,W_primary
+37,0.7852685956,cypermethrin,crop:sugarcane,hazard_weighted_intake,W_primary
+38,0.7881516068,tebufenpyrad,crop:tomato,hazard_weighted_intake,W_primary
+39,0.7909185913,boscalid,crop:chilli,hazard_weighted_intake,W_primary
+40,0.7936214143,abamectin,crop:tomato,hazard_weighted_intake,W_primary
+41,0.7963242372,boscalid,crop:tomato,hazard_weighted_intake,W_primary
+42,0.7988503825,cyproconazole,crop:rice,hazard_weighted_intake,W_primary
+43,0.8013730173,iprovalicarb,crop:tomato,hazard_weighted_intake,W_primary
+1,0.001092896175,1-methylcyclopropene,crop:apple,pair_count,W_primary
+2,0.00218579235,6-benzyladenine,crop:apple,pair_count,W_primary
+3,0.003278688525,abamectin,crop:apple,pair_count,W_primary
+4,0.004371584699,abamectin,crop:brinjal,pair_count,W_primary
+5,0.005464480874,abamectin,crop:okra,pair_count,W_primary
+6,0.006557377049,abamectin,crop:tea,pair_count,W_primary
+7,0.007650273224,abamectin,crop:tomato,pair_count,W_primary
+8,0.008743169399,acephate,crop:cardamom,pair_count,W_primary
+9,0.009836065574,acephate,crop:chilli,pair_count,W_primary
+10,0.01092896175,acephate,crop:maize,pair_count,W_primary
+11,0.01202185792,acephate,crop:okra,pair_count,W_primary
+12,0.0131147541,acephate,crop:sugarcane,pair_count,W_primary
+13,0.01420765027,acetamiprid,crop:maize,pair_count,W_primary
+14,0.01530054645,acetamiprid,crop:soybean,pair_count,W_primary
+15,0.01639344262,acetamiprid,crop:tea,pair_count,W_primary
+16,0.0174863388,acetamiprid,crop:tomato,pair_count,W_primary
+17,0.01857923497,aclonifen,crop:wheat,pair_count,W_primary
+18,0.01967213115,acynonapyr,crop:tea,pair_count,W_primary
+19,0.02076502732,afidopyropen,crop:brinjal,pair_count,W_primary
+20,0.0218579235,afidopyropen,crop:cottonseed,pair_count,W_primary
+21,0.02295081967,afidopyropen,crop:cucumber,pair_count,W_primary
+22,0.02404371585,aluminium phosphide,crop:group:dry fruits,pair_count,W_primary
+23,0.02513661202,aluminium phosphide,crop:group:food grains,pair_count,W_primary
+24,0.0262295082,aluminium phosphide,crop:group:nuts,pair_count,W_primary
+25,0.02732240437,aluminium phosphide,crop:group:oil seeds,pair_count,W_primary
+26,0.02841530055,aluminium phosphide,crop:group:processed food,pair_count,W_primary
+27,0.02950819672,aluminium phosphide,crop:group:spices,pair_count,W_primary
+28,0.0306010929,aluminium phosphide,crop:rice,pair_count,W_primary
+29,0.03169398907,amisulbrom,crop:grape,pair_count,W_primary
+30,0.03278688525,amisulbrom,crop:potato,pair_count,W_primary
+31,0.03387978142,aureofungin,crop:apple,pair_count,W_primary
+32,0.0349726776,aureofungin,crop:grape,pair_count,W_primary
+33,0.03606557377,aureofungin,crop:group:citrus,pair_count,W_primary
+34,0.03715846995,aureofungin,crop:potato,pair_count,W_primary
+35,0.03825136612,aureofungin,crop:rice,pair_count,W_primary
+36,0.0393442623,azoxystrobin,crop:apple,pair_count,W_primary
+37,0.04043715847,azoxystrobin,crop:banana,pair_count,W_primary
+38,0.04153005464,azoxystrobin,crop:black gram,pair_count,W_primary
+39,0.04262295082,azoxystrobin,crop:cauliflower,pair_count,W_primary
+40,0.04371584699,azoxystrobin,crop:coffee,pair_count,W_primary
+41,0.04480874317,azoxystrobin,crop:cottonseed,pair_count,W_primary
+42,0.04590163934,azoxystrobin,crop:groundnut,pair_count,W_primary
+43,0.04699453552,azoxystrobin,crop:okra,pair_count,W_primary
+44,0.04808743169,azoxystrobin,crop:pomegranate,pair_count,W_primary
+45,0.04918032787,azoxystrobin,crop:soybean,pair_count,W_primary
+46,0.05027322404,azoxystrobin,crop:sugarcane,pair_count,W_primary
+47,0.05136612022,azoxystrobin,crop:turmeric,pair_count,W_primary
+48,0.05245901639,azoxystrobin,crop:watermelon,pair_count,W_primary
+49,0.05355191257,beflubutamid,crop:rice,pair_count,W_primary
+50,0.05464480874,benalaxyl,crop:cucumber,pair_count,W_primary
+51,0.05573770492,benalaxyl-m,crop:grape,pair_count,W_primary
+52,0.05683060109,benzpyrimoxan,crop:rice,pair_count,W_primary
+53,0.05792349727,beta-cyfluthrin,crop:cashew,pair_count,W_primary
+54,0.05901639344,beta-cyfluthrin,crop:chilli,pair_count,W_primary
+55,0.06010928962,beta-cyfluthrin,crop:cucumber,pair_count,W_primary
+56,0.06120218579,beta-cyfluthrin,crop:tea,pair_count,W_primary
+57,0.06229508197,beta-cyfluthrin,crop:wheat,pair_count,W_primary
+58,0.06338797814,bifenazate,crop:grape,pair_count,W_primary
+59,0.06448087432,bifenthrin,crop:brinjal,pair_count,W_primary
+60,0.06557377049,bifenthrin,crop:chilli,pair_count,W_primary
+61,0.06666666667,bifenthrin,crop:green gram,pair_count,W_primary
+62,0.06775956284,bifenthrin,crop:groundnut,pair_count,W_primary
+63,0.06885245902,bifenthrin,crop:okra,pair_count,W_primary
+64,0.06994535519,bifenthrin,crop:soybean,pair_count,W_primary
+65,0.07103825137,bifenthrin,crop:tomato,pair_count,W_primary
+66,0.07213114754,bixlozone,crop:rice,pair_count,W_primary
+67,0.07322404372,bixlozone,crop:wheat,pair_count,W_primary
+68,0.07431693989,boscalid,crop:apple,pair_count,W_primary
+69,0.07540983607,boscalid,crop:chilli,pair_count,W_primary
+70,0.07650273224,boscalid,crop:onion,pair_count,W_primary
+71,0.07759562842,boscalid,crop:tomato,pair_count,W_primary
+72,0.07868852459,broflanilide,crop:brinjal,pair_count,W_primary
+73,0.07978142077,broflanilide,crop:cabbage,pair_count,W_primary
+74,0.08087431694,broflanilide,crop:chilli,pair_count,W_primary
+75,0.08196721311,broflanilide,crop:cottonseed,pair_count,W_primary
+76,0.08306010929,broflanilide,crop:maize,pair_count,W_primary
+77,0.08415300546,broflanilide,crop:okra,pair_count,W_primary
+78,0.08524590164,broflanilide,crop:pigeon pea,pair_count,W_primary
+79,0.08633879781,broflanilide,crop:pomegranate,pair_count,W_primary
+80,0.08743169399,broflanilide,crop:soybean,pair_count,W_primary
+81,0.08852459016,broflanilide,crop:tomato,pair_count,W_primary
+82,0.08961748634,bromadiolone,crop:chickpea,pair_count,W_primary
+83,0.09071038251,bromadiolone,crop:coconut,pair_count,W_primary
+84,0.09180327869,bromadiolone,crop:groundnut,pair_count,W_primary
+85,0.09289617486,bromadiolone,crop:rice,pair_count,W_primary
+86,0.09398907104,bromadiolone,crop:sugarcane,pair_count,W_primary
+87,0.09508196721,bromadiolone,crop:wheat,pair_count,W_primary
+88,0.09617486339,bupirimate,crop:apple,pair_count,W_primary
+89,0.09726775956,bupirimate,crop:chilli,pair_count,W_primary
+90,0.09836065574,bupirimate,crop:grape,pair_count,W_primary
+91,0.09945355191,bupirimate,crop:watermelon,pair_count,W_primary
+92,0.1005464481,captan,crop:cumin,pair_count,W_primary
+93,0.1016393443,carbendazim,crop:soybean,pair_count,W_primary
+94,0.1027322404,carbofuran,crop:tea,pair_count,W_primary
+95,0.1038251366,carbon tetrachloride,crop:group:food grains,pair_count,W_primary
+96,0.1049180328,carbosulfan,crop:brinjal,pair_count,W_primary
+97,0.106010929,carbosulfan,crop:cottonseed,pair_count,W_primary
+98,0.1071038251,carbosulfan,crop:cumin,pair_count,W_primary
+99,0.1081967213,carboxin,crop:barley,pair_count,W_primary
+100,0.1092896175,carboxin,crop:cottonseed,pair_count,W_primary
+101,0.1103825137,carboxin,crop:groundnut,pair_count,W_primary
+102,0.1114754098,carboxin,crop:pigeon pea,pair_count,W_primary
+103,0.112568306,carboxin,crop:potato,pair_count,W_primary
+104,0.1136612022,carboxin,crop:soybean,pair_count,W_primary
+105,0.1147540984,carboxin,crop:wheat,pair_count,W_primary
+106,0.1158469945,cartap hydrochloride,crop:soybean,pair_count,W_primary
+107,0.1169398907,chlorantraniliprole,crop:grape,pair_count,W_primary
+108,0.1180327869,chlorantraniliprole,crop:green gram,pair_count,W_primary
+109,0.1191256831,chlorantraniliprole,crop:pomegranate,pair_count,W_primary
+110,0.1202185792,chlorfenapyr,crop:brinjal,pair_count,W_primary
+111,0.1213114754,chlorfenapyr,crop:chickpea,pair_count,W_primary
+112,0.1224043716,chlorfenapyr,crop:cottonseed,pair_count,W_primary
+113,0.1234972678,chlorfenapyr,crop:pigeon pea,pair_count,W_primary
+114,0.1245901639,chlorfenapyr,crop:soybean,pair_count,W_primary
+115,0.1256830601,chlorfluazuron,crop:chilli,pair_count,W_primary
+116,0.1267759563,chlorfluazuron,crop:soybean,pair_count,W_primary
+117,0.1278688525,chlorfluazuron,crop:tomato,pair_count,W_primary
+118,0.1289617486,chlorimuron-ethyl,crop:sugarcane,pair_count,W_primary
+119,0.1300546448,chlorothalonil,crop:apple,pair_count,W_primary
+120,0.131147541,chlorothalonil,crop:cauliflower,pair_count,W_primary
+121,0.1322404372,chlorothalonil,crop:chilli,pair_count,W_primary
+122,0.1333333333,chlorothalonil,crop:cucumber,pair_count,W_primary
+123,0.1344262295,chlorothalonil,crop:cumin,pair_count,W_primary
+124,0.1355191257,chlorothalonil,crop:ginger,pair_count,W_primary
+125,0.1366120219,chlorothalonil,crop:grape,pair_count,W_primary
+126,0.137704918,chlorothalonil,crop:group:citrus,pair_count,W_primary
+127,0.1387978142,chlorothalonil,crop:onion,pair_count,W_primary
+128,0.1398907104,chlorothalonil,crop:tomato,pair_count,W_primary
+129,0.1409836066,chlorothalonil,crop:watermelon,pair_count,W_primary
+130,0.1420765027,chlorpyrifos,crop:groundnut,pair_count,W_primary
+131,0.1431693989,chlorpyrifos,crop:mustard,pair_count,W_primary
+132,0.1442622951,chlorpyrifos,crop:sugarcane,pair_count,W_primary
+133,0.1453551913,clethodim,crop:cottonseed,pair_count,W_primary
+134,0.1464480874,clethodim,crop:onion,pair_count,W_primary
+135,0.1475409836,clethodim,crop:soybean,pair_count,W_primary
+136,0.1486338798,clodinafop-propargyl,crop:black gram,pair_count,W_primary
+137,0.149726776,clodinafop-propargyl,crop:green gram,pair_count,W_primary
+138,0.1508196721,clodinafop-propargyl,crop:groundnut,pair_count,W_primary
+139,0.1519125683,clodinafop-propargyl,crop:onion,pair_count,W_primary
+140,0.1530054645,clodinafop-propargyl,crop:potato,pair_count,W_primary
+141,0.1540983607,clodinafop-propargyl,crop:tomato,pair_count,W_primary
+142,0.1551912568,clomazone,crop:sugarcane,pair_count,W_primary
+143,0.156284153,clothianidin,crop:brinjal,pair_count,W_primary
+144,0.1573770492,clothianidin,crop:chilli,pair_count,W_primary
+145,0.1584699454,clothianidin,crop:grape,pair_count,W_primary
+146,0.1595628415,clothianidin,crop:groundnut,pair_count,W_primary
+147,0.1606557377,clothianidin,crop:okra,pair_count,W_primary
+148,0.1617486339,copper hydroxide,crop:chilli,pair_count,W_primary
+149,0.1628415301,copper hydroxide,crop:cucumber,pair_count,W_primary
+150,0.1639344262,copper hydroxide,crop:grape,pair_count,W_primary
+151,0.1650273224,copper hydroxide,crop:potato,pair_count,W_primary
+152,0.1661202186,copper hydroxide,crop:rice,pair_count,W_primary
+153,0.1672131148,copper hydroxide,crop:tea,pair_count,W_primary
+154,0.1683060109,copper hydroxide,crop:tomato,pair_count,W_primary
+155,0.1693989071,copper oxychloride,crop:banana,pair_count,W_primary
+156,0.1704918033,copper oxychloride,crop:betel leaf,pair_count,W_primary
+157,0.1715846995,copper oxychloride,crop:cardamom,pair_count,W_primary
+158,0.1726775956,copper oxychloride,crop:chilli,pair_count,W_primary
+159,0.1737704918,copper oxychloride,crop:coconut,pair_count,W_primary
+160,0.174863388,copper oxychloride,crop:coffee,pair_count,W_primary
+161,0.1759562842,copper oxychloride,crop:cucumber,pair_count,W_primary
+162,0.1770491803,copper oxychloride,crop:grape,pair_count,W_primary
+163,0.1781420765,copper oxychloride,crop:group:citrus,pair_count,W_primary
+164,0.1792349727,copper oxychloride,crop:mango,pair_count,W_primary
+165,0.1803278689,copper oxychloride,crop:pomegranate,pair_count,W_primary
+166,0.181420765,copper oxychloride,crop:potato,pair_count,W_primary
+167,0.1825136612,copper oxychloride,crop:rice,pair_count,W_primary
+168,0.1836065574,copper oxychloride,crop:tomato,pair_count,W_primary
+169,0.1846994536,copper sulfate,crop:apple,pair_count,W_primary
+170,0.1857923497,copper sulfate,crop:chilli,pair_count,W_primary
+171,0.1868852459,copper sulfate,crop:cucumber,pair_count,W_primary
+172,0.1879781421,copper sulfate,crop:grape,pair_count,W_primary
+173,0.1890710383,copper sulfate,crop:group:citrus,pair_count,W_primary
+174,0.1901639344,copper sulfate,crop:pomegranate,pair_count,W_primary
+175,0.1912568306,copper sulfate,crop:potato,pair_count,W_primary
+176,0.1923497268,copper sulfate,crop:rice,pair_count,W_primary
+177,0.193442623,copper sulfate,crop:tomato,pair_count,W_primary
+178,0.1945355191,copper sulfate tribasic,crop:chilli,pair_count,W_primary
+179,0.1956284153,copper sulfate tribasic,crop:cucumber,pair_count,W_primary
+180,0.1967213115,copper sulfate tribasic,crop:grape,pair_count,W_primary
+181,0.1978142077,copper sulfate tribasic,crop:rice,pair_count,W_primary
+182,0.1989071038,cyanamide,crop:apple,pair_count,W_primary
+183,0.2,cyantraniliprole,crop:bitter gourd,pair_count,W_primary
+184,0.2010928962,cyantraniliprole,crop:capsicum,pair_count,W_primary
+185,0.2021857923,cyantraniliprole,crop:cucumber,pair_count,W_primary
+186,0.2032786885,cyantraniliprole,crop:group:citrus,pair_count,W_primary
+187,0.2043715847,cyantraniliprole,crop:maize,pair_count,W_primary
+188,0.2054644809,cyantraniliprole,crop:potato,pair_count,W_primary
+189,0.206557377,cyantraniliprole,crop:rice,pair_count,W_primary
+190,0.2076502732,cyantraniliprole,crop:ridge gourd,pair_count,W_primary
+191,0.2087431694,cyantraniliprole,crop:watermelon,pair_count,W_primary
+192,0.2098360656,cyclanilide,crop:cottonseed,pair_count,W_primary
+193,0.2109289617,cyclaniliprole,crop:chickpea,pair_count,W_primary
+194,0.2120218579,cyclaniliprole,crop:maize,pair_count,W_primary
+195,0.2131147541,cyclaniliprole,crop:rice,pair_count,W_primary
+196,0.2142076503,cyclaniliprole,crop:soybean,pair_count,W_primary
+197,0.2153005464,cyclaniliprole,crop:sugarcane,pair_count,W_primary
+198,0.2163934426,cyclobutrifluram,crop:banana,pair_count,W_primary
+199,0.2174863388,cyclobutrifluram,crop:cucumber,pair_count,W_primary
+200,0.218579235,cyclobutrifluram,crop:groundnut,pair_count,W_primary
+201,0.2196721311,cyclobutrifluram,crop:okra,pair_count,W_primary
+202,0.2207650273,cyclobutrifluram,crop:rice,pair_count,W_primary
+203,0.2218579235,cyclobutrifluram,crop:tomato,pair_count,W_primary
+204,0.2229508197,cyenopyrafen,crop:apple,pair_count,W_primary
+205,0.2240437158,cyenopyrafen,crop:brinjal,pair_count,W_primary
+206,0.225136612,cyenopyrafen,crop:chilli,pair_count,W_primary
+207,0.2262295082,cyflufenamid,crop:black gram,pair_count,W_primary
+208,0.2273224044,cyflufenamid,crop:chilli,pair_count,W_primary
+209,0.2284153005,cyflufenamid,crop:grape,pair_count,W_primary
+210,0.2295081967,cypermethrin,crop:chilli,pair_count,W_primary
+211,0.2306010929,cypermethrin,crop:maize,pair_count,W_primary
+212,0.2316939891,cypermethrin,crop:sugarcane,pair_count,W_primary
+213,0.2327868852,cyproconazole,crop:banana,pair_count,W_primary
+214,0.2338797814,cyproconazole,crop:black gram,pair_count,W_primary
+215,0.2349726776,cyproconazole,crop:chilli,pair_count,W_primary
+216,0.2360655738,cyproconazole,crop:cottonseed,pair_count,W_primary
+217,0.2371584699,cyproconazole,crop:groundnut,pair_count,W_primary
+218,0.2382513661,cyproconazole,crop:maize,pair_count,W_primary
+219,0.2393442623,cyproconazole,crop:rice,pair_count,W_primary
+220,0.2404371585,cyproconazole,crop:soybean,pair_count,W_primary
+221,0.2415300546,cyproconazole,crop:wheat,pair_count,W_primary
+222,0.2426229508,dazomet,crop:tomato,pair_count,W_primary
+223,0.243715847,deltamethrin,crop:cucumber,pair_count,W_primary
+224,0.2448087432,deltamethrin,crop:onion,pair_count,W_primary
+225,0.2459016393,diafenthiuron,crop:okra,pair_count,W_primary
+226,0.2469945355,diafenthiuron,crop:potato,pair_count,W_primary
+227,0.2480874317,diafenthiuron,crop:soybean,pair_count,W_primary
+228,0.2491803279,diafenthiuron,crop:tomato,pair_count,W_primary
+229,0.250273224,diafenthiuron,crop:watermelon,pair_count,W_primary
+230,0.2513661202,dicamba,crop:maize,pair_count,W_primary
+231,0.2524590164,dicamba,crop:wheat,pair_count,W_primary
+232,0.2535519126,diclosulam,crop:groundnut,pair_count,W_primary
+233,0.2546448087,diclosulam,crop:sugarcane,pair_count,W_primary
+234,0.2557377049,difenoconazole,crop:banana,pair_count,W_primary
+235,0.2568306011,difenoconazole,crop:black gram,pair_count,W_primary
+236,0.2579234973,difenoconazole,crop:coffee,pair_count,W_primary
+237,0.2590163934,difenoconazole,crop:cottonseed,pair_count,W_primary
+238,0.2601092896,difenoconazole,crop:cucumber,pair_count,W_primary
+239,0.2612021858,difenoconazole,crop:cumin,pair_count,W_primary
+240,0.262295082,difenoconazole,crop:groundnut,pair_count,W_primary
+241,0.2633879781,difenoconazole,crop:mango,pair_count,W_primary
+242,0.2644808743,difenoconazole,crop:onion,pair_count,W_primary
+243,0.2655737705,difenoconazole,crop:soybean,pair_count,W_primary
+244,0.2666666667,difenoconazole,crop:sugarcane,pair_count,W_primary
+245,0.2677595628,difenoconazole,crop:turmeric,pair_count,W_primary
+246,0.268852459,diflovidazin,crop:brinjal,pair_count,W_primary
+247,0.2699453552,diflovidazin,crop:tea,pair_count,W_primary
+248,0.2710382514,diflufenican,crop:wheat,pair_count,W_primary
+249,0.2721311475,dimethenamid-p,crop:maize,pair_count,W_primary
+250,0.2732240437,dimethoate,crop:cottonseed,pair_count,W_primary
+251,0.2743169399,dimethoate,crop:maize,pair_count,W_primary
+252,0.2754098361,dimethoate,crop:pearl millet,pair_count,W_primary
+253,0.2765027322,dimethoate,crop:safflower,pair_count,W_primary
+254,0.2775956284,dimethoate,crop:sorghum,pair_count,W_primary
+255,0.2786885246,dimpropyridaz,crop:brinjal,pair_count,W_primary
+256,0.2797814208,dimpropyridaz,crop:chilli,pair_count,W_primary
+257,0.2808743169,dimpropyridaz,crop:cottonseed,pair_count,W_primary
+258,0.2819672131,dimpropyridaz,crop:cucumber,pair_count,W_primary
+259,0.2830601093,dimpropyridaz,crop:tomato,pair_count,W_primary
+260,0.2841530055,dinotefuran,crop:brinjal,pair_count,W_primary
+261,0.2852459016,dinotefuran,crop:chilli,pair_count,W_primary
+262,0.2863387978,emamectin benzoate,crop:brinjal,pair_count,W_primary
+263,0.287431694,emamectin benzoate,crop:cabbage,pair_count,W_primary
+264,0.2885245902,emamectin benzoate,crop:cauliflower,pair_count,W_primary
+265,0.2896174863,emamectin benzoate,crop:chickpea,pair_count,W_primary
+266,0.2907103825,emamectin benzoate,crop:chilli,pair_count,W_primary
+267,0.2918032787,emamectin benzoate,crop:grape,pair_count,W_primary
+268,0.2928961749,emamectin benzoate,crop:green gram,pair_count,W_primary
+269,0.293989071,emamectin benzoate,crop:maize,pair_count,W_primary
+270,0.2950819672,emamectin benzoate,crop:pigeon pea,pair_count,W_primary
+271,0.2961748634,emamectin benzoate,crop:rice,pair_count,W_primary
+272,0.2972677596,emamectin benzoate,crop:soybean,pair_count,W_primary
+273,0.2983606557,emamectin benzoate,crop:tomato,pair_count,W_primary
+274,0.2994535519,epoxiconazole,crop:banana,pair_count,W_primary
+275,0.3005464481,epoxiconazole,crop:groundnut,pair_count,W_primary
+276,0.3016393443,ethaboxam,crop:grape,pair_count,W_primary
+277,0.3027322404,ethaboxam,crop:potato,pair_count,W_primary
+278,0.3038251366,ethalfluralin,crop:cottonseed,pair_count,W_primary
+279,0.3049180328,ethalfluralin,crop:potato,pair_count,W_primary
+280,0.306010929,ethalfluralin,crop:soybean,pair_count,W_primary
+281,0.3071038251,ethephon,crop:banana,pair_count,W_primary
+282,0.3081967213,ethephon,crop:grape,pair_count,W_primary
+283,0.3092896175,ethiprole,crop:rice,pair_count,W_primary
+284,0.3103825137,ethoxysulfuron,crop:sugarcane,pair_count,W_primary
+285,0.3114754098,ethylene dichloride,crop:group:food grains,pair_count,W_primary
+286,0.312568306,etoxazole,crop:apple,pair_count,W_primary
+287,0.3136612022,fenazaquin,crop:cottonseed,pair_count,W_primary
+288,0.3147540984,fenmezoditiaz,crop:rice,pair_count,W_primary
+289,0.3158469945,fenpyroximate,crop:brinjal,pair_count,W_primary
+290,0.3169398907,fenpyroximate,crop:coconut,pair_count,W_primary
+291,0.3180327869,fenpyroximate,crop:cottonseed,pair_count,W_primary
+292,0.3191256831,fipronil,crop:groundnut,pair_count,W_primary
+293,0.3202185792,fipronil,crop:okra,pair_count,W_primary
+294,0.3213114754,fipronil,crop:soybean,pair_count,W_primary
+295,0.3224043716,fipronil,crop:tomato,pair_count,W_primary
+296,0.3234972678,flazasulfuron,crop:sugarcane,pair_count,W_primary
+297,0.3245901639,flocoumafen,crop:coconut,pair_count,W_primary
+298,0.3256830601,flocoumafen,crop:rice,pair_count,W_primary
+299,0.3267759563,flocoumafen,crop:soybean,pair_count,W_primary
+300,0.3278688525,flometoquin,crop:cabbage,pair_count,W_primary
+301,0.3289617486,flometoquin,crop:chilli,pair_count,W_primary
+302,0.3300546448,flonicamid,crop:brinjal,pair_count,W_primary
+303,0.331147541,flonicamid,crop:chilli,pair_count,W_primary
+304,0.3322404372,flonicamid,crop:mango,pair_count,W_primary
+305,0.3333333333,flonicamid,crop:okra,pair_count,W_primary
+306,0.3344262295,flonicamid,crop:potato,pair_count,W_primary
+307,0.3355191257,flonicamid,crop:soybean,pair_count,W_primary
+308,0.3366120219,flonicamid,crop:tomato,pair_count,W_primary
+309,0.337704918,florasulam,crop:wheat,pair_count,W_primary
+310,0.3387978142,florpyrauxifen-benzyl,crop:rice,pair_count,W_primary
+311,0.3398907104,flubendiamide,crop:cardamom,pair_count,W_primary
+312,0.3409836066,flubendiamide,crop:cucumber,pair_count,W_primary
+313,0.3420765027,flubendiamide,crop:gherkin,pair_count,W_primary
+314,0.3431693989,flubendiamide,crop:groundnut,pair_count,W_primary
+315,0.3442622951,flubendiamide,crop:maize,pair_count,W_primary
+316,0.3453551913,flubendiamide,crop:okra,pair_count,W_primary
+317,0.3464480874,flubendiamide,crop:sugarcane,pair_count,W_primary
+318,0.3475409836,fludioxonil,crop:apple,pair_count,W_primary
+319,0.3486338798,fludioxonil,crop:chickpea,pair_count,W_primary
+320,0.349726776,fludioxonil,crop:cottonseed,pair_count,W_primary
+321,0.3508196721,fludioxonil,crop:group:citrus,pair_count,W_primary
+322,0.3519125683,fludioxonil,crop:maize,pair_count,W_primary
+323,0.3530054645,fludioxonil,crop:mango,pair_count,W_primary
+324,0.3540983607,fludioxonil,crop:potato,pair_count,W_primary
+325,0.3551912568,fludioxonil,crop:soybean,pair_count,W_primary
+326,0.356284153,fludioxonil,crop:wheat,pair_count,W_primary
+327,0.3573770492,fluensulfone,crop:cucumber,pair_count,W_primary
+328,0.3584699454,fluensulfone,crop:okra,pair_count,W_primary
+329,0.3595628415,fluensulfone,crop:pomegranate,pair_count,W_primary
+330,0.3606557377,fluensulfone,crop:tomato,pair_count,W_primary
+331,0.3617486339,fluindapyr,crop:rice,pair_count,W_primary
+332,0.3628415301,flumioxazin,crop:chickpea,pair_count,W_primary
+333,0.3639344262,flumioxazin,crop:groundnut,pair_count,W_primary
+334,0.3650273224,flumioxazin,crop:soybean,pair_count,W_primary
+335,0.3661202186,flumioxazin,crop:sugarcane,pair_count,W_primary
+336,0.3672131148,flumioxazin,crop:wheat,pair_count,W_primary
+337,0.3683060109,fluopicolide,crop:cardamom,pair_count,W_primary
+338,0.3693989071,fluopicolide,crop:cucumber,pair_count,W_primary
+339,0.3704918033,fluopicolide,crop:onion,pair_count,W_primary
+340,0.3715846995,fluopicolide,crop:potato,pair_count,W_primary
+341,0.3726775956,fluopicolide,crop:tomato,pair_count,W_primary
+342,0.3737704918,fluopyram,crop:apple,pair_count,W_primary
+343,0.374863388,fluopyram,crop:chilli,pair_count,W_primary
+344,0.3759562842,fluopyram,crop:cucumber,pair_count,W_primary
+345,0.3770491803,fluopyram,crop:kidney bean,pair_count,W_primary
+346,0.3781420765,fluopyram,crop:mango,pair_count,W_primary
+347,0.3792349727,fluopyram,crop:okra,pair_count,W_primary
+348,0.3803278689,fluopyram,crop:onion,pair_count,W_primary
+349,0.381420765,fluopyram,crop:pomegranate,pair_count,W_primary
+350,0.3825136612,fluopyram,crop:rice,pair_count,W_primary
+351,0.3836065574,fluopyram,crop:tomato,pair_count,W_primary
+352,0.3846994536,fluoxapiprolin,crop:cucumber,pair_count,W_primary
+353,0.3857923497,fluoxapiprolin,crop:grape,pair_count,W_primary
+354,0.3868852459,fluoxapiprolin,crop:potato,pair_count,W_primary
+355,0.3879781421,fluoxapiprolin,crop:tomato,pair_count,W_primary
+356,0.3890710383,flupyradifurone,crop:tea,pair_count,W_primary
+357,0.3901639344,flupyrimin,crop:rice,pair_count,W_primary
+358,0.3912568306,fluroxypyr-meptyl,crop:onion,pair_count,W_primary
+359,0.3923497268,fluroxypyr-meptyl,crop:wheat,pair_count,W_primary
+360,0.393442623,fluthiacet-methyl,crop:soybean,pair_count,W_primary
+361,0.3945355191,flutriafol,crop:rice,pair_count,W_primary
+362,0.3956284153,fluxametamide,crop:brinjal,pair_count,W_primary
+363,0.3967213115,fluxametamide,crop:cabbage,pair_count,W_primary
+364,0.3978142077,fluxametamide,crop:chilli,pair_count,W_primary
+365,0.3989071038,fluxametamide,crop:okra,pair_count,W_primary
+366,0.4,fluxametamide,crop:pigeon pea,pair_count,W_primary
+367,0.4010928962,fluxametamide,crop:tomato,pair_count,W_primary
+368,0.4021857923,fluxapyroxad,crop:banana,pair_count,W_primary
+369,0.4032786885,fluxapyroxad,crop:chilli,pair_count,W_primary
+370,0.4043715847,fluxapyroxad,crop:coffee,pair_count,W_primary
+371,0.4054644809,fluxapyroxad,crop:cottonseed,pair_count,W_primary
+372,0.406557377,fluxapyroxad,crop:cucumber,pair_count,W_primary
+373,0.4076502732,fluxapyroxad,crop:cumin,pair_count,W_primary
+374,0.4087431694,fluxapyroxad,crop:groundnut,pair_count,W_primary
+375,0.4098360656,fluxapyroxad,crop:maize,pair_count,W_primary
+376,0.4109289617,fluxapyroxad,crop:mango,pair_count,W_primary
+377,0.4120218579,fluxapyroxad,crop:onion,pair_count,W_primary
+378,0.4131147541,fluxapyroxad,crop:pomegranate,pair_count,W_primary
+379,0.4142076503,fluxapyroxad,crop:sorghum,pair_count,W_primary
+380,0.4153005464,fluxapyroxad,crop:soybean,pair_count,W_primary
+381,0.4163934426,fluxapyroxad,crop:tomato,pair_count,W_primary
+382,0.4174863388,fluxapyroxad,crop:wheat,pair_count,W_primary
+383,0.418579235,fomesafen,crop:black gram,pair_count,W_primary
+384,0.4196721311,fomesafen,crop:green gram,pair_count,W_primary
+385,0.4207650273,forchlorfenuron,crop:pigeon pea,pair_count,W_primary
+386,0.4218579235,gibberellic acid,crop:apple,pair_count,W_primary
+387,0.4229508197,gibberellic acid,crop:banana,pair_count,W_primary
+388,0.4240437158,gibberellic acid,crop:brinjal,pair_count,W_primary
+389,0.425136612,gibberellic acid,crop:cabbage,pair_count,W_primary
+390,0.4262295082,gibberellic acid,crop:cauliflower,pair_count,W_primary
+391,0.4273224044,gibberellic acid,crop:cherry,pair_count,W_primary
+392,0.4284153005,gibberellic acid,crop:cottonseed,pair_count,W_primary
+393,0.4295081967,gibberellic acid,crop:grape,pair_count,W_primary
+394,0.4306010929,gibberellic acid,crop:grapefruit,pair_count,W_primary
+395,0.4316939891,gibberellic acid,crop:groundnut,pair_count,W_primary
+396,0.4327868852,gibberellic acid,crop:maize,pair_count,W_primary
+397,0.4338797814,gibberellic acid,crop:okra,pair_count,W_primary
+398,0.4349726776,gibberellic acid,crop:onion,pair_count,W_primary
+399,0.4360655738,gibberellic acid,crop:potato,pair_count,W_primary
+400,0.4371584699,gibberellic acid,crop:rice,pair_count,W_primary
+401,0.4382513661,gibberellic acid,crop:sugarcane,pair_count,W_primary
+402,0.4393442623,gibberellic acid,crop:tea,pair_count,W_primary
+403,0.4404371585,gibberellic acid,crop:tomato,pair_count,W_primary
+404,0.4415300546,gibberellic acid,crop:wheat,pair_count,W_primary
+405,0.4426229508,glufosinate-ammonium,crop:grape,pair_count,W_primary
+406,0.443715847,glyphosate,crop:grape,pair_count,W_primary
+407,0.4448087432,halauxifen-methyl,crop:wheat,pair_count,W_primary
+408,0.4459016393,haloxyfop-p-methyl,crop:black gram,pair_count,W_primary
+409,0.4469945355,haloxyfop-p-methyl,crop:cottonseed,pair_count,W_primary
+410,0.4480874317,haloxyfop-p-methyl,crop:green gram,pair_count,W_primary
+411,0.4491803279,haloxyfop-p-methyl,crop:groundnut,pair_count,W_primary
+412,0.450273224,haloxyfop-p-methyl,crop:mint,pair_count,W_primary
+413,0.4513661202,haloxyfop-p-methyl,crop:onion,pair_count,W_primary
+414,0.4524590164,hexaconazole,crop:coffee,pair_count,W_primary
+415,0.4535519126,hexaconazole,crop:cottonseed,pair_count,W_primary
+416,0.4546448087,hexaconazole,crop:cumin,pair_count,W_primary
+417,0.4557377049,hexaconazole,crop:maize,pair_count,W_primary
+418,0.4568306011,hexaconazole,crop:pomegranate,pair_count,W_primary
+419,0.4579234973,hexaconazole,crop:tomato,pair_count,W_primary
+420,0.4590163934,hexaconazole,crop:wheat,pair_count,W_primary
+421,0.4601092896,hexythiazox,crop:brinjal,pair_count,W_primary
+422,0.4612021858,hexythiazox,crop:grape,pair_count,W_primary
+423,0.462295082,hexythiazox,crop:okra,pair_count,W_primary
+424,0.4633879781,imazamox,crop:cluster bean,pair_count,W_primary
+425,0.4644808743,imazamox,crop:pigeon pea,pair_count,W_primary
+426,0.4655737705,imazamox,crop:soybean,pair_count,W_primary
+427,0.4666666667,imazapic,crop:mustard,pair_count,W_primary
+428,0.4677595628,imazapic,crop:rice,pair_count,W_primary
+429,0.468852459,imazapyr,crop:mustard,pair_count,W_primary
+430,0.4699453552,imazapyr,crop:rice,pair_count,W_primary
+431,0.4710382514,imazethapyr,crop:black gram,pair_count,W_primary
+432,0.4721311475,imazethapyr,crop:cluster bean,pair_count,W_primary
+433,0.4732240437,imazethapyr,crop:green gram,pair_count,W_primary
+434,0.4743169399,imazethapyr,crop:groundnut,pair_count,W_primary
+435,0.4754098361,imazethapyr,crop:pigeon pea,pair_count,W_primary
+436,0.4765027322,imazethapyr,crop:rice,pair_count,W_primary
+437,0.4775956284,imazethapyr,crop:wheat,pair_count,W_primary
+438,0.4786885246,imazosulfuron,crop:rice,pair_count,W_primary
+439,0.4797814208,imidacloprid,crop:black gram,pair_count,W_primary
+440,0.4808743169,imidacloprid,crop:cashew,pair_count,W_primary
+441,0.4819672131,imidacloprid,crop:chickpea,pair_count,W_primary
+442,0.4830601093,imidacloprid,crop:cumin,pair_count,W_primary
+443,0.4841530055,imidacloprid,crop:maize,pair_count,W_primary
+444,0.4852459016,imidacloprid,crop:mustard,pair_count,W_primary
+445,0.4863387978,imidacloprid,crop:pea,pair_count,W_primary
+446,0.487431694,imidacloprid,crop:pearl millet,pair_count,W_primary
+447,0.4885245902,imidacloprid,crop:potato,pair_count,W_primary
+448,0.4896174863,imidacloprid,crop:sorghum,pair_count,W_primary
+449,0.4907103825,imidacloprid,crop:tea,pair_count,W_primary
+450,0.4918032787,imidacloprid,crop:wheat,pair_count,W_primary
+451,0.4928961749,indaziflam,crop:grape,pair_count,W_primary
+452,0.493989071,indaziflam,crop:tea,pair_count,W_primary
+453,0.4950819672,indoxacarb,crop:black gram,pair_count,W_primary
+454,0.4961748634,indoxacarb,crop:groundnut,pair_count,W_primary
+455,0.4972677596,inpyrfluxam,crop:rice,pair_count,W_primary
+456,0.4983606557,ipconazole,crop:cottonseed,pair_count,W_primary
+457,0.4994535519,ipconazole,crop:groundnut,pair_count,W_primary
+458,0.5005464481,ipconazole,crop:maize,pair_count,W_primary
+459,0.5016393443,ipconazole,crop:soybean,pair_count,W_primary
+460,0.5027322404,ipfencarbazone,crop:rice,pair_count,W_primary
+461,0.5038251366,ipflufenoquin,crop:rice,pair_count,W_primary
+462,0.5049180328,iprobenfos,crop:chilli,pair_count,W_primary
+463,0.506010929,iprobenfos,crop:grape,pair_count,W_primary
+464,0.5071038251,iprobenfos,crop:onion,pair_count,W_primary
+465,0.5081967213,iprobenfos,crop:pomegranate,pair_count,W_primary
+466,0.5092896175,iprobenfos,crop:potato,pair_count,W_primary
+467,0.5103825137,iprobenfos,crop:tomato,pair_count,W_primary
+468,0.5114754098,iprovalicarb,crop:cucumber,pair_count,W_primary
+469,0.512568306,iprovalicarb,crop:grape,pair_count,W_primary
+470,0.5136612022,iprovalicarb,crop:pomegranate,pair_count,W_primary
+471,0.5147540984,iprovalicarb,crop:potato,pair_count,W_primary
+472,0.5158469945,iprovalicarb,crop:tomato,pair_count,W_primary
+473,0.5169398907,isocycloseram,crop:brinjal,pair_count,W_primary
+474,0.5180327869,isocycloseram,crop:cabbage,pair_count,W_primary
+475,0.5191256831,isocycloseram,crop:chilli,pair_count,W_primary
+476,0.5202185792,isocycloseram,crop:cottonseed,pair_count,W_primary
+477,0.5213114754,isocycloseram,crop:groundnut,pair_count,W_primary
+478,0.5224043716,isocycloseram,crop:maize,pair_count,W_primary
+479,0.5234972678,isocycloseram,crop:pigeon pea,pair_count,W_primary
+480,0.5245901639,isocycloseram,crop:rice,pair_count,W_primary
+481,0.5256830601,isocycloseram,crop:soybean,pair_count,W_primary
+482,0.5267759563,isopyrazam,crop:rice,pair_count,W_primary
+483,0.5278688525,kasugamycin,crop:cabbage,pair_count,W_primary
+484,0.5289617486,kasugamycin,crop:chilli,pair_count,W_primary
+485,0.5300546448,kasugamycin,crop:grape,pair_count,W_primary
+486,0.531147541,kasugamycin,crop:pomegranate,pair_count,W_primary
+487,0.5322404372,kasugamycin,crop:potato,pair_count,W_primary
+488,0.5333333333,kresoxim-methyl,crop:apple,pair_count,W_primary
+489,0.5344262295,kresoxim-methyl,crop:cumin,pair_count,W_primary
+490,0.5355191257,kresoxim-methyl,crop:grape,pair_count,W_primary
+491,0.5366120219,kresoxim-methyl,crop:groundnut,pair_count,W_primary
+492,0.537704918,kresoxim-methyl,crop:rice,pair_count,W_primary
+493,0.5387978142,kresoxim-methyl,crop:tea,pair_count,W_primary
+494,0.5398907104,kresoxim-methyl,crop:tomato,pair_count,W_primary
+495,0.5409836066,lambda-cyhalothrin,crop:black gram,pair_count,W_primary
+496,0.5420765027,lambda-cyhalothrin,crop:cabbage,pair_count,W_primary
+497,0.5431693989,lambda-cyhalothrin,crop:cardamom,pair_count,W_primary
+498,0.5442622951,lambda-cyhalothrin,crop:group:citrus,pair_count,W_primary
+499,0.5453551913,lambda-cyhalothrin,crop:pomegranate,pair_count,W_primary
+500,0.5464480874,lime sulfur,crop:apple,pair_count,W_primary
+501,0.5475409836,lime sulfur,crop:bean,pair_count,W_primary
+502,0.5486338798,lime sulfur,crop:cherry,pair_count,W_primary
+503,0.549726776,lime sulfur,crop:grape,pair_count,W_primary
+504,0.5508196721,lime sulfur,crop:peach,pair_count,W_primary
+505,0.5519125683,lime sulfur,crop:pear,pair_count,W_primary
+506,0.5530054645,lime sulfur,crop:plum,pair_count,W_primary
+507,0.5540983607,lufenuron,crop:brinjal,pair_count,W_primary
+508,0.5551912568,lufenuron,crop:maize,pair_count,W_primary
+509,0.556284153,lufenuron,crop:rice,pair_count,W_primary
+510,0.5573770492,lufenuron,crop:soybean,pair_count,W_primary
+511,0.5584699454,lufenuron,crop:tea,pair_count,W_primary
+512,0.5595628415,lufenuron,crop:tomato,pair_count,W_primary
+513,0.5606557377,mancozeb,crop:cottonseed,pair_count,W_primary
+514,0.5617486339,mancozeb,crop:soybean,pair_count,W_primary
+515,0.5628415301,mancozeb,crop:tomato,pair_count,W_primary
+516,0.5639344262,mandipropamid,crop:bitter gourd,pair_count,W_primary
+517,0.5650273224,mandipropamid,crop:cucumber,pair_count,W_primary
+518,0.5661202186,mandipropamid,crop:watermelon,pair_count,W_primary
+519,0.5672131148,mefentrifluconazole,crop:chilli,pair_count,W_primary
+520,0.5683060109,mefentrifluconazole,crop:cottonseed,pair_count,W_primary
+521,0.5693989071,mefentrifluconazole,crop:groundnut,pair_count,W_primary
+522,0.5704918033,mefentrifluconazole,crop:maize,pair_count,W_primary
+523,0.5715846995,mefentrifluconazole,crop:rice,pair_count,W_primary
+524,0.5726775956,mefentrifluconazole,crop:soybean,pair_count,W_primary
+525,0.5737704918,mefentrifluconazole,crop:tomato,pair_count,W_primary
+526,0.574863388,mepiquat chloride,crop:brinjal,pair_count,W_primary
+527,0.5759562842,mepiquat chloride,crop:chickpea,pair_count,W_primary
+528,0.5770491803,mepiquat chloride,crop:cumin,pair_count,W_primary
+529,0.5781420765,mepiquat chloride,crop:groundnut,pair_count,W_primary
+530,0.5792349727,mepiquat chloride,crop:okra,pair_count,W_primary
+531,0.5803278689,mepiquat chloride,crop:onion,pair_count,W_primary
+532,0.581420765,mepiquat chloride,crop:rice,pair_count,W_primary
+533,0.5825136612,mepiquat chloride,crop:soybean,pair_count,W_primary
+534,0.5836065574,mepiquat chloride,crop:wheat,pair_count,W_primary
+535,0.5846994536,meptyldinocap,crop:chilli,pair_count,W_primary
+536,0.5857923497,meptyldinocap,crop:grape,pair_count,W_primary
+537,0.5868852459,meptyldinocap,crop:mango,pair_count,W_primary
+538,0.5879781421,meptyldinocap,crop:pea,pair_count,W_primary
+539,0.5890710383,mesotrione,crop:maize,pair_count,W_primary
+540,0.5901639344,mesotrione,crop:sugarcane,pair_count,W_primary
+541,0.5912568306,metalaxyl,crop:black pepper,pair_count,W_primary
+542,0.5923497268,metalaxyl,crop:cottonseed,pair_count,W_primary
+543,0.593442623,metalaxyl,crop:grape,pair_count,W_primary
+544,0.5945355191,metalaxyl,crop:groundnut,pair_count,W_primary
+545,0.5956284153,metalaxyl,crop:mustard,pair_count,W_primary
+546,0.5967213115,metalaxyl,crop:potato,pair_count,W_primary
+547,0.5978142077,metalaxyl,crop:soybean,pair_count,W_primary
+548,0.5989071038,metalaxyl,crop:sunflower,pair_count,W_primary
+549,0.6,metalaxyl,crop:tomato,pair_count,W_primary
+550,0.6010928962,metalaxyl-m,crop:ginger,pair_count,W_primary
+551,0.6021857923,metalaxyl-m,crop:group:citrus,pair_count,W_primary
+552,0.6032786885,metalaxyl-m,crop:maize,pair_count,W_primary
+553,0.6043715847,metalaxyl-m,crop:onion,pair_count,W_primary
+554,0.6054644809,metalaxyl-m,crop:pearl millet,pair_count,W_primary
+555,0.606557377,metalaxyl-m,crop:pomegranate,pair_count,W_primary
+556,0.6076502732,metalaxyl-m,crop:sorghum,pair_count,W_primary
+557,0.6087431694,metalaxyl-m,crop:sunflower,pair_count,W_primary
+558,0.6098360656,metaldehyde,crop:group:citrus,pair_count,W_primary
+559,0.6109289617,metaldehyde,crop:group:vegetables,pair_count,W_primary
+560,0.6120218579,metaldehyde,crop:rice,pair_count,W_primary
+561,0.6131147541,metaldehyde,crop:tea,pair_count,W_primary
+562,0.6142076503,metamifop,crop:groundnut,pair_count,W_primary
+563,0.6153005464,metamifop,crop:rice,pair_count,W_primary
+564,0.6163934426,metamifop,crop:soybean,pair_count,W_primary
+565,0.6174863388,metamitron,crop:sugar beet,pair_count,W_primary
+566,0.618579235,metazosulfuron,crop:rice,pair_count,W_primary
+567,0.6196721311,methoxyfenozide,crop:black gram,pair_count,W_primary
+568,0.6207650273,methoxyfenozide,crop:cabbage,pair_count,W_primary
+569,0.6218579235,methoxyfenozide,crop:cauliflower,pair_count,W_primary
+570,0.6229508197,methoxyfenozide,crop:chickpea,pair_count,W_primary
+571,0.6240437158,methoxyfenozide,crop:chilli,pair_count,W_primary
+572,0.625136612,methoxyfenozide,crop:groundnut,pair_count,W_primary
+573,0.6262295082,methoxyfenozide,crop:rice,pair_count,W_primary
+574,0.6273224044,methoxyfenozide,crop:sugarcane,pair_count,W_primary
+575,0.6284153005,methyl bromide,crop:group:dry fruits,pair_count,W_primary
+576,0.6295081967,methyl bromide,crop:group:food grains,pair_count,W_primary
+577,0.6306010929,methyl bromide,crop:group:nuts,pair_count,W_primary
+578,0.6316939891,methyl bromide,crop:group:oil seeds,pair_count,W_primary
+579,0.6327868852,methyl bromide,crop:group:spices,pair_count,W_primary
+580,0.6338797814,metiram,crop:bitter gourd,pair_count,W_primary
+581,0.6349726776,metiram,crop:mango,pair_count,W_primary
+582,0.6360655738,metiram,crop:soybean,pair_count,W_primary
+583,0.6371584699,metolachlor,crop:cottonseed,pair_count,W_primary
+584,0.6382513661,metolachlor,crop:grape,pair_count,W_primary
+585,0.6393442623,metolachlor,crop:maize,pair_count,W_primary
+586,0.6404371585,metolachlor,crop:soybean,pair_count,W_primary
+587,0.6415300546,metrafenone,crop:apple,pair_count,W_primary
+588,0.6426229508,metrafenone,crop:chilli,pair_count,W_primary
+589,0.643715847,metrafenone,crop:cucumber,pair_count,W_primary
+590,0.6448087432,metrafenone,crop:mango,pair_count,W_primary
+591,0.6459016393,metribuzin,crop:pigeon pea,pair_count,W_primary
+592,0.6469945355,metribuzin,crop:soybean,pair_count,W_primary
+593,0.6480874317,nitenpyram,crop:cottonseed,pair_count,W_primary
+594,0.6491803279,nitenpyram,crop:rice,pair_count,W_primary
+595,0.650273224,nitrobenzene,crop:rice,pair_count,W_primary
+596,0.6513661202,nitrobenzene,crop:tomato,pair_count,W_primary
+597,0.6524590164,novaluron,crop:black gram,pair_count,W_primary
+598,0.6535519126,novaluron,crop:brinjal,pair_count,W_primary
+599,0.6546448087,novaluron,crop:groundnut,pair_count,W_primary
+600,0.6557377049,novaluron,crop:maize,pair_count,W_primary
+601,0.6568306011,novaluron,crop:pigeon pea,pair_count,W_primary
+602,0.6579234973,novaluron,crop:rice,pair_count,W_primary
+603,0.6590163934,novaluron,crop:soybean,pair_count,W_primary
+604,0.6601092896,oxadiargyl,crop:cabbage,pair_count,W_primary
+605,0.6612021858,oxathiapiprolin,crop:black pepper,pair_count,W_primary
+606,0.662295082,oxathiapiprolin,crop:cucumber,pair_count,W_primary
+607,0.6633879781,oxathiapiprolin,crop:grape,pair_count,W_primary
+608,0.6644808743,oxathiapiprolin,crop:group:citrus,pair_count,W_primary
+609,0.6655737705,oxathiapiprolin,crop:potato,pair_count,W_primary
+610,0.6666666667,oxathiapiprolin,crop:tomato,pair_count,W_primary
+611,0.6677595628,oxydemeton-methyl,crop:apple,pair_count,W_primary
+612,0.668852459,oxydemeton-methyl,crop:banana,pair_count,W_primary
+613,0.6699453552,oxydemeton-methyl,crop:coffee,pair_count,W_primary
+614,0.6710382514,oxydemeton-methyl,crop:groundnut,pair_count,W_primary
+615,0.6721311475,oxydemeton-methyl,crop:mango,pair_count,W_primary
+616,0.6732240437,oxydemeton-methyl,crop:mustard,pair_count,W_primary
+617,0.6743169399,oxydemeton-methyl,crop:okra,pair_count,W_primary
+618,0.6754098361,oxydemeton-methyl,crop:onion,pair_count,W_primary
+619,0.6765027322,oxydemeton-methyl,crop:peach,pair_count,W_primary
+620,0.6775956284,oxydemeton-methyl,crop:potato,pair_count,W_primary
+621,0.6786885246,oxydemeton-methyl,crop:sesame,pair_count,W_primary
+622,0.6797814208,oxydemeton-methyl,crop:tomato,pair_count,W_primary
+623,0.6808743169,oxyfluorfen,crop:cottonseed,pair_count,W_primary
+624,0.6819672131,paclobutrazol,crop:apple,pair_count,W_primary
+625,0.6830601093,paclobutrazol,crop:cottonseed,pair_count,W_primary
+626,0.6841530055,paclobutrazol,crop:groundnut,pair_count,W_primary
+627,0.6852459016,paclobutrazol,crop:pigeon pea,pair_count,W_primary
+628,0.6863387978,paclobutrazol,crop:pomegranate,pair_count,W_primary
+629,0.687431694,paclobutrazol,crop:rice,pair_count,W_primary
+630,0.6885245902,paclobutrazol,crop:soybean,pair_count,W_primary
+631,0.6896174863,paraquat,crop:coffee,pair_count,W_primary
+632,0.6907103825,penconazole,crop:green gram,pair_count,W_primary
+633,0.6918032787,pencycuron,crop:potato,pair_count,W_primary
+634,0.6928961749,pendimethalin,crop:chickpea,pair_count,W_primary
+635,0.693989071,pendimethalin,crop:cumin,pair_count,W_primary
+636,0.6950819672,pendimethalin,crop:groundnut,pair_count,W_primary
+637,0.6961748634,pendimethalin,crop:mustard,pair_count,W_primary
+638,0.6972677596,pendimethalin,crop:potato,pair_count,W_primary
+639,0.6983606557,pendimethalin,crop:soybean,pair_count,W_primary
+640,0.6994535519,pendimethalin,crop:tomato,pair_count,W_primary
+641,0.7005464481,penflufen,crop:chickpea,pair_count,W_primary
+642,0.7016393443,penflufen,crop:groundnut,pair_count,W_primary
+643,0.7027322404,penflufen,crop:potato,pair_count,W_primary
+644,0.7038251366,penflufen,crop:rice,pair_count,W_primary
+645,0.7049180328,penflufen,crop:soybean,pair_count,W_primary
+646,0.706010929,permethrin,crop:maize,pair_count,W_primary
+647,0.7071038251,phenthoate,crop:chilli,pair_count,W_primary
+648,0.7081967213,phosalone,crop:barley,pair_count,W_primary
+649,0.7092896175,phosalone,crop:sorghum,pair_count,W_primary
+650,0.7103825137,phosalone,crop:tea,pair_count,W_primary
+651,0.7114754098,phosmet,crop:apple,pair_count,W_primary
+652,0.712568306,phosmet,crop:chilli,pair_count,W_primary
+653,0.7136612022,phosmet,crop:cottonseed,pair_count,W_primary
+654,0.7147540984,phosmet,crop:rice,pair_count,W_primary
+655,0.7158469945,picarbutrazox,crop:grape,pair_count,W_primary
+656,0.7169398907,picarbutrazox,crop:potato,pair_count,W_primary
+657,0.7180327869,picarbutrazox,crop:tomato,pair_count,W_primary
+658,0.7191256831,picoxystrobin,crop:cottonseed,pair_count,W_primary
+659,0.7202185792,picoxystrobin,crop:maize,pair_count,W_primary
+660,0.7213114754,picoxystrobin,crop:onion,pair_count,W_primary
+661,0.7224043716,picoxystrobin,crop:potato,pair_count,W_primary
+662,0.7234972678,picoxystrobin,crop:tomato,pair_count,W_primary
+663,0.7245901639,polyoxorim-zinc,crop:chilli,pair_count,W_primary
+664,0.7256830601,polyoxorim-zinc,crop:grape,pair_count,W_primary
+665,0.7267759563,polyoxorim-zinc,crop:rice,pair_count,W_primary
+666,0.7278688525,prochloraz,crop:black gram,pair_count,W_primary
+667,0.7289617486,prochloraz,crop:chickpea,pair_count,W_primary
+668,0.7300546448,prochloraz,crop:chilli,pair_count,W_primary
+669,0.731147541,prochloraz,crop:groundnut,pair_count,W_primary
+670,0.7322404372,prochloraz,crop:rice,pair_count,W_primary
+671,0.7333333333,profenofos,crop:brinjal,pair_count,W_primary
+672,0.7344262295,profenofos,crop:chilli,pair_count,W_primary
+673,0.7355191257,profenofos,crop:maize,pair_count,W_primary
+674,0.7366120219,profenofos,crop:onion,pair_count,W_primary
+675,0.737704918,profenofos,crop:rice,pair_count,W_primary
+676,0.7387978142,profenofos,crop:sugarcane,pair_count,W_primary
+677,0.7398907104,propamocarb hydrochloride,crop:onion,pair_count,W_primary
+678,0.7409836066,propamocarb hydrochloride,crop:potato,pair_count,W_primary
+679,0.7420765027,propamocarb hydrochloride,crop:tomato,pair_count,W_primary
+680,0.7431693989,propaquizafop,crop:chickpea,pair_count,W_primary
+681,0.7442622951,propaquizafop,crop:chilli,pair_count,W_primary
+682,0.7453551913,propaquizafop,crop:cluster bean,pair_count,W_primary
+683,0.7464480874,propaquizafop,crop:cottonseed,pair_count,W_primary
+684,0.7475409836,propaquizafop,crop:green gram,pair_count,W_primary
+685,0.7486338798,propaquizafop,crop:groundnut,pair_count,W_primary
+686,0.749726776,propaquizafop,crop:sesame,pair_count,W_primary
+687,0.7508196721,propaquizafop,crop:tomato,pair_count,W_primary
+688,0.7519125683,propargite,crop:okra,pair_count,W_primary
+689,0.7530054645,propargite,crop:tomato,pair_count,W_primary
+690,0.7540983607,propiconazole,crop:banana,pair_count,W_primary
+691,0.7551912568,propiconazole,crop:black gram,pair_count,W_primary
+692,0.756284153,propiconazole,crop:cottonseed,pair_count,W_primary
+693,0.7573770492,propiconazole,crop:maize,pair_count,W_primary
+694,0.7584699454,propiconazole,crop:mango,pair_count,W_primary
+695,0.7595628415,propiconazole,crop:onion,pair_count,W_primary
+696,0.7606557377,propineb,crop:cottonseed,pair_count,W_primary
+697,0.7617486339,propyrisulfuron,crop:rice,pair_count,W_primary
+698,0.7628415301,pydiflumetofen,crop:chilli,pair_count,W_primary
+699,0.7639344262,pydiflumetofen,crop:cottonseed,pair_count,W_primary
+700,0.7650273224,pydiflumetofen,crop:grape,pair_count,W_primary
+701,0.7661202186,pydiflumetofen,crop:groundnut,pair_count,W_primary
+702,0.7672131148,pydiflumetofen,crop:soybean,pair_count,W_primary
+703,0.7683060109,pydiflumetofen,crop:tomato,pair_count,W_primary
+704,0.7693989071,pydiflumetofen,crop:wheat,pair_count,W_primary
+705,0.7704918033,pymetrozine,crop:mango,pair_count,W_primary
+706,0.7715846995,pyraclostrobin,crop:bitter gourd,pair_count,W_primary
+707,0.7726775956,pyraclostrobin,crop:garlic,pair_count,W_primary
+708,0.7737704918,pyraclostrobin,crop:groundnut,pair_count,W_primary
+709,0.774863388,pyraclostrobin,crop:mango,pair_count,W_primary
+710,0.7759562842,pyraflufen-ethyl,crop:cottonseed,pair_count,W_primary
+711,0.7770491803,pyrazosulfuron-ethyl,crop:sugarcane,pair_count,W_primary
+712,0.7781420765,pyribenzoxim,crop:rice,pair_count,W_primary
+713,0.7792349727,pyridaben,crop:apple,pair_count,W_primary
+714,0.7803278689,pyridaben,crop:brinjal,pair_count,W_primary
+715,0.781420765,pyridaben,crop:chilli,pair_count,W_primary
+716,0.7825136612,pyridaben,crop:cottonseed,pair_count,W_primary
+717,0.7836065574,pyridaben,crop:tea,pair_count,W_primary
+718,0.7846994536,pyridalyl,crop:maize,pair_count,W_primary
+719,0.7857923497,pyrifluquinazon,crop:cottonseed,pair_count,W_primary
+720,0.7868852459,pyriftalid,crop:rice,pair_count,W_primary
+721,0.7879781421,pyriofenone,crop:chilli,pair_count,W_primary
+722,0.7890710383,pyriofenone,crop:grape,pair_count,W_primary
+723,0.7901639344,pyriproxyfen,crop:green gram,pair_count,W_primary
+724,0.7912568306,pyriproxyfen,crop:soybean,pair_count,W_primary
+725,0.7923497268,pyroxasulfone,crop:maize,pair_count,W_primary
+726,0.793442623,pyroxasulfone,crop:soybean,pair_count,W_primary
+727,0.7945355191,pyroxasulfone,crop:sugarcane,pair_count,W_primary
+728,0.7956284153,pyroxasulfone,crop:wheat,pair_count,W_primary
+729,0.7967213115,quinalphos,crop:apple,pair_count,W_primary
+730,0.7978142077,quinalphos,crop:banana,pair_count,W_primary
+731,0.7989071038,quinalphos,crop:black gram,pair_count,W_primary
+732,0.8,quinalphos,crop:brinjal,pair_count,W_primary
+1,0.1963171023,ethiprole,crop:rice,hazard_weighted_intake,W_hazard_139
+2,0.3271951704,flutriafol,crop:rice,hazard_weighted_intake,W_hazard_139
+3,0.3817276988,novaluron,crop:rice,hazard_weighted_intake,W_hazard_139
+4,0.4253537215,fluopyram,crop:rice,hazard_weighted_intake,W_hazard_139
+5,0.4629846199,chlorothalonil,crop:chilli,hazard_weighted_intake,W_hazard_139
+6,0.4987239347,haloxyfop-p-methyl,crop:cottonseed,hazard_weighted_intake,W_hazard_139
+7,0.5249798659,chlorothalonil,crop:tomato,hazard_weighted_intake,W_hazard_139
+8,0.5483184715,ziram,crop:tomato,hazard_weighted_intake,W_hazard_139
+9,0.5693232165,propargite,crop:tomato,hazard_weighted_intake,W_hazard_139
+10,0.586630527,ziram,crop:apple,hazard_weighted_intake,W_hazard_139
+11,0.6002636591,mefentrifluconazole,crop:rice,hazard_weighted_intake,W_hazard_139
+12,0.6138967912,trifloxystrobin,crop:rice,hazard_weighted_intake,W_hazard_139
+13,0.6272826634,haloxyfop-p-methyl,crop:onion,hazard_weighted_intake,W_hazard_139
+14,0.6398261562,chlorothalonil,crop:cauliflower,hazard_weighted_intake,W_hazard_139
+15,0.6503675305,chlorothalonil,crop:onion,hazard_weighted_intake,W_hazard_139
+16,0.6604918723,chlorpyrifos,crop:sugarcane,hazard_weighted_intake,W_hazard_139
+17,0.6682101454,oxydemeton-methyl,crop:potato,hazard_weighted_intake,W_hazard_139
+18,0.6758034017,tembotrione,crop:sugarcane,hazard_weighted_intake,W_hazard_139
+19,0.6830491175,ziram,crop:grape,hazard_weighted_intake,W_hazard_139
+20,0.6900506991,mancozeb,crop:tomato,hazard_weighted_intake,W_hazard_139
+21,0.6965946026,bromadiolone,crop:rice,hazard_weighted_intake,W_hazard_139
+22,0.703138506,emamectin benzoate,crop:rice,hazard_weighted_intake,W_hazard_139
+23,0.7096824094,flocoumafen,crop:rice,hazard_weighted_intake,W_hazard_139
+24,0.7162263128,nitrobenzene,crop:rice,hazard_weighted_intake,W_hazard_139
+25,0.7226026809,quinalphos,crop:wheat,hazard_weighted_intake,W_hazard_139
+26,0.7286772859,bromadiolone,crop:sugarcane,hazard_weighted_intake,W_hazard_139
+27,0.734533605,boscalid,crop:onion,hazard_weighted_intake,W_hazard_139
+28,0.7397847912,abamectin,crop:tomato,hazard_weighted_intake,W_hazard_139
+29,0.7449769844,phosmet,crop:apple,hazard_weighted_intake,W_hazard_139
+30,0.7498849119,cyproconazole,crop:rice,hazard_weighted_intake,W_hazard_139
+31,0.7547860191,iprovalicarb,crop:tomato,hazard_weighted_intake,W_hazard_139
+32,0.7594710744,oxydemeton-methyl,crop:onion,hazard_weighted_intake,W_hazard_139
+33,0.7640811826,oxydemeton-methyl,crop:mustard,hazard_weighted_intake,W_hazard_139
+34,0.7679680109,chlorothalonil,crop:cucumber,hazard_weighted_intake,W_hazard_139
+35,0.7717938318,bromadiolone,crop:wheat,hazard_weighted_intake,W_hazard_139
+36,0.7756196526,flumioxazin,crop:wheat,hazard_weighted_intake,W_hazard_139
+37,0.7793735618,carbon tetrachloride,crop:group:food grains,hazard_weighted_intake,W_hazard_139
+38,0.783127471,ethylene dichloride,crop:group:food grains,hazard_weighted_intake,W_hazard_139
+39,0.7867165672,imidacloprid,crop:tea,hazard_weighted_intake,W_hazard_139
+40,0.7903004623,cypermethrin,crop:chilli,hazard_weighted_intake,W_hazard_139
+41,0.7938843574,fluopyram,crop:chilli,hazard_weighted_intake,W_hazard_139
+42,0.7974682524,profenofos,crop:chilli,hazard_weighted_intake,W_hazard_139
+43,0.8009690433,oxydemeton-methyl,crop:tomato,hazard_weighted_intake,W_hazard_139

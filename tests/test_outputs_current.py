@@ -32,3 +32,22 @@ def test_intake_outputs_are_current(intake_run):
     for name, frame in outputs.items():
         saved = pd.read_csv(ROOT / "outputs" / f"{name}.csv")
         pd.testing.assert_frame_equal(saved, _round_trip(frame), check_dtype=False, rtol=1e-8)
+
+
+@pytest.fixture(scope="module")
+def priority_run():
+    namespace = runpy.run_path(str(ROOT / "src" / "09_network_pca_mcda.py"))
+    return namespace, namespace["build"](ROOT)
+
+
+def test_priority_inputs_are_unchanged(priority_run):
+    namespace, _ = priority_run
+    recorded = json.loads((ROOT / "outputs" / "numbers.json").read_text(encoding="utf-8"))["inputs_p4_p6"]
+    assert namespace["input_hashes"](ROOT) == recorded, "inputs changed: rerun src/09_network_pca_mcda.py"
+
+
+def test_priority_outputs_are_current(priority_run):
+    _, outputs = priority_run
+    for name, frame in outputs.items():
+        saved = pd.read_csv(ROOT / "outputs" / f"{name}.csv")
+        pd.testing.assert_frame_equal(saved, _round_trip(frame), check_dtype=False, rtol=1e-8)

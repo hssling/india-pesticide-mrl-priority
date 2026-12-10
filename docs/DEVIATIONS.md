@@ -35,6 +35,22 @@ for its effect on results; each brings the code into line with a stated rule.
 | 90th percentile | Published for cells with very few consuming households | Withheld where fewer than 10 households consumed the item |
 | Codex pages | Cached pages were committed to the repository | Not redistributed; addresses and hashes are kept |
 
+## Choices fixed at implementation, after the freeze
+
+The plan did not specify these. Each was fixed in code before the results it affects were seen; P1-P3 results had been
+seen when the P4-P6 choices were fixed.
+
+| Date | Choice |
+|---|---|
+| 11 Dec 2026 | X_crop_specific: pairs that lose group coverage take the legal default in S1 too, as no Codex lookup was made for them |
+| 11 Dec 2026 | X_unregistered: benomyl, maneb and nabam join their shared definitions; copper rows with no numeric limit are left out |
+| 11 Dec 2026 | X_adi_eu_first: the lowest member EU ADI is used within a shared definition |
+| 11 Dec 2026 | State reach: the top-fifth bar is set by single crops; group entries are counted against it |
+| 11 Dec 2026 | A criterion is "skewed", and log-transformed, when its skewness exceeds 1 |
+| 11 Dec 2026 | Action matrix: high priority is the top fifth of TOPSIS scores |
+| 11 Dec 2026 | PCA columns are crops; crops measured by the same survey items form one column. States are clustered by Ward's method on the retained scores, with 2-6 clusters chosen by silhouette width |
+| 11 Dec 2026 | Registration breadth is the number of distinct registered products per pair, mapped with Study 24's name maps and corrections |
+
 ## Pilot sanity checks
 
 `outputs/pilot_fluxapyroxad.csv` contains 74 rows: 37 domains (All-India plus 36 States/UTs) under each of

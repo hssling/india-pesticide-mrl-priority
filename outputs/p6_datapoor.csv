@@ -1,0 +1,170 @@
+pesticide_key,crop_key,limit,g_day,low_concern,pct_adi,n_states_top_fifth,s1_source,diet_status,n_products,tier_label,reach,adi_source
+1-methylcyclopropene,apple,0.01,7.702284466,False,0.006418570388,12,none,mapped,2,data_poor,12,eu
+6-benzyladenine,apple,0.01,7.702284466,False,0.01283714078,12,none,mapped,1,data_poor,12,eu
+acynonapyr,tea,0.01,3.194515977,False,0.0005324193295,0,none,mapped,1,data_poor,0,jmpr
+aureofungin,apple,0.01,7.702284466,False,0.08558093851,12,none,mapped,1,data_poor,12,ttc
+aureofungin,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,data_poor,0,ttc
+aureofungin,group:citrus,0.01,7.967085494,False,0.08852317215,16,none,grouped,1,data_poor,16,ttc
+aureofungin,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,data_poor,35,ttc
+aureofungin,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+benzpyrimoxan,rice,0.01,242.6864916,False,0.0404477486,36,none,mapped,5,data_poor,36,jmpr
+broflanilide,brinjal,0.01,13.64509226,False,0.01137091022,23,none,mapped,2,data_poor,23,jmpr
+broflanilide,cabbage,2,8.15565038,False,1.359275063,14,codex_commodity,mapped,1,data_poor,14,jmpr
+broflanilide,chilli,0.01,26.58238878,False,0.02215199065,34,none,mapped,2,data_poor,34,jmpr
+broflanilide,cottonseed,0.01,26.50848699,False,0.02209040583,26,none,grouped,1,data_poor,26,jmpr
+broflanilide,maize,0.001,0.9664682062,False,8.053901719e-05,0,codex_group,mapped,1,data_poor,0,jmpr
+broflanilide,okra,0.01,9.722848488,False,0.00810237374,11,none,mapped,1,data_poor,11,jmpr
+broflanilide,pigeon pea,0.01,6.3139158,False,0.0052615965,2,none,mapped,1,data_poor,2,jmpr
+broflanilide,pomegranate,0.01,0.215896569,False,0.0001799138075,0,none,grouped,1,data_poor,0,jmpr
+broflanilide,soybean,0.01,20.61771211,False,0.01718142676,18,none,grouped,2,data_poor,18,jmpr
+broflanilide,tomato,0.01,25.96598978,False,0.02163832482,36,none,mapped,2,data_poor,36,jmpr
+chlorimuron-ethyl,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,data_poor,36,ttc
+copper oxychloride,banana,0.01,22.20745015,False,0.2467494461,36,none,mapped,1,data_poor,36,ttc
+copper oxychloride,betel leaf,0.01,0,False,0,0,none,no_diet_data,1,data_poor,0,ttc
+copper oxychloride,cardamom,0.01,0.8091106757,False,0.008990118619,0,none,grouped,1,data_poor,0,ttc
+copper oxychloride,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,data_poor,34,ttc
+copper oxychloride,coconut,0.01,17.06385254,False,0.1895983616,11,none,mapped,1,data_poor,11,ttc
+copper oxychloride,coffee,0.01,0.1228231514,False,0.001364701683,0,none,mapped,1,data_poor,0,ttc
+copper oxychloride,cucumber,0.01,6.406510758,False,0.07118345286,13,none,grouped,1,data_poor,13,ttc
+copper oxychloride,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,4,data_poor,0,ttc
+copper oxychloride,group:citrus,0.01,7.967085494,False,0.08852317215,16,none,grouped,1,data_poor,16,ttc
+copper oxychloride,mango,0.01,7.809870123,False,0.0867763347,4,none,mapped,1,data_poor,4,ttc
+copper oxychloride,pomegranate,0.01,0.215896569,False,0.002398850766,0,none,grouped,1,data_poor,0,ttc
+copper oxychloride,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,3,data_poor,35,ttc
+copper oxychloride,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+copper oxychloride,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,3,data_poor,36,ttc
+copper sulfate tribasic,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,data_poor,34,ttc
+copper sulfate tribasic,cucumber,0.01,6.406510758,False,0.07118345286,13,none,grouped,1,data_poor,13,ttc
+copper sulfate tribasic,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,data_poor,0,ttc
+copper sulfate tribasic,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+cyclobutrifluram,banana,0.01,22.20745015,False,0.001850620846,36,codex_commodity,mapped,1,data_poor,36,jmpr
+cyclobutrifluram,cucumber,0.01,6.406510758,False,0.0005338758965,13,none,grouped,1,data_poor,13,jmpr
+cyclobutrifluram,groundnut,0.01,6.154231119,False,0.0005128525933,4,none,mapped,1,data_poor,4,jmpr
+cyclobutrifluram,okra,0.01,9.722848488,False,0.000810237374,11,none,mapped,1,data_poor,11,jmpr
+cyclobutrifluram,rice,0.01,242.6864916,False,0.0202238743,36,none,mapped,1,data_poor,36,jmpr
+cyclobutrifluram,tomato,0.01,25.96598978,False,0.002163832482,36,none,mapped,1,data_poor,36,jmpr
+cyenopyrafen,apple,0.01,7.702284466,False,0.08558093851,12,none,mapped,1,data_poor,12,ttc
+cyenopyrafen,brinjal,0.01,13.64509226,False,0.1516121362,23,none,mapped,1,data_poor,23,ttc
+cyenopyrafen,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,data_poor,34,ttc
+diflovidazin,brinjal,0.01,13.64509226,False,0.1516121362,23,none,mapped,1,data_poor,23,ttc
+diflovidazin,tea,0.01,3.194515977,False,0.03549462197,0,none,mapped,1,data_poor,0,ttc
+dimpropyridaz,brinjal,0.01,13.64509226,False,0.001137091022,23,none,mapped,1,data_poor,23,jmpr
+dimpropyridaz,chilli,0.01,26.58238878,False,0.002215199065,34,none,mapped,1,data_poor,34,jmpr
+dimpropyridaz,cottonseed,0.01,26.50848699,False,0.002209040583,26,none,grouped,1,data_poor,26,jmpr
+dimpropyridaz,cucumber,0.01,6.406510758,False,0.0005338758965,13,none,grouped,1,data_poor,13,jmpr
+dimpropyridaz,tomato,0.01,25.96598978,False,0.002163832482,36,none,mapped,1,data_poor,36,jmpr
+ethylene dichloride,group:food grains,0.01,417.6512075,False,4.640568973,36,none,grouped,1,data_poor,36,ttc
+fenmezoditiaz,rice,0.01,242.6864916,False,0.1011193715,36,none,mapped,1,data_poor,36,jmpr
+flometoquin,cabbage,0.01,8.15565038,False,0.09061833756,14,none,mapped,1,data_poor,14,ttc
+flometoquin,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,data_poor,34,ttc
+fluoxapiprolin,cucumber,0.01,6.406510758,True,0,13,none,grouped,2,data_poor,13,jmpr
+fluoxapiprolin,grape,0.15,3.224565944,True,0,0,codex_commodity,mapped,2,data_poor,0,jmpr
+fluoxapiprolin,potato,0.01,57.24780798,True,0,35,codex_commodity,mapped,1,data_poor,35,jmpr
+fluoxapiprolin,tomato,0.1,25.96598978,True,0,36,codex_commodity,mapped,2,data_poor,36,jmpr
+flupyrimin,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,2,data_poor,36,ttc
+fluroxypyr-meptyl,onion,0.01,34.74989016,False,0.3861098907,36,none,mapped,1,data_poor,36,ttc
+fluroxypyr-meptyl,wheat,0.01,141.8839766,False,1.576488629,33,none,mapped,2,data_poor,33,ttc
+fluthiacet-methyl,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,2,data_poor,18,ttc
+fluxametamide,brinjal,0.01,13.64509226,False,0.1516121362,23,none,mapped,3,data_poor,23,ttc
+fluxametamide,cabbage,0.01,8.15565038,False,0.09061833756,14,none,mapped,1,data_poor,14,ttc
+fluxametamide,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,4,data_poor,34,ttc
+fluxametamide,okra,0.01,9.722848488,False,0.1080316499,11,none,mapped,1,data_poor,11,ttc
+fluxametamide,pigeon pea,0.01,6.3139158,False,0.07015462,2,none,mapped,1,data_poor,2,ttc
+fluxametamide,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,2,data_poor,36,ttc
+haloxyfop-p-methyl,black gram,0.01,2.541700145,False,0.06051667011,0,none,mapped,2,data_poor,0,jmpr
+haloxyfop-p-methyl,cottonseed,0.7,26.50848699,False,44.18081166,26,codex_commodity,grouped,1,data_poor,26,jmpr
+haloxyfop-p-methyl,green gram,0.01,3.488812116,False,0.08306695515,0,none,mapped,1,data_poor,0,jmpr
+haloxyfop-p-methyl,groundnut,0.01,6.154231119,False,0.1465293124,4,none,mapped,1,data_poor,4,jmpr
+haloxyfop-p-methyl,mint,0.1,0,False,0,0,none,no_diet_data,1,data_poor,0,jmpr
+haloxyfop-p-methyl,onion,0.2,34.74989016,False,16.54756674,36,codex_commodity,mapped,1,data_poor,36,jmpr
+inpyrfluxam,rice,0.01,242.6864916,False,0.06741291433,36,codex_commodity,mapped,1,data_poor,36,jmpr
+ipfencarbazone,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+isocycloseram,brinjal,0.3,13.64509226,False,0.3411273065,23,codex_commodity,mapped,1,data_poor,23,jmpr
+isocycloseram,cabbage,4,8.15565038,False,2.718550127,14,codex_commodity,mapped,1,data_poor,14,jmpr
+isocycloseram,chilli,0.6,26.58238878,False,1.329119439,34,codex_commodity,mapped,1,data_poor,34,jmpr
+isocycloseram,cottonseed,0.5,26.50848699,False,1.104520291,26,codex_commodity,grouped,1,data_poor,26,jmpr
+isocycloseram,groundnut,0.01,6.154231119,False,0.005128525933,4,none,mapped,1,data_poor,4,jmpr
+isocycloseram,maize,0.01,0.9664682062,False,0.0008053901719,0,codex_commodity,mapped,1,data_poor,0,jmpr
+isocycloseram,pigeon pea,0.01,6.3139158,False,0.0052615965,2,none,mapped,1,data_poor,2,jmpr
+isocycloseram,rice,0.01,242.6864916,False,0.202238743,36,none,mapped,1,data_poor,36,jmpr
+isocycloseram,soybean,0.15,20.61771211,False,0.2577214013,18,codex_commodity,grouped,1,data_poor,18,jmpr
+kasugamycin,cabbage,0.01,8.15565038,False,0.09061833756,14,none,mapped,1,data_poor,14,ttc
+kasugamycin,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,data_poor,34,ttc
+kasugamycin,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,data_poor,0,ttc
+kasugamycin,pomegranate,0.01,0.215896569,False,0.002398850766,0,none,grouped,1,data_poor,0,ttc
+kasugamycin,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,2,data_poor,35,ttc
+lime sulfur,apple,0.01,7.702284466,False,0.08558093851,12,none,mapped,1,data_poor,12,ttc
+lime sulfur,bean,0.01,1.308266049,False,0.01453628943,0,none,grouped,1,data_poor,0,ttc
+lime sulfur,cherry,0.01,0.215896569,False,0.002398850766,0,none,grouped,1,data_poor,0,ttc
+lime sulfur,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,data_poor,0,ttc
+lime sulfur,peach,0.01,0.215896569,False,0.002398850766,0,none,grouped,1,data_poor,0,ttc
+lime sulfur,pear,0.01,0.1157810115,False,0.001286455684,0,none,mapped,1,data_poor,0,ttc
+lime sulfur,plum,0.01,0.215896569,False,0.002398850766,0,none,grouped,1,data_poor,0,ttc
+meptyldinocap,chilli,0.01,26.58238878,False,0.02215199065,34,none,mapped,1,data_poor,34,jmpr
+meptyldinocap,grape,0.2,3.224565944,False,0.05374276573,0,codex_commodity,mapped,1,data_poor,0,jmpr
+meptyldinocap,mango,0.01,7.809870123,False,0.006508225103,4,none,mapped,1,data_poor,4,jmpr
+meptyldinocap,pea,0.01,4.91067758,False,0.004092231317,6,none,mapped,1,data_poor,6,jmpr
+metamifop,groundnut,0.01,6.154231119,False,0.06838034577,4,none,mapped,1,data_poor,4,ttc
+metamifop,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+metamifop,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,1,data_poor,18,ttc
+metazosulfuron,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+picarbutrazox,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,data_poor,0,ttc
+picarbutrazox,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,data_poor,35,ttc
+picarbutrazox,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,1,data_poor,36,ttc
+polyoxorim-zinc,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,data_poor,34,ttc
+polyoxorim-zinc,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,data_poor,0,ttc
+polyoxorim-zinc,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+propamocarb hydrochloride,onion,2,34.74989016,False,0.289582418,36,codex_commodity,mapped,1,data_poor,36,jmpr
+propamocarb hydrochloride,potato,0.3,57.24780798,False,0.07155975998,35,codex_commodity,mapped,1,data_poor,35,jmpr
+propamocarb hydrochloride,tomato,2,25.96598978,False,0.2163832482,36,codex_commodity,mapped,1,data_poor,36,jmpr
+propineb,cottonseed,0.4,26.50848699,False,2.524617809,26,codex_commodity,grouped,1,data_poor,26,jmpr
+propyrisulfuron,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+pyrazosulfuron-ethyl,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,data_poor,36,ttc
+pyribenzoxim,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+pyriftalid,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+spinosad,brinjal,0.7,13.64509226,False,0.7959637151,23,eu,mapped,1,data_poor,23,jmpr
+spinosad,grape,0.5,3.224565944,False,0.1343569143,0,codex_commodity,mapped,1,data_poor,0,jmpr
+spiropidion,cottonseed,0.01,26.50848699,False,0.02209040583,26,none,grouped,1,data_poor,26,jmpr
+spiropidion,tomato,0.8,25.96598978,False,1.731065986,36,codex_commodity,mapped,1,data_poor,36,jmpr
+streptomycin,apple,0.01,7.702284466,False,0.08558093851,12,none,mapped,2,data_poor,12,ttc
+streptomycin,bean,0.01,1.308266049,False,0.01453628943,0,none,grouped,2,data_poor,0,ttc
+streptomycin,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,data_poor,34,ttc
+streptomycin,cottonseed,0.01,26.50848699,False,0.2945387444,26,none,grouped,1,data_poor,26,ttc
+streptomycin,group:citrus,0.01,7.967085494,False,0.08852317215,16,none,grouped,2,data_poor,16,ttc
+streptomycin,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,2,data_poor,35,ttc
+streptomycin,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,2,data_poor,36,ttc
+streptomycin,tea,0.01,3.194515977,False,0.03549462197,0,none,mapped,2,data_poor,0,ttc
+streptomycin,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,2,data_poor,36,ttc
+tetracycline,apple,0.01,7.702284466,False,0.08558093851,12,none,mapped,2,data_poor,12,ttc
+tetracycline,bean,0.01,1.308266049,False,0.01453628943,0,none,grouped,2,data_poor,0,ttc
+tetracycline,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,data_poor,34,ttc
+tetracycline,cottonseed,0.01,26.50848699,False,0.2945387444,26,none,grouped,1,data_poor,26,ttc
+tetracycline,group:citrus,0.01,7.967085494,False,0.08852317215,16,none,grouped,2,data_poor,16,ttc
+tetracycline,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,2,data_poor,35,ttc
+tetracycline,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,2,data_poor,36,ttc
+tetracycline,tea,0.01,3.194515977,False,0.03549462197,0,none,mapped,2,data_poor,0,ttc
+tetracycline,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,2,data_poor,36,ttc
+tetraniliprole,brinjal,0.4,13.64509226,False,0.004548364086,23,codex_group,mapped,1,data_poor,23,jmpr
+tetraniliprole,cabbage,2,8.15565038,False,0.01359275063,14,codex_commodity,mapped,1,data_poor,14,jmpr
+tetraniliprole,chilli,0.4,26.58238878,False,0.00886079626,34,codex_group,mapped,1,data_poor,34,jmpr
+tetraniliprole,maize,0.015,0.9664682062,False,1.208085258e-05,0,codex_group,mapped,1,data_poor,0,jmpr
+tetraniliprole,okra,0.4,9.722848488,False,0.003240949496,11,codex_group,mapped,1,data_poor,11,jmpr
+tetraniliprole,rice,0.02,242.6864916,False,0.00404477486,36,codex_commodity,mapped,5,data_poor,36,jmpr
+tetraniliprole,soybean,0.2,20.61771211,False,0.003436285351,18,codex_commodity,grouped,1,data_poor,18,jmpr
+tetraniliprole,sugarcane,0.01,225.2821437,False,0.001877351197,36,none,mapped,1,data_poor,36,jmpr
+tetraniliprole,tomato,0.4,25.96598978,False,0.008655329928,36,codex_group,mapped,2,data_poor,36,jmpr
+triacontanol,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,3,data_poor,34,ttc
+triacontanol,cottonseed,0.01,26.50848699,False,0.2945387444,26,none,grouped,3,data_poor,26,ttc
+triacontanol,groundnut,0.01,6.154231119,False,0.06838034577,4,none,mapped,3,data_poor,4,ttc
+triacontanol,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,data_poor,35,ttc
+triacontanol,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,3,data_poor,36,ttc
+triacontanol,tea,0.01,3.194515977,False,0.03549462197,0,none,mapped,1,data_poor,0,ttc
+triacontanol,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,3,data_poor,36,ttc
+triafamone,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,2,data_poor,36,ttc
+trifloxysulfuron-sodium,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,data_poor,36,ttc
+triflumizole,chilli,0.01,26.58238878,False,0.01107599533,34,none,mapped,1,data_poor,34,jmpr
+triticonazole,wheat,0.01,141.8839766,False,1.576488629,33,none,mapped,1,data_poor,33,ttc
+valifenalate,cucumber,0.01,6.406510758,False,0.0005338758965,13,none,grouped,1,data_poor,13,jmpr
+valifenalate,grape,0.3,3.224565944,False,0.00806141486,0,codex_commodity,mapped,1,data_poor,0,jmpr
+valifenalate,potato,0.01,57.24780798,False,0.004770650665,35,none,mapped,1,data_poor,35,jmpr
+valifenalate,tomato,0.4,25.96598978,False,0.08655329928,36,codex_commodity,mapped,1,data_poor,36,jmpr
