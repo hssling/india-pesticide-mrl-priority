@@ -1,0 +1,41 @@
+{
+ "title": "Which missing pesticide residue limits matter most for Indian diets? Hazard, intake and multi-criteria prioritisation of uncovered registered uses - analysis plan, build pipeline and pilot",
+ "upload_type": "software",
+ "version": "0.1.0",
+ "publication_date": "2026-12-10",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "pesticides",
+  "maximum residue limits",
+  "dietary intake",
+  "multi-criteria decision analysis",
+  "TOPSIS",
+  "network analysis",
+  "One Health",
+  "pre-registration",
+  "India"
+ ],
+ "description": "<p>Version 0.1.0: the pre-registered analysis plan (docs/ANALYSIS_PLAN.md v1.0, frozen 10 December 2026) for prioritising the 915 registered pesticide-food uses in India that have no maximum residue limit, covering 226 pesticides and 72 crops. The plan combines hazard classifications, State diets from the Household Consumption Expenditure Survey 2023-24, theoretical maximum (screening) intake against acceptable daily intakes under current law and under Codex or EU limits, network analysis, multi-criteria ranking and a causal diagram.</p><p>Contents: the source register; the build pipeline for consumption, crop-to-diet mapping, hazard and acceptable daily intake data and benchmarks, with tests; aggregate State consumption tables; and one disclosed pilot pesticide (fluxapyroxad). No full-data intake, ranking, network or principal-component result had been computed when this version was deposited. Changes made after code review and before the freeze, including after the first pilot values had been seen, are listed in docs/DEVIATIONS.md.</p><p>Code: MIT licence; derived data: CC BY 4.0. Survey unit-level data, source documents and cached web pages are not redistributed. Data source for consumption: National Sample Survey Office, Ministry of Statistics and Programme Implementation, Government of India, Household Consumption Expenditure Survey 2023-24.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-pesticide-mrl-priority/tree/v0.1.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25044776",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}
