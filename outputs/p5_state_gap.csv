@@ -1,0 +1,37 @@
+domain,n_uncovered_alone,n_all_uses,state_name,cluster,code
+state:01,4,9,Jammu & Kashmir,2.0,01
+state:02,4,8,Himachal Pradesh,2.0,02
+state:03,0,4,Punjab,2.0,03
+state:04,1,5,,,04
+state:05,4,8,Uttarakhand,2.0,05
+state:06,0,4,Haryana,2.0,06
+state:07,0,3,Delhi,2.0,07
+state:08,0,5,Rajasthan,2.0,08
+state:09,4,8,Uttar Pradesh,2.0,09
+state:10,4,9,Bihar,2.0,10
+state:11,4,10,Sikkim,3.0,11
+state:12,6,11,Arunachal Pradesh,3.0,12
+state:13,4,9,Nagaland,3.0,13
+state:14,6,13,Manipur,3.0,14
+state:15,5,10,Mizoram,3.0,15
+state:16,6,12,Tripura,3.0,16
+state:17,4,9,Meghalaya,3.0,17
+state:18,4,9,Assam,3.0,18
+state:19,4,9,West Bengal,3.0,19
+state:20,4,9,Jharkhand,2.0,20
+state:21,6,12,Odisha,3.0,21
+state:22,7,12,Chhattisgarh,3.0,22
+state:23,2,7,Madhya Pradesh,2.0,23
+state:24,2,6,Gujarat,2.0,24
+state:25,5,10,,,25
+state:27,5,9,Maharashtra,2.0,27
+state:28,5,10,Andhra Pradesh,1.0,28
+state:29,5,10,Karnataka,1.0,29
+state:30,5,11,,,30
+state:31,4,8,,,31
+state:32,4,9,Kerala,1.0,32
+state:33,4,10,Tamil Nadu,1.0,33
+state:34,6,11,Puducherry,1.0,34
+state:35,4,10,A & N Islands,3.0,35
+state:36,5,10,Telangana,1.0,36
+state:37,4,9,,,37
