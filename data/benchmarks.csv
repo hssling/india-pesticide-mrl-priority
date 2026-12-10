@@ -1,916 +1,916 @@
-pesticide_key,crop_key,s1_limit,s1_source,eu_loq_flag,codex_def,eu_def,fssai_def,definition_differs
-abamectin,apple,0.01,codex_group,True,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug,,parent,False
-abamectin,tomato,0.05,codex_commodity,False,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug,,parent,False
-acephate,chilli,,none,True,Acephate,,names acephate (expressed as mixture with methamidophos),False
-acephate,cardamom,0.2,codex_group,True,Acephate,,names acephate (expressed as mixture with methamidophos),False
-acetamiprid,tea,,none,True,"Acetamiprid and N-desmethyl-acetamiprid (IM-2-1), expressed as acetamiprid",,parent,True
-acetamiprid,soybean,0.01,codex_commodity,False,"Acetamiprid and N-desmethyl-acetamiprid (IM-2-1), expressed as acetamiprid",,parent,True
-bifenthrin,soybean,0.3,codex_group,False,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False
-acynonapyr,tea,,none,False,,,parent,False
-afidopyropen,brinjal,0.15,codex_group,False,Afidopyropen,,parent,False
-afidopyropen,cottonseed,0.08,codex_commodity,False,Afidopyropen,,parent,False
-afidopyropen,cucumber,0.7,codex_commodity,False,Afidopyropen,,parent,False
-aluminium phosphide,group:food grains,0.1,codex_group,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False
-aluminium phosphide,group:dry fruits,0.01,codex_commodity,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False
-aluminium phosphide,group:nuts,0.01,codex_commodity,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False
-aluminium phosphide,group:spices,0.01,codex_commodity,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False
-aluminium phosphide,group:oil seeds,,none,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False
-aluminium phosphide,rice,0.1,codex_group,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False
-aluminium phosphide,group:processed food,,none,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False
-benzpyrimoxan,rice,,none,False,,,parent,False
-bifenazate,grape,0.7,codex_commodity,True,"Sum of bifenazate and bifenazatediazene (diazenecarboxylic acid, 2-(4-methoxy-[1,1'-biphenyl-3-yl] 1-methylethyl ester), expressed as bifenazate. The residue is fat-soluble",,parent,True
-broflanilide,chilli,,none,False,Broflanilide,,parent,False
-broflanilide,brinjal,,none,False,Broflanilide,,parent,False
-broflanilide,tomato,,none,False,Broflanilide,,parent,False
-broflanilide,soybean,,none,False,Broflanilide,,parent,False
-broflanilide,pigeon pea,,none,False,Broflanilide,,parent,False
-broflanilide,cabbage,2.0,codex_commodity,False,Broflanilide,,parent,False
-broflanilide,okra,,none,False,Broflanilide,,parent,False
-broflanilide,maize,0.001,codex_group,False,Broflanilide,,parent,False
-broflanilide,cottonseed,,none,False,Broflanilide,,parent,False
-broflanilide,pomegranate,,none,False,Broflanilide,,parent,False
-bromadiolone,rice,,none,True,,,parent,False
-bromadiolone,wheat,,none,True,,,parent,False
-bromadiolone,chickpea,,none,True,,,parent,False
-bromadiolone,groundnut,,none,True,,,parent,False
-bromadiolone,sugarcane,,none,True,,,parent,False
-bromadiolone,coconut,,none,True,,,parent,False
-carbofuran,tea,,none,False,,,names carbofuran (3-hydroxy metabolite only),False
-carbosulfan,cumin,,none,True,,,parent,False
-carbosulfan,brinjal,,none,True,,,parent,False
-carbosulfan,cottonseed,0.1,eu,False,,"Carbofuran (sum of carbofuran (including any carbofuran generated from carbosulfan, benfuracarb or furathiocarb) and 3-OH carbofuran expressed as carbofuran) (R)",parent,True
-chlorantraniliprole,green gram,0.3,codex_group,False,Chlorantraniliprole. The residue is fat-soluble,,parent,False
-chlorfenapyr,pigeon pea,,none,True,Chlorfenapyr,,parent,False
-chlorfenapyr,cottonseed,,none,True,Chlorfenapyr,,parent,False
-chlorfenapyr,chickpea,,none,True,Chlorfenapyr,,parent,False
-chlorfenapyr,brinjal,,none,True,Chlorfenapyr,,parent,False
-chlorfenapyr,soybean,0.08,codex_commodity,True,Chlorfenapyr,,parent,False
-chlorfluazuron,soybean,,none,False,,,parent,False
-chlorfluazuron,chilli,,none,False,,,parent,False
-chlorfluazuron,tomato,,none,False,,,parent,False
-chlorpyrifos,sugarcane,,none,True,,,parent,False
-chlorpyrifos,groundnut,,none,True,,,parent,False
-chlorpyrifos,mustard,,none,True,,,parent,False
-clothianidin,okra,0.05,codex_group,True,Clothianidin. The residue is not fat soluble,,names clothianidin (plus metabolites); typo Chlothianidin,True
-clothianidin,grape,0.7,codex_commodity,True,Clothianidin. The residue is not fat soluble,,names clothianidin (plus metabolites); typo Chlothianidin,True
-clothianidin,groundnut,0.02,codex_group,True,Clothianidin. The residue is not fat soluble,,names clothianidin (plus metabolites); typo Chlothianidin,True
-cyantraniliprole,bitter gourd,0.3,codex_group,True,Cyantraniliprole,,parent,False
-cyantraniliprole,ridge gourd,0.3,codex_group,False,Cyantraniliprole,,parent,False
-cyantraniliprole,watermelon,0.3,codex_group,False,Cyantraniliprole,,parent,False
-cyantraniliprole,potato,0.05,codex_commodity,False,Cyantraniliprole,,parent,False
-cyantraniliprole,capsicum,0.5,codex_group,False,Cyantraniliprole,,parent,False
-cyantraniliprole,group:citrus,0.7,codex_commodity,False,Cyantraniliprole,,parent,False
-cyantraniliprole,cucumber,0.3,codex_group,False,Cyantraniliprole,,parent,False
-cyantraniliprole,maize,0.01,codex_commodity,True,Cyantraniliprole,,parent,False
-cyclaniliprole,chickpea,,none,True,Cyclaniliprole,,parent,False
-cyclaniliprole,soybean,,none,True,Cyclaniliprole,,parent,False
-cyclaniliprole,maize,,none,True,Cyclaniliprole,,parent,False
-cyclaniliprole,sugarcane,,none,True,Cyclaniliprole,,parent,False
-cyclaniliprole,rice,,none,True,Cyclaniliprole,,parent,False
-cyclobutrifluram,banana,0.01,codex_commodity,False,Cyclobutrifluram,,parent,False
-cyclobutrifluram,okra,,none,False,Cyclobutrifluram,,parent,False
-cyclobutrifluram,cucumber,,none,False,Cyclobutrifluram,,parent,False
-cyclobutrifluram,tomato,,none,False,Cyclobutrifluram,,parent,False
-cyenopyrafen,apple,,none,False,,,parent,False
-cyenopyrafen,chilli,,none,False,,,parent,False
-cyenopyrafen,brinjal,,none,False,,,parent,False
-dazomet,tomato,0.4,eu,False,,Methylisothiocyanate (resulting from the use of dazomet or metam),parent,True
-deltamethrin,onion,0.05,codex_commodity,False,Sum of deltamethrin and its α-R- and trans– isomers. The residue is fat soluble. Used also as veterinary drug,,parent,True
-diafenthiuron,potato,,none,False,,,parent,False
-diafenthiuron,soybean,,none,False,,,parent,False
-diafenthiuron,watermelon,,none,False,,,parent,False
-diafenthiuron,okra,,none,False,,,parent,False
-diafenthiuron,tomato,,none,False,,,parent,False
-dimethoate,pearl millet,,none,True,Dimethoate and omethoate (measured and reported separately),,parent,True
-dimethoate,cottonseed,,none,True,Dimethoate and omethoate (measured and reported separately),,parent,True
-dimethoate,maize,,none,True,Dimethoate and omethoate (measured and reported separately),,parent,True
-dimethoate,sorghum,,none,True,Dimethoate and omethoate (measured and reported separately),,parent,True
-dimethoate,safflower,,none,True,Dimethoate and omethoate (measured and reported separately),,parent,True
-dimpropyridaz,brinjal,,none,False,,,parent,False
-dimpropyridaz,cottonseed,,none,False,,,parent,False
-dimpropyridaz,cucumber,,none,False,,,parent,False
-dimpropyridaz,tomato,,none,False,,,parent,False
-dimpropyridaz,chilli,,none,False,,,parent,False
-dinotefuran,brinjal,0.5,codex_group,False,Dinotefuran,,parent,False
-emamectin benzoate,cabbage,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-emamectin benzoate,chilli,0.02,codex_group,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-emamectin benzoate,brinjal,0.02,codex_group,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-emamectin benzoate,pigeon pea,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-emamectin benzoate,chickpea,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-emamectin benzoate,grape,0.03,codex_commodity,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-emamectin benzoate,rice,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-emamectin benzoate,soybean,0.001,codex_commodity,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-ethylene dichloride,group:food grains,,none,True,,,parent,False
-carbon tetrachloride,group:food grains,,none,True,,,parent,False
-etoxazole,apple,0.07,codex_group,True,Etoxazole. The residue is fat soluble,,parent,False
-fenmezoditiaz,rice,,none,False,,,parent,False
-fenpyroximate,cottonseed,,none,True,Fenpyroximate,,parent,False
-fenpyroximate,coconut,0.05,codex_group,False,Fenpyroximate,,parent,False
-flocoumafen,rice,,none,False,,,parent,False
-flocoumafen,soybean,,none,False,,,parent,False
-flocoumafen,coconut,,none,False,,,parent,False
-flonicamid,okra,0.4,codex_group,True,Flonicamid,,parent,False
-flonicamid,brinjal,0.4,codex_group,False,Flonicamid,,parent,False
-flonicamid,mango,,none,True,Flonicamid,,parent,False
-flonicamid,tomato,0.4,codex_group,False,Flonicamid,,parent,False
-flonicamid,chilli,0.4,codex_group,True,Flonicamid,,parent,False
-flonicamid,soybean,,none,True,Flonicamid,,parent,False
-flonicamid,potato,0.015,codex_commodity,False,Flonicamid,,parent,False
-flometoquin,cabbage,,none,False,,,parent,False
-flometoquin,chilli,,none,False,,,parent,False
-flubendiamide,groundnut,0.04,codex_group,True,Flubendiamide,,parent,False
-flubendiamide,sugarcane,,none,True,Flubendiamide,,parent,False
-flubendiamide,maize,0.02,codex_commodity,False,Flubendiamide,,parent,False
-flubendiamide,okra,,none,True,Flubendiamide,,parent,False
-flubendiamide,gherkin,0.2,codex_group,False,Flubendiamide,,parent,False
-flubendiamide,cardamom,,none,True,Flubendiamide,,parent,False
-fluensulfone,tomato,0.7,codex_group,False,"Sum of fluensulfone and 3,4,4-trifluorobut-3-ene-1-sulfonic acid (BSA), expressed as fluensulfone equivalents",,parent,True
-fluensulfone,cucumber,0.7,codex_commodity,False,"Sum of fluensulfone and 3,4,4-trifluorobut-3-ene-1-sulfonic acid (BSA), expressed as fluensulfone equivalents",,parent,True
-fluensulfone,okra,0.7,codex_group,False,"Sum of fluensulfone and 3,4,4-trifluorobut-3-ene-1-sulfonic acid (BSA), expressed as fluensulfone equivalents",,parent,True
-fluensulfone,pomegranate,,none,False,"Sum of fluensulfone and 3,4,4-trifluorobut-3-ene-1-sulfonic acid (BSA), expressed as fluensulfone equivalents",,parent,True
-diflovidazin,brinjal,,none,False,,,parent,False
-diflovidazin,tea,,none,False,,,parent,False
-fluopyram,tomato,0.5,codex_group,False,Fluopyram,,names fluopyram (+ metabolites),False
-fluopyram,cucumber,0.5,codex_commodity,False,Fluopyram,,names fluopyram (+ metabolites),False
-flupyradifurone,tea,,none,True,Flupyradifurone,,names flupyradifurone (+ metabolites),False
-flupyrimin,rice,,none,False,,,parent,False
-fluxametamide,brinjal,,none,False,,,parent,False
-fluxametamide,cabbage,,none,False,,,parent,False
-fluxametamide,chilli,,none,False,,,parent,False
-fluxametamide,okra,,none,False,,,parent,False
-fluxametamide,pigeon pea,,none,False,,,parent,False
-fluxametamide,tomato,,none,False,,,parent,False
-hexythiazox,grape,1.0,codex_commodity,False,Hexythiazox,,parent,False
-hexythiazox,brinjal,0.1,codex_commodity,False,Hexythiazox,,parent,False
-hexythiazox,okra,,none,True,Hexythiazox,,parent,False
-imidacloprid,potato,0.5,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-imidacloprid,sorghum,0.05,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-imidacloprid,pearl millet,0.05,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-imidacloprid,maize,0.05,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-imidacloprid,wheat,0.05,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-imidacloprid,pea,5.0,codex_commodity,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-imidacloprid,chickpea,2.0,codex_group,False,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-imidacloprid,black gram,2.0,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-imidacloprid,cumin,,none,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-imidacloprid,mustard,0.05,codex_commodity,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-imidacloprid,tea,50.0,codex_commodity,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-isocycloseram,brinjal,0.3,codex_commodity,False,Isocycloseram,,parent,False
-isocycloseram,cabbage,4.0,codex_commodity,False,Isocycloseram,,parent,False
-isocycloseram,chilli,0.6,codex_commodity,False,Isocycloseram,,parent,False
-isocycloseram,cottonseed,0.5,codex_commodity,False,Isocycloseram,,parent,False
-isocycloseram,pigeon pea,,none,False,Isocycloseram,,parent,False
-isocycloseram,groundnut,,none,False,Isocycloseram,,parent,False
-isocycloseram,soybean,0.15,codex_commodity,False,Isocycloseram,,parent,False
-isocycloseram,rice,,none,False,Isocycloseram,,parent,False
-isocycloseram,maize,0.01,codex_commodity,False,Isocycloseram,,parent,False
-lambda-cyhalothrin,pomegranate,,none,True,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug",,parent,True
-lambda-cyhalothrin,cardamom,2.0,codex_commodity,False,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug",,parent,True
-metaldehyde,group:citrus,,none,True,,,parent,False
-metaldehyde,rice,,none,True,,,parent,False
-metaldehyde,tea,,none,True,,,parent,False
-metaldehyde,group:vegetables,,none,False,,,parent,False
-methoxyfenozide,groundnut,0.03,codex_commodity,False,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False
-methoxyfenozide,sugarcane,0.015,codex_commodity,False,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False
-methyl bromide,group:food grains,,none,False,,,parent,False
-methyl bromide,group:dry fruits,,none,False,,,parent,False
-methyl bromide,group:nuts,,none,False,,,parent,False
-methyl bromide,group:spices,,none,False,,,parent,False
-methyl bromide,group:oil seeds,,none,False,,,parent,False
-nitenpyram,cottonseed,,none,False,,,parent,False
-nitenpyram,rice,,none,False,,,parent,False
-oxydemeton-methyl,groundnut,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,mustard,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,sesame,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,okra,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,onion,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,tomato,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,potato,0.01,codex_commodity,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,apple,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,banana,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,mango,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,peach,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-oxydemeton-methyl,coffee,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True
-phosalone,barley,,none,True,Phosalone (fat-soluble),,parent,False
-phosalone,sorghum,,none,True,Phosalone (fat-soluble),,parent,False
-phosalone,tea,,none,True,Phosalone (fat-soluble),,parent,False
-phosmet,chilli,,none,True,"Phosmet. For phosmet long-term dietary risk assessment for plant commodities: Sum of phosmet plus 6-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phosmet acute dietary risk assessment for plant commodities: Sum of phosmet plus 25-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phthalic acid dietary risk assessment for plant and animal commodities: Phthalic acid. For phthalamic acid dietary risk assessment for plant and animal commodities: Phthalamic acid, expressed as folpet. The residue is not fat-soluble",,parent,True
-phosmet,rice,,none,True,"Phosmet. For phosmet long-term dietary risk assessment for plant commodities: Sum of phosmet plus 6-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phosmet acute dietary risk assessment for plant commodities: Sum of phosmet plus 25-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phthalic acid dietary risk assessment for plant and animal commodities: Phthalic acid. For phthalamic acid dietary risk assessment for plant and animal commodities: Phthalamic acid, expressed as folpet. The residue is not fat-soluble",,parent,True
-phosmet,cottonseed,0.05,codex_commodity,True,"Phosmet. For phosmet long-term dietary risk assessment for plant commodities: Sum of phosmet plus 6-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phosmet acute dietary risk assessment for plant commodities: Sum of phosmet plus 25-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phthalic acid dietary risk assessment for plant and animal commodities: Phthalic acid. For phthalamic acid dietary risk assessment for plant and animal commodities: Phthalamic acid, expressed as folpet. The residue is not fat-soluble",,parent,True
-phosmet,apple,3.0,codex_group,True,"Phosmet. For phosmet long-term dietary risk assessment for plant commodities: Sum of phosmet plus 6-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phosmet acute dietary risk assessment for plant commodities: Sum of phosmet plus 25-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phthalic acid dietary risk assessment for plant and animal commodities: Phthalic acid. For phthalamic acid dietary risk assessment for plant and animal commodities: Phthalamic acid, expressed as folpet. The residue is not fat-soluble",,parent,True
-profenofos,chilli,3.0,codex_commodity,False,Profenofos. The residue is not fat-soluble,,parent,False
-profenofos,onion,,none,True,Profenofos. The residue is not fat-soluble,,parent,False
-pymetrozine,mango,,none,True,,,parent,False
-pyrifluquinazon,cottonseed,,none,False,,,parent,False
-pyridaben,tea,,none,True,,,parent,False
-pyridaben,cottonseed,,none,True,,,parent,False
-pyridaben,chilli,,none,True,,,parent,False
-pyridaben,brinjal,0.15,eu,False,,Pyridaben  (F),parent,False
-pyridaben,apple,0.15,eu,False,,Pyridaben  (F),parent,False
-pyridalyl,maize,,none,True,,,parent,False
-quinalphos,okra,,none,True,,,parent,False
-quinalphos,tomato,,none,True,,,parent,False
-quinalphos,groundnut,,none,True,,,parent,False
-quinalphos,wheat,,none,True,,,parent,False
-quinalphos,black gram,,none,True,,,parent,False
-quinalphos,french bean,,none,True,,,parent,False
-quinalphos,mustard,,none,True,,,parent,False
-quinalphos,sesame,,none,True,,,parent,False
-quinalphos,apple,,none,True,,,parent,False
-quinalphos,banana,,none,True,,,parent,False
-quinalphos,pomegranate,,none,True,,,parent,False
-quinalphos,safflower,,none,True,,,parent,False
-spinetoram,okra,,none,True,Spinetoram,,names spinetoram (+ metabolites),False
-spinetoram,brinjal,0.05,eu,False,Spinetoram,Spinetoram (sum of spinetoram-J and spinetoram-L) (F) (A),names spinetoram (+ metabolites),True
-spinetoram,chickpea,,none,True,Spinetoram,,names spinetoram (+ metabolites),False
-spinetoram,pigeon pea,,none,True,Spinetoram,,names spinetoram (+ metabolites),False
-spinetoram,grape,0.3,codex_commodity,False,Spinetoram,,names spinetoram (+ metabolites),False
-spinetoram,rice,0.02,codex_commodity,True,Spinetoram,,names spinetoram (+ metabolites),False
-spinetoram,tomato,0.06,codex_commodity,False,Spinetoram,,names spinetoram (+ metabolites),False
-spinetoram,mango,0.01,codex_commodity,True,Spinetoram,,names spinetoram (+ metabolites),False
-spinetoram,maize,0.01,codex_commodity,True,Spinetoram,,names spinetoram (+ metabolites),False
-spinosad,brinjal,0.7,eu,False,"Sum of spinosyn A and spinosyn D. The residue is fat-soluble, but the residues in milk should be determined in the whole milk","Spinosad (spinosad, sum of spinosyn A and spinosyn D) (F)",parent,False
-spinosad,grape,0.5,codex_commodity,False,"Sum of spinosyn A and spinosyn D. The residue is fat-soluble, but the residues in milk should be determined in the whole milk",,parent,True
-spirotetramat,grape,2.0,codex_commodity,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True
-spirotetramat,cottonseed,0.4,codex_commodity,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True
-spirotetramat,group:citrus,0.5,codex_commodity,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True
-spirotetramat,cabbage,2.0,codex_commodity,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True
-tebufenpyrad,tea,,none,True,,,parent,False
-tebufenpyrad,tomato,0.8,eu,False,,Tebufenpyrad  (F),parent,False
-tetraniliprole,rice,0.02,codex_commodity,False,Tetraniliprole,,parent,False
-tetraniliprole,soybean,0.2,codex_commodity,False,Tetraniliprole,,parent,False
-tetraniliprole,tomato,0.4,codex_group,False,Tetraniliprole,,parent,False
-tetraniliprole,maize,0.015,codex_group,False,Tetraniliprole,,parent,False
-thiamethoxam,sorghum,0.6,codex_commodity,True,"Thiamethoxam. For estimation of the dietary intake for plant and animal commodities (except poultry): Thiamethoxam and clothianidin (considered separately). For estimation of the dietary intake for poultry: Sum of thiamethoxam, CGA 265307 and MU3, expressed as thiamethoxam; and clothianidin (clothianidin to be considered separately from thiamethoxam). The residue is not fat-soluble",,parent,True
-thiamethoxam,sunflower,0.02,codex_group,True,"Thiamethoxam. For estimation of the dietary intake for plant and animal commodities (except poultry): Thiamethoxam and clothianidin (considered separately). For estimation of the dietary intake for poultry: Sum of thiamethoxam, CGA 265307 and MU3, expressed as thiamethoxam; and clothianidin (clothianidin to be considered separately from thiamethoxam). The residue is not fat-soluble",,parent,True
-thiamethoxam,grape,0.5,codex_group,True,"Thiamethoxam. For estimation of the dietary intake for plant and animal commodities (except poultry): Thiamethoxam and clothianidin (considered separately). For estimation of the dietary intake for poultry: Sum of thiamethoxam, CGA 265307 and MU3, expressed as thiamethoxam; and clothianidin (clothianidin to be considered separately from thiamethoxam). The residue is not fat-soluble",,parent,True
-tolfenpyrad,cottonseed,,none,False,Tolfenpyrad,,parent,False
-tolfenpyrad,cumin,,none,False,Tolfenpyrad,,parent,False
-tolfenpyrad,chilli,0.5,codex_group,False,Tolfenpyrad,,parent,False
-tolfenpyrad,mango,,none,False,Tolfenpyrad,,parent,False
-tolfenpyrad,onion,0.09,codex_group,False,Tolfenpyrad,,parent,False
-tolfenpyrad,pomegranate,,none,False,Tolfenpyrad,,parent,False
-triflumezopyrim,rice,0.2,codex_commodity,False,"Triflumezopyrim. For the estimation of dietary exposure for plant commodities: Sum of triflumezopyrim and 3-(trifluoromethyl)benzoic acid (IN-Y2186), expressed as triflumezopyrim. For the estimation of dietary exposure) for animal commodities: Triflumezopyrim. The residue is not fat soluble",,parent,True
-triflumezopyrim,mango,,none,False,"Triflumezopyrim. For the estimation of dietary exposure for plant commodities: Sum of triflumezopyrim and 3-(trifluoromethyl)benzoic acid (IN-Y2186), expressed as triflumezopyrim. For the estimation of dietary exposure) for animal commodities: Triflumezopyrim. The residue is not fat soluble",,parent,True
-acephate,maize,,none,True,Acephate,,names acephate (expressed as mixture with methamidophos),False
-cypermethrin,maize,0.3,codex_group,False,Cypermethrin (sum of isomers). The residue is fat soluble. Used also as veterinary drug,,names cypermethrin (sum of isomers),False
-acephate,sugarcane,,none,True,Acephate,,names acephate (expressed as mixture with methamidophos),False
-acetamiprid,tomato,0.2,codex_group,False,"Acetamiprid and N-desmethyl-acetamiprid (IM-2-1), expressed as acetamiprid",,parent,True
-acetamiprid,maize,,none,True,"Acetamiprid and N-desmethyl-acetamiprid (IM-2-1), expressed as acetamiprid",,parent,True
-azoxystrobin,okra,3.0,codex_group,False,Azoxystrobin. The residue is fat-soluble,,parent,False
-tebuconazole,okra,,none,True,Tebuconazole. The residue is not fat-soluble,,parent,False
-beta-cyfluthrin,chilli,0.2,codex_group,False,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug,,parent,False
-beta-cyfluthrin,cucumber,,none,False,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug,,parent,False
-beta-cyfluthrin,wheat,,none,False,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug,,parent,False
-beta-cyfluthrin,cashew,,none,False,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug,,parent,False
-imidacloprid,cashew,0.01,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True
-beta-cyfluthrin,tea,,none,False,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug,,parent,False
-bifenthrin,groundnut,0.05,codex_commodity,True,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False
-acephate,okra,,none,True,Acephate,,names acephate (expressed as mixture with methamidophos),False
-cartap hydrochloride,soybean,,none,False,,,parent,False
-fipronil,soybean,0.002,codex_commodity,True,"Sum of fipronil and 5-amino-3-cyano-1-(2,6-dichloro-4-trifluoromethylphenyl)-4- trifluoromethylsulfonylpyrazole (MB46136) expressed in terms of fipronil",,parent,True
-emamectin benzoate,maize,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-fipronil,tomato,0.004,codex_group,True,"Sum of fipronil and 5-amino-3-cyano-1-(2,6-dichloro-4-trifluoromethylphenyl)-4- trifluoromethylsulfonylpyrazole (MB46136) expressed in terms of fipronil",,parent,True
-emamectin benzoate,tomato,0.02,codex_group,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-lambda-cyhalothrin,cabbage,0.3,codex_commodity,False,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug",,parent,True
-lambda-cyhalothrin,black gram,0.05,codex_group,False,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug",,parent,True
-chlorantraniliprole,pomegranate,0.4,codex_commodity,False,Chlorantraniliprole. The residue is fat-soluble,,parent,False
-chlorantraniliprole,grape,1.0,codex_group,False,Chlorantraniliprole. The residue is fat-soluble,,parent,False
-novaluron,maize,,none,True,Novaluron. The residue is fat-soluble,,parent,False
-novaluron,brinjal,0.7,codex_group,True,Novaluron. The residue is fat-soluble,,parent,False
-clothianidin,brinjal,0.05,codex_group,True,Clothianidin. The residue is not fat soluble,,names clothianidin (plus metabolites); typo Chlothianidin,True
-cyantraniliprole,rice,0.01,codex_commodity,True,Cyantraniliprole,,parent,False
-lufenuron,rice,,none,True,Lufenuron. The residue fat soluble,,parent,False
-lufenuron,tomato,0.4,codex_commodity,False,Lufenuron. The residue fat soluble,,parent,False
-lufenuron,maize,0.01,codex_commodity,True,Lufenuron. The residue fat soluble,,parent,False
-quinalphos,brinjal,,none,True,,,parent,False
-bifenthrin,chilli,0.4,codex_group,False,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False
-dinotefuran,chilli,0.5,codex_group,False,Dinotefuran,,parent,False
-emamectin benzoate,cauliflower,0.007,codex_group,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-lufenuron,tea,,none,True,Lufenuron. The residue fat soluble,,parent,False
-lufenuron,brinjal,0.3,eu,False,Lufenuron. The residue fat soluble,Lufenuron (any ratio of constituent isomers) (F),parent,False
-permethrin,maize,2.0,codex_group,True,Permethrin (sum of cis and trans isomers). For plants and animals,,parent,False
-profenofos,maize,,none,True,Profenofos. The residue is not fat-soluble,,parent,False
-emamectin benzoate,green gram,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False
-thiamethoxam,green gram,0.04,codex_group,True,"Thiamethoxam. For estimation of the dietary intake for plant and animal commodities (except poultry): Thiamethoxam and clothianidin (considered separately). For estimation of the dietary intake for poultry: Sum of thiamethoxam, CGA 265307 and MU3, expressed as thiamethoxam; and clothianidin (clothianidin to be considered separately from thiamethoxam). The residue is not fat-soluble",,parent,True
-cypermethrin,chilli,2.0,codex_commodity,True,Cypermethrin (sum of isomers). The residue is fat soluble. Used also as veterinary drug,,names cypermethrin (sum of isomers),False
-ethiprole,rice,3.0,codex_commodity,False,Ethiprole,,parent,False
-abamectin,tea,,none,True,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug,,parent,False
-abamectin,brinjal,0.05,codex_commodity,False,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug,,parent,False
-bifenthrin,tomato,0.3,codex_commodity,False,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False
-fenazaquin,cottonseed,,none,True,For plant commodities for compliance and for dietary risk assessment: Fenazaquin. For compliance and estimation of dietary exposure for animal commodities: Sum of fenazaquin and the metabolite 2-hydroxy-fenazaquin acid expressed as fenazaquin. The residue is fat soluble.,,parent,False
-flubendiamide,cucumber,0.2,codex_group,False,Flubendiamide,,parent,False
-deltamethrin,cucumber,0.2,codex_group,False,Sum of deltamethrin and its α-R- and trans– isomers. The residue is fat soluble. Used also as veterinary drug,,parent,True
-hexaconazole,tomato,,none,True,,,parent,False
-kresoxim-methyl,rice,,none,True,Kresoxim-methyl,,parent,False
-kresoxim-methyl,tomato,0.6,eu,False,Kresoxim-methyl,Kresoxim-methyl  (R),parent,False
-fipronil,groundnut,,none,True,"Sum of fipronil and 5-amino-3-cyano-1-(2,6-dichloro-4-trifluoromethylphenyl)-4- trifluoromethylsulfonylpyrazole (MB46136) expressed in terms of fipronil",,parent,True
-fipronil,okra,,none,True,"Sum of fipronil and 5-amino-3-cyano-1-(2,6-dichloro-4-trifluoromethylphenyl)-4- trifluoromethylsulfonylpyrazole (MB46136) expressed in terms of fipronil",,parent,True
-abamectin,okra,,none,True,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug,,parent,False
-bifenthrin,brinjal,0.4,codex_group,False,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False
-carboxin,wheat,,none,True,,,parent,False
-hexaconazole,wheat,,none,True,,,parent,False
-clothianidin,chilli,0.05,codex_group,True,Clothianidin. The residue is not fat soluble,,names clothianidin (plus metabolites); typo Chlothianidin,True
-lufenuron,soybean,0.01,codex_commodity,True,Lufenuron. The residue fat soluble,,parent,False
-methoxyfenozide,chickpea,0.5,eu,False,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",Methoxyfenozide  (F),parent,False
-methoxyfenozide,chilli,2.0,codex_group,True,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False
-methoxyfenozide,rice,,none,True,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False
-novaluron,pigeon pea,,none,True,Novaluron. The residue is fat-soluble,,parent,False
-novaluron,rice,5.0,codex_commodity,True,Novaluron. The residue is fat-soluble,,parent,False
-novaluron,soybean,,none,True,Novaluron. The residue is fat-soluble,,parent,False
-novaluron,black gram,,none,True,Novaluron. The residue is fat-soluble,,parent,False
-indoxacarb,black gram,0.09,codex_group,True,Sum of indoxacarb and its R enantiomer,,parent,True
-novaluron,groundnut,,none,True,Novaluron. The residue is fat-soluble,,parent,False
-indoxacarb,groundnut,0.02,codex_commodity,True,Sum of indoxacarb and its R enantiomer,,parent,True
-profenofos,sugarcane,,none,True,Profenofos. The residue is not fat-soluble,,parent,False
-cypermethrin,sugarcane,0.2,codex_commodity,False,Cypermethrin (sum of isomers). The residue is fat soluble. Used also as veterinary drug,,names cypermethrin (sum of isomers),False
-profenofos,rice,,none,True,Profenofos. The residue is not fat-soluble,,parent,False
-phenthoate,chilli,,none,False,Phenthoate (fat-soluble),,parent,False
-profenofos,brinjal,,none,True,Profenofos. The residue is not fat-soluble,,parent,False
-fenpyroximate,brinjal,0.3,eu,False,Fenpyroximate,Fenpyroximate  (R) (F) (A),parent,False
-propargite,okra,,none,True,Propargite. This definition applies to both plant and animal commodities. The residue is fat-soluble,,parent,False
-bifenthrin,okra,0.2,eu,False,Bifenthrin (sum of isomers). The residue is fat-soluble,Bifenthrin (sum of isomers) (F),parent,False
-propargite,tomato,2.0,codex_commodity,True,Propargite. This definition applies to both plant and animal commodities. The residue is fat-soluble,,parent,False
-pyraclostrobin,groundnut,0.02,codex_commodity,False,Pyraclostrobin. The residue is fat-soluble,,parent,False
-thiram,groundnut,0.1,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False
-pyriproxyfen,soybean,,none,True,Pyriproxyfen. The residue is fat-soluble,,parent,False
-pyriproxyfen,green gram,,none,True,Pyriproxyfen. The residue is fat-soluble,,parent,False
-bifenthrin,green gram,0.3,codex_group,False,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False
-spinetoram,cabbage,0.3,codex_group,True,Spinetoram,,names spinetoram (+ metabolites),False
-methoxyfenozide,cabbage,7.0,codex_commodity,True,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False
-spinetoram,cauliflower,0.3,codex_group,True,Spinetoram,,names spinetoram (+ metabolites),False
-methoxyfenozide,cauliflower,,none,True,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False
-spinetoram,black gram,,none,True,Spinetoram,,names spinetoram (+ metabolites),False
-methoxyfenozide,black gram,,none,True,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False
-spirotetramat,mango,0.3,codex_commodity,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True
-spiropidion,tomato,0.8,codex_commodity,False,Sum of spiropidion and spiropidion-enol (SYN547305) expressed as spiropidion,,parent,True
-spiropidion,cottonseed,,none,False,Sum of spiropidion and spiropidion-enol (SYN547305) expressed as spiropidion,,parent,True
-tetraniliprole,sugarcane,,none,False,Tetraniliprole,,parent,False
-tetraniliprole,okra,0.4,codex_group,False,Tetraniliprole,,parent,False
-tetraniliprole,cabbage,2.0,codex_commodity,False,Tetraniliprole,,parent,False
-tetraniliprole,chilli,0.4,codex_group,False,Tetraniliprole,,parent,False
-tetraniliprole,brinjal,0.4,codex_group,False,Tetraniliprole,,parent,False
-spirotetramat,tomato,1.0,codex_group,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True
-lambda-cyhalothrin,group:citrus,0.2,codex_commodity,False,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug",,parent,True
-tolfenpyrad,rice,,none,False,Tolfenpyrad,,parent,False
-tolfenpyrad,cauliflower,,none,False,Tolfenpyrad,,parent,False
-tolfenpyrad,brinjal,,none,False,Tolfenpyrad,,parent,False
-amisulbrom,potato,,none,True,,,parent,False
-amisulbrom,grape,0.5,eu,False,,Amisulbrom,parent,False
-azoxystrobin,pomegranate,,none,True,Azoxystrobin. The residue is fat-soluble,,parent,False
-aureofungin,rice,,none,False,,,parent,False
-aureofungin,grape,,none,False,,,parent,False
-aureofungin,group:citrus,,none,False,,,parent,False
-aureofungin,apple,,none,False,,,parent,False
-aureofungin,potato,,none,False,,,parent,False
-bupirimate,apple,0.3,eu,False,,Bupirimate (R) (F) (A),parent,False
-bupirimate,grape,1.5,eu,False,,Bupirimate (R) (F) (A),parent,False
-bupirimate,chilli,,none,True,,,parent,False
-bupirimate,watermelon,0.3,eu,False,,Bupirimate (R) (F) (A),parent,False
-carboxin,barley,,none,True,,,parent,False
-carboxin,cottonseed,,none,True,,,parent,False
-chlorothalonil,apple,,none,True,Chlorothalonil,,parent,False
-chlorothalonil,grape,3.0,codex_commodity,True,Chlorothalonil,,parent,False
-chlorothalonil,chilli,7.0,codex_group,True,Chlorothalonil,,parent,False
-chlorothalonil,cauliflower,5.0,codex_group,True,Chlorothalonil,,parent,False
-chlorothalonil,watermelon,,none,True,Chlorothalonil,,parent,False
-copper oxychloride,grape,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper oxychloride,mango,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper oxychloride,group:citrus,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper oxychloride,chilli,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper oxychloride,betel leaf,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper oxychloride,banana,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper oxychloride,coffee,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper oxychloride,potato,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper oxychloride,tomato,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper oxychloride,coconut,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper oxychloride,cardamom,,none,False,,,names copper oxychloride (as elemental Cu),False
-copper hydroxide,potato,,none,False,,,names copper hydroxide (as elemental Cu),False
-copper hydroxide,grape,,none,False,,,names copper hydroxide (as elemental Cu),False
-copper hydroxide,chilli,,none,False,,,names copper hydroxide (as elemental Cu),False
-copper hydroxide,rice,,none,False,,,names copper hydroxide (as elemental Cu),False
-copper hydroxide,tomato,,none,False,,,names copper hydroxide (as elemental Cu),False
-copper hydroxide,tea,,none,False,,,names copper hydroxide (as elemental Cu),False
-copper hydroxide,cucumber,,none,False,,,names copper hydroxide (as elemental Cu),False
-copper sulfate,tomato,,none,False,,,names copper sulfate (as elemental Cu),False
-copper sulfate,potato,,none,False,,,names copper sulfate (as elemental Cu),False
-copper sulfate,chilli,,none,False,,,names copper sulfate (as elemental Cu),False
-copper sulfate,grape,,none,False,,,names copper sulfate (as elemental Cu),False
-copper sulfate,rice,,none,False,,,names copper sulfate (as elemental Cu),False
-copper sulfate,pomegranate,,none,False,,,names copper sulfate (as elemental Cu),False
-copper sulfate,apple,,none,False,,,names copper sulfate (as elemental Cu),False
-cyflufenamid,chilli,,none,True,,,parent,False
-cyflufenamid,grape,0.2,eu,False,,"Cyflufenamid (sum of cyflufenamid (Z-isomer) and its E-isomer, expressed as cyflufenamid) (R) (A)",parent,False
-cyflufenamid,black gram,,none,True,,,parent,False
-cyclobutrifluram,groundnut,,none,False,Cyclobutrifluram,,parent,False
-cyclobutrifluram,rice,,none,False,Cyclobutrifluram,,parent,False
-difenoconazole,cumin,0.3,eu,False,Difenoconazole,Difenoconazole,parent,False
-difenoconazole,onion,0.1,codex_commodity,False,Difenoconazole,,parent,False
-difenoconazole,groundnut,0.01,codex_commodity,True,Difenoconazole,,parent,False
-ethaboxam,potato,,none,False,,,parent,False
-ethaboxam,grape,,none,False,,,parent,False
-fludioxonil,mango,7.0,codex_commodity,False,Fludioxonil,,parent,False
-fludioxonil,group:citrus,10.0,codex_commodity,False,Fludioxonil,,parent,False
-fludioxonil,apple,5.0,codex_group,False,Fludioxonil,,parent,False
-fluoxapiprolin,grape,0.15,codex_commodity,False,Fluoxapiprolin,,parent,False
-fluoxapiprolin,cucumber,,none,False,Fluoxapiprolin,,parent,False
-fluoxapiprolin,tomato,0.1,codex_commodity,False,Fluoxapiprolin,,parent,False
-fluxapyroxad,sorghum,0.7,codex_commodity,False,Fluxapyroxad,,parent,False
-fluxapyroxad,soybean,0.15,codex_commodity,False,Fluxapyroxad,,parent,False
-fluxapyroxad,cottonseed,0.5,codex_commodity,False,Fluxapyroxad,,parent,False
-flutriafol,rice,4.0,codex_commodity,True,Flutriafol. The residue is fat-soluble,,parent,False
-hexaconazole,coffee,,none,True,,,parent,False
-kasugamycin,cabbage,,none,False,,,parent,False
-kasugamycin,chilli,,none,False,,,parent,False
-kasugamycin,potato,,none,False,,,parent,False
-iprobenfos,chilli,,none,False,,,parent,False
-iprobenfos,tomato,,none,False,,,parent,False
-iprobenfos,potato,,none,False,,,parent,False
-iprobenfos,onion,,none,False,,,parent,False
-iprobenfos,pomegranate,,none,False,,,parent,False
-iprobenfos,grape,,none,False,,,parent,False
-kresoxim-methyl,grape,1.5,codex_commodity,False,Kresoxim-methyl,,parent,False
-kresoxim-methyl,tea,,none,True,Kresoxim-methyl,,parent,False
-kresoxim-methyl,apple,0.15,codex_group,False,Kresoxim-methyl,,parent,False
-lime sulfur,apple,,none,False,,,parent,False
-lime sulfur,cherry,,none,False,,,parent,False
-lime sulfur,grape,,none,False,,,parent,False
-lime sulfur,pear,,none,False,,,parent,False
-lime sulfur,plum,,none,False,,,parent,False
-lime sulfur,bean,,none,False,,,parent,False
-lime sulfur,peach,,none,False,,,parent,False
-mancozeb,tomato,2.0,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names mancozeb,True
-mandipropamid,cucumber,0.2,codex_group,False,Mandipropamid. The residue is not fat-soluble,,parent,False
-mandipropamid,watermelon,0.4,codex_group,False,Mandipropamid. The residue is not fat-soluble,,parent,False
-mandipropamid,bitter gourd,0.2,codex_group,True,Mandipropamid. The residue is not fat-soluble,,parent,False
-meptyldinocap,grape,0.2,codex_commodity,False,"For with the MRL for plant commodities: Dinocap, sum of all isomers. For estimation of dietary intake for plant commodities: Sum of meptyldinocap, and the corresponding phenol 2, 4-DNOP, expressed as parent meptyldinocap.",,parent,False
-meptyldinocap,chilli,,none,True,"For with the MRL for plant commodities: Dinocap, sum of all isomers. For estimation of dietary intake for plant commodities: Sum of meptyldinocap, and the corresponding phenol 2, 4-DNOP, expressed as parent meptyldinocap.",,parent,False
-meptyldinocap,mango,,none,True,"For with the MRL for plant commodities: Dinocap, sum of all isomers. For estimation of dietary intake for plant commodities: Sum of meptyldinocap, and the corresponding phenol 2, 4-DNOP, expressed as parent meptyldinocap.",,parent,False
-meptyldinocap,pea,,none,True,"For with the MRL for plant commodities: Dinocap, sum of all isomers. For estimation of dietary intake for plant commodities: Sum of meptyldinocap, and the corresponding phenol 2, 4-DNOP, expressed as parent meptyldinocap.",,parent,False
-metalaxyl-m,maize,,none,True,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-metalaxyl-m,pearl millet,,none,True,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-metalaxyl-m,sorghum,,none,True,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-metalaxyl-m,sunflower,0.01,codex_commodity,True,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-metalaxyl-m,ginger,,none,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-metalaxyl,sunflower,0.01,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-metalaxyl,mustard,,none,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-metiram,mango,2.0,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False
-metiram,soybean,0.3,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False
-metrafenone,mango,,none,True,Metrafenone. The residue is fat soluble,,parent,False
-metrafenone,apple,1.0,codex_group,False,Metrafenone. The residue is fat soluble,,parent,False
-metrafenone,cucumber,0.5,codex_group,False,Metrafenone. The residue is fat soluble,,parent,False
-metrafenone,chilli,2.0,codex_commodity,True,Metrafenone. The residue is fat soluble,,parent,False
-oxathiapiprolin,potato,0.04,codex_group,True,Oxathiapiprolin,,parent,False
-oxathiapiprolin,grape,0.9,codex_commodity,False,Oxathiapiprolin,,parent,False
-penconazole,green gram,,none,True,Penconazole,,parent,False
-penflufen,potato,,none,True,,,parent,False
-penflufen,rice,,none,True,,,parent,False
-pencycuron,potato,,none,True,,,parent,False
-picarbutrazox,tomato,,none,False,,,parent,False
-picarbutrazox,grape,,none,False,,,parent,False
-picarbutrazox,potato,,none,False,,,parent,False
-polyoxorim-zinc,grape,,none,False,,,parent,False
-polyoxorim-zinc,rice,,none,False,,,parent,False
-polyoxorim-zinc,chilli,,none,False,,,parent,False
-prochloraz,rice,,none,True,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble.",,parent,True
-propiconazole,cottonseed,,none,True,Propiconazole,,parent,False
-propineb,cottonseed,0.4,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False
-pyriofenone,grape,0.8,codex_group,False,Pyriofenone,,parent,False
-pyriofenone,chilli,,none,True,Pyriofenone,,parent,False
-streptomycin,apple,,none,False,,,parent,False
-tetracycline,apple,,none,False,,,parent,False
-streptomycin,bean,,none,False,,,parent,False
-tetracycline,bean,,none,False,,,parent,False
-streptomycin,group:citrus,,none,False,,,parent,False
-tetracycline,group:citrus,,none,False,,,parent,False
-streptomycin,potato,,none,False,,,parent,False
-tetracycline,potato,,none,False,,,parent,False
-streptomycin,tomato,,none,False,,,parent,False
-tetracycline,tomato,,none,False,,,parent,False
-streptomycin,rice,,none,False,,,parent,False
-tetracycline,rice,,none,False,,,parent,False
-streptomycin,tea,,none,False,,,parent,False
-tetracycline,tea,,none,False,,,parent,False
-streptomycin,cottonseed,,none,False,,,parent,False
-tetracycline,cottonseed,,none,False,,,parent,False
-streptomycin,chilli,,none,False,,,parent,False
-tetracycline,chilli,,none,False,,,parent,False
-sulfur,bean,,none,False,,,parent,False
-sulfur,cumin,,none,False,,,parent,False
-sulfur,grape,,none,False,,,parent,False
-sulfur,groundnut,,none,False,,,parent,False
-sulfur,mango,,none,False,,,parent,False
-sulfur,poppy,,none,False,,,parent,False
-sulfur,pea,,none,False,,,parent,False
-sulfur,chilli,,none,False,,,parent,False
-sulfur,apple,,none,False,,,parent,False
-sulfur,cowpea,,none,False,,,parent,False
-sulfur,green gram,,none,False,,,parent,False
-sulfur,black gram,,none,False,,,parent,False
-sulfur,sorghum,,none,False,,,parent,False
-sulfur,okra,,none,False,,,parent,False
-sulfur,group:citrus,,none,False,,,parent,False
-sulfur,cluster bean,,none,False,,,parent,False
-sulfur,wheat,,none,False,,,parent,False
-sulfur,coriander,,none,False,,,parent,False
-tebuconazole,chickpea,0.3,eu,False,Tebuconazole. The residue is not fat-soluble,Tebuconazole  (R),parent,False
-tebuconazole,cumin,0.9,codex_commodity,False,Tebuconazole. The residue is not fat-soluble,,parent,False
-tebuconazole,coffee,0.4,codex_commodity,False,Tebuconazole. The residue is not fat-soluble,,parent,False
-tebuconazole,pomegranate,,none,True,Tebuconazole. The residue is not fat-soluble,,parent,False
-tetraconazole,grape,0.07,eu,False,,Tetraconazole (sum of constituent isomers) (F),parent,False
-tetraconazole,mango,,none,True,,,parent,False
-tetraconazole,tea,,none,True,,,parent,False
-tetraconazole,cucumber,0.15,eu,False,,Tetraconazole (sum of constituent isomers) (F),parent,False
-tetraconazole,cottonseed,,none,True,,,parent,False
-thifluzamide,tomato,,none,False,,,parent,False
-thifluzamide,potato,,none,False,,,parent,False
-thiophanate-methyl,tomato,1.0,eu,False,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",Thiophanate-methyl  (R),parent,False
-thiophanate-methyl,rice,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True
-thiophanate-methyl,cottonseed,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True
-thiophanate-methyl,soybean,0.3,eu,False,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",Thiophanate-methyl  (R),parent,False
-thiophanate-methyl,chilli,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True
-thiophanate-methyl,groundnut,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True
-thiram,cottonseed,0.4,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False
-copper sulfate tribasic,cucumber,,none,False,,,parent,False
-copper sulfate tribasic,chilli,,none,False,,,parent,False
-copper sulfate tribasic,rice,,none,False,,,parent,False
-copper sulfate tribasic,grape,,none,False,,,parent,False
-triflumizole,chilli,,none,True,Residues analyzed as 4-chloro-2-(trifluoromethyl)aniline and expressed as parent triflumizole. The residue is fat soluble,,parent,False
-zineb,onion,0.5,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True
-zineb,tomato,2.0,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True
-zineb,brinjal,,none,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True
-zineb,cucurbits,,none,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True
-zineb,cauliflower,,none,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True
-zineb,cumin,10.0,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True
-ziram,grape,5.0,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False
-ziram,apple,5.0,codex_group,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False
-ziram,tomato,2.0,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False
-zoxamide,grape,5.0,codex_commodity,False,Zoxamide,,parent,False
-boscalid,tomato,3.0,codex_group,False,Boscalid,,parent,False
-boscalid,chilli,3.0,codex_group,False,Boscalid,,parent,False
-azoxystrobin,soybean,0.5,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False
-carbendazim,soybean,0.2,eu,False,,Carbendazim and benomyl (sum of benomyl and carbendazim expressed as carbendazim) (R),"names carbendazim (sum with benomyl, expressed as carbendazim)",False
-azoxystrobin,groundnut,0.2,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False
-azoxystrobin,watermelon,5.0,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False
-chlorothalonil,cucumber,3.0,codex_commodity,True,Chlorothalonil,,parent,False
-azoxystrobin,cauliflower,5.0,codex_group,False,Azoxystrobin. The residue is fat-soluble,,parent,False
-chlorothalonil,tomato,5.0,codex_commodity,True,Chlorothalonil,,parent,False
-cyproconazole,wheat,0.08,codex_group,False,Cyproconazole,,parent,False
-cyproconazole,maize,0.1,eu,False,Cyproconazole,Cyproconazole (F),parent,False
-azoxystrobin,banana,2.0,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False
-cyproconazole,banana,,none,True,Cyproconazole,,parent,False
-azoxystrobin,black gram,0.07,codex_group,False,Azoxystrobin. The residue is fat-soluble,,parent,False
-cyproconazole,black gram,0.02,codex_group,False,Cyproconazole,,parent,False
-azoxystrobin,cottonseed,0.7,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False
-cyproconazole,cottonseed,,none,True,Cyproconazole,,parent,False
-cyproconazole,rice,0.1,eu,False,Cyproconazole,Cyproconazole (F),parent,False
-cyproconazole,groundnut,,none,True,Cyproconazole,,parent,False
-cyproconazole,soybean,0.07,codex_commodity,False,Cyproconazole,,parent,False
-metalaxyl,tomato,0.3,codex_group,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-difenoconazole,cottonseed,0.4,codex_commodity,True,Difenoconazole,,parent,False
-azoxystrobin,turmeric,,none,True,Azoxystrobin. The residue is fat-soluble,,parent,False
-difenoconazole,turmeric,3.0,eu,False,Difenoconazole,Difenoconazole,parent,False
-azoxystrobin,sugarcane,0.05,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False
-difenoconazole,sugarcane,,none,True,Difenoconazole,,parent,False
-difenoconazole,black gram,0.05,codex_group,False,Difenoconazole,,parent,False
-difenoconazole,soybean,0.1,codex_commodity,False,Difenoconazole,,parent,False
-azoxystrobin,coffee,0.03,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False
-difenoconazole,coffee,0.01,codex_commodity,True,Difenoconazole,,parent,False
-difenoconazole,banana,0.1,codex_commodity,False,Difenoconazole,,parent,False
-mancozeb,soybean,0.3,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names mancozeb,True
-cyproconazole,chilli,,none,True,Cyproconazole,,parent,False
-tebuconazole,cucumber,0.2,codex_commodity,False,Tebuconazole. The residue is not fat-soluble,,parent,False
-azoxystrobin,apple,,none,True,Azoxystrobin. The residue is fat-soluble,,parent,False
-tebuconazole,potato,,none,True,Tebuconazole. The residue is not fat-soluble,,parent,False
-prochloraz,chilli,,none,True,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble.",,parent,True
-prochloraz,black gram,,none,True,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble.",,parent,True
-thiophanate-methyl,potato,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True
-thiophanate-methyl,maize,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True
-propiconazole,banana,0.1,codex_commodity,True,Propiconazole,,parent,False
-benalaxyl-m,grape,0.3,codex_commodity,False,Benalaxyl,,parent,False
-benalaxyl,cucumber,,none,False,Benalaxyl,,parent,False
-boscalid,apple,2.0,codex_group,False,Boscalid,,parent,False
-boscalid,onion,5.0,codex_group,False,Boscalid,,parent,False
-captan,cumin,,none,True,Captan. The residue is not fat soluble,,parent,False
-hexaconazole,cumin,,none,True,,,parent,False
-hexaconazole,pomegranate,,none,True,,,parent,False
-mancozeb,cottonseed,0.4,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names mancozeb,True
-carboxin,soybean,,none,True,,,parent,False
-thiram,soybean,0.3,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False
-carboxin,groundnut,,none,True,,,parent,False
-carboxin,pigeon pea,,none,True,,,parent,False
-carboxin,potato,,none,True,,,parent,False
-metalaxyl,potato,0.02,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-copper sulfate,cucumber,,none,False,,,names copper sulfate (as elemental Cu),False
-copper sulfate,group:citrus,,none,False,,,names copper sulfate (as elemental Cu),False
-fluindapyr,rice,,none,False,Fluindapyr,,parent,False
-fluopicolide,cardamom,,none,True,Fluopicolide,,parent,False
-fluopicolide,onion,1.0,codex_commodity,False,Fluopicolide,,parent,False
-propamocarb hydrochloride,onion,2.0,codex_commodity,False,Propamocarb. The residue is not fat-soluble,,parent,False
-fluopicolide,potato,0.03,eu,False,Fluopicolide,Fluopicolide,parent,False
-propamocarb hydrochloride,potato,0.3,codex_commodity,False,Propamocarb. The residue is not fat-soluble,,parent,False
-fluopicolide,tomato,1.0,codex_group,False,Fluopicolide,,parent,False
-propamocarb hydrochloride,tomato,2.0,codex_commodity,False,Propamocarb. The residue is not fat-soluble,,parent,False
-fluopicolide,cucumber,0.5,codex_group,False,Fluopicolide,,parent,False
-fluopyram,chilli,3.0,codex_group,True,Fluopyram,,names fluopyram (+ metabolites),False
-fluopyram,rice,4.0,codex_commodity,False,Fluopyram,,names fluopyram (+ metabolites),False
-fluopyram,apple,0.5,codex_group,False,Fluopyram,,names fluopyram (+ metabolites),False
-fluopyram,onion,0.07,codex_commodity,False,Fluopyram,,names fluopyram (+ metabolites),False
-fluopyram,mango,1.0,codex_commodity,True,Fluopyram,,names fluopyram (+ metabolites),False
-fluopyram,kidney bean,0.15,codex_group,False,Fluopyram,,names fluopyram (+ metabolites),False
-tebuconazole,kidney bean,0.3,eu,False,Tebuconazole. The residue is not fat-soluble,Tebuconazole  (R),parent,False
-fluopyram,pomegranate,,none,True,Fluopyram,,names fluopyram (+ metabolites),False
-trifloxystrobin,onion,,none,True,Trifloxystrobin,,parent,False
-trifloxystrobin,rice,5.0,codex_commodity,False,Trifloxystrobin,,parent,False
-fluopyram,okra,,none,True,Fluopyram,,names fluopyram (+ metabolites),False
-trifloxystrobin,okra,,none,True,Trifloxystrobin,,parent,False
-fluoxapiprolin,potato,0.01,codex_commodity,False,Fluoxapiprolin,,parent,False
-fluxapyroxad,chilli,0.6,codex_group,True,Fluxapyroxad,,parent,False
-fluxapyroxad,pomegranate,,none,True,Fluxapyroxad,,parent,False
-fluxapyroxad,tomato,0.6,codex_group,False,Fluxapyroxad,,parent,False
-fluxapyroxad,cucumber,0.2,codex_group,False,Fluxapyroxad,,parent,False
-difenoconazole,cucumber,0.2,codex_commodity,False,Difenoconazole,,parent,False
-fluxapyroxad,mango,0.6,codex_commodity,False,Fluxapyroxad,,parent,False
-pyraclostrobin,mango,0.6,codex_commodity,False,Pyraclostrobin. The residue is fat-soluble,,parent,False
-fluxapyroxad,onion,0.6,codex_commodity,False,Fluxapyroxad,,parent,False
-fluxapyroxad,groundnut,0.01,codex_commodity,True,Fluxapyroxad,,parent,False
-fluxapyroxad,coffee,0.15,codex_commodity,False,Fluxapyroxad,,parent,False
-fluxapyroxad,maize,0.01,codex_commodity,True,Fluxapyroxad,,parent,False
-fluxapyroxad,wheat,0.3,codex_commodity,False,Fluxapyroxad,,parent,False
-fluxapyroxad,cumin,,none,True,Fluxapyroxad,,parent,False
-fluxapyroxad,banana,3.0,codex_commodity,False,Fluxapyroxad,,parent,False
-hexaconazole,cottonseed,,none,True,,,parent,False
-zineb,cottonseed,0.4,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True
-hexaconazole,maize,,none,True,,,parent,False
-inpyrfluxam,rice,0.01,codex_commodity,False,Inpyrfluxam,,parent,False
-ipconazole,maize,,none,True,,,parent,False
-ipconazole,groundnut,,none,True,,,parent,False
-metalaxyl,groundnut,,none,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-ipconazole,cottonseed,,none,True,,,parent,False
-metalaxyl,cottonseed,,none,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-ipconazole,soybean,,none,True,,,parent,False
-metalaxyl,soybean,,none,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-ipflufenoquin,rice,,none,False,,,parent,False
-iprovalicarb,potato,,none,True,,,parent,False
-iprovalicarb,grape,2.0,eu,False,,Iprovalicarb,parent,False
-iprovalicarb,tomato,0.7,eu,False,,Iprovalicarb,parent,False
-iprovalicarb,pomegranate,,none,True,,,parent,False
-iprovalicarb,cucumber,0.1,eu,False,,Iprovalicarb,parent,False
-copper oxychloride,cucumber,,none,False,,,names copper oxychloride (as elemental Cu),False
-isopyrazam,rice,,none,True,Isopyrazam (sum of syn-isomer and anti-isomer),,parent,False
-kasugamycin,grape,,none,False,,,parent,False
-copper oxychloride,rice,,none,False,,,names copper oxychloride (as elemental Cu),False
-kasugamycin,pomegranate,,none,False,,,parent,False
-copper oxychloride,pomegranate,,none,False,,,names copper oxychloride (as elemental Cu),False
-kresoxim-methyl,groundnut,,none,True,Kresoxim-methyl,,parent,False
-kresoxim-methyl,cumin,,none,True,Kresoxim-methyl,,parent,False
-chlorothalonil,cumin,,none,True,Chlorothalonil,,parent,False
-mefentrifluconazole,groundnut,0.01,codex_commodity,True,Mefentrifluconazole,,parent,False
-mefentrifluconazole,soybean,0.4,codex_commodity,False,Mefentrifluconazole,,parent,False
-mefentrifluconazole,cottonseed,0.2,codex_commodity,False,Mefentrifluconazole,,parent,False
-mefentrifluconazole,tomato,0.7,codex_group,False,Mefentrifluconazole,,parent,False
-mefentrifluconazole,maize,0.01,codex_commodity,True,Mefentrifluconazole,,parent,False
-mefentrifluconazole,chilli,1.5,codex_group,True,Mefentrifluconazole,,parent,False
-mefentrifluconazole,rice,5.0,codex_commodity,False,Mefentrifluconazole,,parent,False
-metalaxyl-m,pomegranate,,none,True,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-metalaxyl-m,group:citrus,5.0,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-chlorothalonil,group:citrus,,none,True,Chlorothalonil,,parent,False
-chlorothalonil,ginger,,none,False,Chlorothalonil,,parent,False
-metalaxyl-m,onion,0.03,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-chlorothalonil,onion,1.5,codex_commodity,True,Chlorothalonil,,parent,False
-metalaxyl,grape,1.5,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-metalaxyl,black pepper,2.0,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False
-metiram,bitter gourd,,none,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False
-pyraclostrobin,bitter gourd,0.5,codex_group,True,Pyraclostrobin. The residue is fat-soluble,,parent,False
-oxathiapiprolin,tomato,0.4,codex_group,False,Oxathiapiprolin,,parent,False
-oxathiapiprolin,cucumber,0.2,codex_group,False,Oxathiapiprolin,,parent,False
-oxathiapiprolin,black pepper,,none,True,Oxathiapiprolin,,parent,False
-oxathiapiprolin,group:citrus,0.05,codex_commodity,False,Oxathiapiprolin,,parent,False
-penflufen,groundnut,,none,True,,,parent,False
-trifloxystrobin,groundnut,0.02,codex_commodity,False,Trifloxystrobin,,parent,False
-penflufen,soybean,,none,True,,,parent,False
-trifloxystrobin,soybean,0.05,codex_commodity,False,Trifloxystrobin,,parent,False
-penflufen,chickpea,,none,True,,,parent,False
-trifloxystrobin,chickpea,0.2,eu,False,Trifloxystrobin,Trifloxystrobin (R) (F),parent,False
-picoxystrobin,potato,,none,True,Picoxystrobin. The residue is fat-soluble,,parent,False
-picoxystrobin,tomato,,none,True,Picoxystrobin. The residue is fat-soluble,,parent,False
-picoxystrobin,onion,,none,True,Picoxystrobin. The residue is fat-soluble,,parent,False
-propiconazole,onion,,none,True,Propiconazole,,parent,False
-picoxystrobin,maize,0.015,codex_commodity,True,Picoxystrobin. The residue is fat-soluble,,parent,False
-propiconazole,maize,0.05,codex_commodity,True,Propiconazole,,parent,False
-picoxystrobin,cottonseed,2.0,codex_commodity,True,Picoxystrobin. The residue is fat-soluble,,parent,False
-prochloraz,groundnut,,none,True,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble.",,parent,True
-prochloraz,chickpea,,none,True,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble.",,parent,True
-tricyclazole,tomato,,none,True,"Tricyclazole. For risk assessment for plant and animal commodities: Sum of tricyclazole and 1,3,4-triazolo[3,4-b][1,3]benzo-thiazol-5-methanol, expressed as tricyclazole. The residue is not fat-soluble",,parent,True
-propiconazole,black gram,,none,True,Propiconazole,,parent,False
-propiconazole,mango,,none,True,Propiconazole,,parent,False
-difenoconazole,mango,0.07,codex_commodity,False,Difenoconazole,,parent,False
-pydiflumetofen,cottonseed,0.6,codex_commodity,False,Pydiflumetofen,,parent,False
-pydiflumetofen,soybean,0.4,codex_group,False,Pydiflumetofen,,parent,False
-pydiflumetofen,wheat,0.4,codex_group,False,Pydiflumetofen,,parent,False
-pydiflumetofen,grape,1.5,codex_group,False,Pydiflumetofen,,parent,False
-pydiflumetofen,chilli,0.5,codex_group,False,Pydiflumetofen,,parent,False
-pydiflumetofen,tomato,0.5,codex_group,False,Pydiflumetofen,,parent,False
-pydiflumetofen,groundnut,0.05,codex_commodity,False,Pydiflumetofen,,parent,False
-epoxiconazole,groundnut,,none,True,,,parent,False
-epoxiconazole,banana,,none,True,,,parent,False
-sedaxane,rice,0.01,codex_group,True,Sedaxane. The residue is fat-soluble,,parent,False
-sedaxane,maize,0.01,codex_group,True,Sedaxane. The residue is fat-soluble,,parent,False
-fludioxonil,maize,0.05,codex_group,True,Fludioxonil,,parent,False
-sedaxane,cottonseed,,none,True,Sedaxane. The residue is fat-soluble,,parent,False
-fludioxonil,cottonseed,0.05,codex_commodity,True,Fludioxonil,,parent,False
-sedaxane,wheat,0.01,codex_group,True,Sedaxane. The residue is fat-soluble,,parent,False
-fludioxonil,wheat,0.05,codex_group,True,Fludioxonil,,parent,False
-sedaxane,potato,0.02,codex_commodity,False,Sedaxane. The residue is fat-soluble,,parent,False
-fludioxonil,potato,5.0,codex_commodity,False,Fludioxonil,,parent,False
-sedaxane,soybean,0.01,codex_group,True,Sedaxane. The residue is fat-soluble,,parent,False
-fludioxonil,soybean,0.2,codex_commodity,False,Fludioxonil,,parent,False
-sedaxane,chickpea,0.01,codex_group,True,Sedaxane. The residue is fat-soluble,,parent,False
-fludioxonil,chickpea,0.3,codex_group,False,Fludioxonil,,parent,False
-sulfur,potato,,none,False,,,parent,False
-sulfur,tomato,,none,False,,,parent,False
-sulfur,rice,,none,False,,,parent,False
-sulfur,soybean,,none,False,,,parent,False
-trifloxystrobin,cumin,50.0,eu,False,Trifloxystrobin,Trifloxystrobin (R) (F),parent,False
-trifloxystrobin,coffee,0.015,codex_commodity,True,Trifloxystrobin,,parent,False
-tebuconazole,brinjal,0.1,codex_commodity,False,Tebuconazole. The residue is not fat-soluble,,parent,False
-trifloxystrobin,brinjal,0.7,codex_commodity,False,Trifloxystrobin,,parent,False
-tebuconazole,pea,0.2,eu,False,Tebuconazole. The residue is not fat-soluble,Tebuconazole  (R),parent,False
-trifloxystrobin,pea,1.5,codex_group,False,Trifloxystrobin,,parent,False
-tebuconazole,tea,,none,True,Tebuconazole. The residue is not fat-soluble,,parent,False
-trifloxystrobin,tea,,none,True,Trifloxystrobin,,parent,False
-trifloxystrobin,potato,0.02,codex_commodity,False,Trifloxystrobin,,parent,False
-thiophanate-methyl,garlic,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True
-pyraclostrobin,garlic,0.15,codex_commodity,False,Pyraclostrobin. The residue is fat-soluble,,parent,False
-thiophanate-methyl,okra,1.0,eu,False,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",Thiophanate-methyl  (R),parent,False
-mepiquat chloride,rice,,none,True,Mepiquat cation,,parent,False
-triticonazole,wheat,,none,True,,,parent,False
-valifenalate,tomato,0.4,codex_commodity,False,Valifenalate,,parent,False
-valifenalate,potato,,none,True,Valifenalate,,parent,False
-valifenalate,grape,0.3,codex_commodity,False,Valifenalate,,parent,False
-valifenalate,cucumber,,none,True,Valifenalate,,parent,False
-beflubutamid,rice,,none,True,,,parent,False
-bixlozone,rice,,none,False,,,parent,False
-clodinafop-propargyl,green gram,,none,False,,,parent,False
-clethodim,soybean,10.0,codex_commodity,False,"Sum of clethodim and its metabolites convertible to dimethyl 3-[2-(ethylsulfonyl)propyl]-pentanedioate (DME) and dimethyl 3-[2-(ethylsulfonyl)propyl]-3-hydroxy-pentanedioate (DME-OH), expressed as clethodim",,parent,True
-clethodim,cottonseed,0.5,codex_commodity,False,"Sum of clethodim and its metabolites convertible to dimethyl 3-[2-(ethylsulfonyl)propyl]-pentanedioate (DME) and dimethyl 3-[2-(ethylsulfonyl)propyl]-3-hydroxy-pentanedioate (DME-OH), expressed as clethodim",,parent,True
-clethodim,onion,0.5,codex_commodity,False,"Sum of clethodim and its metabolites convertible to dimethyl 3-[2-(ethylsulfonyl)propyl]-pentanedioate (DME) and dimethyl 3-[2-(ethylsulfonyl)propyl]-3-hydroxy-pentanedioate (DME-OH), expressed as clethodim",,parent,True
-clomazone,sugarcane,,none,True,,,parent,False
-dicamba,maize,0.01,codex_commodity,False,Dicamba,,parent,False
-dicamba,wheat,2.0,codex_commodity,False,Dicamba,,parent,False
-diclosulam,groundnut,,none,False,,,parent,False
-ethalfluralin,cottonseed,,none,True,,,parent,False
-ethalfluralin,potato,,none,True,,,parent,False
-ethalfluralin,soybean,,none,True,,,parent,False
-ethoxysulfuron,sugarcane,,none,True,,,parent,False
-flazasulfuron,sugarcane,,none,True,,,parent,False
-florpyrauxifen-benzyl,rice,0.3,codex_commodity,False,Florpyrauxifen-benzyl,,parent,False
-flumioxazin,soybean,0.02,codex_commodity,False,Flumioxazin. The residue is not fat soluble,,parent,False
-flumioxazin,wheat,0.4,codex_commodity,False,Flumioxazin. The residue is not fat soluble,,parent,False
-flumioxazin,groundnut,0.02,codex_commodity,False,Flumioxazin. The residue is not fat soluble,,parent,False
-flumioxazin,sugarcane,,none,False,Flumioxazin. The residue is not fat soluble,,parent,False
-flumioxazin,chickpea,0.07,codex_commodity,False,Flumioxazin. The residue is not fat soluble,,parent,False
-fluroxypyr-meptyl,onion,,none,False,,,parent,False
-fluthiacet-methyl,soybean,,none,False,,,parent,False
-glufosinate-ammonium,grape,0.15,codex_commodity,False,"Sum of glufosinate, 3-[hydroxy(methyl)phosphinoyl]propionic acid and N-acetyl-glufosinate, calculated as glufosinate (free acid). The residue is not fat soluble",,parent,True
-glyphosate,grape,0.5,eu,False,"Sum of glyphosate and N-acetylglyphosate, expressed as glyphosate, for other crops: Glyphosate",Glyphosate,parent,False
-haloxyfop-p-methyl,onion,0.2,codex_commodity,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True
-haloxyfop-p-methyl,black gram,,none,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True
-haloxyfop-p-methyl,mint,,none,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True
-haloxyfop-p-methyl,cottonseed,0.7,codex_commodity,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True
-imazethapyr,groundnut,0.1,codex_commodity,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True
-imazethapyr,black gram,,none,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True
-imazethapyr,green gram,,none,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True
-imazethapyr,pigeon pea,,none,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True
-imazethapyr,rice,0.1,codex_commodity,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True
-imazethapyr,wheat,,none,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True
-ipfencarbazone,rice,,none,False,,,parent,False
-metamifop,rice,,none,False,,,parent,False
-metazosulfuron,rice,,none,False,,,parent,False
-mesotrione,maize,0.01,codex_commodity,True,Mesotrione. The residue is not fat soluble,,parent,False
-mesotrione,sugarcane,0.01,codex_commodity,True,Mesotrione. The residue is not fat soluble,,parent,False
-metamitron,sugar beet,,none,True,,,parent,False
-metolachlor,soybean,,none,True,,,parent,False
-metolachlor,cottonseed,,none,True,,,parent,False
-metolachlor,maize,,none,True,,,parent,False
-metribuzin,soybean,,none,True,,,parent,False
-oxadiargyl,cabbage,,none,True,,,parent,False
-paraquat,coffee,,none,False,Paraquat cation,,parent,False
-pendimethalin,soybean,0.05,codex_commodity,True,Pendimethalin. The residue is fat soluble,,parent,False
-pendimethalin,groundnut,,none,True,Pendimethalin. The residue is fat soluble,,parent,False
-pendimethalin,mustard,,none,True,Pendimethalin. The residue is fat soluble,,parent,False
-pendimethalin,cumin,,none,True,Pendimethalin. The residue is fat soluble,,parent,False
-pendimethalin,chickpea,0.15,eu,False,Pendimethalin. The residue is fat soluble,Pendimethalin  (F),parent,False
-propaquizafop,cottonseed,0.1,eu,False,,"Quizalofop (sum of quizalofop, its salts, its esters (including propaquizafop) and its conjugates, expressed as quizalofop (any ratio of constituent isomers))",parent,True
-propaquizafop,groundnut,,none,True,,,parent,False
-propaquizafop,tomato,0.05,eu,False,,"Quizalofop (sum of quizalofop, its salts, its esters (including propaquizafop) and its conjugates, expressed as quizalofop (any ratio of constituent isomers))",parent,True
-propaquizafop,cluster bean,,none,True,,,parent,False
-propaquizafop,chickpea,0.2,eu,False,,"Quizalofop (sum of quizalofop, its salts, its esters (including propaquizafop) and its conjugates, expressed as quizalofop (any ratio of constituent isomers))",parent,True
-propaquizafop,chilli,,none,True,,,parent,False
-propaquizafop,sesame,,none,True,,,parent,False
-pyribenzoxim,rice,,none,False,,,parent,False
-pyroxasulfone,wheat,,none,False,,,parent,False
-pyroxasulfone,maize,,none,False,,,parent,False
-pyroxasulfone,soybean,,none,False,,,parent,False
-pyraflufen-ethyl,cottonseed,,none,True,,,parent,False
-quinclorac,rice,10.0,codex_commodity,False,Quinclorac plus quinclorac conjugates. For the estimation of dietary exposure for plant commodities: Quinclorac plus quinclorac conjugate plus quinclorac methyl ester expressed as quinclorac,,parent,False
-saflufenacil,tea,,none,True,Saflufenacil. The residue is not fat-soluble,,parent,False
-sulfentrazone,sugarcane,,none,False,,,names sulfentrazone (+ metabolites),False
-sulfentrazone,rice,,none,False,,,names sulfentrazone (+ metabolites),False
-tembotrione,sugarcane,,none,True,,,parent,False
-tolpyralate,maize,,none,False,,,parent,False
-triasulfuron,tea,,none,True,,,parent,False
-triafamone,rice,,none,False,,,parent,False
-trifloxysulfuron-sodium,sugarcane,,none,False,,,parent,False
-aclonifen,wheat,,none,True,,,parent,False
-diflufenican,wheat,0.02,eu,False,,Diflufenican  (F),parent,False
-bixlozone,wheat,,none,False,,,parent,False
-clodinafop-propargyl,onion,,none,False,,,parent,False
-pyrazosulfuron-ethyl,sugarcane,,none,False,,,parent,False
-chlorimuron-ethyl,sugarcane,,none,False,,,parent,False
-fluroxypyr-meptyl,wheat,,none,False,,,parent,False
-fomesafen,black gram,,none,True,,,parent,False
-fomesafen,green gram,,none,True,,,parent,False
-propaquizafop,green gram,,none,True,,,parent,False
-metolachlor,grape,,none,True,,,parent,False
-halauxifen-methyl,wheat,,none,True,,,parent,False
-florasulam,wheat,,none,True,,,parent,False
-indaziflam,tea,,none,False,,,parent,False
-indaziflam,grape,,none,False,,,parent,False
-imazamox,soybean,0.01,codex_commodity,True,Imazamox,,parent,False
-imazethapyr,cluster bean,,none,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True
-imazamox,cluster bean,,none,True,Imazamox,,parent,False
-imazamox,pigeon pea,,none,True,Imazamox,,parent,False
-imazapic,rice,0.05,codex_commodity,True,Imazapic. Residue is not fat-soluble,,parent,False
-imazapyr,rice,0.06,codex_commodity,False,Imazapyr. The residue is not fat-soluble,,parent,False
-imazapic,mustard,0.05,codex_commodity,True,Imazapic. Residue is not fat-soluble,,parent,False
-imazapyr,mustard,0.05,codex_commodity,True,Imazapyr. The residue is not fat-soluble,,parent,False
-imazosulfuron,rice,,none,True,,,parent,False
-metamifop,groundnut,,none,False,,,parent,False
-metamifop,soybean,,none,False,,,parent,False
-oxyfluorfen,cottonseed,,none,True,,,parent,False
-clodinafop-propargyl,potato,,none,False,,,parent,False
-clodinafop-propargyl,tomato,,none,False,,,parent,False
-metribuzin,pigeon pea,,none,True,,,parent,False
-pendimethalin,potato,,none,True,Pendimethalin. The residue is fat soluble,,parent,False
-pendimethalin,tomato,0.05,codex_group,True,Pendimethalin. The residue is fat soluble,,parent,False
-propyrisulfuron,rice,,none,False,,,parent,False
-pyriftalid,rice,,none,False,,,parent,False
-pyroxasulfone,sugarcane,,none,False,,,parent,False
-diclosulam,sugarcane,,none,False,,,parent,False
-saflufenacil,maize,0.01,codex_group,True,Saflufenacil. The residue is not fat-soluble,,parent,False
-dimethenamid-p,maize,0.01,codex_commodity,True,Dimethenamid-P and its enantiomer. This definition applies to both plant and animal commodities. The residue definition could apply to residues arising from the use of either dimethenamid-P or dimethanamid,,parent,True
-clodinafop-propargyl,black gram,,none,False,,,parent,False
-haloxyfop-p-methyl,green gram,,none,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True
-haloxyfop-p-methyl,groundnut,,none,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True
-clodinafop-propargyl,groundnut,,none,False,,,parent,False
-topramezone,sugarcane,,none,True,,,parent,False
-ethephon,grape,0.8,codex_commodity,False,Ethephon. For cereal grains and straw (,,parent,False
-ethephon,banana,,none,True,Ethephon. For cereal grains and straw (,,parent,False
-forchlorfenuron,pigeon pea,,none,True,,,parent,False
-gibberellic acid,grapefruit,,none,False,,,parent,False
-gibberellic acid,cherry,,none,False,,,parent,False
-gibberellic acid,grape,,none,False,,,parent,False
-gibberellic acid,brinjal,,none,False,,,parent,False
-gibberellic acid,rice,,none,False,,,parent,False
-gibberellic acid,sugarcane,,none,False,,,parent,False
-gibberellic acid,cottonseed,,none,False,,,parent,False
-gibberellic acid,groundnut,,none,False,,,parent,False
-gibberellic acid,banana,,none,False,,,parent,False
-gibberellic acid,tomato,,none,False,,,parent,False
-gibberellic acid,potato,,none,False,,,parent,False
-gibberellic acid,cabbage,,none,False,,,parent,False
-gibberellic acid,cauliflower,,none,False,,,parent,False
-gibberellic acid,onion,,none,False,,,parent,False
-gibberellic acid,okra,,none,False,,,parent,False
-gibberellic acid,tea,,none,False,,,parent,False
-gibberellic acid,wheat,,none,False,,,parent,False
-gibberellic acid,maize,,none,False,,,parent,False
-gibberellic acid,apple,,none,False,,,parent,False
-cyanamide,apple,,none,True,,,parent,False
-mepiquat chloride,groundnut,,none,True,Mepiquat cation,,parent,False
-mepiquat chloride,chickpea,,none,True,Mepiquat cation,,parent,False
-mepiquat chloride,soybean,,none,True,Mepiquat cation,,parent,False
-mepiquat chloride,brinjal,,none,True,Mepiquat cation,,parent,False
-mepiquat chloride,onion,,none,True,Mepiquat cation,,parent,False
-mepiquat chloride,wheat,3.0,eu,False,Mepiquat cation,"Mepiquat (sum of mepiquat and its salts, expressed as mepiquat chloride)",parent,False
-mepiquat chloride,cumin,,none,True,Mepiquat cation,,parent,False
-mepiquat chloride,okra,,none,True,Mepiquat cation,,parent,False
-nitrobenzene,tomato,,none,False,,,parent,False
-nitrobenzene,rice,,none,False,,,parent,False
-1-methylcyclopropene,apple,,none,True,,,parent,False
-paclobutrazol,pomegranate,,none,True,,,parent,False
-paclobutrazol,apple,0.05,eu,False,,Paclobutrazol (sum of constituent isomers),parent,False
-paclobutrazol,cottonseed,,none,True,,,parent,False
-paclobutrazol,groundnut,,none,True,,,parent,False
-paclobutrazol,pigeon pea,,none,True,,,parent,False
-paclobutrazol,soybean,,none,True,,,parent,False
-triacontanol,cottonseed,,none,False,,,parent,False
-triacontanol,rice,,none,False,,,parent,False
-triacontanol,chilli,,none,False,,,parent,False
-triacontanol,tomato,,none,False,,,parent,False
-triacontanol,groundnut,,none,False,,,parent,False
-triacontanol,potato,,none,False,,,parent,False
-triacontanol,tea,,none,False,,,parent,False
-cyclanilide,cottonseed,,none,True,,,parent,False
-6-benzyladenine,apple,,none,True,,,parent,False
-paclobutrazol,rice,,none,True,,,parent,False
+pesticide_key,crop_key,s1_limit,s1_source,eu_loq_flag,codex_def,eu_def,fssai_def,definition_differs,basis_factor,s1_commodity,paddy_limit
+abamectin,apple,0.01,codex_group,True,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug,,parent,False,1.0,Pome fruits (group),0.01
+abamectin,tomato,0.05,codex_commodity,False,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug,,parent,False,1.0,Tomato,0.05
+acephate,chilli,,none,True,Acephate,,names acephate (expressed as mixture with methamidophos),False,1.0,,
+acephate,cardamom,0.2,codex_group,True,Acephate,,names acephate (expressed as mixture with methamidophos),False,1.0,Spices,0.2
+acetamiprid,tea,,none,True,"Acetamiprid and N-desmethyl-acetamiprid (IM-2-1), expressed as acetamiprid",,parent,True,1.0,,
+acetamiprid,soybean,0.01,codex_commodity,False,"Acetamiprid and N-desmethyl-acetamiprid (IM-2-1), expressed as acetamiprid",,parent,True,1.0,Soya bean (dry),0.01
+bifenthrin,soybean,0.3,codex_group,False,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False,1.0,Pulses (group),0.3
+acynonapyr,tea,,none,False,,,parent,False,1.0,,
+afidopyropen,brinjal,0.15,codex_group,False,Afidopyropen,,parent,False,1.0,Eggplants (subgroup),0.15
+afidopyropen,cottonseed,0.08,codex_commodity,False,Afidopyropen,,parent,False,1.0,Cotton seed,0.08
+afidopyropen,cucumber,0.7,codex_commodity,False,Afidopyropen,,parent,False,1.0,Cucumber,0.7
+aluminium phosphide,group:food grains,0.1,codex_group,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False,1.0,Cereal grains (group),0.1
+aluminium phosphide,group:dry fruits,0.01,codex_commodity,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False,1.0,Dried fruits,0.01
+aluminium phosphide,group:nuts,0.01,codex_commodity,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False,1.0,Tree nuts (group),0.01
+aluminium phosphide,group:spices,0.01,codex_commodity,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False,1.0,Spices,0.01
+aluminium phosphide,group:oil seeds,,none,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False,1.0,,
+aluminium phosphide,rice,0.1,codex_group,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False,1.0,Cereal grains (group),0.1
+aluminium phosphide,group:processed food,,none,False,"All phosphides, expressed as hydrogen phosphide. Good usage practices should ensure that residues are not present at time of consumption.",,parent,False,1.0,,
+benzpyrimoxan,rice,,none,False,,,parent,False,1.0,,
+bifenazate,grape,0.7,codex_commodity,True,"Sum of bifenazate and bifenazatediazene (diazenecarboxylic acid, 2-(4-methoxy-[1,1'-biphenyl-3-yl] 1-methylethyl ester), expressed as bifenazate. The residue is fat-soluble",,parent,True,1.0,Grapes,0.7
+broflanilide,chilli,,none,False,Broflanilide,,parent,False,1.0,,
+broflanilide,brinjal,,none,False,Broflanilide,,parent,False,1.0,,
+broflanilide,tomato,,none,False,Broflanilide,,parent,False,1.0,,
+broflanilide,soybean,,none,False,Broflanilide,,parent,False,1.0,,
+broflanilide,pigeon pea,,none,False,Broflanilide,,parent,False,1.0,,
+broflanilide,cabbage,2.0,codex_commodity,False,Broflanilide,,parent,False,1.0,"Cabbages, head",2.0
+broflanilide,okra,,none,False,Broflanilide,,parent,False,1.0,,
+broflanilide,maize,0.001,codex_group,False,Broflanilide,,parent,False,1.0,Cereal grains (group),0.001
+broflanilide,cottonseed,,none,False,Broflanilide,,parent,False,1.0,,
+broflanilide,pomegranate,,none,False,Broflanilide,,parent,False,1.0,,
+bromadiolone,rice,,none,True,,,parent,False,1.0,,
+bromadiolone,wheat,,none,True,,,parent,False,1.0,,
+bromadiolone,chickpea,,none,True,,,parent,False,1.0,,
+bromadiolone,groundnut,,none,True,,,parent,False,1.0,,
+bromadiolone,sugarcane,,none,True,,,parent,False,1.0,,
+bromadiolone,coconut,,none,True,,,parent,False,1.0,,
+carbofuran,tea,,none,False,,,names carbofuran (3-hydroxy metabolite only),False,1.0,,
+carbosulfan,cumin,,none,True,,,parent,False,1.0,,
+carbosulfan,brinjal,,none,True,,,parent,False,1.0,,
+carbosulfan,cottonseed,0.1,eu,False,,"Carbofuran (sum of carbofuran (including any carbofuran generated from carbosulfan, benfuracarb or furathiocarb) and 3-OH carbofuran expressed as carbofuran) (R)",parent,True,1.0,,0.1
+chlorantraniliprole,green gram,0.3,codex_group,False,Chlorantraniliprole. The residue is fat-soluble,,parent,False,1.0,Dry beans (subgroup),0.3
+chlorfenapyr,pigeon pea,,none,True,Chlorfenapyr,,parent,False,1.0,,
+chlorfenapyr,cottonseed,,none,True,Chlorfenapyr,,parent,False,1.0,,
+chlorfenapyr,chickpea,,none,True,Chlorfenapyr,,parent,False,1.0,,
+chlorfenapyr,brinjal,,none,True,Chlorfenapyr,,parent,False,1.0,,
+chlorfenapyr,soybean,0.08,codex_commodity,True,Chlorfenapyr,,parent,False,1.0,Soya bean (dry),0.08
+chlorfluazuron,soybean,,none,False,,,parent,False,1.0,,
+chlorfluazuron,chilli,,none,False,,,parent,False,1.0,,
+chlorfluazuron,tomato,,none,False,,,parent,False,1.0,,
+chlorpyrifos,sugarcane,,none,True,,,parent,False,1.0,,
+chlorpyrifos,groundnut,,none,True,,,parent,False,1.0,,
+chlorpyrifos,mustard,,none,True,,,parent,False,1.0,,
+clothianidin,okra,0.05,codex_group,True,Clothianidin. The residue is not fat soluble,,names clothianidin (plus metabolites); typo Chlothianidin,True,1.0,"Fruiting vegetables, other than cucurbits (group)",0.05
+clothianidin,grape,0.7,codex_commodity,True,Clothianidin. The residue is not fat soluble,,names clothianidin (plus metabolites); typo Chlothianidin,True,1.0,Grapes,0.7
+clothianidin,groundnut,0.02,codex_group,True,Clothianidin. The residue is not fat soluble,,names clothianidin (plus metabolites); typo Chlothianidin,True,1.0,Oilseeds and oilfruits (group),0.02
+cyantraniliprole,bitter gourd,0.3,codex_group,True,Cyantraniliprole,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.3
+cyantraniliprole,ridge gourd,0.3,codex_group,False,Cyantraniliprole,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.3
+cyantraniliprole,watermelon,0.3,codex_group,False,Cyantraniliprole,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.3
+cyantraniliprole,potato,0.05,codex_commodity,False,Cyantraniliprole,,parent,False,1.0,Potato,0.05
+cyantraniliprole,capsicum,0.5,codex_group,False,Cyantraniliprole,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.5
+cyantraniliprole,group:citrus,0.7,codex_commodity,False,Cyantraniliprole,,parent,False,1.0,Citrus fruits (group),0.7
+cyantraniliprole,cucumber,0.3,codex_group,False,Cyantraniliprole,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.3
+cyantraniliprole,maize,0.01,codex_commodity,True,Cyantraniliprole,,parent,False,1.0,Maize,0.01
+cyclaniliprole,chickpea,,none,True,Cyclaniliprole,,parent,False,1.0,,
+cyclaniliprole,soybean,,none,True,Cyclaniliprole,,parent,False,1.0,,
+cyclaniliprole,maize,,none,True,Cyclaniliprole,,parent,False,1.0,,
+cyclaniliprole,sugarcane,,none,True,Cyclaniliprole,,parent,False,1.0,,
+cyclaniliprole,rice,,none,True,Cyclaniliprole,,parent,False,1.0,,
+cyclobutrifluram,banana,0.01,codex_commodity,False,Cyclobutrifluram,,parent,False,1.0,Banana,0.01
+cyclobutrifluram,okra,,none,False,Cyclobutrifluram,,parent,False,1.0,,
+cyclobutrifluram,cucumber,,none,False,Cyclobutrifluram,,parent,False,1.0,,
+cyclobutrifluram,tomato,,none,False,Cyclobutrifluram,,parent,False,1.0,,
+cyenopyrafen,apple,,none,False,,,parent,False,1.0,,
+cyenopyrafen,chilli,,none,False,,,parent,False,1.0,,
+cyenopyrafen,brinjal,,none,False,,,parent,False,1.0,,
+dazomet,tomato,0.4,eu,False,,Methylisothiocyanate (resulting from the use of dazomet or metam),parent,True,1.0,,0.4
+deltamethrin,onion,0.05,codex_commodity,False,Sum of deltamethrin and its α-R- and trans– isomers. The residue is fat soluble. Used also as veterinary drug,,parent,True,1.0,"Onion, bulb",0.05
+diafenthiuron,potato,,none,False,,,parent,False,1.0,,
+diafenthiuron,soybean,,none,False,,,parent,False,1.0,,
+diafenthiuron,watermelon,,none,False,,,parent,False,1.0,,
+diafenthiuron,okra,,none,False,,,parent,False,1.0,,
+diafenthiuron,tomato,,none,False,,,parent,False,1.0,,
+dimethoate,pearl millet,,none,True,Dimethoate and omethoate (measured and reported separately),,parent,True,1.0,,
+dimethoate,cottonseed,,none,True,Dimethoate and omethoate (measured and reported separately),,parent,True,1.0,,
+dimethoate,maize,,none,True,Dimethoate and omethoate (measured and reported separately),,parent,True,1.0,,
+dimethoate,sorghum,,none,True,Dimethoate and omethoate (measured and reported separately),,parent,True,1.0,,
+dimethoate,safflower,,none,True,Dimethoate and omethoate (measured and reported separately),,parent,True,1.0,,
+dimpropyridaz,brinjal,,none,False,,,parent,False,1.0,,
+dimpropyridaz,cottonseed,,none,False,,,parent,False,1.0,,
+dimpropyridaz,cucumber,,none,False,,,parent,False,1.0,,
+dimpropyridaz,tomato,,none,False,,,parent,False,1.0,,
+dimpropyridaz,chilli,,none,False,,,parent,False,1.0,,
+dinotefuran,brinjal,0.5,codex_group,False,Dinotefuran,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.5
+emamectin benzoate,cabbage,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,,
+emamectin benzoate,chilli,0.02,codex_group,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.02
+emamectin benzoate,brinjal,0.02,codex_group,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.02
+emamectin benzoate,pigeon pea,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,,
+emamectin benzoate,chickpea,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,,
+emamectin benzoate,grape,0.03,codex_commodity,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,Grapes,0.03
+emamectin benzoate,rice,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,,
+emamectin benzoate,soybean,0.001,codex_commodity,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,Soya bean (dry),0.001
+ethylene dichloride,group:food grains,,none,True,,,parent,False,1.0,,
+carbon tetrachloride,group:food grains,,none,True,,,parent,False,1.0,,
+etoxazole,apple,0.07,codex_group,True,Etoxazole. The residue is fat soluble,,parent,False,1.0,Pome fruits (group),0.07
+fenmezoditiaz,rice,,none,False,,,parent,False,1.0,,
+fenpyroximate,cottonseed,,none,True,Fenpyroximate,,parent,False,1.0,,
+fenpyroximate,coconut,0.05,codex_group,False,Fenpyroximate,,parent,False,1.0,Tree nuts (group),0.05
+flocoumafen,rice,,none,False,,,parent,False,1.0,,
+flocoumafen,soybean,,none,False,,,parent,False,1.0,,
+flocoumafen,coconut,,none,False,,,parent,False,1.0,,
+flonicamid,okra,0.4,codex_group,True,Flonicamid,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.4
+flonicamid,brinjal,0.4,codex_group,False,Flonicamid,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.4
+flonicamid,mango,,none,True,Flonicamid,,parent,False,1.0,,
+flonicamid,tomato,0.4,codex_group,False,Flonicamid,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.4
+flonicamid,chilli,0.4,codex_group,True,Flonicamid,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.4
+flonicamid,soybean,,none,True,Flonicamid,,parent,False,1.0,,
+flonicamid,potato,0.015,codex_commodity,False,Flonicamid,,parent,False,1.0,Potato,0.015
+flometoquin,cabbage,,none,False,,,parent,False,1.0,,
+flometoquin,chilli,,none,False,,,parent,False,1.0,,
+flubendiamide,groundnut,0.04,codex_group,True,Flubendiamide,,parent,False,1.0,Oilseeds and oilfruits (group),0.04
+flubendiamide,sugarcane,,none,True,Flubendiamide,,parent,False,1.0,,
+flubendiamide,maize,0.02,codex_commodity,False,Flubendiamide,,parent,False,1.0,Maize,0.02
+flubendiamide,okra,,none,True,Flubendiamide,,parent,False,1.0,,
+flubendiamide,gherkin,0.2,codex_group,False,Flubendiamide,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.2
+flubendiamide,cardamom,,none,True,Flubendiamide,,parent,False,1.0,,
+fluensulfone,tomato,0.7,codex_group,False,"Sum of fluensulfone and 3,4,4-trifluorobut-3-ene-1-sulfonic acid (BSA), expressed as fluensulfone equivalents",,parent,True,1.0,"Fruiting vegetables, other than cucurbits (group)",0.7
+fluensulfone,cucumber,0.7,codex_commodity,False,"Sum of fluensulfone and 3,4,4-trifluorobut-3-ene-1-sulfonic acid (BSA), expressed as fluensulfone equivalents",,parent,True,1.0,Cucumber,0.7
+fluensulfone,okra,0.7,codex_group,False,"Sum of fluensulfone and 3,4,4-trifluorobut-3-ene-1-sulfonic acid (BSA), expressed as fluensulfone equivalents",,parent,True,1.0,"Fruiting vegetables, other than cucurbits (group)",0.7
+fluensulfone,pomegranate,,none,False,"Sum of fluensulfone and 3,4,4-trifluorobut-3-ene-1-sulfonic acid (BSA), expressed as fluensulfone equivalents",,parent,True,1.0,,
+diflovidazin,brinjal,,none,False,,,parent,False,1.0,,
+diflovidazin,tea,,none,False,,,parent,False,1.0,,
+fluopyram,tomato,0.5,codex_group,False,Fluopyram,,names fluopyram (+ metabolites),False,1.0,Tomatoes (subgroup),0.5
+fluopyram,cucumber,0.5,codex_commodity,False,Fluopyram,,names fluopyram (+ metabolites),False,1.0,Cucumber,0.5
+flupyradifurone,tea,,none,True,Flupyradifurone,,names flupyradifurone (+ metabolites),False,1.0,,
+flupyrimin,rice,,none,False,,,parent,False,1.0,,
+fluxametamide,brinjal,,none,False,,,parent,False,1.0,,
+fluxametamide,cabbage,,none,False,,,parent,False,1.0,,
+fluxametamide,chilli,,none,False,,,parent,False,1.0,,
+fluxametamide,okra,,none,False,,,parent,False,1.0,,
+fluxametamide,pigeon pea,,none,False,,,parent,False,1.0,,
+fluxametamide,tomato,,none,False,,,parent,False,1.0,,
+hexythiazox,grape,1.0,codex_commodity,False,Hexythiazox,,parent,False,1.0,Grapes,1.0
+hexythiazox,brinjal,0.1,codex_commodity,False,Hexythiazox,,parent,False,1.0,Eggplant,0.1
+hexythiazox,okra,,none,True,Hexythiazox,,parent,False,1.0,,
+imidacloprid,potato,0.5,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,Root and tuber vegetables (group),0.5
+imidacloprid,sorghum,0.05,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,Cereal grains (group),0.05
+imidacloprid,pearl millet,0.05,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,Cereal grains (group),0.05
+imidacloprid,maize,0.05,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,Cereal grains (group),0.05
+imidacloprid,wheat,0.05,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,Cereal grains (group),0.05
+imidacloprid,pea,5.0,codex_commodity,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,Peas (pods and succulent=immature seeds),5.0
+imidacloprid,chickpea,2.0,codex_group,False,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,Pulses (group),2.0
+imidacloprid,black gram,2.0,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,Pulses (group),2.0
+imidacloprid,cumin,,none,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,,
+imidacloprid,mustard,0.05,codex_commodity,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,Rape seed,0.05
+imidacloprid,tea,50.0,codex_commodity,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,"Tea, green, black (black, fermented and dried)",50.0
+isocycloseram,brinjal,0.3,codex_commodity,False,Isocycloseram,,parent,False,1.0,Eggplant,0.3
+isocycloseram,cabbage,4.0,codex_commodity,False,Isocycloseram,,parent,False,1.0,"Cabbages, head",4.0
+isocycloseram,chilli,0.6,codex_commodity,False,Isocycloseram,,parent,False,1.0,Peppers chili,0.6
+isocycloseram,cottonseed,0.5,codex_commodity,False,Isocycloseram,,parent,False,1.0,Cotton seed,0.5
+isocycloseram,pigeon pea,,none,False,Isocycloseram,,parent,False,1.0,,
+isocycloseram,groundnut,,none,False,Isocycloseram,,parent,False,1.0,,
+isocycloseram,soybean,0.15,codex_commodity,False,Isocycloseram,,parent,False,1.0,Soya bean (dry),0.15
+isocycloseram,rice,,none,False,Isocycloseram,,parent,False,1.0,,
+isocycloseram,maize,0.01,codex_commodity,False,Isocycloseram,,parent,False,1.0,Maize,0.01
+lambda-cyhalothrin,pomegranate,,none,True,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug",,parent,True,1.0,,
+lambda-cyhalothrin,cardamom,2.0,codex_commodity,False,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug",,parent,True,1.0,Cardamom,2.0
+metaldehyde,group:citrus,,none,True,,,parent,False,1.0,,
+metaldehyde,rice,,none,True,,,parent,False,1.0,,
+metaldehyde,tea,,none,True,,,parent,False,1.0,,
+metaldehyde,group:vegetables,,none,False,,,parent,False,1.0,,
+methoxyfenozide,groundnut,0.03,codex_commodity,False,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False,1.0,Peanut,0.03
+methoxyfenozide,sugarcane,0.015,codex_commodity,False,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False,1.0,Sugar cane,0.015
+methyl bromide,group:food grains,,none,False,,,parent,False,1.0,,
+methyl bromide,group:dry fruits,,none,False,,,parent,False,1.0,,
+methyl bromide,group:nuts,,none,False,,,parent,False,1.0,,
+methyl bromide,group:spices,,none,False,,,parent,False,1.0,,
+methyl bromide,group:oil seeds,,none,False,,,parent,False,1.0,,
+nitenpyram,cottonseed,,none,False,,,parent,False,1.0,,
+nitenpyram,rice,,none,False,,,parent,False,1.0,,
+oxydemeton-methyl,groundnut,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+oxydemeton-methyl,mustard,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+oxydemeton-methyl,sesame,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+oxydemeton-methyl,okra,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+oxydemeton-methyl,onion,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+oxydemeton-methyl,tomato,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+oxydemeton-methyl,potato,0.01,codex_commodity,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,Potato,0.01
+oxydemeton-methyl,apple,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+oxydemeton-methyl,banana,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+oxydemeton-methyl,mango,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+oxydemeton-methyl,peach,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+oxydemeton-methyl,coffee,,none,True,"Sum of oxydemeton-methyl, demeton-S-methyl and demeton-S-methylsulphon expressed as oxydemeton-methyl. The residue definition and MRLs are based on the use of oxydemeton-methyl only",,parent,True,1.0,,
+phosalone,barley,,none,True,Phosalone (fat-soluble),,parent,False,1.0,,
+phosalone,sorghum,,none,True,Phosalone (fat-soluble),,parent,False,1.0,,
+phosalone,tea,,none,True,Phosalone (fat-soluble),,parent,False,1.0,,
+phosmet,chilli,,none,True,"Phosmet. For phosmet long-term dietary risk assessment for plant commodities: Sum of phosmet plus 6-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phosmet acute dietary risk assessment for plant commodities: Sum of phosmet plus 25-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phthalic acid dietary risk assessment for plant and animal commodities: Phthalic acid. For phthalamic acid dietary risk assessment for plant and animal commodities: Phthalamic acid, expressed as folpet. The residue is not fat-soluble",,parent,True,1.0,,
+phosmet,rice,,none,True,"Phosmet. For phosmet long-term dietary risk assessment for plant commodities: Sum of phosmet plus 6-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phosmet acute dietary risk assessment for plant commodities: Sum of phosmet plus 25-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phthalic acid dietary risk assessment for plant and animal commodities: Phthalic acid. For phthalamic acid dietary risk assessment for plant and animal commodities: Phthalamic acid, expressed as folpet. The residue is not fat-soluble",,parent,True,1.0,,
+phosmet,cottonseed,0.05,codex_commodity,True,"Phosmet. For phosmet long-term dietary risk assessment for plant commodities: Sum of phosmet plus 6-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phosmet acute dietary risk assessment for plant commodities: Sum of phosmet plus 25-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phthalic acid dietary risk assessment for plant and animal commodities: Phthalic acid. For phthalamic acid dietary risk assessment for plant and animal commodities: Phthalamic acid, expressed as folpet. The residue is not fat-soluble",,parent,True,1.0,Cotton seed,0.05
+phosmet,apple,3.0,codex_group,True,"Phosmet. For phosmet long-term dietary risk assessment for plant commodities: Sum of phosmet plus 6-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phosmet acute dietary risk assessment for plant commodities: Sum of phosmet plus 25-times 2(dimethoxyphosphoryl-sulfanylmethyl)isoindole-1,3-dione (phosmet-oxon), expressed as phosmet. For phthalic acid dietary risk assessment for plant and animal commodities: Phthalic acid. For phthalamic acid dietary risk assessment for plant and animal commodities: Phthalamic acid, expressed as folpet. The residue is not fat-soluble",,parent,True,1.0,Pome fruits (group),3.0
+profenofos,chilli,3.0,codex_commodity,False,Profenofos. The residue is not fat-soluble,,parent,False,1.0,Peppers chili,3.0
+profenofos,onion,,none,True,Profenofos. The residue is not fat-soluble,,parent,False,1.0,,
+pymetrozine,mango,,none,True,,,parent,False,1.0,,
+pyrifluquinazon,cottonseed,,none,False,,,parent,False,1.0,,
+pyridaben,tea,,none,True,,,parent,False,1.0,,
+pyridaben,cottonseed,,none,True,,,parent,False,1.0,,
+pyridaben,chilli,,none,True,,,parent,False,1.0,,
+pyridaben,brinjal,0.15,eu,False,,Pyridaben  (F),parent,False,1.0,,0.15
+pyridaben,apple,0.15,eu,False,,Pyridaben  (F),parent,False,1.0,,0.15
+pyridalyl,maize,,none,True,,,parent,False,1.0,,
+quinalphos,okra,,none,True,,,parent,False,1.0,,
+quinalphos,tomato,,none,True,,,parent,False,1.0,,
+quinalphos,groundnut,,none,True,,,parent,False,1.0,,
+quinalphos,wheat,,none,True,,,parent,False,1.0,,
+quinalphos,black gram,,none,True,,,parent,False,1.0,,
+quinalphos,french bean,,none,True,,,parent,False,1.0,,
+quinalphos,mustard,,none,True,,,parent,False,1.0,,
+quinalphos,sesame,,none,True,,,parent,False,1.0,,
+quinalphos,apple,,none,True,,,parent,False,1.0,,
+quinalphos,banana,,none,True,,,parent,False,1.0,,
+quinalphos,pomegranate,,none,True,,,parent,False,1.0,,
+quinalphos,safflower,,none,True,,,parent,False,1.0,,
+spinetoram,okra,,none,True,Spinetoram,,names spinetoram (+ metabolites),False,1.0,,
+spinetoram,brinjal,0.05,eu,False,Spinetoram,Spinetoram (sum of spinetoram-J and spinetoram-L) (F) (A),names spinetoram (+ metabolites),True,1.0,,0.05
+spinetoram,chickpea,,none,True,Spinetoram,,names spinetoram (+ metabolites),False,1.0,,
+spinetoram,pigeon pea,,none,True,Spinetoram,,names spinetoram (+ metabolites),False,1.0,,
+spinetoram,grape,0.3,codex_commodity,False,Spinetoram,,names spinetoram (+ metabolites),False,1.0,Grapes,0.3
+spinetoram,rice,0.02,codex_commodity,True,Spinetoram,,names spinetoram (+ metabolites),False,0.66,"Rice, husked",0.02
+spinetoram,tomato,0.06,codex_commodity,False,Spinetoram,,names spinetoram (+ metabolites),False,1.0,Tomato,0.06
+spinetoram,mango,0.01,codex_commodity,True,Spinetoram,,names spinetoram (+ metabolites),False,1.0,Mango,0.01
+spinetoram,maize,0.01,codex_commodity,True,Spinetoram,,names spinetoram (+ metabolites),False,1.0,Maize,0.01
+spinosad,brinjal,0.7,eu,False,"Sum of spinosyn A and spinosyn D. The residue is fat-soluble, but the residues in milk should be determined in the whole milk","Spinosad (spinosad, sum of spinosyn A and spinosyn D) (F)",parent,False,1.0,,0.7
+spinosad,grape,0.5,codex_commodity,False,"Sum of spinosyn A and spinosyn D. The residue is fat-soluble, but the residues in milk should be determined in the whole milk",,parent,True,1.0,Grapes,0.5
+spirotetramat,grape,2.0,codex_commodity,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True,1.0,Grapes,2.0
+spirotetramat,cottonseed,0.4,codex_commodity,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True,1.0,Cotton seed,0.4
+spirotetramat,group:citrus,0.5,codex_commodity,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True,1.0,Citrus fruits (group),0.5
+spirotetramat,cabbage,2.0,codex_commodity,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True,1.0,"Cabbages, head",2.0
+tebufenpyrad,tea,,none,True,,,parent,False,1.0,,
+tebufenpyrad,tomato,0.8,eu,False,,Tebufenpyrad  (F),parent,False,1.0,,0.8
+tetraniliprole,rice,0.02,codex_commodity,False,Tetraniliprole,,parent,False,0.66,"Rice, polished",0.02
+tetraniliprole,soybean,0.2,codex_commodity,False,Tetraniliprole,,parent,False,1.0,Soya bean (dry),0.2
+tetraniliprole,tomato,0.4,codex_group,False,Tetraniliprole,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.4
+tetraniliprole,maize,0.015,codex_group,False,Tetraniliprole,,parent,False,1.0,Maize cereals (subgroup),0.015
+thiamethoxam,sorghum,0.6,codex_commodity,True,"Thiamethoxam. For estimation of the dietary intake for plant and animal commodities (except poultry): Thiamethoxam and clothianidin (considered separately). For estimation of the dietary intake for poultry: Sum of thiamethoxam, CGA 265307 and MU3, expressed as thiamethoxam; and clothianidin (clothianidin to be considered separately from thiamethoxam). The residue is not fat-soluble",,parent,True,1.0,Sorghum grain,0.6
+thiamethoxam,sunflower,0.02,codex_group,True,"Thiamethoxam. For estimation of the dietary intake for plant and animal commodities (except poultry): Thiamethoxam and clothianidin (considered separately). For estimation of the dietary intake for poultry: Sum of thiamethoxam, CGA 265307 and MU3, expressed as thiamethoxam; and clothianidin (clothianidin to be considered separately from thiamethoxam). The residue is not fat-soluble",,parent,True,1.0,Oilseeds and oilfruits (group),0.02
+thiamethoxam,grape,0.5,codex_group,True,"Thiamethoxam. For estimation of the dietary intake for plant and animal commodities (except poultry): Thiamethoxam and clothianidin (considered separately). For estimation of the dietary intake for poultry: Sum of thiamethoxam, CGA 265307 and MU3, expressed as thiamethoxam; and clothianidin (clothianidin to be considered separately from thiamethoxam). The residue is not fat-soluble",,parent,True,1.0,Berries and other small fruits,0.5
+tolfenpyrad,cottonseed,,none,False,Tolfenpyrad,,parent,False,1.0,,
+tolfenpyrad,cumin,,none,False,Tolfenpyrad,,parent,False,1.0,,
+tolfenpyrad,chilli,0.5,codex_group,False,Tolfenpyrad,,parent,False,1.0,Peppers (subgroup),0.5
+tolfenpyrad,mango,,none,False,Tolfenpyrad,,parent,False,1.0,,
+tolfenpyrad,onion,0.09,codex_group,False,Tolfenpyrad,,parent,False,1.0,Bulb onions (subgroup),0.09
+tolfenpyrad,pomegranate,,none,False,Tolfenpyrad,,parent,False,1.0,,
+triflumezopyrim,rice,0.01,codex_commodity,False,"Triflumezopyrim. For the estimation of dietary exposure for plant commodities: Sum of triflumezopyrim and 3-(trifluoromethyl)benzoic acid (IN-Y2186), expressed as triflumezopyrim. For the estimation of dietary exposure) for animal commodities: Triflumezopyrim. The residue is not fat soluble",,parent,True,0.66,"Rice, polished",0.2
+triflumezopyrim,mango,,none,False,"Triflumezopyrim. For the estimation of dietary exposure for plant commodities: Sum of triflumezopyrim and 3-(trifluoromethyl)benzoic acid (IN-Y2186), expressed as triflumezopyrim. For the estimation of dietary exposure) for animal commodities: Triflumezopyrim. The residue is not fat soluble",,parent,True,1.0,,
+acephate,maize,,none,True,Acephate,,names acephate (expressed as mixture with methamidophos),False,1.0,,
+cypermethrin,maize,0.3,codex_group,False,Cypermethrin (sum of isomers). The residue is fat soluble. Used also as veterinary drug,,names cypermethrin (sum of isomers),False,1.0,Cereal grains (group),0.3
+acephate,sugarcane,,none,True,Acephate,,names acephate (expressed as mixture with methamidophos),False,1.0,,
+acetamiprid,tomato,0.2,codex_group,False,"Acetamiprid and N-desmethyl-acetamiprid (IM-2-1), expressed as acetamiprid",,parent,True,1.0,"Fruiting vegetables, other than cucurbits (group)",0.2
+acetamiprid,maize,,none,True,"Acetamiprid and N-desmethyl-acetamiprid (IM-2-1), expressed as acetamiprid",,parent,True,1.0,,
+azoxystrobin,okra,3.0,codex_group,False,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",3.0
+tebuconazole,okra,,none,True,Tebuconazole. The residue is not fat-soluble,,parent,False,1.0,,
+beta-cyfluthrin,chilli,0.2,codex_group,False,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug,,parent,False,1.0,Peppers (subgroup),0.2
+beta-cyfluthrin,cucumber,,none,False,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug,,parent,False,1.0,,
+beta-cyfluthrin,wheat,,none,False,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug,,parent,False,1.0,,
+beta-cyfluthrin,cashew,,none,False,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug,,parent,False,1.0,,
+imidacloprid,cashew,0.01,codex_group,True,"Sum of imidacloprid and its metabolites containing the 6-chloropyridinyl moiety, expressed as imidacloprid. The residue is not fat soluble",,parent,True,1.0,Tree nuts (group),0.01
+beta-cyfluthrin,tea,,none,False,Cyfluthrin (sum of isomers). The residue is fat-soluble. Used also as veterinary drug,,parent,False,1.0,,
+bifenthrin,groundnut,0.05,codex_commodity,True,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False,1.0,Peanut,0.05
+acephate,okra,,none,True,Acephate,,names acephate (expressed as mixture with methamidophos),False,1.0,,
+cartap hydrochloride,soybean,,none,False,,,parent,False,1.0,,
+fipronil,soybean,0.002,codex_commodity,True,"Sum of fipronil and 5-amino-3-cyano-1-(2,6-dichloro-4-trifluoromethylphenyl)-4- trifluoromethylsulfonylpyrazole (MB46136) expressed in terms of fipronil",,parent,True,1.0,Soya bean (dry),0.002
+emamectin benzoate,maize,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,,
+fipronil,tomato,0.004,codex_group,True,"Sum of fipronil and 5-amino-3-cyano-1-(2,6-dichloro-4-trifluoromethylphenyl)-4- trifluoromethylsulfonylpyrazole (MB46136) expressed in terms of fipronil",,parent,True,1.0,Tomatoes (subgroup),0.004
+emamectin benzoate,tomato,0.02,codex_group,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.02
+lambda-cyhalothrin,cabbage,0.3,codex_commodity,False,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug",,parent,True,1.0,"Cabbages, head",0.3
+lambda-cyhalothrin,black gram,0.05,codex_group,False,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug",,parent,True,1.0,Pulses (group),0.05
+chlorantraniliprole,pomegranate,0.4,codex_commodity,False,Chlorantraniliprole. The residue is fat-soluble,,parent,False,1.0,Pomegranate,0.4
+chlorantraniliprole,grape,1.0,codex_group,False,Chlorantraniliprole. The residue is fat-soluble,,parent,False,1.0,Berries and other small fruits,1.0
+novaluron,maize,,none,True,Novaluron. The residue is fat-soluble,,parent,False,1.0,,
+novaluron,brinjal,0.7,codex_group,True,Novaluron. The residue is fat-soluble,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.7
+clothianidin,brinjal,0.05,codex_group,True,Clothianidin. The residue is not fat soluble,,names clothianidin (plus metabolites); typo Chlothianidin,True,1.0,"Fruiting vegetables, other than cucurbits (group)",0.05
+cyantraniliprole,rice,0.01,codex_commodity,True,Cyantraniliprole,,parent,False,0.66,"Rice, polished",0.01
+lufenuron,rice,,none,True,Lufenuron. The residue fat soluble,,parent,False,1.0,,
+lufenuron,tomato,0.4,codex_commodity,False,Lufenuron. The residue fat soluble,,parent,False,1.0,Tomato,0.4
+lufenuron,maize,0.01,codex_commodity,True,Lufenuron. The residue fat soluble,,parent,False,1.0,Maize,0.01
+quinalphos,brinjal,,none,True,,,parent,False,1.0,,
+bifenthrin,chilli,0.4,codex_group,False,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False,1.0,Peppers (subgroup),0.4
+dinotefuran,chilli,0.5,codex_group,False,Dinotefuran,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.5
+emamectin benzoate,cauliflower,0.007,codex_group,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,Flowerhead brassicas (subgroup),0.007
+lufenuron,tea,,none,True,Lufenuron. The residue fat soluble,,parent,False,1.0,,
+lufenuron,brinjal,0.3,eu,False,Lufenuron. The residue fat soluble,Lufenuron (any ratio of constituent isomers) (F),parent,False,1.0,,0.3
+permethrin,maize,2.0,codex_group,True,Permethrin (sum of cis and trans isomers). For plants and animals,,parent,False,1.0,Cereal grains (group),2.0
+profenofos,maize,,none,True,Profenofos. The residue is not fat-soluble,,parent,False,1.0,,
+emamectin benzoate,green gram,,none,False,Emamectin B1a benzoate. The residue is not fat soluble. Used also as veterinary drug,,parent,False,1.0,,
+thiamethoxam,green gram,0.04,codex_group,True,"Thiamethoxam. For estimation of the dietary intake for plant and animal commodities (except poultry): Thiamethoxam and clothianidin (considered separately). For estimation of the dietary intake for poultry: Sum of thiamethoxam, CGA 265307 and MU3, expressed as thiamethoxam; and clothianidin (clothianidin to be considered separately from thiamethoxam). The residue is not fat-soluble",,parent,True,1.0,Pulses (group),0.04
+cypermethrin,chilli,2.0,codex_commodity,True,Cypermethrin (sum of isomers). The residue is fat soluble. Used also as veterinary drug,,names cypermethrin (sum of isomers),False,1.0,Peppers chili,2.0
+ethiprole,rice,0.4,codex_commodity,False,Ethiprole,,parent,False,0.66,"Rice, polished",3.0
+abamectin,tea,,none,True,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug,,parent,False,1.0,,
+abamectin,brinjal,0.05,codex_commodity,False,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug,,parent,False,1.0,Eggplant,0.05
+bifenthrin,tomato,0.3,codex_commodity,False,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False,1.0,Tomato,0.3
+fenazaquin,cottonseed,,none,True,For plant commodities for compliance and for dietary risk assessment: Fenazaquin. For compliance and estimation of dietary exposure for animal commodities: Sum of fenazaquin and the metabolite 2-hydroxy-fenazaquin acid expressed as fenazaquin. The residue is fat soluble.,,parent,False,1.0,,
+flubendiamide,cucumber,0.2,codex_group,False,Flubendiamide,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.2
+deltamethrin,cucumber,0.2,codex_group,False,Sum of deltamethrin and its α-R- and trans– isomers. The residue is fat soluble. Used also as veterinary drug,,parent,True,1.0,"Fruiting vegetables, cucurbits (group)",0.2
+hexaconazole,tomato,,none,True,,,parent,False,1.0,,
+kresoxim-methyl,rice,,none,True,Kresoxim-methyl,,parent,False,1.0,,
+kresoxim-methyl,tomato,0.6,eu,False,Kresoxim-methyl,Kresoxim-methyl  (R),parent,False,1.0,,0.6
+fipronil,groundnut,,none,True,"Sum of fipronil and 5-amino-3-cyano-1-(2,6-dichloro-4-trifluoromethylphenyl)-4- trifluoromethylsulfonylpyrazole (MB46136) expressed in terms of fipronil",,parent,True,1.0,,
+fipronil,okra,,none,True,"Sum of fipronil and 5-amino-3-cyano-1-(2,6-dichloro-4-trifluoromethylphenyl)-4- trifluoromethylsulfonylpyrazole (MB46136) expressed in terms of fipronil",,parent,True,1.0,,
+abamectin,okra,,none,True,Avermectin B1a. The residue is fat-soluble. Used also as veterinary drug,,parent,False,1.0,,
+bifenthrin,brinjal,0.4,codex_group,False,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False,1.0,Eggplants (subgroup),0.4
+carboxin,wheat,,none,True,,,parent,False,1.0,,
+hexaconazole,wheat,,none,True,,,parent,False,1.0,,
+clothianidin,chilli,0.05,codex_group,True,Clothianidin. The residue is not fat soluble,,names clothianidin (plus metabolites); typo Chlothianidin,True,1.0,"Fruiting vegetables, other than cucurbits (group)",0.05
+lufenuron,soybean,0.01,codex_commodity,True,Lufenuron. The residue fat soluble,,parent,False,1.0,Soya bean (dry),0.01
+methoxyfenozide,chickpea,0.5,eu,False,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",Methoxyfenozide  (F),parent,False,1.0,,0.5
+methoxyfenozide,chilli,2.0,codex_group,True,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False,1.0,Peppers (subgroup),2.0
+methoxyfenozide,rice,,none,True,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False,1.0,,
+novaluron,pigeon pea,,none,True,Novaluron. The residue is fat-soluble,,parent,False,1.0,,
+novaluron,rice,0.15,codex_commodity,True,Novaluron. The residue is fat-soluble,,parent,False,0.66,"Rice, polished",5.0
+novaluron,soybean,,none,True,Novaluron. The residue is fat-soluble,,parent,False,1.0,,
+novaluron,black gram,,none,True,Novaluron. The residue is fat-soluble,,parent,False,1.0,,
+indoxacarb,black gram,0.09,codex_group,True,Sum of indoxacarb and its R enantiomer,,parent,True,1.0,Dry beans (subgroup),0.09
+novaluron,groundnut,,none,True,Novaluron. The residue is fat-soluble,,parent,False,1.0,,
+indoxacarb,groundnut,0.02,codex_commodity,True,Sum of indoxacarb and its R enantiomer,,parent,True,1.0,Peanut,0.02
+profenofos,sugarcane,,none,True,Profenofos. The residue is not fat-soluble,,parent,False,1.0,,
+cypermethrin,sugarcane,0.2,codex_commodity,False,Cypermethrin (sum of isomers). The residue is fat soluble. Used also as veterinary drug,,names cypermethrin (sum of isomers),False,1.0,Sugar cane,0.2
+profenofos,rice,,none,True,Profenofos. The residue is not fat-soluble,,parent,False,1.0,,
+phenthoate,chilli,,none,False,Phenthoate (fat-soluble),,parent,False,1.0,,
+profenofos,brinjal,,none,True,Profenofos. The residue is not fat-soluble,,parent,False,1.0,,
+fenpyroximate,brinjal,0.3,eu,False,Fenpyroximate,Fenpyroximate  (R) (F) (A),parent,False,1.0,,0.3
+propargite,okra,,none,True,Propargite. This definition applies to both plant and animal commodities. The residue is fat-soluble,,parent,False,1.0,,
+bifenthrin,okra,0.2,eu,False,Bifenthrin (sum of isomers). The residue is fat-soluble,Bifenthrin (sum of isomers) (F),parent,False,1.0,,0.2
+propargite,tomato,2.0,codex_commodity,True,Propargite. This definition applies to both plant and animal commodities. The residue is fat-soluble,,parent,False,1.0,Tomato,2.0
+pyraclostrobin,groundnut,0.02,codex_commodity,False,Pyraclostrobin. The residue is fat-soluble,,parent,False,1.0,"Peanut, whole",0.02
+thiram,groundnut,0.1,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False,1.0,Peanut,0.1
+pyriproxyfen,soybean,,none,True,Pyriproxyfen. The residue is fat-soluble,,parent,False,1.0,,
+pyriproxyfen,green gram,,none,True,Pyriproxyfen. The residue is fat-soluble,,parent,False,1.0,,
+bifenthrin,green gram,0.3,codex_group,False,Bifenthrin (sum of isomers). The residue is fat-soluble,,parent,False,1.0,Pulses (group),0.3
+spinetoram,cabbage,0.3,codex_group,True,Spinetoram,,names spinetoram (+ metabolites),False,1.0,Brassica vegetables (except Brassica leafy vegetables) (group),0.3
+methoxyfenozide,cabbage,7.0,codex_commodity,True,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False,1.0,"Cabbages, head",7.0
+spinetoram,cauliflower,0.3,codex_group,True,Spinetoram,,names spinetoram (+ metabolites),False,1.0,Brassica vegetables (except Brassica leafy vegetables) (group),0.3
+methoxyfenozide,cauliflower,,none,True,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False,1.0,,
+spinetoram,black gram,,none,True,Spinetoram,,names spinetoram (+ metabolites),False,1.0,,
+methoxyfenozide,black gram,,none,True,"Methoxyfenozide. The residue is fat-soluble in its distribution between meat muscle and fat, but not in its distribution in milk",,parent,False,1.0,,
+spirotetramat,mango,0.3,codex_commodity,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True,1.0,Mango,0.3
+spiropidion,tomato,0.8,codex_commodity,False,Sum of spiropidion and spiropidion-enol (SYN547305) expressed as spiropidion,,parent,True,1.0,Tomato,0.8
+spiropidion,cottonseed,,none,False,Sum of spiropidion and spiropidion-enol (SYN547305) expressed as spiropidion,,parent,True,1.0,,
+tetraniliprole,sugarcane,,none,False,Tetraniliprole,,parent,False,1.0,,
+tetraniliprole,okra,0.4,codex_group,False,Tetraniliprole,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.4
+tetraniliprole,cabbage,2.0,codex_commodity,False,Tetraniliprole,,parent,False,1.0,"Cabbages, head",2.0
+tetraniliprole,chilli,0.4,codex_group,False,Tetraniliprole,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.4
+tetraniliprole,brinjal,0.4,codex_group,False,Tetraniliprole,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.4
+spirotetramat,tomato,1.0,codex_group,False,"Spirotetramat and its enol metabolite, 3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one, expressed as spirotetramat",,parent,True,1.0,"Fruiting vegetables, other than cucurbits (group)",1.0
+lambda-cyhalothrin,group:citrus,0.2,codex_commodity,False,"Cyhalothrin, sum of isomers. For estimation of the dietary exposure for plant and animal commodities: Cyhalothrin, sum of isomers. The residue is fat-soluble. Used also as veterinary drug",,parent,True,1.0,Citrus fruits (group),0.2
+tolfenpyrad,rice,,none,False,Tolfenpyrad,,parent,False,1.0,,
+tolfenpyrad,cauliflower,,none,False,Tolfenpyrad,,parent,False,1.0,,
+tolfenpyrad,brinjal,,none,False,Tolfenpyrad,,parent,False,1.0,,
+amisulbrom,potato,,none,True,,,parent,False,1.0,,
+amisulbrom,grape,0.5,eu,False,,Amisulbrom,parent,False,1.0,,0.5
+azoxystrobin,pomegranate,,none,True,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,,
+aureofungin,rice,,none,False,,,parent,False,1.0,,
+aureofungin,grape,,none,False,,,parent,False,1.0,,
+aureofungin,group:citrus,,none,False,,,parent,False,1.0,,
+aureofungin,apple,,none,False,,,parent,False,1.0,,
+aureofungin,potato,,none,False,,,parent,False,1.0,,
+bupirimate,apple,0.3,eu,False,,Bupirimate (R) (F) (A),parent,False,1.0,,0.3
+bupirimate,grape,1.5,eu,False,,Bupirimate (R) (F) (A),parent,False,1.0,,1.5
+bupirimate,chilli,,none,True,,,parent,False,1.0,,
+bupirimate,watermelon,0.3,eu,False,,Bupirimate (R) (F) (A),parent,False,1.0,,0.3
+carboxin,barley,,none,True,,,parent,False,1.0,,
+carboxin,cottonseed,,none,True,,,parent,False,1.0,,
+chlorothalonil,apple,,none,True,Chlorothalonil,,parent,False,1.0,,
+chlorothalonil,grape,3.0,codex_commodity,True,Chlorothalonil,,parent,False,1.0,Grapes,3.0
+chlorothalonil,chilli,7.0,codex_group,True,Chlorothalonil,,parent,False,1.0,Peppers (subgroup),7.0
+chlorothalonil,cauliflower,5.0,codex_group,True,Chlorothalonil,,parent,False,1.0,"Flowerhead brassicas (includes Broccoli: Broccoli, Chinese and cauliflower)",5.0
+chlorothalonil,watermelon,,none,True,Chlorothalonil,,parent,False,1.0,,
+copper oxychloride,grape,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper oxychloride,mango,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper oxychloride,group:citrus,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper oxychloride,chilli,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper oxychloride,betel leaf,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper oxychloride,banana,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper oxychloride,coffee,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper oxychloride,potato,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper oxychloride,tomato,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper oxychloride,coconut,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper oxychloride,cardamom,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+copper hydroxide,potato,,none,False,,,names copper hydroxide (as elemental Cu),False,1.0,,
+copper hydroxide,grape,,none,False,,,names copper hydroxide (as elemental Cu),False,1.0,,
+copper hydroxide,chilli,,none,False,,,names copper hydroxide (as elemental Cu),False,1.0,,
+copper hydroxide,rice,,none,False,,,names copper hydroxide (as elemental Cu),False,1.0,,
+copper hydroxide,tomato,,none,False,,,names copper hydroxide (as elemental Cu),False,1.0,,
+copper hydroxide,tea,,none,False,,,names copper hydroxide (as elemental Cu),False,1.0,,
+copper hydroxide,cucumber,,none,False,,,names copper hydroxide (as elemental Cu),False,1.0,,
+copper sulfate,tomato,,none,False,,,names copper sulfate (as elemental Cu),False,1.0,,
+copper sulfate,potato,,none,False,,,names copper sulfate (as elemental Cu),False,1.0,,
+copper sulfate,chilli,,none,False,,,names copper sulfate (as elemental Cu),False,1.0,,
+copper sulfate,grape,,none,False,,,names copper sulfate (as elemental Cu),False,1.0,,
+copper sulfate,rice,,none,False,,,names copper sulfate (as elemental Cu),False,1.0,,
+copper sulfate,pomegranate,,none,False,,,names copper sulfate (as elemental Cu),False,1.0,,
+copper sulfate,apple,,none,False,,,names copper sulfate (as elemental Cu),False,1.0,,
+cyflufenamid,chilli,,none,True,,,parent,False,1.0,,
+cyflufenamid,grape,0.2,eu,False,,"Cyflufenamid (sum of cyflufenamid (Z-isomer) and its E-isomer, expressed as cyflufenamid) (R) (A)",parent,False,1.0,,0.2
+cyflufenamid,black gram,,none,True,,,parent,False,1.0,,
+cyclobutrifluram,groundnut,,none,False,Cyclobutrifluram,,parent,False,1.0,,
+cyclobutrifluram,rice,,none,False,Cyclobutrifluram,,parent,False,1.0,,
+difenoconazole,cumin,0.3,eu,False,Difenoconazole,Difenoconazole,parent,False,1.0,,0.3
+difenoconazole,onion,0.1,codex_commodity,False,Difenoconazole,,parent,False,1.0,"Onion, bulb",0.1
+difenoconazole,groundnut,0.01,codex_commodity,True,Difenoconazole,,parent,False,1.0,Peanut,0.01
+ethaboxam,potato,,none,False,,,parent,False,1.0,,
+ethaboxam,grape,,none,False,,,parent,False,1.0,,
+fludioxonil,mango,7.0,codex_commodity,False,Fludioxonil,,parent,False,1.0,Mango,7.0
+fludioxonil,group:citrus,10.0,codex_commodity,False,Fludioxonil,,parent,False,1.0,Citrus fruits (group),10.0
+fludioxonil,apple,5.0,codex_group,False,Fludioxonil,,parent,False,1.0,Pome fruits (group),5.0
+fluoxapiprolin,grape,0.15,codex_commodity,False,Fluoxapiprolin,,parent,False,1.0,Grapes,0.15
+fluoxapiprolin,cucumber,,none,False,Fluoxapiprolin,,parent,False,1.0,,
+fluoxapiprolin,tomato,0.1,codex_commodity,False,Fluoxapiprolin,,parent,False,1.0,Tomato,0.1
+fluxapyroxad,sorghum,0.7,codex_commodity,False,Fluxapyroxad,,parent,False,1.0,Sorghum grain,0.7
+fluxapyroxad,soybean,0.15,codex_commodity,False,Fluxapyroxad,,parent,False,1.0,Soya bean (dry),0.15
+fluxapyroxad,cottonseed,0.5,codex_commodity,False,Fluxapyroxad,,parent,False,1.0,Cotton seed,0.5
+flutriafol,rice,1.5,codex_commodity,True,Flutriafol. The residue is fat-soluble,,parent,False,0.66,"Rice, polished",4.0
+hexaconazole,coffee,,none,True,,,parent,False,1.0,,
+kasugamycin,cabbage,,none,False,,,parent,False,1.0,,
+kasugamycin,chilli,,none,False,,,parent,False,1.0,,
+kasugamycin,potato,,none,False,,,parent,False,1.0,,
+iprobenfos,chilli,,none,False,,,parent,False,1.0,,
+iprobenfos,tomato,,none,False,,,parent,False,1.0,,
+iprobenfos,potato,,none,False,,,parent,False,1.0,,
+iprobenfos,onion,,none,False,,,parent,False,1.0,,
+iprobenfos,pomegranate,,none,False,,,parent,False,1.0,,
+iprobenfos,grape,,none,False,,,parent,False,1.0,,
+kresoxim-methyl,grape,1.5,codex_commodity,False,Kresoxim-methyl,,parent,False,1.0,Grapes,1.5
+kresoxim-methyl,tea,,none,True,Kresoxim-methyl,,parent,False,1.0,,
+kresoxim-methyl,apple,0.15,codex_group,False,Kresoxim-methyl,,parent,False,1.0,Pome fruits (group),0.15
+lime sulfur,apple,,none,False,,,parent,False,1.0,,
+lime sulfur,cherry,,none,False,,,parent,False,1.0,,
+lime sulfur,grape,,none,False,,,parent,False,1.0,,
+lime sulfur,pear,,none,False,,,parent,False,1.0,,
+lime sulfur,plum,,none,False,,,parent,False,1.0,,
+lime sulfur,bean,,none,False,,,parent,False,1.0,,
+lime sulfur,peach,,none,False,,,parent,False,1.0,,
+mancozeb,tomato,2.0,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names mancozeb,True,1.0,Tomato,2.0
+mandipropamid,cucumber,0.2,codex_group,False,Mandipropamid. The residue is not fat-soluble,,parent,False,1.0,"Fruiting vegetables, cucurbits - cucumbers and summer squashes (subgroup)",0.2
+mandipropamid,watermelon,0.4,codex_group,False,Mandipropamid. The residue is not fat-soluble,,parent,False,1.0,"Fruiting vegetables, cucurbits – melons, pumpkins and winter squashes (subgroup)",0.4
+mandipropamid,bitter gourd,0.2,codex_group,True,Mandipropamid. The residue is not fat-soluble,,parent,False,1.0,"Fruiting vegetables, cucurbits - cucumbers and summer squashes (subgroup)",0.2
+meptyldinocap,grape,0.2,codex_commodity,False,"For with the MRL for plant commodities: Dinocap, sum of all isomers. For estimation of dietary intake for plant commodities: Sum of meptyldinocap, and the corresponding phenol 2, 4-DNOP, expressed as parent meptyldinocap.",,parent,False,1.0,Grapes,0.2
+meptyldinocap,chilli,,none,True,"For with the MRL for plant commodities: Dinocap, sum of all isomers. For estimation of dietary intake for plant commodities: Sum of meptyldinocap, and the corresponding phenol 2, 4-DNOP, expressed as parent meptyldinocap.",,parent,False,1.0,,
+meptyldinocap,mango,,none,True,"For with the MRL for plant commodities: Dinocap, sum of all isomers. For estimation of dietary intake for plant commodities: Sum of meptyldinocap, and the corresponding phenol 2, 4-DNOP, expressed as parent meptyldinocap.",,parent,False,1.0,,
+meptyldinocap,pea,,none,True,"For with the MRL for plant commodities: Dinocap, sum of all isomers. For estimation of dietary intake for plant commodities: Sum of meptyldinocap, and the corresponding phenol 2, 4-DNOP, expressed as parent meptyldinocap.",,parent,False,1.0,,
+metalaxyl-m,maize,,none,True,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,,
+metalaxyl-m,pearl millet,,none,True,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,,
+metalaxyl-m,sorghum,,none,True,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,,
+metalaxyl-m,sunflower,0.01,codex_commodity,True,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,Sunflower seed,0.01
+metalaxyl-m,ginger,,none,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,,
+metalaxyl,sunflower,0.01,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,Sunflower seed,0.01
+metalaxyl,mustard,,none,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,,
+metiram,mango,2.0,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False,1.0,Mango,2.0
+metiram,soybean,0.3,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False,1.0,Soya bean (dry),0.3
+metrafenone,mango,,none,True,Metrafenone. The residue is fat soluble,,parent,False,1.0,,
+metrafenone,apple,1.0,codex_group,False,Metrafenone. The residue is fat soluble,,parent,False,1.0,Pome fruits (group),1.0
+metrafenone,cucumber,0.5,codex_group,False,Metrafenone. The residue is fat soluble,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.5
+metrafenone,chilli,2.0,codex_commodity,True,Metrafenone. The residue is fat soluble,,parent,False,1.0,Peppers chili,2.0
+oxathiapiprolin,potato,0.04,codex_group,True,Oxathiapiprolin,,parent,False,1.0,Tuberous and corm vegetables (subgroup),0.04
+oxathiapiprolin,grape,0.9,codex_commodity,False,Oxathiapiprolin,,parent,False,1.0,Grapes,0.9
+penconazole,green gram,,none,True,Penconazole,,parent,False,1.0,,
+penflufen,potato,,none,True,,,parent,False,1.0,,
+penflufen,rice,,none,True,,,parent,False,1.0,,
+pencycuron,potato,,none,True,,,parent,False,1.0,,
+picarbutrazox,tomato,,none,False,,,parent,False,1.0,,
+picarbutrazox,grape,,none,False,,,parent,False,1.0,,
+picarbutrazox,potato,,none,False,,,parent,False,1.0,,
+polyoxorim-zinc,grape,,none,False,,,parent,False,1.0,,
+polyoxorim-zinc,rice,,none,False,,,parent,False,1.0,,
+polyoxorim-zinc,chilli,,none,False,,,parent,False,1.0,,
+prochloraz,rice,,none,True,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble.",,parent,True,1.0,,
+propiconazole,cottonseed,,none,True,Propiconazole,,parent,False,1.0,,
+propineb,cottonseed,0.4,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False,1.0,Cotton seed,0.4
+pyriofenone,grape,0.8,codex_group,False,Pyriofenone,,parent,False,1.0,Small fruit vine climbing (subgroup),0.8
+pyriofenone,chilli,,none,True,Pyriofenone,,parent,False,1.0,,
+streptomycin,apple,,none,False,,,parent,False,1.0,,
+tetracycline,apple,,none,False,,,parent,False,1.0,,
+streptomycin,bean,,none,False,,,parent,False,1.0,,
+tetracycline,bean,,none,False,,,parent,False,1.0,,
+streptomycin,group:citrus,,none,False,,,parent,False,1.0,,
+tetracycline,group:citrus,,none,False,,,parent,False,1.0,,
+streptomycin,potato,,none,False,,,parent,False,1.0,,
+tetracycline,potato,,none,False,,,parent,False,1.0,,
+streptomycin,tomato,,none,False,,,parent,False,1.0,,
+tetracycline,tomato,,none,False,,,parent,False,1.0,,
+streptomycin,rice,,none,False,,,parent,False,1.0,,
+tetracycline,rice,,none,False,,,parent,False,1.0,,
+streptomycin,tea,,none,False,,,parent,False,1.0,,
+tetracycline,tea,,none,False,,,parent,False,1.0,,
+streptomycin,cottonseed,,none,False,,,parent,False,1.0,,
+tetracycline,cottonseed,,none,False,,,parent,False,1.0,,
+streptomycin,chilli,,none,False,,,parent,False,1.0,,
+tetracycline,chilli,,none,False,,,parent,False,1.0,,
+sulfur,bean,,none,False,,,parent,False,1.0,,
+sulfur,cumin,,none,False,,,parent,False,1.0,,
+sulfur,grape,,none,False,,,parent,False,1.0,,
+sulfur,groundnut,,none,False,,,parent,False,1.0,,
+sulfur,mango,,none,False,,,parent,False,1.0,,
+sulfur,poppy,,none,False,,,parent,False,1.0,,
+sulfur,pea,,none,False,,,parent,False,1.0,,
+sulfur,chilli,,none,False,,,parent,False,1.0,,
+sulfur,apple,,none,False,,,parent,False,1.0,,
+sulfur,cowpea,,none,False,,,parent,False,1.0,,
+sulfur,green gram,,none,False,,,parent,False,1.0,,
+sulfur,black gram,,none,False,,,parent,False,1.0,,
+sulfur,sorghum,,none,False,,,parent,False,1.0,,
+sulfur,okra,,none,False,,,parent,False,1.0,,
+sulfur,group:citrus,,none,False,,,parent,False,1.0,,
+sulfur,cluster bean,,none,False,,,parent,False,1.0,,
+sulfur,wheat,,none,False,,,parent,False,1.0,,
+sulfur,coriander,,none,False,,,parent,False,1.0,,
+tebuconazole,chickpea,0.3,eu,False,Tebuconazole. The residue is not fat-soluble,Tebuconazole  (R),parent,False,1.0,,0.3
+tebuconazole,cumin,0.9,codex_commodity,False,Tebuconazole. The residue is not fat-soluble,,parent,False,1.0,Cumin seed,0.9
+tebuconazole,coffee,0.4,codex_commodity,False,Tebuconazole. The residue is not fat-soluble,,parent,False,1.0,Coffee beans,0.4
+tebuconazole,pomegranate,,none,True,Tebuconazole. The residue is not fat-soluble,,parent,False,1.0,,
+tetraconazole,grape,0.07,eu,False,,Tetraconazole (sum of constituent isomers) (F),parent,False,1.0,,0.07
+tetraconazole,mango,,none,True,,,parent,False,1.0,,
+tetraconazole,tea,,none,True,,,parent,False,1.0,,
+tetraconazole,cucumber,0.15,eu,False,,Tetraconazole (sum of constituent isomers) (F),parent,False,1.0,,0.15
+tetraconazole,cottonseed,,none,True,,,parent,False,1.0,,
+thifluzamide,tomato,,none,False,,,parent,False,1.0,,
+thifluzamide,potato,,none,False,,,parent,False,1.0,,
+thiophanate-methyl,tomato,1.0,eu,False,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",Thiophanate-methyl  (R),parent,False,1.0,,1.0
+thiophanate-methyl,rice,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True,1.0,,
+thiophanate-methyl,cottonseed,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True,1.0,,
+thiophanate-methyl,soybean,0.3,eu,False,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",Thiophanate-methyl  (R),parent,False,1.0,,0.3
+thiophanate-methyl,chilli,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True,1.0,,
+thiophanate-methyl,groundnut,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True,1.0,,
+thiram,cottonseed,0.4,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False,1.0,Cotton seed,0.4
+copper sulfate tribasic,cucumber,,none,False,,,parent,False,1.0,,
+copper sulfate tribasic,chilli,,none,False,,,parent,False,1.0,,
+copper sulfate tribasic,rice,,none,False,,,parent,False,1.0,,
+copper sulfate tribasic,grape,,none,False,,,parent,False,1.0,,
+triflumizole,chilli,,none,True,Residues analyzed as 4-chloro-2-(trifluoromethyl)aniline and expressed as parent triflumizole. The residue is fat soluble,,parent,False,1.0,,
+zineb,onion,0.5,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True,1.0,"Onion, bulb",0.5
+zineb,tomato,2.0,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True,1.0,Tomato,2.0
+zineb,brinjal,,none,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True,1.0,,
+zineb,cucurbits,,none,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True,1.0,,
+zineb,cauliflower,,none,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True,1.0,,
+zineb,cumin,10.0,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True,1.0,Cumin seed,10.0
+ziram,grape,5.0,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False,1.0,Grapes,5.0
+ziram,apple,5.0,codex_group,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False,1.0,Pome fruits (group),5.0
+ziram,tomato,2.0,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False,1.0,Tomato,2.0
+zoxamide,grape,5.0,codex_commodity,False,Zoxamide,,parent,False,1.0,Grapes,5.0
+boscalid,tomato,3.0,codex_group,False,Boscalid,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",3.0
+boscalid,chilli,3.0,codex_group,False,Boscalid,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",3.0
+azoxystrobin,soybean,0.5,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,Soya bean (dry),0.5
+carbendazim,soybean,0.2,eu,False,,Carbendazim and benomyl (sum of benomyl and carbendazim expressed as carbendazim) (R),"names carbendazim (sum with benomyl, expressed as carbendazim)",False,1.0,,0.2
+azoxystrobin,groundnut,0.2,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,Peanut,0.2
+azoxystrobin,watermelon,5.0,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,Watermelon,5.0
+chlorothalonil,cucumber,3.0,codex_commodity,True,Chlorothalonil,,parent,False,1.0,Cucumber,3.0
+azoxystrobin,cauliflower,5.0,codex_group,False,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,Brassica vegetables (except Brassica leafy vegetables) (group),5.0
+chlorothalonil,tomato,5.0,codex_commodity,True,Chlorothalonil,,parent,False,1.0,Tomato,5.0
+cyproconazole,wheat,0.08,codex_group,False,Cyproconazole,,parent,False,1.0,Cereal grains (group),0.08
+cyproconazole,maize,0.1,eu,False,Cyproconazole,Cyproconazole (F),parent,False,1.0,,0.1
+azoxystrobin,banana,2.0,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,Banana,2.0
+cyproconazole,banana,,none,True,Cyproconazole,,parent,False,1.0,,
+azoxystrobin,black gram,0.07,codex_group,False,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,Pulses (group),0.07
+cyproconazole,black gram,0.02,codex_group,False,Cyproconazole,,parent,False,1.0,Dry beans (subgroup),0.02
+azoxystrobin,cottonseed,0.7,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,Cotton seed,0.7
+cyproconazole,cottonseed,,none,True,Cyproconazole,,parent,False,1.0,,
+cyproconazole,rice,0.1,eu,False,Cyproconazole,Cyproconazole (F),parent,False,1.0,,0.1
+cyproconazole,groundnut,,none,True,Cyproconazole,,parent,False,1.0,,
+cyproconazole,soybean,0.07,codex_commodity,False,Cyproconazole,,parent,False,1.0,Soya bean (dry),0.07
+metalaxyl,tomato,0.3,codex_group,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,Tomatoes (subgroup),0.3
+difenoconazole,cottonseed,0.4,codex_commodity,True,Difenoconazole,,parent,False,1.0,Cotton seed,0.4
+azoxystrobin,turmeric,,none,True,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,,
+difenoconazole,turmeric,3.0,eu,False,Difenoconazole,Difenoconazole,parent,False,1.0,,3.0
+azoxystrobin,sugarcane,0.05,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,Sugar cane,0.05
+difenoconazole,sugarcane,,none,True,Difenoconazole,,parent,False,1.0,,
+difenoconazole,black gram,0.05,codex_group,False,Difenoconazole,,parent,False,1.0,Dry beans (subgroup),0.05
+difenoconazole,soybean,0.1,codex_commodity,False,Difenoconazole,,parent,False,1.0,Soya bean (dry),0.1
+azoxystrobin,coffee,0.03,codex_commodity,False,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,Coffee beans,0.03
+difenoconazole,coffee,0.01,codex_commodity,True,Difenoconazole,,parent,False,1.0,Coffee beans,0.01
+difenoconazole,banana,0.1,codex_commodity,False,Difenoconazole,,parent,False,1.0,Banana,0.1
+mancozeb,soybean,0.3,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names mancozeb,True,1.0,Soya bean (dry),0.3
+cyproconazole,chilli,,none,True,Cyproconazole,,parent,False,1.0,,
+tebuconazole,cucumber,0.2,codex_commodity,False,Tebuconazole. The residue is not fat-soluble,,parent,False,1.0,Cucumber,0.2
+azoxystrobin,apple,,none,True,Azoxystrobin. The residue is fat-soluble,,parent,False,1.0,,
+tebuconazole,potato,,none,True,Tebuconazole. The residue is not fat-soluble,,parent,False,1.0,,
+prochloraz,chilli,,none,True,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble.",,parent,True,1.0,,
+prochloraz,black gram,,none,True,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble.",,parent,True,1.0,,
+thiophanate-methyl,potato,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True,1.0,,
+thiophanate-methyl,maize,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True,1.0,,
+propiconazole,banana,0.1,codex_commodity,True,Propiconazole,,parent,False,1.0,Banana,0.1
+benalaxyl-m,grape,0.3,codex_commodity,False,Benalaxyl,,parent,False,1.0,Grapes,0.3
+benalaxyl,cucumber,,none,False,Benalaxyl,,parent,False,1.0,,
+boscalid,apple,2.0,codex_group,False,Boscalid,,parent,False,1.0,Pome fruits (group),2.0
+boscalid,onion,5.0,codex_group,False,Boscalid,,parent,False,1.0,Bulb vegetables (group),5.0
+captan,cumin,,none,True,Captan. The residue is not fat soluble,,parent,False,1.0,,
+hexaconazole,cumin,,none,True,,,parent,False,1.0,,
+hexaconazole,pomegranate,,none,True,,,parent,False,1.0,,
+mancozeb,cottonseed,0.4,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names mancozeb,True,1.0,Cotton seed,0.4
+carboxin,soybean,,none,True,,,parent,False,1.0,,
+thiram,soybean,0.3,codex_commodity,True,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False,1.0,Soya bean (dry),0.3
+carboxin,groundnut,,none,True,,,parent,False,1.0,,
+carboxin,pigeon pea,,none,True,,,parent,False,1.0,,
+carboxin,potato,,none,True,,,parent,False,1.0,,
+metalaxyl,potato,0.02,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,Potato,0.02
+copper sulfate,cucumber,,none,False,,,names copper sulfate (as elemental Cu),False,1.0,,
+copper sulfate,group:citrus,,none,False,,,names copper sulfate (as elemental Cu),False,1.0,,
+fluindapyr,rice,,none,False,Fluindapyr,,parent,False,1.0,,
+fluopicolide,cardamom,,none,True,Fluopicolide,,parent,False,1.0,,
+fluopicolide,onion,1.0,codex_commodity,False,Fluopicolide,,parent,False,1.0,"Onion, bulb",1.0
+propamocarb hydrochloride,onion,2.0,codex_commodity,False,Propamocarb. The residue is not fat-soluble,,parent,False,1.0,"Onion, bulb",2.0
+fluopicolide,potato,0.03,eu,False,Fluopicolide,Fluopicolide,parent,False,1.0,,0.03
+propamocarb hydrochloride,potato,0.3,codex_commodity,False,Propamocarb. The residue is not fat-soluble,,parent,False,1.0,Potato,0.3
+fluopicolide,tomato,1.0,codex_group,False,Fluopicolide,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",1.0
+propamocarb hydrochloride,tomato,2.0,codex_commodity,False,Propamocarb. The residue is not fat-soluble,,parent,False,1.0,Tomato,2.0
+fluopicolide,cucumber,0.5,codex_group,False,Fluopicolide,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.5
+fluopyram,chilli,3.0,codex_group,True,Fluopyram,,names fluopyram (+ metabolites),False,1.0,Peppers (subgroup),3.0
+fluopyram,rice,0.5,codex_commodity,False,Fluopyram,,names fluopyram (+ metabolites),False,0.66,"Rice, polished",4.0
+fluopyram,apple,0.5,codex_group,False,Fluopyram,,names fluopyram (+ metabolites),False,1.0,Pome fruits (group),0.5
+fluopyram,onion,0.07,codex_commodity,False,Fluopyram,,names fluopyram (+ metabolites),False,1.0,"Onion, bulb",0.07
+fluopyram,mango,1.0,codex_commodity,True,Fluopyram,,names fluopyram (+ metabolites),False,1.0,Mango,1.0
+fluopyram,kidney bean,0.15,codex_group,False,Fluopyram,,names fluopyram (+ metabolites),False,1.0,Dry beans (subgroup),0.15
+tebuconazole,kidney bean,0.3,eu,False,Tebuconazole. The residue is not fat-soluble,Tebuconazole  (R),parent,False,1.0,,0.3
+fluopyram,pomegranate,,none,True,Fluopyram,,names fluopyram (+ metabolites),False,1.0,,
+trifloxystrobin,onion,,none,True,Trifloxystrobin,,parent,False,1.0,,
+trifloxystrobin,rice,5.0,codex_commodity,False,Trifloxystrobin,,parent,False,1.0,Rice,5.0
+fluopyram,okra,,none,True,Fluopyram,,names fluopyram (+ metabolites),False,1.0,,
+trifloxystrobin,okra,,none,True,Trifloxystrobin,,parent,False,1.0,,
+fluoxapiprolin,potato,0.01,codex_commodity,False,Fluoxapiprolin,,parent,False,1.0,Potato,0.01
+fluxapyroxad,chilli,0.6,codex_group,True,Fluxapyroxad,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.6
+fluxapyroxad,pomegranate,,none,True,Fluxapyroxad,,parent,False,1.0,,
+fluxapyroxad,tomato,0.6,codex_group,False,Fluxapyroxad,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.6
+fluxapyroxad,cucumber,0.2,codex_group,False,Fluxapyroxad,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.2
+difenoconazole,cucumber,0.2,codex_commodity,False,Difenoconazole,,parent,False,1.0,Cucumber,0.2
+fluxapyroxad,mango,0.6,codex_commodity,False,Fluxapyroxad,,parent,False,1.0,Mango,0.6
+pyraclostrobin,mango,0.6,codex_commodity,False,Pyraclostrobin. The residue is fat-soluble,,parent,False,1.0,Mango,0.6
+fluxapyroxad,onion,0.6,codex_commodity,False,Fluxapyroxad,,parent,False,1.0,"Onion, bulb",0.6
+fluxapyroxad,groundnut,0.01,codex_commodity,True,Fluxapyroxad,,parent,False,1.0,Peanut,0.01
+fluxapyroxad,coffee,0.15,codex_commodity,False,Fluxapyroxad,,parent,False,1.0,Coffee beans,0.15
+fluxapyroxad,maize,0.01,codex_commodity,True,Fluxapyroxad,,parent,False,1.0,Maize,0.01
+fluxapyroxad,wheat,0.3,codex_commodity,False,Fluxapyroxad,,parent,False,1.0,Wheat,0.3
+fluxapyroxad,cumin,,none,True,Fluxapyroxad,,parent,False,1.0,,
+fluxapyroxad,banana,3.0,codex_commodity,False,Fluxapyroxad,,parent,False,1.0,Banana,3.0
+hexaconazole,cottonseed,,none,True,,,parent,False,1.0,,
+zineb,cottonseed,0.4,codex_commodity,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,names zineb,True,1.0,Cotton seed,0.4
+hexaconazole,maize,,none,True,,,parent,False,1.0,,
+inpyrfluxam,rice,0.01,codex_commodity,False,Inpyrfluxam,,parent,False,0.66,"Rice, husked",0.01
+ipconazole,maize,,none,True,,,parent,False,1.0,,
+ipconazole,groundnut,,none,True,,,parent,False,1.0,,
+metalaxyl,groundnut,,none,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,,
+ipconazole,cottonseed,,none,True,,,parent,False,1.0,,
+metalaxyl,cottonseed,,none,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,,
+ipconazole,soybean,,none,True,,,parent,False,1.0,,
+metalaxyl,soybean,,none,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,,
+ipflufenoquin,rice,,none,False,,,parent,False,1.0,,
+iprovalicarb,potato,,none,True,,,parent,False,1.0,,
+iprovalicarb,grape,2.0,eu,False,,Iprovalicarb,parent,False,1.0,,2.0
+iprovalicarb,tomato,0.7,eu,False,,Iprovalicarb,parent,False,1.0,,0.7
+iprovalicarb,pomegranate,,none,True,,,parent,False,1.0,,
+iprovalicarb,cucumber,0.1,eu,False,,Iprovalicarb,parent,False,1.0,,0.1
+copper oxychloride,cucumber,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+isopyrazam,rice,,none,True,Isopyrazam (sum of syn-isomer and anti-isomer),,parent,False,1.0,,
+kasugamycin,grape,,none,False,,,parent,False,1.0,,
+copper oxychloride,rice,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+kasugamycin,pomegranate,,none,False,,,parent,False,1.0,,
+copper oxychloride,pomegranate,,none,False,,,names copper oxychloride (as elemental Cu),False,1.0,,
+kresoxim-methyl,groundnut,,none,True,Kresoxim-methyl,,parent,False,1.0,,
+kresoxim-methyl,cumin,,none,True,Kresoxim-methyl,,parent,False,1.0,,
+chlorothalonil,cumin,,none,True,Chlorothalonil,,parent,False,1.0,,
+mefentrifluconazole,groundnut,0.01,codex_commodity,True,Mefentrifluconazole,,parent,False,1.0,Peanut,0.01
+mefentrifluconazole,soybean,0.4,codex_commodity,False,Mefentrifluconazole,,parent,False,1.0,Soya bean (dry),0.4
+mefentrifluconazole,cottonseed,0.2,codex_commodity,False,Mefentrifluconazole,,parent,False,1.0,Cotton seed,0.2
+mefentrifluconazole,tomato,0.7,codex_group,False,Mefentrifluconazole,,parent,False,1.0,Tomatoes (subgroup),0.7
+mefentrifluconazole,maize,0.01,codex_commodity,True,Mefentrifluconazole,,parent,False,1.0,Maize,0.01
+mefentrifluconazole,chilli,1.5,codex_group,True,Mefentrifluconazole,,parent,False,1.0,Peppers (subgroup),1.5
+mefentrifluconazole,rice,1.5,codex_commodity,False,Mefentrifluconazole,,parent,False,0.66,"Rice, husked",5.0
+metalaxyl-m,pomegranate,,none,True,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,,
+metalaxyl-m,group:citrus,5.0,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,Citrus fruits (group),5.0
+chlorothalonil,group:citrus,,none,True,Chlorothalonil,,parent,False,1.0,,
+chlorothalonil,ginger,,none,False,Chlorothalonil,,parent,False,1.0,,
+metalaxyl-m,onion,0.03,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,"Onion, bulb",0.03
+chlorothalonil,onion,1.5,codex_commodity,True,Chlorothalonil,,parent,False,1.0,"Onion, bulb",1.5
+metalaxyl,grape,1.5,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,Grapes,1.5
+metalaxyl,black pepper,2.0,codex_commodity,False,Metalaxyl (sum of enantiomers). For metalaxyl and metalaxyl-M,,parent,False,1.0,"Pepper, black, white",2.0
+metiram,bitter gourd,,none,False,"Total dithiocarbamates, determined as CS2, evolved during acid digestion and expressed as mg CS2/kg. For the estimation of dietary intake in plant and animal commodities: mancozeb plus ethylenethiourea (ETU). Dithiocarbamate residues are not fat soluble",,parent,False,1.0,,
+pyraclostrobin,bitter gourd,0.5,codex_group,True,Pyraclostrobin. The residue is fat-soluble,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.5
+oxathiapiprolin,tomato,0.4,codex_group,False,Oxathiapiprolin,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.4
+oxathiapiprolin,cucumber,0.2,codex_group,False,Oxathiapiprolin,,parent,False,1.0,"Fruiting vegetables, cucurbits (group)",0.2
+oxathiapiprolin,black pepper,,none,True,Oxathiapiprolin,,parent,False,1.0,,
+oxathiapiprolin,group:citrus,0.05,codex_commodity,False,Oxathiapiprolin,,parent,False,1.0,Citrus fruits (group),0.05
+penflufen,groundnut,,none,True,,,parent,False,1.0,,
+trifloxystrobin,groundnut,0.02,codex_commodity,False,Trifloxystrobin,,parent,False,1.0,Peanut,0.02
+penflufen,soybean,,none,True,,,parent,False,1.0,,
+trifloxystrobin,soybean,0.05,codex_commodity,False,Trifloxystrobin,,parent,False,1.0,Soya bean (dry),0.05
+penflufen,chickpea,,none,True,,,parent,False,1.0,,
+trifloxystrobin,chickpea,0.2,eu,False,Trifloxystrobin,Trifloxystrobin (R) (F),parent,False,1.0,,0.2
+picoxystrobin,potato,,none,True,Picoxystrobin. The residue is fat-soluble,,parent,False,1.0,,
+picoxystrobin,tomato,,none,True,Picoxystrobin. The residue is fat-soluble,,parent,False,1.0,,
+picoxystrobin,onion,,none,True,Picoxystrobin. The residue is fat-soluble,,parent,False,1.0,,
+propiconazole,onion,,none,True,Propiconazole,,parent,False,1.0,,
+picoxystrobin,maize,0.015,codex_commodity,True,Picoxystrobin. The residue is fat-soluble,,parent,False,1.0,Maize,0.015
+propiconazole,maize,0.05,codex_commodity,True,Propiconazole,,parent,False,1.0,Maize,0.05
+picoxystrobin,cottonseed,2.0,codex_commodity,True,Picoxystrobin. The residue is fat-soluble,,parent,False,1.0,Cotton seed,2.0
+prochloraz,groundnut,,none,True,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble.",,parent,True,1.0,,
+prochloraz,chickpea,,none,True,"For compliance of MRL for plant and animal commodities: Sum of prochloraz, N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44595) and N-formyl-N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for plant commodities: Sum of prochloraz and N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596), expressed as prochloraz. For dietary intake assessment for animal commodities: Sum of prochloraz, N-formyl-N-propyl-N-[2-(2,4,6trichlorophenoxy)ethyl]urea (BTS 44596) and 2,4,6-trichlorophenoxyacetic acid (BTS 9608) (free and conjugated), all expressed as prochloraz. The residue is fat-soluble.",,parent,True,1.0,,
+tricyclazole,tomato,,none,True,"Tricyclazole. For risk assessment for plant and animal commodities: Sum of tricyclazole and 1,3,4-triazolo[3,4-b][1,3]benzo-thiazol-5-methanol, expressed as tricyclazole. The residue is not fat-soluble",,parent,True,1.0,,
+propiconazole,black gram,,none,True,Propiconazole,,parent,False,1.0,,
+propiconazole,mango,,none,True,Propiconazole,,parent,False,1.0,,
+difenoconazole,mango,0.07,codex_commodity,False,Difenoconazole,,parent,False,1.0,Mango,0.07
+pydiflumetofen,cottonseed,0.6,codex_commodity,False,Pydiflumetofen,,parent,False,1.0,Cotton seed,0.6
+pydiflumetofen,soybean,0.4,codex_group,False,Pydiflumetofen,,parent,False,1.0,Dry beans (subgroup),0.4
+pydiflumetofen,wheat,0.4,codex_group,False,Pydiflumetofen,,parent,False,1.0,"Wheat, similar grains, and pseudocereals without husks (subgroup)",0.4
+pydiflumetofen,grape,1.5,codex_group,False,Pydiflumetofen,,parent,False,1.0,Small fruit vine climbing (subgroup),1.5
+pydiflumetofen,chilli,0.5,codex_group,False,Pydiflumetofen,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.5
+pydiflumetofen,tomato,0.5,codex_group,False,Pydiflumetofen,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.5
+pydiflumetofen,groundnut,0.05,codex_commodity,False,Pydiflumetofen,,parent,False,1.0,Peanut,0.05
+epoxiconazole,groundnut,,none,True,,,parent,False,1.0,,
+epoxiconazole,banana,,none,True,,,parent,False,1.0,,
+sedaxane,rice,0.01,codex_group,True,Sedaxane. The residue is fat-soluble,,parent,False,1.0,Cereal grains (group),0.01
+sedaxane,maize,0.01,codex_group,True,Sedaxane. The residue is fat-soluble,,parent,False,1.0,Cereal grains (group),0.01
+fludioxonil,maize,0.05,codex_group,True,Fludioxonil,,parent,False,1.0,Cereal grains (group),0.05
+sedaxane,cottonseed,,none,True,Sedaxane. The residue is fat-soluble,,parent,False,1.0,,
+fludioxonil,cottonseed,0.05,codex_commodity,True,Fludioxonil,,parent,False,1.0,Cotton seed,0.05
+sedaxane,wheat,0.01,codex_group,True,Sedaxane. The residue is fat-soluble,,parent,False,1.0,Cereal grains (group),0.01
+fludioxonil,wheat,0.05,codex_group,True,Fludioxonil,,parent,False,1.0,Cereal grains (group),0.05
+sedaxane,potato,0.02,codex_commodity,False,Sedaxane. The residue is fat-soluble,,parent,False,1.0,Potato,0.02
+fludioxonil,potato,5.0,codex_commodity,False,Fludioxonil,,parent,False,1.0,Potato,5.0
+sedaxane,soybean,0.01,codex_group,True,Sedaxane. The residue is fat-soluble,,parent,False,1.0,Pulses (group),0.01
+fludioxonil,soybean,0.2,codex_commodity,False,Fludioxonil,,parent,False,1.0,Soya bean (dry),0.2
+sedaxane,chickpea,0.01,codex_group,True,Sedaxane. The residue is fat-soluble,,parent,False,1.0,Pulses (group),0.01
+fludioxonil,chickpea,0.3,codex_group,False,Fludioxonil,,parent,False,1.0,Dry peas (subgroup),0.3
+sulfur,potato,,none,False,,,parent,False,1.0,,
+sulfur,tomato,,none,False,,,parent,False,1.0,,
+sulfur,rice,,none,False,,,parent,False,1.0,,
+sulfur,soybean,,none,False,,,parent,False,1.0,,
+trifloxystrobin,cumin,50.0,eu,False,Trifloxystrobin,Trifloxystrobin (R) (F),parent,False,1.0,,50.0
+trifloxystrobin,coffee,0.015,codex_commodity,True,Trifloxystrobin,,parent,False,1.0,Coffee beans,0.015
+tebuconazole,brinjal,0.1,codex_commodity,False,Tebuconazole. The residue is not fat-soluble,,parent,False,1.0,Eggplant,0.1
+trifloxystrobin,brinjal,0.7,codex_commodity,False,Trifloxystrobin,,parent,False,1.0,Eggplant,0.7
+tebuconazole,pea,0.2,eu,False,Tebuconazole. The residue is not fat-soluble,Tebuconazole  (R),parent,False,1.0,,0.2
+trifloxystrobin,pea,1.5,codex_group,False,Trifloxystrobin,,parent,False,1.0,Peas with pods (subgroup),1.5
+tebuconazole,tea,,none,True,Tebuconazole. The residue is not fat-soluble,,parent,False,1.0,,
+trifloxystrobin,tea,,none,True,Trifloxystrobin,,parent,False,1.0,,
+trifloxystrobin,potato,0.02,codex_commodity,False,Trifloxystrobin,,parent,False,1.0,Potato,0.02
+thiophanate-methyl,garlic,,none,True,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",,parent,True,1.0,,
+pyraclostrobin,garlic,0.15,codex_commodity,False,Pyraclostrobin. The residue is fat-soluble,,parent,False,1.0,Garlic,0.15
+thiophanate-methyl,okra,1.0,eu,False,"Sum of thiophanate-methyl and carbendazim, expressed as thiophanate-methyl",Thiophanate-methyl  (R),parent,False,1.0,,1.0
+mepiquat chloride,rice,,none,True,Mepiquat cation,,parent,False,1.0,,
+triticonazole,wheat,,none,True,,,parent,False,1.0,,
+valifenalate,tomato,0.4,codex_commodity,False,Valifenalate,,parent,False,1.0,Tomato,0.4
+valifenalate,potato,,none,True,Valifenalate,,parent,False,1.0,,
+valifenalate,grape,0.3,codex_commodity,False,Valifenalate,,parent,False,1.0,Grapes,0.3
+valifenalate,cucumber,,none,True,Valifenalate,,parent,False,1.0,,
+beflubutamid,rice,,none,True,,,parent,False,1.0,,
+bixlozone,rice,,none,False,,,parent,False,1.0,,
+clodinafop-propargyl,green gram,,none,False,,,parent,False,1.0,,
+clethodim,soybean,10.0,codex_commodity,False,"Sum of clethodim and its metabolites convertible to dimethyl 3-[2-(ethylsulfonyl)propyl]-pentanedioate (DME) and dimethyl 3-[2-(ethylsulfonyl)propyl]-3-hydroxy-pentanedioate (DME-OH), expressed as clethodim",,parent,True,1.0,Soya bean (dry),10.0
+clethodim,cottonseed,0.5,codex_commodity,False,"Sum of clethodim and its metabolites convertible to dimethyl 3-[2-(ethylsulfonyl)propyl]-pentanedioate (DME) and dimethyl 3-[2-(ethylsulfonyl)propyl]-3-hydroxy-pentanedioate (DME-OH), expressed as clethodim",,parent,True,1.0,Cotton seed,0.5
+clethodim,onion,0.5,codex_commodity,False,"Sum of clethodim and its metabolites convertible to dimethyl 3-[2-(ethylsulfonyl)propyl]-pentanedioate (DME) and dimethyl 3-[2-(ethylsulfonyl)propyl]-3-hydroxy-pentanedioate (DME-OH), expressed as clethodim",,parent,True,1.0,"Onion, bulb",0.5
+clomazone,sugarcane,,none,True,,,parent,False,1.0,,
+dicamba,maize,0.01,codex_commodity,False,Dicamba,,parent,False,1.0,Maize,0.01
+dicamba,wheat,2.0,codex_commodity,False,Dicamba,,parent,False,1.0,Wheat,2.0
+diclosulam,groundnut,,none,False,,,parent,False,1.0,,
+ethalfluralin,cottonseed,,none,True,,,parent,False,1.0,,
+ethalfluralin,potato,,none,True,,,parent,False,1.0,,
+ethalfluralin,soybean,,none,True,,,parent,False,1.0,,
+ethoxysulfuron,sugarcane,,none,True,,,parent,False,1.0,,
+flazasulfuron,sugarcane,,none,True,,,parent,False,1.0,,
+florpyrauxifen-benzyl,rice,0.01,codex_commodity,False,Florpyrauxifen-benzyl,,parent,False,0.66,"Rice, husked",0.3
+flumioxazin,soybean,0.02,codex_commodity,False,Flumioxazin. The residue is not fat soluble,,parent,False,1.0,Soya bean (dry),0.02
+flumioxazin,wheat,0.4,codex_commodity,False,Flumioxazin. The residue is not fat soluble,,parent,False,1.0,Wheat,0.4
+flumioxazin,groundnut,0.02,codex_commodity,False,Flumioxazin. The residue is not fat soluble,,parent,False,1.0,Peanut,0.02
+flumioxazin,sugarcane,,none,False,Flumioxazin. The residue is not fat soluble,,parent,False,1.0,,
+flumioxazin,chickpea,0.07,codex_commodity,False,Flumioxazin. The residue is not fat soluble,,parent,False,1.0,Chick-pea (dry),0.07
+fluroxypyr-meptyl,onion,,none,False,,,parent,False,1.0,,
+fluthiacet-methyl,soybean,,none,False,,,parent,False,1.0,,
+glufosinate-ammonium,grape,0.15,codex_commodity,False,"Sum of glufosinate, 3-[hydroxy(methyl)phosphinoyl]propionic acid and N-acetyl-glufosinate, calculated as glufosinate (free acid). The residue is not fat soluble",,parent,True,1.0,Grapes,0.15
+glyphosate,grape,0.5,eu,False,"Sum of glyphosate and N-acetylglyphosate, expressed as glyphosate, for other crops: Glyphosate",Glyphosate,parent,False,1.0,,0.5
+haloxyfop-p-methyl,onion,0.2,codex_commodity,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True,1.0,"Onion, bulb",0.2
+haloxyfop-p-methyl,black gram,,none,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True,1.0,,
+haloxyfop-p-methyl,mint,,none,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True,1.0,,
+haloxyfop-p-methyl,cottonseed,0.7,codex_commodity,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True,1.0,Cotton seed,0.7
+imazethapyr,groundnut,0.1,codex_commodity,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True,1.0,Peanut,0.1
+imazethapyr,black gram,,none,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True,1.0,,
+imazethapyr,green gram,,none,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True,1.0,,
+imazethapyr,pigeon pea,,none,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True,1.0,,
+imazethapyr,rice,0.1,codex_commodity,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True,1.0,Rice,0.1
+imazethapyr,wheat,,none,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True,1.0,,
+ipfencarbazone,rice,,none,False,,,parent,False,1.0,,
+metamifop,rice,,none,False,,,parent,False,1.0,,
+metazosulfuron,rice,,none,False,,,parent,False,1.0,,
+mesotrione,maize,0.01,codex_commodity,True,Mesotrione. The residue is not fat soluble,,parent,False,1.0,Maize,0.01
+mesotrione,sugarcane,0.01,codex_commodity,True,Mesotrione. The residue is not fat soluble,,parent,False,1.0,Sugar cane,0.01
+metamitron,sugar beet,,none,True,,,parent,False,1.0,,
+metolachlor,soybean,,none,True,,,parent,False,1.0,,
+metolachlor,cottonseed,,none,True,,,parent,False,1.0,,
+metolachlor,maize,,none,True,,,parent,False,1.0,,
+metribuzin,soybean,,none,True,,,parent,False,1.0,,
+oxadiargyl,cabbage,,none,True,,,parent,False,1.0,,
+paraquat,coffee,,none,False,Paraquat cation,,parent,False,1.0,,
+pendimethalin,soybean,0.05,codex_commodity,True,Pendimethalin. The residue is fat soluble,,parent,False,1.0,Soya bean (dry),0.05
+pendimethalin,groundnut,,none,True,Pendimethalin. The residue is fat soluble,,parent,False,1.0,,
+pendimethalin,mustard,,none,True,Pendimethalin. The residue is fat soluble,,parent,False,1.0,,
+pendimethalin,cumin,,none,True,Pendimethalin. The residue is fat soluble,,parent,False,1.0,,
+pendimethalin,chickpea,0.15,eu,False,Pendimethalin. The residue is fat soluble,Pendimethalin  (F),parent,False,1.0,,0.15
+propaquizafop,cottonseed,0.1,eu,False,,"Quizalofop (sum of quizalofop, its salts, its esters (including propaquizafop) and its conjugates, expressed as quizalofop (any ratio of constituent isomers))",parent,True,1.0,,0.1
+propaquizafop,groundnut,,none,True,,,parent,False,1.0,,
+propaquizafop,tomato,0.05,eu,False,,"Quizalofop (sum of quizalofop, its salts, its esters (including propaquizafop) and its conjugates, expressed as quizalofop (any ratio of constituent isomers))",parent,True,1.0,,0.05
+propaquizafop,cluster bean,,none,True,,,parent,False,1.0,,
+propaquizafop,chickpea,0.2,eu,False,,"Quizalofop (sum of quizalofop, its salts, its esters (including propaquizafop) and its conjugates, expressed as quizalofop (any ratio of constituent isomers))",parent,True,1.0,,0.2
+propaquizafop,chilli,,none,True,,,parent,False,1.0,,
+propaquizafop,sesame,,none,True,,,parent,False,1.0,,
+pyribenzoxim,rice,,none,False,,,parent,False,1.0,,
+pyroxasulfone,wheat,,none,False,,,parent,False,1.0,,
+pyroxasulfone,maize,,none,False,,,parent,False,1.0,,
+pyroxasulfone,soybean,,none,False,,,parent,False,1.0,,
+pyraflufen-ethyl,cottonseed,,none,True,,,parent,False,1.0,,
+quinclorac,rice,8.0,codex_commodity,False,Quinclorac plus quinclorac conjugates. For the estimation of dietary exposure for plant commodities: Quinclorac plus quinclorac conjugate plus quinclorac methyl ester expressed as quinclorac,,parent,False,0.66,"Rice, polished",10.0
+saflufenacil,tea,,none,True,Saflufenacil. The residue is not fat-soluble,,parent,False,1.0,,
+sulfentrazone,sugarcane,,none,False,,,names sulfentrazone (+ metabolites),False,1.0,,
+sulfentrazone,rice,,none,False,,,names sulfentrazone (+ metabolites),False,1.0,,
+tembotrione,sugarcane,,none,True,,,parent,False,1.0,,
+tolpyralate,maize,,none,False,,,parent,False,1.0,,
+triasulfuron,tea,,none,True,,,parent,False,1.0,,
+triafamone,rice,,none,False,,,parent,False,1.0,,
+trifloxysulfuron-sodium,sugarcane,,none,False,,,parent,False,1.0,,
+aclonifen,wheat,,none,True,,,parent,False,1.0,,
+diflufenican,wheat,0.02,eu,False,,Diflufenican  (F),parent,False,1.0,,0.02
+bixlozone,wheat,,none,False,,,parent,False,1.0,,
+clodinafop-propargyl,onion,,none,False,,,parent,False,1.0,,
+pyrazosulfuron-ethyl,sugarcane,,none,False,,,parent,False,1.0,,
+chlorimuron-ethyl,sugarcane,,none,False,,,parent,False,1.0,,
+fluroxypyr-meptyl,wheat,,none,False,,,parent,False,1.0,,
+fomesafen,black gram,,none,True,,,parent,False,1.0,,
+fomesafen,green gram,,none,True,,,parent,False,1.0,,
+propaquizafop,green gram,,none,True,,,parent,False,1.0,,
+metolachlor,grape,,none,True,,,parent,False,1.0,,
+halauxifen-methyl,wheat,,none,True,,,parent,False,1.0,,
+florasulam,wheat,,none,True,,,parent,False,1.0,,
+indaziflam,tea,,none,False,,,parent,False,1.0,,
+indaziflam,grape,,none,False,,,parent,False,1.0,,
+imazamox,soybean,0.01,codex_commodity,True,Imazamox,,parent,False,1.0,Soya bean (dry),0.01
+imazethapyr,cluster bean,,none,False,"Sum of imazethapyr, 5-hydroxyethyl-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)nicotinic acid, expressed as imazethapyr",,parent,True,1.0,,
+imazamox,cluster bean,,none,True,Imazamox,,parent,False,1.0,,
+imazamox,pigeon pea,,none,True,Imazamox,,parent,False,1.0,,
+imazapic,rice,0.05,codex_commodity,True,Imazapic. Residue is not fat-soluble,,parent,False,1.0,Rice,0.05
+imazapyr,rice,0.05,codex_commodity,False,Imazapyr. The residue is not fat-soluble,,parent,False,0.66,"Rice, polished",0.06
+imazapic,mustard,0.05,codex_commodity,True,Imazapic. Residue is not fat-soluble,,parent,False,1.0,Rape seed,0.05
+imazapyr,mustard,0.05,codex_commodity,True,Imazapyr. The residue is not fat-soluble,,parent,False,1.0,Rape seed,0.05
+imazosulfuron,rice,,none,True,,,parent,False,1.0,,
+metamifop,groundnut,,none,False,,,parent,False,1.0,,
+metamifop,soybean,,none,False,,,parent,False,1.0,,
+oxyfluorfen,cottonseed,,none,True,,,parent,False,1.0,,
+clodinafop-propargyl,potato,,none,False,,,parent,False,1.0,,
+clodinafop-propargyl,tomato,,none,False,,,parent,False,1.0,,
+metribuzin,pigeon pea,,none,True,,,parent,False,1.0,,
+pendimethalin,potato,,none,True,Pendimethalin. The residue is fat soluble,,parent,False,1.0,,
+pendimethalin,tomato,0.05,codex_group,True,Pendimethalin. The residue is fat soluble,,parent,False,1.0,"Fruiting vegetables, other than cucurbits (group)",0.05
+propyrisulfuron,rice,,none,False,,,parent,False,1.0,,
+pyriftalid,rice,,none,False,,,parent,False,1.0,,
+pyroxasulfone,sugarcane,,none,False,,,parent,False,1.0,,
+diclosulam,sugarcane,,none,False,,,parent,False,1.0,,
+saflufenacil,maize,0.01,codex_group,True,Saflufenacil. The residue is not fat-soluble,,parent,False,1.0,Cereal grains (group),0.01
+dimethenamid-p,maize,0.01,codex_commodity,True,Dimethenamid-P and its enantiomer. This definition applies to both plant and animal commodities. The residue definition could apply to residues arising from the use of either dimethenamid-P or dimethanamid,,parent,True,1.0,Maize,0.01
+clodinafop-propargyl,black gram,,none,False,,,parent,False,1.0,,
+haloxyfop-p-methyl,green gram,,none,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True,1.0,,
+haloxyfop-p-methyl,groundnut,,none,False,"Sum of haloxyfop (including haloxyfop-P), its esters and its conjugates expressed as haloxyfop",,parent,True,1.0,,
+clodinafop-propargyl,groundnut,,none,False,,,parent,False,1.0,,
+topramezone,sugarcane,,none,True,,,parent,False,1.0,,
+ethephon,grape,0.8,codex_commodity,False,Ethephon. For cereal grains and straw (,,parent,False,1.0,Grapes,0.8
+ethephon,banana,,none,True,Ethephon. For cereal grains and straw (,,parent,False,1.0,,
+forchlorfenuron,pigeon pea,,none,True,,,parent,False,1.0,,
+gibberellic acid,grapefruit,,none,False,,,parent,False,1.0,,
+gibberellic acid,cherry,,none,False,,,parent,False,1.0,,
+gibberellic acid,grape,,none,False,,,parent,False,1.0,,
+gibberellic acid,brinjal,,none,False,,,parent,False,1.0,,
+gibberellic acid,rice,,none,False,,,parent,False,1.0,,
+gibberellic acid,sugarcane,,none,False,,,parent,False,1.0,,
+gibberellic acid,cottonseed,,none,False,,,parent,False,1.0,,
+gibberellic acid,groundnut,,none,False,,,parent,False,1.0,,
+gibberellic acid,banana,,none,False,,,parent,False,1.0,,
+gibberellic acid,tomato,,none,False,,,parent,False,1.0,,
+gibberellic acid,potato,,none,False,,,parent,False,1.0,,
+gibberellic acid,cabbage,,none,False,,,parent,False,1.0,,
+gibberellic acid,cauliflower,,none,False,,,parent,False,1.0,,
+gibberellic acid,onion,,none,False,,,parent,False,1.0,,
+gibberellic acid,okra,,none,False,,,parent,False,1.0,,
+gibberellic acid,tea,,none,False,,,parent,False,1.0,,
+gibberellic acid,wheat,,none,False,,,parent,False,1.0,,
+gibberellic acid,maize,,none,False,,,parent,False,1.0,,
+gibberellic acid,apple,,none,False,,,parent,False,1.0,,
+cyanamide,apple,,none,True,,,parent,False,1.0,,
+mepiquat chloride,groundnut,,none,True,Mepiquat cation,,parent,False,1.0,,
+mepiquat chloride,chickpea,,none,True,Mepiquat cation,,parent,False,1.0,,
+mepiquat chloride,soybean,,none,True,Mepiquat cation,,parent,False,1.0,,
+mepiquat chloride,brinjal,,none,True,Mepiquat cation,,parent,False,1.0,,
+mepiquat chloride,onion,,none,True,Mepiquat cation,,parent,False,1.0,,
+mepiquat chloride,wheat,3.0,eu,False,Mepiquat cation,"Mepiquat (sum of mepiquat and its salts, expressed as mepiquat chloride)",parent,False,1.0,,3.0
+mepiquat chloride,cumin,,none,True,Mepiquat cation,,parent,False,1.0,,
+mepiquat chloride,okra,,none,True,Mepiquat cation,,parent,False,1.0,,
+nitrobenzene,tomato,,none,False,,,parent,False,1.0,,
+nitrobenzene,rice,,none,False,,,parent,False,1.0,,
+1-methylcyclopropene,apple,,none,True,,,parent,False,1.0,,
+paclobutrazol,pomegranate,,none,True,,,parent,False,1.0,,
+paclobutrazol,apple,0.05,eu,False,,Paclobutrazol (sum of constituent isomers),parent,False,1.0,,0.05
+paclobutrazol,cottonseed,,none,True,,,parent,False,1.0,,
+paclobutrazol,groundnut,,none,True,,,parent,False,1.0,,
+paclobutrazol,pigeon pea,,none,True,,,parent,False,1.0,,
+paclobutrazol,soybean,,none,True,,,parent,False,1.0,,
+triacontanol,cottonseed,,none,False,,,parent,False,1.0,,
+triacontanol,rice,,none,False,,,parent,False,1.0,,
+triacontanol,chilli,,none,False,,,parent,False,1.0,,
+triacontanol,tomato,,none,False,,,parent,False,1.0,,
+triacontanol,groundnut,,none,False,,,parent,False,1.0,,
+triacontanol,potato,,none,False,,,parent,False,1.0,,
+triacontanol,tea,,none,False,,,parent,False,1.0,,
+cyclanilide,cottonseed,,none,True,,,parent,False,1.0,,
+6-benzyladenine,apple,,none,True,,,parent,False,1.0,,
+paclobutrazol,rice,,none,True,,,parent,False,1.0,,

@@ -16,7 +16,8 @@ from openpyxl.worksheet.datavalidation import DataValidation
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from mgp.benchmarks import fresh_basis_row  # noqa: E402
-from mgp.consumption import build_crop_consumption  # noqa: E402
+from mgp.consumption import allocate_coarse_grains, build_crop_consumption  # noqa: E402
+from mgp.runs import crop_totals  # noqa: E402
 
 SEED = 20261210
 OUT = ROOT / "data_local" / "author" / "author_check_25.xlsx"
@@ -57,9 +58,10 @@ def _crops(pairs: pd.DataFrame) -> pd.DataFrame:
     mapping = _read("data/crop_diet_map.csv").set_index("crop_key")
     groups = _read("data/codex_crop_groups.csv").set_index("crop_key")
     items = _read("data/hces_items.csv").set_index("item_code")["item_name"]
-    consumption = build_crop_consumption(_read("outputs/hces_state_item.csv"),
+    consumption = build_crop_consumption(allocate_coarse_grains(_read("outputs/hces_state_item.csv")),
                                          _read("data/crop_diet_map.csv"))
-    national = consumption[consumption["domain"].eq("national")].groupby("crop_key")["g_day"].sum()
+    totals = crop_totals(consumption)  # each crop's share of a basket that several crops use
+    national = totals[totals["domain"].eq("national")].set_index("crop_key")["g_day"]
     count = pairs.groupby("crop_key").size()
     rows = []
     for crop in sorted(count.index):

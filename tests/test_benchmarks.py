@@ -1,9 +1,10 @@
 import pytest
+import pytest
 from pathlib import Path
 
 import pandas as pd
 
-from mgp.benchmarks import definition_differs, parse_eu_mrl, pick_s1
+from mgp.benchmarks import rice_basis_row, definition_differs, parse_eu_mrl, pick_s1
 
 
 def test_codex_commodity_beats_group():
@@ -119,3 +120,21 @@ def test_eu_definition_is_compared_with_the_fssai_wording(residue_name, pesticid
     from mgp.benchmarks import eu_definition_differs
 
     assert eu_definition_differs(residue_name, pesticide_key, fssai_def) is differs
+
+
+def _rice_cxl(**limits):
+    names = {"paddy": "Rice", "husked": "Rice, husked", "polished": "Rice, polished"}
+    return [{"codex_name": "X (1)", "commodity": names[k], "mrl": v, "notes": ""} for k, v in limits.items()]
+
+
+@pytest.mark.parametrize("cxl, commodity, limit, factor", [
+    (_rice_cxl(paddy="3", husked="1.5", polished="0.4"), "Rice, polished", "0.4", 0.66),
+    (_rice_cxl(paddy="3", husked="1.5"), "Rice, husked", "1.5", 0.66),
+    (_rice_cxl(husked="0.02"), "Rice, husked", "0.02", 0.66),
+    (_rice_cxl(paddy="3"), "Rice", "3", 1.0),
+])
+def test_rice_takes_the_codex_limit_for_the_rice_households_eat(cxl, commodity, limit, factor):
+    row = {"codex_name": "X (1)", "cxl_level": "commodity", "cxl_mrl": "3", "cxl_commodity": "Rice"}
+    got = rice_basis_row(row, cxl)
+    assert (got["cxl_commodity"], got["cxl_mrl"]) == (commodity, limit)
+    assert got["basis_factor"] == pytest.approx(factor)

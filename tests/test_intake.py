@@ -228,3 +228,16 @@ def test_s0_reports_missing_default(scenario_inputs):
     pairs, benchmarks, defaults = scenario_inputs
     with pytest.raises(ValueError, match="c2"):
         scenario_limits(pairs, benchmarks, defaults.iloc[1:], "S0_law")
+
+
+def test_basis_factor_restates_a_limit_for_the_diet_basis():
+    """A polished-rice limit applies to milled grams, so it is 0.66 of itself per paddy gram."""
+    from mgp.intake import scenario_limits
+
+    pairs = pd.DataFrame([{"pesticide_key": "x", "crop_key": "rice", "category": "registered_no_mrl",
+                           "mrl_mg_kg": None}])
+    bench = pd.DataFrame([{"pesticide_key": "x", "crop_key": "rice", "s1_limit": 0.4,
+                           "s1_source": "codex_commodity", "basis_factor": 0.66}])
+    defaults = pd.DataFrame([{"pesticide_key": "x", "crop_key": "rice", "applicable_limit": 0.01}])
+    limits = scenario_limits(pairs, bench, defaults, "S1_codex_eu")
+    assert limits["limit"].iloc[0] == pytest.approx(0.264)

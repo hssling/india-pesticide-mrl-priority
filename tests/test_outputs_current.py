@@ -51,3 +51,14 @@ def test_priority_outputs_are_current(priority_run):
     for name, frame in outputs.items():
         saved = pd.read_csv(ROOT / "outputs" / f"{name}.csv")
         pd.testing.assert_frame_equal(saved, _round_trip(frame), check_dtype=False, rtol=1e-8)
+
+
+def test_rice_paddy_basis_and_consumption_weighting_are_reported():
+    from pathlib import Path
+
+    import pandas as pd
+
+    out = Path(__file__).resolve().parents[1] / "outputs"
+    assert "X_rice_paddy" in set(pd.read_csv(out / "p3_sensitivity.csv")["sensitivity"])
+    assert "X_rice_paddy" in set(pd.read_csv(out / "p6_methods_agreement.csv")["comparison"])
+    assert "hazard_consumption" in set(pd.read_csv(out / "p4_cover.csv")["measure"])

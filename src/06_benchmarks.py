@@ -16,6 +16,7 @@ from mgp.benchmarks import (  # noqa: E402
     fresh_basis_row,
     parse_eu_mrl,
     pick_s1,
+    rice_basis_row,
 )
 from mgp.hazard import parse_codex_page
 
@@ -222,7 +223,11 @@ def main() -> None:
         c = codex_lookup.get((row.pesticide_key, row.crop_key)) or {}
         eu_row = eu_lookup.get((row.pesticide_key, code_lookup.get(row.crop_key, "")), {})
         eu_limit, loq = parse_eu_mrl(eu_row.get("mrl", ""))
+        paddy_limit, _ = pick_s1(c, eu_row)
+        if row.crop_key == "rice" and c:
+            c = rice_basis_row(c, cxl)
         limit, source = pick_s1(c, eu_row)
+        from_codex = source.startswith("codex")
         cdef = definitions.get(row.pesticide_key, "")
         fdef = fssai_defs.get(row.pesticide_key, "parent")
         eu_def = str(eu_row.get("eu_residue_def", "")) if source == "eu" else ""
@@ -233,7 +238,10 @@ def main() -> None:
         rows.append({"pesticide_key": row.pesticide_key, "crop_key": row.crop_key,
                      "s1_limit": limit, "s1_source": source, "eu_loq_flag": bool(loq),
                      "codex_def": cdef, "eu_def": eu_def, "fssai_def": fdef,
-                     "definition_differs": differs})
+                     "definition_differs": differs,
+                     "basis_factor": c.get("basis_factor", 1.0) if from_codex else 1.0,
+                     "s1_commodity": c.get("cxl_commodity", "") if from_codex else "",
+                     "paddy_limit": paddy_limit if row.crop_key == "rice" else limit})
     result = pd.DataFrame(rows)
     result.to_csv(DATA / "benchmarks.csv", index=False)
     if not eu.empty:

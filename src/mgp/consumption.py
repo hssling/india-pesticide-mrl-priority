@@ -7,6 +7,26 @@ import math
 import pandas as pd
 
 
+COARSE_TOTALS = ["001", "002"]  # coarse grains, PDS and other sources
+COARSE_GRAINS = ["115", "116", "117", "118", "120", "121"]  # jowar, bajra, maize, barley, small millets, ragi
+
+
+def allocate_coarse_grains(hces_df: pd.DataFrame) -> pd.DataFrame:
+    """Share the coarse grain recorded only as a total over the named grains, in each domain.
+
+    Households that record named grains record them in full (their sum equals the total), so the shortfall
+    of the named grains against items 001 and 002 comes from households that recorded the total alone.
+    """
+    keys = [c for c in ("domain", "State", "Sector") if c in hces_df]
+    codes = hces_df["item_code"].astype(str).str.zfill(3)
+    grams = pd.to_numeric(hces_df["g_day"])
+    group = [hces_df[c].fillna("") for c in keys]
+    total = grams.where(codes.isin(COARSE_TOTALS), 0.0).groupby(group).transform("sum")
+    named = grams.where(codes.isin(COARSE_GRAINS), 0.0).groupby(group).transform("sum")
+    factor = (total / named.where(named.gt(0))).clip(lower=1).fillna(1.0)
+    return hces_df.assign(g_day=grams.where(~codes.isin(COARSE_GRAINS), grams * factor))
+
+
 def build_crop_consumption(
     hces_df: pd.DataFrame, crop_map: pd.DataFrame, grouped: str = "split",
 ) -> pd.DataFrame:

@@ -17,7 +17,7 @@ from sklearn.metrics import silhouette_score
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from mgp import mcda, network, runs  # noqa: E402
-from mgp.consumption import build_crop_consumption  # noqa: E402
+from mgp.consumption import allocate_coarse_grains, build_crop_consumption  # noqa: E402
 from mgp.intake import scenario_limits  # noqa: E402
 from mgp.pca import state_pca  # noqa: E402
 from mgp.priority import (  # noqa: E402
@@ -78,7 +78,7 @@ def build(root: Path = ROOT) -> dict[str, pd.DataFrame]:
     hazard = read(INPUTS[5], **text).set_index("pesticide_key")
     adi = _per_pesticide_adi(read(INPUTS[6]))
     breadth = read(INPUTS[7])
-    hces = read(INPUTS[8], **text)
+    hces = allocate_coarse_grains(read(INPUTS[8], **text))
     reach = read(INPUTS[9])
 
     intake_run = runpy.run_path(str(ROOT / "src" / "08_intake_run.py"))
@@ -87,8 +87,8 @@ def build(root: Path = ROOT) -> dict[str, pd.DataFrame]:
     cons = build_crop_consumption(hces, crop_map)
 
     # --- criteria table, one row per uncovered pair
-    def criteria(run_cons=cons) -> pd.DataFrame:
-        table = pair_contribution(limits, run_cons, adi, BW_KG)
+    def criteria(run_cons=cons, run_limits=limits) -> pd.DataFrame:
+        table = pair_contribution(run_limits, run_cons, adi, BW_KG)
         table = table.merge(reach[[*PAIR, "n_states_top_fifth", "s1_source", "diet_status"]],
                             on=PAIR, how="left", validate="one_to_one")
         table = table.merge(breadth, on=PAIR, how="left", validate="one_to_one")
@@ -133,8 +133,15 @@ def build(root: Path = ROOT) -> dict[str, pd.DataFrame]:
         "X_rice_milled": build_crop_consumption(hces, runs.milled_rice_map(crop_map)),
         "X_p90": build_crop_consumption(runs.p90_means(hces), crop_map),
     }
+    def s1_limits(run_bench):
+        return scenario_limits(pairs, run_bench, defaults, "S1_codex_eu")
+
+    # rice sensitivities change the limits, not only the diet
+    other_limits = {"X_rice_milled": s1_limits(runs.unadjusted_benchmarks(benchmarks)),
+                    "X_rice_paddy": s1_limits(runs.paddy_limit_benchmarks(benchmarks))}
+    variants["X_rice_paddy"] = cons
     for name, run_cons in variants.items():
-        other = criteria(run_cons)
+        other = criteria(run_cons, other_limits.get(name, limits))
         other = other[other["tier_label"].ne("data_poor")].reset_index(drop=True)
         compare(name, other, _score(other), primary, assessed)
 
@@ -176,6 +183,15 @@ def build(root: Path = ROOT) -> dict[str, pd.DataFrame]:
                 pesticide=[decision[0] for decision in cover["decision"]],
                 codex_group=[decision[1] for decision in cover["decision"]],
                 measure=measure, weighting=weighting).drop(columns="decision"))
+        if weighting == "W_primary":  # a weight that does not depend on the size of the foreign limit
+            grams = table[PAIR].merge(reach[[*PAIR, "g_day_national"]], on=PAIR, how="left", validate="one_to_one")
+            eaten = weighted.assign(weight=table["tier_label"].map(tier_weights).to_numpy()
+                                    * grams["g_day_national"].to_numpy())
+            cover = network.greedy_cover(eaten, targets=(0.5, 0.8))
+            covers.append(cover.assign(
+                pesticide=[decision[0] for decision in cover["decision"]],
+                codex_group=[decision[1] for decision in cover["decision"]],
+                measure="hazard_consumption", weighting=weighting).drop(columns="decision"))
         partition = network.communities(graph, seed=SEED)
         community_rows += [
             {"node": node[1], "kind": node[0], "community": number, "weighting": weighting,

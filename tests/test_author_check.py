@@ -42,3 +42,14 @@ def test_chilli_rows_name_the_fresh_codex_entry_actually_used(check):
     table = check["build"]()["top20_limits"]
     chilli = table[table["Crop"].eq("chilli") & table["Codex entry"].ne("")]
     assert len(chilli) > 0 and not chilli["Codex entry"].str.contains("dried").any()
+
+
+def test_crop_sheet_shows_the_share_of_a_shared_basket_that_the_crop_gets(check):
+    """Author check, 11 Dec 2026: 19 rows showed the whole basket, not the crop's share."""
+    import pandas as pd
+
+    pairs = pd.DataFrame({"crop_key": ["bean", "kidney bean", "tomato"]})
+    shown = check["_crops"](pairs).set_index("Crop")["All-India g per person per day"]
+    reach = pd.read_csv(ROOT / "outputs" / "p2_reach.csv").drop_duplicates("crop_key").set_index("crop_key")
+    for crop in shown.index:
+        assert shown[crop] == pytest.approx(reach.at[crop, "g_day_national"], abs=0.006), crop

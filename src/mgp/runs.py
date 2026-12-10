@@ -14,7 +14,20 @@ FOOD_STRATA = {"field_crop", "stored_product"}
 RICE_ITEMS = {"061", "101", "102", "103", "105", "106"}
 # Study 24 shared definitions whose other names have no registered food use of
 # their own; they join the definition only when unregistered uses are added.
-SHARED_MEMBERS = {"benomyl": "carbendazim", "maneb": "mancozeb", "nabam": "mancozeb"}
+SHARED_MEMBERS = {"benomyl": "carbendazim", "maneb": "mancozeb", "nabam": "mancozeb",
+                  "methamidophos": "acephate", "ferbam": "ziram"}
+
+
+def paddy_limit_benchmarks(benchmarks: pd.DataFrame) -> pd.DataFrame:
+    """The registered approach: the paddy "Rice" limit applied to paddy-equivalent rice."""
+    rice = benchmarks["crop_key"].eq("rice")
+    return benchmarks.assign(s1_limit=benchmarks["paddy_limit"].where(rice, benchmarks["s1_limit"]),
+                             basis_factor=1.0)
+
+
+def unadjusted_benchmarks(benchmarks: pd.DataFrame) -> pd.DataFrame:
+    """Published limits with no basis conversion (for use with a milled-rice diet)."""
+    return benchmarks.assign(basis_factor=1.0)
 
 
 def is_family(crop_key: str) -> bool:

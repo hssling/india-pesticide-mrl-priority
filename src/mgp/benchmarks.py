@@ -123,6 +123,25 @@ def fresh_basis_row(
     return None
 
 
+# Households eat milled rice; consumption is carried as paddy. A limit set for milled (or husked) rice applies
+# to the milled weight, which is 0.66 of the paddy weight (FAO Technical Conversion Factors, India, p. 375).
+MILLED_PER_PADDY = 0.66
+
+
+def rice_basis_row(codex_row: Mapping[str, object], cxl_rows: list[Mapping[str, object]]) -> dict:
+    """Take the Codex limit for the rice households eat: polished, else husked, else the paddy limit.
+
+    Applying a husked-rice limit to polished rice overstates the residue, because polishing removes bran.
+    """
+    name = _get(codex_row, "codex_name")
+    for commodity in ("Rice, polished", "Rice, husked"):
+        for row in cxl_rows:
+            if name and _get(row, "codex_name") == name and _get(row, "commodity") == commodity:
+                return {**codex_row, "cxl_level": "commodity", "cxl_mrl": _get(row, "mrl"),
+                        "cxl_commodity": commodity, "basis_factor": MILLED_PER_PADDY}
+    return {**codex_row, "basis_factor": 1.0}
+
+
 def eu_definition_differs(residue_name: str, pesticide_key: str, fssai_def: str = "parent") -> bool:
     """Whether the EU residue definition differs materially from FSSAI's.
 

@@ -92,3 +92,36 @@ def test_no_diet_crops_take_the_median_of_their_codex_group():
 
     z = result[result["crop_key"].eq("z")]
     assert len(z) == 1 and z["g_day"].iloc[0] == pytest.approx(20.0)
+
+
+def test_rice_sensitivity_benchmarks():
+    from mgp import runs
+
+    bench = pd.DataFrame([
+        {"pesticide_key": "e", "crop_key": "rice", "s1_limit": 0.4, "basis_factor": 0.66, "paddy_limit": 3.0},
+        {"pesticide_key": "e", "crop_key": "tomato", "s1_limit": 1.0, "basis_factor": 1.0, "paddy_limit": 1.0},
+    ])
+    paddy = runs.paddy_limit_benchmarks(bench)
+    assert paddy["s1_limit"].tolist() == [3.0, 1.0] and paddy["basis_factor"].tolist() == [1.0, 1.0]
+    published = runs.unadjusted_benchmarks(bench)
+    assert published["s1_limit"].tolist() == [0.4, 1.0] and published["basis_factor"].tolist() == [1.0, 1.0]
+
+
+def test_shared_members_cover_methamidophos_and_ferbam():
+    from mgp import runs
+
+    assert runs.SHARED_MEMBERS["methamidophos"] == "acephate"
+    assert runs.SHARED_MEMBERS["ferbam"] == "ziram"
+
+
+def test_unrecorded_coarse_grain_is_shared_over_the_named_grains():
+    """Households that recorded only the coarse-grain total still ate those grains."""
+    from mgp.consumption import allocate_coarse_grains
+
+    rows = [("all_india", "", "001", 0.1), ("all_india", "", "002", 9.9), ("all_india", "", "115", 3.0),
+            ("all_india", "", "116", 2.0), ("all_india", "", "101", 50.0),
+            ("state", "01", "002", 4.0)]  # no named grain recorded: nothing to share it over
+    hces = pd.DataFrame(rows, columns=["domain", "State", "item_code", "g_day"]).astype({"g_day": str})
+    got = allocate_coarse_grains(hces).set_index(["domain", "item_code"])["g_day"].astype(float)
+    assert got["all_india", "115"] == pytest.approx(6.0) and got["all_india", "116"] == pytest.approx(4.0)
+    assert got["all_india", "101"] == 50.0 and got["state", "002"] == 4.0

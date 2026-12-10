@@ -40,13 +40,15 @@ def scenario_limits(
 
     if scenario == "S1_codex_eu":
         columns = [*_PAIR_KEYS, "s1_limit", "s1_source"]
-        if "eu_loq_flag" in benchmarks:
-            columns.append("eu_loq_flag")
+        columns += [c for c in ("eu_loq_flag", "basis_factor") if c in benchmarks]
         limits = limits.merge(
             benchmarks[columns], on=_PAIR_KEYS, how="left", validate="one_to_one",
         )
         uncovered = limits["_uncovered"]
         candidate = pd.to_numeric(limits["s1_limit"])
+        if "basis_factor" in limits:  # restate a milled-rice limit per gram of paddy equivalent
+            factor = pd.to_numeric(limits["basis_factor"]).fillna(1.0)
+            candidate = candidate * factor.where(limits["s1_source"].str.startswith("codex").fillna(False), 1.0)
         usable = (
             uncovered & limits["s1_source"].isin(_BENCHMARK_SOURCES)
             & candidate.notna() & np.isfinite(candidate) & candidate.ge(0)

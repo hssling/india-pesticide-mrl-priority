@@ -12,7 +12,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from mgp import runs  # noqa: E402
-from mgp.consumption import build_crop_consumption  # noqa: E402
+from mgp.consumption import allocate_coarse_grains, build_crop_consumption  # noqa: E402
 
 BW_KG = 60.0
 INPUTS = [
@@ -51,7 +51,7 @@ def build(root: Path = ROOT) -> dict[str, pd.DataFrame]:
     hazard = _read(root, INPUTS[6], **text)
     adi = _read(root, INPUTS[7])
     eu_adi = _read(root, INPUTS[8])
-    hces = _read(root, INPUTS[9], **text)
+    hces = allocate_coarse_grains(_read(root, INPUTS[9], **text))
 
     registered = ("registered_with_mrl", "registered_no_mrl")
     pairs = _food_pairs(census, registered)
@@ -68,8 +68,8 @@ def build(root: Path = ROOT) -> dict[str, pd.DataFrame]:
 
     cons = build_crop_consumption(hces, crop_map)
 
-    def summary(run_pairs=pairs, run_cons=cons, run_adi=adi, run_defaults=defaults, **options):
-        intake = runs.run_scenarios(run_pairs, benchmarks, run_defaults, run_cons, run_adi, **options)
+    def summary(run_pairs=pairs, run_cons=cons, run_adi=adi, run_defaults=defaults, run_bench=benchmarks, **options):
+        intake = runs.run_scenarios(run_pairs, run_bench, run_defaults, run_cons, run_adi, **options)
         intake = intake[intake["residue_def_key"].isin(definitions)]
         return intake, runs.definition_summary(intake, run_adi)
 
@@ -105,7 +105,9 @@ def build(root: Path = ROOT) -> dict[str, pd.DataFrame]:
         "X_nodiet_impute": {"run_cons": runs.impute_no_diet(cons, crop_map, groups)},
         "X_grouped_upper": {"run_cons": build_crop_consumption(hces, crop_map, grouped="upper")},
         "X_grouped_zero": {"run_cons": build_crop_consumption(hces, crop_map, grouped="zero")},
-        "X_rice_milled": {"run_cons": build_crop_consumption(hces, runs.milled_rice_map(crop_map))},
+        "X_rice_milled": {"run_cons": build_crop_consumption(hces, runs.milled_rice_map(crop_map)),
+                          "run_bench": runs.unadjusted_benchmarks(benchmarks)},
+        "X_rice_paddy": {"run_bench": runs.paddy_limit_benchmarks(benchmarks)},
         "X_p90": {"run_cons": build_crop_consumption(runs.p90_means(hces), crop_map)},
     }
     sensitivity = [primary.assign(sensitivity="primary")]

@@ -1,0 +1,139 @@
+pesticide_key,source_id,source_name
+1-methylcyclopropene,eu_active_substances,1-methylcyclopropene
+6-benzyladenine,eu_active_substances,6-Benzyladenine
+aluminium phosphide,eu_active_substances,Aluminium phosphide
+aluminium phosphide,echa_annex_vi,aluminium phosphide
+benalaxyl,eu_active_substances,Benalaxyl
+benalaxyl,echa_annex_vi,"benalaxyl (ISO); methyl N-(2,6-dimethylphenyl)-N-(phenylacetyl)-DL-alaninate"
+benalaxyl,who_hazard_2019,Benalaxyl
+benalaxyl-m,eu_active_substances,Benalaxyl-M
+benalaxyl-m,echa_annex_vi,"benalaxyl (ISO); methyl N-(2,6-dimethylphenyl)-N-(phenylacetyl)-DL-alaninate"
+benalaxyl-m,who_hazard_2019,Benalaxyl
+benalaxyl-m,epa_carc,Benalaxyl-M
+benzpyrimoxan,epa_carc,Benzpyrimoxan
+beta-cyfluthrin,eu_active_substances,Beta-Cyfluthrin
+beta-cyfluthrin,echa_annex_vi,"beta-cyfluthrin (ISO); reaction mass of rel-(R)-cyano(4-fluoro-3-phenoxyphenyl)methyl (1S,3S)-3-(2,2-dichloroethenyl)-2,2-dimethylcyclopropane-1-carboxylate and rel-(R)-cyano(4-fluoro-3-phenoxyphenyl)methyl (1S,3R)-3-(2,2-dichloroethenyl)-2,2-dimethylcyclopropane-1-carboxylate"
+beta-cyfluthrin,who_hazard_2019,Beta-cyfluthrin
+beta-cyfluthrin,epa_carc,Beta Cyfluthrin
+broflanilide,epa_carc,Broflanilide
+carbon tetrachloride,eu_active_substances,Carbon tetrachloride
+carbon tetrachloride,echa_annex_vi,carbon tetrachloride; tetrachloromethane
+carbon tetrachloride,iarc_list,Carbon tetrachloride
+cartap hydrochloride,eu_active_substances,Cartap
+cartap hydrochloride,echa_annex_vi,cartap hydrochloride
+cartap hydrochloride,who_hazard_2019,Cartap
+chlorimuron-ethyl,eu_active_substances,Chlorimuron
+chlorimuron-ethyl,who_hazard_2019,Chlorimuron
+chlorimuron-ethyl,epa_carc,Chlorimuron-ethyl
+copper hydroxide,eu_active_substances,Copper hydroxide
+copper hydroxide,who_hazard_2019,Copper hydroxide
+copper hydroxide,epa_carc,Copper Compounds
+copper oxychloride,eu_active_substances,Copper oxychloride
+copper oxychloride,who_hazard_2019,Copper oxychloride
+copper oxychloride,epa_carc,Copper Compounds
+copper sulfate,eu_active_substances,Copper compounds
+copper sulfate,echa_annex_vi,copper sulphate
+copper sulfate,who_hazard_2019,Copper sulfate
+copper sulfate,epa_carc,Copper Compounds
+copper sulfate tribasic,eu_active_substances,Copper compounds
+copper sulfate tribasic,epa_carc,Copper Compounds
+cyanamide,eu_active_substances,Cyanamide (H & Ca cyanamide)
+cyanamide,echa_annex_vi,cyanamide; carbamonitril
+cyanamide,echa_ed_list,Cyanamide
+cyanamide,epa_carc,Hydrogen cyanamide
+cyenopyrafen,eu_active_substances,Cyenopyrafen
+cypermethrin,eu_active_substances,Cypermethrin
+cypermethrin,echa_annex_vi,"cypermethrin (ISO); α-cyano-3-phenoxybenzyl 3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate; cypermethrin cis/trans +/- 40/60"
+cypermethrin,who_hazard_2019,Cypermethrin
+cypermethrin,epa_carc,Cypermethrin
+diflovidazin,eu_active_substances,Flufenzin (ISO: diflovidazin)
+dimethenamid-p,eu_active_substances,Dimethenamid-P
+dimethenamid-p,echa_annex_vi,"dimethenamid-P (ISO); 2-chloro-N-(2,4-dimethyl-3-thienyl)-N-[(2S)-1-methoxypropan-2-yl]acetamide"
+dimethenamid-p,who_hazard_2019,Dimethenamid
+dimethenamid-p,epa_carc,Dimethenamid-P
+dimpropyridaz,eu_active_substances,Dimpropyridaz
+emamectin benzoate,eu_active_substances,Emamectin
+emamectin benzoate,echa_annex_vi,"emamectin benzoate (ISO); (4""R)-4""-deoxy-4""-(methylamino) avermectin B1 benzoate"
+emamectin benzoate,who_hazard_2019,Emamectin Benzoate
+emamectin benzoate,epa_carc,Emamectin Benzoate (Deoxy Avermectin)
+ethylene dichloride,eu_active_substances,"1,2-Dichloroethane"
+ethylene dichloride,echa_annex_vi,"1,2-dichloroethane; ethylene dichloride"
+ethylene dichloride,iarc_list,"1,2-Dichloroethane"
+fluoxapiprolin,eu_active_substances,Fluoxapiprolin
+fluroxypyr-meptyl,eu_active_substances,Fluroxypyr
+fluroxypyr-meptyl,echa_annex_vi,"fluroxypyr-meptyl (ISO); methylheptyl, O-(4-amino-3,5-dichloro-6-fluoro-2-pyridyloxy) acetate [1] fluroxypyr-butometyl (ISO); 2-butoxy-1-methylethyl, O-(4-amino-3,5-dichloro-6-fluoro-2-pyridyloxy) acetate [2]"
+fluroxypyr-meptyl,who_hazard_2019,Fluroxypyr
+fluroxypyr-meptyl,epa_carc,Fluroxypyr
+fluthiacet-methyl,who_hazard_2019,Fluthiacet
+fluthiacet-methyl,epa_carc,Fluthiacet methyl
+fluxametamide,epa_carc,Fluxametamide
+haloxyfop-p-methyl,eu_active_substances,Haloxyfop-P (Haloxyfop-R)
+haloxyfop-p-methyl,who_hazard_2019,Haloxyfop
+haloxyfop-p-methyl,epa_carc,Haloxyfop-methyl
+imazapic,eu_active_substances,Imazapic
+imazapic,who_hazard_2019,Imazapic
+imazapic,epa_carc,Imazapic
+imidacloprid,eu_active_substances,Imidacloprid
+imidacloprid,echa_annex_vi,imidacloprid (ISO); (E)-1-(6-chloro-3-pyridylmethyl)-N-nitroimidazolidin-2-ylideneamine; (2E)-1-[(6-chloropyridin-3-yl) methyl]-N-nitroimidazolidin-2-imine
+imidacloprid,who_hazard_2019,Imidacloprid
+imidacloprid,echa_ed_list,imidacloprid (ISO); 1-(6-chloropyridin-3-ylmethyl)-N-nitroimidazolidin-2-ylidenamine
+imidacloprid,epa_carc,Imidacloprid
+inpyrfluxam,eu_active_substances,Inpyrfluxam (S-2399 )
+inpyrfluxam,epa_carc,Inpyrfluxam
+kasugamycin,eu_active_substances,Kasugamycin
+kasugamycin,who_hazard_2019,Kasugamycin
+kasugamycin,epa_carc,Kasugamycin
+lime sulfur,eu_active_substances,Lime sulphur (calcium polysulphid)
+mepiquat chloride,eu_active_substances,Mepiquat
+mepiquat chloride,echa_annex_vi,"mepiquat chloride (ISO); 1,1-dimethylpiperidinium chloride"
+mepiquat chloride,who_hazard_2019,Mepiquat
+mepiquat chloride,epa_carc,Mepiquat Chloride
+meptyldinocap,eu_active_substances,Meptyldinocap
+meptyldinocap,who_hazard_2019,Meptyldinocap
+meptyldinocap,epa_carc,Meptyldinocap (DE- 126/Dinocap II)
+metalaxyl-m,eu_active_substances,Metalaxyl-M
+metalaxyl-m,echa_annex_vi,"metalaxyl-M (ISO); mefenoxam; (R)-2-[(2,6-dimethylphenyl)-methoxyacetylamino]propionic acid methyl ester"
+metalaxyl-m,who_hazard_2019,Metalaxyl
+metalaxyl-m,epa_carc,Metalaxyl
+metamifop,eu_active_substances,Metamifop
+methyl bromide,eu_active_substances,Methyl bromide
+methyl bromide,iarc_list,Methyl bromide
+methyl bromide,epa_carc,Methyl bromide
+paraquat,eu_active_substances,Paraquat
+paraquat,who_hazard_2019,Paraquat
+picarbutrazox,epa_carc,Picarbutrazox
+propamocarb hydrochloride,eu_active_substances,Propamocarb
+propamocarb hydrochloride,who_hazard_2019,Propamocarb
+propamocarb hydrochloride,epa_carc,Propamocarb hydrochloride
+propineb,eu_active_substances,Propineb
+propineb,echa_annex_vi,propineb (ISO); polymeric zinc propylenebis(dithiocarbamate)
+propineb,who_hazard_2019,Propineb
+propineb,epa_carc,Propineb
+propyrisulfuron,eu_active_substances,Propyrisulfuron
+pyrazosulfuron-ethyl,who_hazard_2019,Pyrazosulfuron
+pyriftalid,eu_active_substances,Pyriftalid
+spinosad,eu_active_substances,Spinosad
+spinosad,echa_annex_vi,"spinosad (ISO) (reaction mass of spinosyn A and spinosyn D in ratios between 95:5 to 50:50); reaction mass of 50-95 % of (2R, 3aS, 5aR, 5bS, 9S, 13S, 14R, 16aS, 16bR)-2-(6-deoxy-2,3,4-tri-O-methyl-α-l-mannopyranosyloxy)-13-(4-dimethylamino-2,3,4,6-tetradeoxy-β-d-erythropyranosyloxy)-9-ethyl-2,3,3a,5a,5b,6,7,9,10,11,12,13,14,15,16a,16b-hexadecahydro-14-methyl-1H-8-oxacyclododeca[b]as-indacene-7,15-dione and 50-5 % (2S, 3aR, 5aS, 5bS, 9S, 13S, 14R, 16aS, 16bS)-2-(6-deoxy-2,3,4-tri-O-methyl-α-l-mannopyranosyloxy)-13-(4-dimethylamino-2,3,4,6-tetradeoxy-β-d-erythropyranosyloxy)-9-ethyl-2,3,3a,5a,5b,6,7,9,10,11,12,13,14,15,16a,16b-hexadecahydro-4,14-dimethyl-1H-8-oxacyclododeca[b]as-indacene-7,15-dione [1] spinosyn A [2] spinosyn D [3]"
+spinosad,who_hazard_2019,Spinosad
+spinosad,epa_carc,Spinosad
+spiropidion,epa_carc,Spiropidion (044203)
+streptomycin,eu_active_substances,Streptomycin
+streptomycin,epa_carc,Streptomycin
+sulfur,eu_active_substances,Sulphur
+sulfur,echa_annex_vi,sulfur
+sulfur,who_hazard_2019,Sulphur
+tetraniliprole,epa_carc,Tetraniliprole
+tolpyralate,eu_active_substances,Tolpyralate
+tolpyralate,epa_carc,Tolpyralate
+trifloxysulfuron-sodium,eu_active_substances,Trifloxysulfuron
+trifloxysulfuron-sodium,epa_carc,Trifloxysulfuron
+triflumizole,eu_active_substances,Triflumizole
+triflumizole,echa_annex_vi,triflumizole (ISO); (1E)-N-[4-chloro-2-(trifluoromethyl)phenyl]-1-(1H-imidazol-1-yl)-2-propoxyethanimine
+triflumizole,who_hazard_2019,Triflumizole
+triflumizole,epa_carc,Triflumizole
+triticonazole,eu_active_substances,Triticonazole
+triticonazole,echa_annex_vi,"triticonazole (ISO); (RS)-(E)-5-(4-chlorobenzylidene)-2,2-dimethyl-1-(1H-1,2,4-triazol-1-methyl)cyclopentanol"
+triticonazole,who_hazard_2019,Triticonazole
+triticonazole,epa_carc,Triticonazole
+valifenalate,eu_active_substances,Valifenalate (formerly Valiphenal)
+valifenalate,epa_carc,Valifenalate
