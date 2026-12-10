@@ -30,4 +30,4 @@ Code: MIT (`LICENSE`). Derived aggregate outputs: CC BY 4.0 (`LICENSE-DATA`).
 
 ## Citation
 
-See `CITATION.cff`. The DOI is added at the first release.
+See `CITATION.cff`.
