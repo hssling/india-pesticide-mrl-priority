@@ -5,6 +5,8 @@ Code and derived outputs for a study by Siddalingaiah H S.
 **Status:** release v0.1.0 registers the frozen Analysis Plan v1.0 before any full-data result was produced; only the
 disclosed fluxapyroxad pilot has been computed. Results follow in later releases.
 
+DOI: [10.5281/zenodo.25066271](https://doi.org/10.5281/zenodo.25066271) (v0.1.0); all versions: [10.5281/zenodo.25066270](https://doi.org/10.5281/zenodo.25066270).
+
 Cached Codex pesticide pages are not redistributed: their addresses and SHA-256 hashes are in
 `data/study24/data/codex_pages.csv`.
 
