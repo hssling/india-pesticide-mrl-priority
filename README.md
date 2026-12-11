@@ -2,8 +2,7 @@
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
-**Status:** release v0.1.0 registers the frozen Analysis Plan v1.0 before any full-data result was produced; only the
-disclosed fluxapyroxad pilot has been computed. Results follow in later releases.
+**Status:** release v1.0.0 holds the full results. They follow Analysis Plan v1.0, registered as v0.1.0 before any full-data result was produced; departures are listed in `docs/DEVIATIONS.md`. The intake figures are screening values (every treated food assumed to carry the limit), not exposure or risk estimates.
 
 DOI: [10.5281/zenodo.25066271](https://doi.org/10.5281/zenodo.25066271) (v0.1.0); all versions: [10.5281/zenodo.25066270](https://doi.org/10.5281/zenodo.25066270).
 
