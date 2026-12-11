@@ -32,3 +32,52 @@ def test_stored_tables_are_current(display):
 
 def test_every_state_has_one_tile(display):
     assert sorted(display["state_values"]()["code"]) == sorted(display["TILES"])
+
+
+FIGURES = ("figure_network", "figure_states", "figure_actions", "figure_dag", "figure_biplot", "figure_smaa")
+
+
+def test_figures_meet_journal_artwork_rules(display):
+    """Target journal: Arial or Helvetica lettering of 8-12 pt, at most 174 mm wide and 234 mm high at final size."""
+    import matplotlib.pyplot as plt
+    from matplotlib.text import Text
+
+    seen = {}
+
+    def inspect(figure, name):
+        figure.canvas.draw()
+        texts = [t for t in figure.findobj(Text) if t.get_text().strip() and t.get_visible()]
+        box = figure.get_tightbbox(figure.canvas.get_renderer())
+        pad = 2 * plt.rcParams["savefig.pad_inches"]
+        seen[name] = (min(t.get_fontsize() for t in texts), max(t.get_fontsize() for t in texts),
+                      {t.get_fontfamily()[0] for t in texts}, (box.width + pad) * 25.4, (box.height + pad) * 25.4)
+        plt.close(figure)
+
+    scope = display["figure_states"].__globals__
+    original = scope["_save"]
+    scope["_save"] = inspect
+    try:
+        for draw in FIGURES:
+            display[draw]()
+    finally:
+        scope["_save"] = original
+    assert len(seen) == len(FIGURES)
+    wrong = {name: values for name, values in seen.items()
+             if not (values[0] >= 8 and values[1] <= 12 and values[2] == {"Arial"} and values[3] <= 174.5
+                     and values[4] <= 234)}
+    assert not wrong, wrong
+
+
+def test_figures_are_saved_as_vector_and_high_resolution_files(display, tmp_path):
+    import matplotlib.pyplot as plt
+
+    scope = display["_save"].__globals__
+    original = scope["FIG"]
+    scope["FIG"] = tmp_path
+    try:
+        figure, axis = plt.subplots(figsize=(2, 2))
+        axis.plot([0, 1], [0, 1])
+        display["_save"](figure, "probe")
+    finally:
+        scope["FIG"] = original
+    assert {p.suffix for p in tmp_path.iterdir()} == {".png", ".svg", ".eps", ".tif"}

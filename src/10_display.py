@@ -28,7 +28,7 @@ OTHER = "#bdbdbd"
 BLUES = ["#f2f2f2", "#b6d5f8", "#84b9f3", "#519ced", "#2370cd", "#0f4a96"]
 
 plt.rcParams.update({
-    "font.family": "DejaVu Sans", "font.size": 8, "text.color": INK, "axes.labelcolor": INK,
+    "font.family": "Arial", "font.size": 8, "ps.fonttype": 42, "text.color": INK, "axes.labelcolor": INK,
     "axes.edgecolor": MUTED, "xtick.color": MUTED, "ytick.color": MUTED, "axes.spines.top": False,
     "axes.spines.right": False, "svg.fonttype": "none", "svg.hashsalt": "study25",
 })
@@ -42,7 +42,7 @@ TILES = {
     "29": (7, 2), "30": (6, 1), "31": (9, 0), "32": (8, 2), "33": (8, 3), "34": (8, 4), "35": (8, 7),
     "36": (6, 3),
 }
-LABEL_OFFSETS = {"05": (3, 5), "02": (3, -8), "23": (5, -7), "22": (6, -11)}
+LABEL_OFFSETS = {"05": (3, 5), "02": (3, -8), "23": (-17, -11), "22": (6, -11)}
 SHORT = {
     "01": "J&K", "02": "HP", "03": "PB", "04": "CH", "05": "UK", "06": "HR", "07": "DL", "08": "RJ",
     "09": "UP", "10": "BR", "11": "SK", "12": "AR", "13": "NL", "14": "MN", "15": "MZ", "16": "TR",
@@ -56,7 +56,10 @@ def _read(name: str, **options) -> pd.DataFrame:
 
 def _save(figure, name: str) -> None:
     FIG.mkdir(parents=True, exist_ok=True)
-    figure.savefig(FIG / f"{name}.png", dpi=300, bbox_inches="tight", facecolor="white")
+    figure.savefig(FIG / f"{name}.png", dpi=600, bbox_inches="tight", facecolor="white")
+    figure.savefig(FIG / f"{name}.tif", dpi=600, bbox_inches="tight", facecolor="white",
+                   pil_kwargs={"compression": "tiff_lzw"})
+    figure.savefig(FIG / f"{name}.eps", bbox_inches="tight", facecolor="white", metadata={"CreationDate": None})
     figure.savefig(FIG / f"{name}.svg", bbox_inches="tight", facecolor="white", metadata={"Date": None})
     plt.close(figure)
 
@@ -123,7 +126,7 @@ def _side_labels(axis, positions, nodes) -> None:
         for node, y in placed:
             axis.annotate(label_text(node[1]), positions[node], xytext=(x, y), textcoords="data",
                           ha="right" if side < 0 else "left", va="center", zorder=3,
-                          fontsize=7.5 if node[0] == "crop" else 7,
+                          fontsize=8,
                           fontweight="bold" if node[0] == "crop" else "normal",
                           arrowprops={"arrowstyle": "-", "color": MUTED, "lw": 0.4, "shrinkB": 3,
                                       "relpos": (1, 0.5) if side < 0 else (0, 0.5)})
@@ -146,13 +149,13 @@ def figure_network() -> None:
     graph = graph.subgraph(max(nx.connected_components(graph), key=len))
     positions = nx.spring_layout(graph, seed=20261210, k=0.42, weight=None, iterations=200)
 
-    figure = plt.figure(figsize=(7.4, 5.2))
-    axis = figure.add_axes([0.0, 0.0, 0.68, 0.95])
+    figure = plt.figure(figsize=(6.45, 4.9))
+    axis = figure.add_axes([0.0, 0.0, 0.66, 0.95])
     axis.set_axis_off()
     top_edge = max(d["weight"] for *_, d in graph.edges(data=True))
     for left, right, data in graph.edges(data=True):
         x, y = zip(positions[left], positions[right])
-        axis.plot(x, y, color=MUTED, lw=0.2 + 2.2 * (data["weight"] / top_edge) ** 0.5, alpha=0.18, zorder=1)
+        axis.plot(x, y, color="#e2e2e2", lw=0.2 + 2.2 * (data["weight"] / top_edge) ** 0.5, zorder=1)
     for kind, marker in (("pesticide", "o"), ("crop", "s")):
         nodes = [node for node in graph if node[0] == kind]
         axis.scatter(*zip(*(positions[n] for n in nodes)), marker=marker, zorder=2,
@@ -163,15 +166,15 @@ def figure_network() -> None:
     _side_labels(axis, positions, crops + pesticides)
     axis.scatter([], [], marker="o", c=OTHER, label="Pesticide")
     axis.scatter([], [], marker="s", c=OTHER, label="Crop (bold)")
-    axis.legend(loc="lower left", frameon=False, fontsize=7)
-    figure.text(0.0, 0.985, "A  Registered uses without a limit", fontsize=9, va="top")
+    axis.legend(loc="lower left", frameon=False, fontsize=8)
+    figure.text(0.0, 0.985, "(a)", fontsize=10, fontweight="bold", va="top")
 
     cover = _read("p4_cover")
     cover = cover[cover["weighting"].eq("W_primary")]
-    inset = figure.add_axes([0.76, 0.52, 0.23, 0.36])
+    inset = figure.add_axes([0.75, 0.52, 0.24, 0.38])
     for measure, colour_, style, label in (
-            ("hazard_weighted_intake", SERIES[0], "-", "Gap weight (hazard × share of ADI)"),
-            ("hazard_consumption", SERIES[2], "--", "Hazard × quantity eaten"),
+            ("hazard_weighted_intake", SERIES[0], "-", "Hazard × ADI share"),
+            ("hazard_consumption", SERIES[2], "--", "Hazard × quantity"),
             ("pair_count", SERIES[1], "-", "Number of uses")):
         line = cover[cover["measure"].eq(measure)]
         inset.plot(line["step"], 100 * line["cum_share"], color=colour_, ls=style, lw=1.8, label=label)
@@ -179,10 +182,10 @@ def figure_network() -> None:
         inset.axhline(level, color=GRID, lw=0.8, zorder=0)
     inset.set_xscale("log")
     inset.set_ylim(0, 100)
-    inset.set_xlabel("Decisions: pesticide × crop group\n(log scale)")
+    inset.set_xlabel("Decisions (log scale)")
     inset.set_ylabel("Gap closed (%)")
-    inset.set_title("B  Decisions needed", loc="left", fontsize=9)
-    inset.legend(frameon=False, fontsize=6.5, loc="upper center", bbox_to_anchor=(0.45, -0.32))
+    inset.set_title("(b)", loc="left", fontsize=10, fontweight="bold")
+    inset.legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.4, -0.34))
     _save(figure, "Fig1_network")
 
 def state_values() -> pd.DataFrame:
@@ -209,33 +212,30 @@ def figure_states() -> None:
         axis.add_patch(plt.Rectangle((column, -row), 0.94, 0.94, color=BLUES[shade], lw=0))
         ink = "white" if shade >= 4 else INK
         axis.text(column + 0.47, -row + 0.60, SHORT[code], ha="center", va="center", color=ink,
-                  fontsize=6.5 if len(SHORT[code]) > 3 else 8, fontweight="bold")
+                  fontsize=8, fontweight="bold")
         cluster = values.loc[code, "cluster"]
         suffix = "" if pd.isna(cluster) else f" · {'ABCDEF'[int(cluster) - 1]}"
-        axis.text(column + 0.47, -row + 0.25, f"{count}{suffix}", ha="center", va="center", color=ink, fontsize=7.5)
+        axis.text(column + 0.47, -row + 0.25, f"{count}{suffix}", ha="center", va="center", color=ink, fontsize=8)
     axis.set_xlim(-0.2, 9.2)
-    axis.set_ylim(-9.4, 1.3)
+    axis.set_ylim(-9.1, 1.4)
     axis.set_aspect("equal")
     axis.add_patch(plt.Rectangle((3.05, 0.65), 0.9, 0.28, color=BLUES[0], lw=0))
-    axis.text(3.5, 0.48, "0", ha="center", va="top", fontsize=6.5)
-    low = 1
+    axis.text(3.5, 0.48, "0", ha="center", va="top", fontsize=8)
+    low, slot = 1, 0
     for i in range(1, len(BLUES)):
         high = int(np.floor(edges[i]))
         if high < low:
             continue
-        x = 4.0 + (i - 1) * 0.95
+        x = 4.0 + slot * 0.95
         axis.add_patch(plt.Rectangle((x, 0.65), 0.9, 0.28, color=BLUES[i], lw=0))
-        axis.text(x + 0.45, 0.48, f"{low}-{high}" if high > low else f"{low}", ha="center", va="top", fontsize=6.5)
-        low = high + 1
-    axis.text(3.05, 1.05, "Residue definitions above the ADI from uncovered uses alone", fontsize=7.5)
-    axis.text(0.0, -9.3, "Number in tile: residue definitions (a pesticide, or pesticides sharing one definition).\n"
-              "Letter: diet cluster from principal-component analysis; no letter: fewer than 1,000 sampled households.",
-              fontsize=6.5, color=MUTED, va="top")
+        axis.text(x + 0.45, 0.48, f"{low}-{high}" if high > low else f"{low}", ha="center", va="top", fontsize=8)
+        low, slot = high + 1, slot + 1
+    axis.text(3.05, 1.05, "Residue definitions above the ADI from uncovered uses alone", fontsize=8)
     _save(figure, "Fig2_state_tiles")
 
 def figure_actions() -> None:
     matrix = _read("p6_action_matrix")
-    figure, axis = plt.subplots(figsize=(6.8, 5.0))
+    figure, axis = plt.subplots(figsize=(6.1, 4.9))
     cut = matrix.loc[matrix["high_priority"], "score"].min()
     rng = np.random.default_rng(20261210)
     points = {}
@@ -245,20 +245,20 @@ def figure_actions() -> None:
         points.update(zip(group.index, zip(x, group["score"])))
         # hollow symbols: no acceptable daily intake, so the intake criterion rests on a surrogate threshold
         surrogate = group["adi_source"].eq("ttc").to_numpy()
-        axis.scatter(x[~surrogate], group["score"][~surrogate], s=9, c=colour, marker=marker, alpha=0.55,
-                     linewidths=0)
+        faint = tuple(1 - 0.6 * (1 - channel) for channel in matplotlib.colors.to_rgb(colour))
+        axis.scatter(x[~surrogate], group["score"][~surrogate], s=9, color=faint, marker=marker, linewidths=0)
         axis.scatter(x[surrogate], group["score"][surrogate], s=11, facecolors="none", edgecolors=colour,
                      marker=marker, linewidths=0.7)
         high, low = group["high_priority"].sum(), (~group["high_priority"]).sum()
         axis.text(position, 1.03, f"{'Limit to assess' if has else 'Needs residue data'}: {high} uses",
-                  ha="center", fontweight="bold", fontsize=8.5)
-        axis.text(position, -0.045, f"Lower priority: {low} uses", ha="center", fontsize=7.5, color=MUTED)
+                  ha="center", fontweight="bold", fontsize=9)
+        axis.text(position, -0.045, f"Lower priority: {low} uses", ha="center", fontsize=8, color=MUTED)
     axis.axhline(cut, color=MUTED, lw=0.9, ls="--")
-    axis.text(0.5, cut + 0.008, "top fifth of scores", ha="center", va="bottom", fontsize=7, color=MUTED)
+    axis.text(0.5, cut + 0.008, "top fifth of scores", ha="center", va="bottom", fontsize=8, color=MUTED)
     labelled = matrix[matrix["benchmark"]].sort_values("rank").head(8)
     for i, (index, row) in enumerate(labelled.iterrows()):
         axis.annotate(f"{label_text(row['pesticide_key'])}, {row['crop_key']}", points[index],
-                      xytext=(0.52, 0.97 - 0.052 * i), fontsize=6.5, va="center",
+                      xytext=(0.52, 0.97 - 0.052 * i), fontsize=8, va="center",
                       arrowprops={"arrowstyle": "-", "color": "#9a9a9a", "lw": 0.5, "shrinkB": 3, "relpos": (0, 0.5)})
     axis.set_xticks([0, 1], ["Codex or EU limit available", "No limit to adopt"])
     axis.set_xlim(-0.45, 1.45)
@@ -287,14 +287,15 @@ def figure_dag() -> None:
                   "processing": "Processing and\nwashing", "other_routes": "Occupational and\nwater routes",
                   "registry_coverage": "Registry\ncoverage"})
     positions = {node: (x * 1.0, y * 0.8) for node, (x, y) in layout.items()}
-    figure, axis = plt.subplots(figsize=(8.4, 4.6))
+    figure = plt.figure(figsize=(6.6, 4.6))
+    axis = figure.add_axes([0, 0, 1, 1])
     axis.set_axis_off()
     axis.set_xlim(-1.0, 9.4)
     axis.set_ylim(-0.2, 4.5)
     boxes = {}
     for node, (x, y) in positions.items():
         estimated = node == "dietary_intake"
-        boxes[node] = axis.text(x, y, names[node], ha="center", va="center", fontsize=6.8, zorder=2,
+        boxes[node] = axis.text(x, y, names[node], ha="center", va="center", fontsize=8, zorder=2,
                                 fontweight="bold" if estimated else "normal",
                                 bbox={"boxstyle": "round,pad=0.35", "fc": "#cce3fd" if estimated else "white",
                                       "ec": SERIES[0] if estimated else MUTED, "lw": 1.4 if estimated else 0.8})
@@ -317,7 +318,7 @@ def figure_dag() -> None:
 
 def figure_biplot() -> None:
     scores, loadings = _read("p5_pca_scores"), _read("p5_loadings")
-    figure, axis = plt.subplots(figsize=(6.6, 5.8))
+    figure, axis = plt.subplots(figsize=(6.0, 5.6))
     for number, marker in zip(sorted(scores["cluster"].unique()), ("o", "D", "^", "s", "v", "P")):
         group = scores[scores["cluster"].eq(number)]
         axis.scatter(group["PC1"], group["PC2"], c=SERIES[number - 1], marker=marker, s=26,
@@ -325,31 +326,31 @@ def figure_biplot() -> None:
         for row in group.itertuples():
             code = row.domain.removeprefix("state:").zfill(2)
             axis.annotate(SHORT[code], (row.PC1, row.PC2), xytext=LABEL_OFFSETS.get(code, (3, 2)),
-                          textcoords="offset points", fontsize=6.5)
+                          textcoords="offset points", fontsize=8)
     scale = 0.9 * np.abs(scores[["PC1", "PC2"]].to_numpy()).max()
     strongest = loadings.assign(length=np.hypot(loadings["PC1"], loadings["PC2"])).nlargest(10, "length")
     for row in strongest.itertuples():
         x, y = row.PC1 * scale, row.PC2 * scale
         axis.annotate("", xy=(x, y), xytext=(0, 0), arrowprops={"arrowstyle": "->", "color": MUTED, "lw": 0.7})
         name = row.commodity if len(row.commodity) < 22 else row.commodity.split(" + ")[0] + " group"
-        axis.text(x * 1.09, y * 1.09 - (0.75 if row.commodity == "potato" else 0), name, fontsize=6.5,
+        axis.text(x * 1.09, y * 1.09 - (0.75 if row.commodity == "potato" else 0), name, fontsize=8,
                   color=MUTED, ha="right" if row.commodity == "black gram" else "center")
     axis.axhline(0, color=GRID, lw=0.7, zorder=0)
     axis.axvline(0, color=GRID, lw=0.7, zorder=0)
     axis.set_xlabel("First component")
     axis.set_ylabel("Second component")
-    axis.legend(frameon=False, fontsize=7)
+    axis.legend(frameon=False, fontsize=8)
     _save(figure, "FigS2_pca_biplot")
 
 def figure_smaa() -> None:
     ranked = _read("p6_topsis").sort_values(["p_top20", "score"], ascending=False).head(25)
     labels = [f"{label_text(r.pesticide_key)}, {r.crop_key}" for r in ranked.itertuples()]
-    figure, axis = plt.subplots(figsize=(6.2, 5.6))
+    figure, axis = plt.subplots(figsize=(5.4, 5.8))
     positions = np.arange(len(ranked))
     axis.barh(positions, ranked["p_top20"], height=0.65, color=SERIES[0])
     for y, value in zip(positions, ranked["p_top20"]):
-        axis.text(value + 0.01, y, f"{value:.2f}", va="center", fontsize=6.5)
-    axis.set_yticks(positions, labels, fontsize=7, color=INK)
+        axis.text(value + 0.01, y, f"{value:.2f}", va="center", fontsize=8)
+    axis.set_yticks(positions, labels, fontsize=8, color=INK)
     axis.invert_yaxis()
     axis.set_xlim(0, 1.08)
     axis.set_xlabel("Probability of ranking in the top 20 across random criterion weights")
