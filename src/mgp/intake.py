@@ -106,6 +106,9 @@ def tmdi(
     amounts["share"] = shares
     # limit x raw-equivalent grams if this pair took the whole survey item
     amounts["_full"] = limits * grams / (1000 * bw)
+    if "cs2_factor" in adi:  # limits in mg CS2 restated as mg parent compound
+        factor = pd.to_numeric(adi.set_index("residue_def_key")["cs2_factor"])
+        amounts["_full"] *= amounts["residue_def_key"].map(factor).fillna(1.0)
 
     totals = _fill_items(amounts).rename("tmdi_mg_kg_bw").reset_index()
     keys = ["domain", "residue_def_key"]

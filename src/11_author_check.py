@@ -9,13 +9,12 @@ import sys
 from pathlib import Path
 
 import pandas as pd
-from openpyxl import Workbook
+from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from mgp.benchmarks import fresh_basis_row  # noqa: E402
 from mgp.consumption import allocate_coarse_grains, build_crop_consumption  # noqa: E402
 from mgp.runs import crop_totals  # noqa: E402
 
@@ -44,14 +43,14 @@ def _cell(source: str, row: pd.Series) -> str:
         return "not found"
     if source == "identity_cas":
         return status
-    if not status.startswith("exact"):
+    if status != "curated" and not status.startswith("exact"):
         return status.replace("_", " ")
     entries = json.loads(row["evidence"])
     texts = []
     for entry in entries[:3]:
         finding = "; ".join(str(entry[key]) for key in FINDINGS[source] if entry.get(key))
         texts.append(f"{str(entry.get('name', ''))[:70]}: {finding or 'listed'}")
-    return " | ".join(texts) or status
+    return " | ".join(dict.fromkeys(texts)) or status
 
 
 def _crops(pairs: pd.DataFrame) -> pd.DataFrame:
@@ -100,29 +99,48 @@ def _pesticides(keys: list[str]) -> pd.DataFrame:
 
 
 def _top_limits() -> pd.DataFrame:
+    """The 20 highest-ranked uses with the limit as published, not the paddy-equivalent used in the arithmetic."""
     top = _read("outputs/p6_topsis.csv").head(20)
+    bench = _read("data/benchmarks.csv").set_index(["pesticide_key", "crop_key"])
     codex = _read("data/study24/outputs/q4_codex.csv").set_index(["pesticide_key", "crop_key"])
     pages = _read("data/study24/data/codex_pages.csv").drop_duplicates("codex_name").set_index("codex_name")["url"]
-    cxl = _read("data/study24/data/codex_cxl.csv").to_dict("records")
     rows = []
     for position, record in enumerate(top.itertuples(index=False), 1):
         key = (record.pesticide_key, record.crop_key)
-        found = codex.loc[key] if key in codex.index else None
         from_codex = record.s1_source.startswith("codex")
-        if found is not None and record.crop_key == "chilli":
-            found = fresh_basis_row(found.to_dict(), cxl) or found
-        name = found["codex_name"] if found is not None else ""
+        name = codex.at[key, "codex_name"] if from_codex else ""
+        published = record.limit if record.s1_source == "none" else bench.at[key, "s1_limit"]
         rows.append({
             "Rank": position, "Pesticide": record.pesticide_key, "Crop": record.crop_key,
-            "Limit used in the screen (mg/kg)": record.limit,
+            "Limit used in the screen (mg/kg)": float(published),
             "Where it came from": {"codex_commodity": "Codex limit for this crop",
                                    "codex_group": "Codex limit for the crop group",
                                    "eu": "EU limit", "none": "no limit; legal default"}[record.s1_source],
-            "Codex entry": f"{name}: {found['cxl_commodity']}" if from_codex and found is not None else "",
+            "Codex entry": f"{name}: {bench.at[key, 's1_commodity']}" if from_codex else "",
             "Check it at": pages.get(name, "") if from_codex else
                            "https://ec.europa.eu/food/plant/pesticides/eu-pesticides-database/start/screen/mrls",
         })
     return pd.DataFrame(rows)
+
+
+def build_recheck(old: Path) -> dict[str, pd.DataFrame]:
+    """Only what the author has not already confirmed: changed pesticide rows and the new top 20."""
+    sheets = build()
+    book = load_workbook(old, read_only=True, data_only=True)
+    cells = list(book["pesticides"].iter_rows(values_only=True))
+    book.close()
+    before = {row[0]: dict(zip(cells[0], row)) for row in cells[1:]}
+    text = lambda value: "" if value is None else str(value)  # noqa: E731
+    changed = []
+    for row in sheets["pesticides"].to_dict("records"):
+        was = before.get(row["Pesticide"], {})
+        notes = [f"{column}: was {text(was.get(column)) or 'blank'}" for column in row
+                 if column not in (ANSWER, NOTE) and text(was.get(column)) != text(row[column])]
+        if notes:
+            changed.append({**{k: v for k, v in row.items() if k not in (ANSWER, NOTE)},
+                            "What changed": "; ".join(notes), ANSWER: "", NOTE: ""})
+    columns = [*[c for c in sheets["pesticides"].columns if c not in (ANSWER, NOTE)], "What changed", ANSWER, NOTE]
+    return {"changed_pesticides": pd.DataFrame(changed, columns=columns), "top20_limits": sheets["top20_limits"]}
 
 
 def build() -> dict[str, pd.DataFrame]:
@@ -140,7 +158,8 @@ GUIDE = [
     "Fill only the last two columns: Y if the row is right, N if it is not, and say why in Note.",
     "crops: do the survey items and the conversion factor make sense for this crop, and is the crop group right?",
     "pesticides: is each source entry the same substance as the pesticide (or truly absent where it says not found)?",
-    "top20_limits: does the limit shown match the Codex or EU page for that pesticide and crop?",
+    "top20_limits: does the limit shown match the Codex or EU page for that pesticide and the commodity named?",
+    "changed_pesticides (recheck only): the row changed after name matching was corrected; is it right now?",
 ]
 
 
@@ -180,9 +199,11 @@ def write(sheets: dict[str, pd.DataFrame], path: Path = OUT) -> None:
 
 
 def main() -> None:
-    sheets = build()
-    write(sheets)
-    print({name: len(frame) for name, frame in sheets.items()}, OUT)
+    """First run writes the full check; once that exists, only the recheck (a new file, never an overwrite)."""
+    path = OUT.with_name("author_check_25b.xlsx") if OUT.exists() else OUT
+    sheets = build_recheck(OUT) if OUT.exists() else build()
+    write(sheets, path)
+    print({name: len(frame) for name, frame in sheets.items()}, path)
 
 
 if __name__ == "__main__":

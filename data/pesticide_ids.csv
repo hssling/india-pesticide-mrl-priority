@@ -13,7 +13,7 @@ aureofungin,,,,
 azoxystrobin,131860-33-8,Azoxystrobin,azoxystrobin (ISO); methyl (E)-2-{2-[6-(2-cyanophenoxy)pyrimidin-4-yloxy]phenyl}-3-methoxyacrylate,Azoxystrobin (229)
 beflubutamid,113614-08-7,Beflubutamid,"beflubutamid (ISO); (RS)-N-benzyl-2-(α, α, α, 4-tetrafluoro-m-tolyoxy)butyramide",
 benalaxyl,71626-11-4,Benalaxyl,"benalaxyl (ISO); methyl N-(2,6-dimethylphenyl)-N-(phenylacetyl)-DL-alaninate",Benalaxyl (155)
-benalaxyl-m,98243-83-5,Benalaxyl-M,,Benalaxyl (155)
+benalaxyl-m,98243-83-5,Benalaxyl-M,"benalaxyl (ISO); methyl N-(2,6-dimethylphenyl)-N-(phenylacetyl)-DL-alaninate",Benalaxyl (155)
 benzpyrimoxan,,,,
 beta-cyfluthrin,1820573-27-0,Beta-Cyfluthrin,"beta-cyfluthrin (ISO); reaction mass of rel-(R)-cyano(4-fluoro-3-phenoxyphenyl)methyl (1S,3S)-3-(2,2-dichloroethenyl)-2,2-dimethylcyclopropane-1-carboxylate and rel-(R)-cyano(4-fluoro-3-phenoxyphenyl)methyl (1S,3R)-3-(2,2-dichloroethenyl)-2,2-dimethylcyclopropane-1-carboxylate",Cyfluthrin/beta-cyfluthrin (157)
 bifenazate,149877-41-8,Bifenazate,bifenazate (ISO); isopropyl 2-(4-methoxybiphenyl-3-yl)hydrazinecarboxylate,Bifenazate (219)
@@ -29,11 +29,11 @@ carbofuran,1563-66-2,Carbofuran,"carbofuran (ISO); 2,3-dihydro-2,2-dimethylbenzo
 carbon tetrachloride,56-23-5,Carbon tetrachloride,carbon tetrachloride; tetrachloromethane,
 carbosulfan,55285-14-8,Carbosulfan,"carbosulfan (ISO); 2,3-dihydro-2,2-dimethyl-7-benzofuryl [(dibutylamino)thio]methylcarbamate",
 carboxin,5234-68-4,Carboxin,"carboxin (ISO); 2-methyl-N-phenyl-5,6-dihydro-1,4-oxathiine-3-carboxamide; 5,6-dihydro-2-methyl-1,4-oxathiine-3-carboxanilide",
-cartap hydrochloride,15263-52-2,,cartap hydrochloride,
+cartap hydrochloride,15263-52-2,Cartap,cartap hydrochloride,
 chlorantraniliprole,500008-45-7,Chlorantraniliprole,,Chlorantraniliprole (230)
 chlorfenapyr,122453-73-0,Chlorfenapyr,chlorfenapyr (ISO); 4-bromo-2-(4-chlorophenyl)-1-ethoxymethyl-5-trifluoromethylpyrrole-3-carbonitrile,Chlorfenapyr (254)
 chlorfluazuron,71422-67-8,Chlorfluazuron,,
-chlorimuron-ethyl,,,,
+chlorimuron-ethyl,,Chlorimuron,,
 chlorothalonil,1897-45-6,Chlorothalonil,chlorothalonil (ISO); tetrachloroisophthalonitrile,Chlorothalonil (81)
 chlorpyrifos,2921-88-2,Chlorpyrifos,"chlorpyrifos (ISO); O,O-diethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate",
 clethodim,99129-21-2,Clethodim,clethodim (ISO); (5RS)-2-{(1EZ)-1-[(2E)-3-chloroallyloxyimino]propyl}-5-[(2RS)-2-(ethylthio)propyl]-3-hydroxycyclohex-2-en-1-one,Clethodim (187)
@@ -41,17 +41,17 @@ clodinafop-propargyl,105512-06-9,Clodinafop,clodinafop-propargyl (ISO),
 clomazone,81777-89-1,Clomazone,"clomazone (ISO); 2-(2-chlorobenzyl)-4,4-dimethyl-1,2-oxazolidin-3-one",
 clothianidin,210880-92-5,Clothianidin,"clothianidin (ISO); (E)-1-(2-chloro–1,3-thiazol-5-ylmethyl)-3-methyl-2-nitroguanidine",Clothianidin (238)
 copper hydroxide,20427-59-2,Copper hydroxide,copper dihydroxide; copper(II) hydroxide,
-copper oxychloride,,,,
-copper sulfate,7758-98-7,,copper sulphate,
-copper sulfate tribasic,,,,
-cyanamide,,,,
+copper oxychloride,,Copper oxychloride,dicopper chloride trihydroxide,
+copper sulfate,7758-98-7,Copper compounds,copper sulphate,
+copper sulfate tribasic,,Tribasic copper sulphate,tetracopper hexahydroxide sulphate [1] tetracopper hexahydroxide sulphate hydrate [2],
+cyanamide,,Cyanamide (H & Ca cyanamide),cyanamide; carbamonitril,
 cyantraniliprole,736994-63-1,Cyantraniliprole,,Cyantraniliprole (263)
 cyclanilide,113136-77-9,Cyclanilide,"cyclanilide (ISO); 1-(2,4-dichloroanilinocarbonyl)cyclopropanecarboxylic acid",
 cyclaniliprole,1031756-98-5,Cyclaniliprole,,Cyclaniliprole (296)
 cyclobutrifluram,,,,Cyclobutrifluram (339)
 cyenopyrafen,560121-52-0,Cyenopyrafen,,
 cyflufenamid,180409-60-3,Cyflufenamid,,
-cypermethrin,52315-07-8,Cypermethrin,,Cypermethrins (including alpha- and zeta- cypermethrin) (118)
+cypermethrin,52315-07-8,Cypermethrin,"cypermethrin (ISO); α-cyano-3-phenoxybenzyl 3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate; cypermethrin cis/trans +/- 40/60",Cypermethrins (including alpha- and zeta- cypermethrin) (118)
 cyproconazole,94361-06-5,Cyproconazole,"cyproconazole (ISO); (2RS,3RS;2RS,3SR)-2-(4-chlorophenyl)-3-cyclopropyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol",Cyproconazole (239)
 dazomet,533-74-4,Dazomet,"dazomet (ISO); tetrahydro-3,5-dimethyl-1,3,5-thiadiazine-2-thione",
 deltamethrin,52918-63-5,Deltamethrin,"deltamethrin (ISO); (S)-α-cyano-3-phenoxybenzyl (1R, 3R)-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylate",Deltamethrin (135)
@@ -59,20 +59,20 @@ diafenthiuron,80060-09-9,Diafenthiuron,,
 dicamba,1918-00-9,Dicamba,"dicamba (ISO); 2,5-dichloro-6-methoxybenzoic acid; 3,6-dichloro-2-methoxybenzoic acid",Dicamba (240)
 diclosulam,145701-21-9,,,
 difenoconazole,119446-68-3,Difenoconazole,"difenoconazole (ISO); 1-({2-[2-chloro-4-(4-chlorophenoxy)phenyl]-4-methyl–1,3-dioxolan-2-yl}methyl)-1H-1,2,4-triazole; 3-chloro-4-[(2RS,4RS;2RS,4SR)-4-methyl-2-(1H-1,2,4-triazol-1-ylmethyl)-1,3-dioxolan-2-yl]phenyl 4-chlorophenyl ether",Difenoconazole (224)
-diflovidazin,,,,
+diflovidazin,,Flufenzin (ISO: diflovidazin),,
 diflufenican,83164-33-4,Diflufenican,"diflufenican (ISO); N-(2,4-difluorophenyl)-2-[3-(trifluoromethyl)phenoxy]-3-pyridinecarboxamide; 2′,4′-difluoro-2-(α,α,α-trifluoro-m-tolyloxy) nicotinanilide",
 dimethenamid-p,163515-14-8,Dimethenamid-P,"dimethenamid-P (ISO); 2-chloro-N-(2,4-dimethyl-3-thienyl)-N-[(2S)-1-methoxypropan-2-yl]acetamide",Dimethenamid-P (214)
 dimethoate,60-51-5,Dimethoate,"dimethoate (ISO); O,O-dimethyl methylcarbamoylmethyl phosphorodithioate",Dimethoate (27)
 dimpropyridaz,1403615-77-9,Dimpropyridaz,,
 dinotefuran,165252-70-0,Dinotefuran,dinotefuran (ISO); (RS)-1-methyl-2-nitro-3-(tetrahydro-3-furylmethyl)guanidine,Dinotefuran (255)
-emamectin benzoate,155569-91-8,,"emamectin benzoate (ISO); (4""R)-4""-deoxy-4""-(methylamino) avermectin B1 benzoate",Emamectin benzoate (247)
+emamectin benzoate,155569-91-8,Emamectin,"emamectin benzoate (ISO); (4""R)-4""-deoxy-4""-(methylamino) avermectin B1 benzoate",Emamectin benzoate (247)
 epoxiconazole,133855-98-8,Epoxiconazole,"epoxiconazole (ISO); (2RS,3SR)-3-(2-chlorophenyl)-2-(4-fluorophenyl)-[( 1H-1,2,4-triazol-1-yl)methyl]oxirane",
 ethaboxam,162650-77-3,Ethaboxam,,
 ethalfluralin,55283-68-6,Ethalfluralin,,
 ethephon,16672-87-0,Ethephon,ethephon; 2-chloroethylphosphonic acid,Ethephon (106)
 ethiprole,181587-01-9,Ethiprole,,Ethiprole (304)
 ethoxysulfuron,126801-58-9,Ethoxysulfuron,"ethoxysulfuron (ISO); 1-(4,6-dimethoxypyrimidin-2-yl)-3-(2-ethoxyphenoxysulfonyl)urea",
-ethylene dichloride,,,,
+ethylene dichloride,,"1,2-Dichloroethane","1,2-dichloroethane; ethylene dichloride",
 etoxazole,153233-91-1,Etoxazole,"etoxazol (ISO); (RS)-5-tert-butyl-2-[2-(2,6-difluorophenyl)-4,5-dihydro-1,3-oxazol-4-yl]phenetole",Etoxazole (241)
 fenazaquin,120928-09-8,Fenazaquin,"fenazaquin (ISO); 4-[2-[4-(1,1-dimethylethyl)phenyl]-ethoxy]quinazoline",Fenazaquin (297)
 fenmezoditiaz,,,,
@@ -94,7 +94,7 @@ fluopyram,658066-35-4,Fluopyram,fluopyram (ISO); N-{2-[3-chloro-5-(trifluorometh
 fluoxapiprolin,1360819-11-9,Fluoxapiprolin,,Fluoxapiprolin (342)
 flupyradifurone,951659-40-8,Flupyradifurone,"4-{[(6-chloropyridin-3-yl)methyl](2,2-difluoroethyl)amino}furan-2(5H)-one; flupyradifurone",Flupyradifurone (285)
 flupyrimin,,,,
-fluroxypyr-meptyl,,,,
+fluroxypyr-meptyl,,Fluroxypyr,"fluroxypyr-meptyl (ISO); methylheptyl, O-(4-amino-3,5-dichloro-6-fluoro-2-pyridyloxy) acetate [1] fluroxypyr-butometyl (ISO); 2-butoxy-1-methylethyl, O-(4-amino-3,5-dichloro-6-fluoro-2-pyridyloxy) acetate [2]",
 fluthiacet-methyl,,,,
 flutriafol,76674-21-0,Flutriafol,,Flutriafol (248)
 fluxametamide,,,,
@@ -105,7 +105,7 @@ gibberellic acid,77-06-5,Gibberellic acid,,
 glufosinate-ammonium,77182-82-2,Glufosinate,glufosinate ammonium (ISO); ammonium 2-amino-4-(hydroxymethylphosphinyl)butyrate,Glufosinate ammonium (175)
 glyphosate,1071-83-6,Glyphosate,glyphosate (ISO); N-(phosphonomethyl)glycine,Glyphosate (158)
 halauxifen-methyl,943831-98-9,Halauxifen-methyl,,
-haloxyfop-p-methyl,,,,Haloxyfop (194)
+haloxyfop-p-methyl,,Haloxyfop-P (Haloxyfop-R),methyl (R)-2-(4-(3-chloro-5-trifluoromethyl-2-pyridyloxy)phenoxy)propionate,Haloxyfop (194)
 hexaconazole,79983-71-4,Hexaconazole,"hexaconazole (ISO); (RS)-2-(2,4-dichlorophenyl)-1-(1H-1,2,4-triazol-1-yl)hexan-2-ol",
 hexythiazox,78587-05-0,Hexythiazox,hexythiazox (ISO); trans-5-(4-chlorophenyl)-N-cyclohexyl-4-methyl-2-oxo-3-thiazolidine-carboxamide,Hexythiazox (176)
 imazamox,114311-32-9,Imazamox,imazamox (ISO); (RS)-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)-5-methoxymethylnicotinic acid,Imazamox (276)
@@ -116,7 +116,7 @@ imazosulfuron,122548-33-8,Imazosulfuron,,
 imidacloprid,138261-41-3,Imidacloprid,imidacloprid (ISO); (E)-1-(6-chloro-3-pyridylmethyl)-N-nitroimidazolidin-2-ylideneamine; (2E)-1-[(6-chloropyridin-3-yl) methyl]-N-nitroimidazolidin-2-imine,Imidacloprid (206)
 indaziflam,950782-86-2,Indaziflam,,
 indoxacarb,173584-44-6,Indoxacarb,"indoxacarb (ISO); methyl (4aS)-7-chloro-2-{(methoxycarbonyl)[4-(trifluoromethoxy)phenyl]carbamoyl}-2,5-dihydroindeno[1,2-e][1,3,4]oxadiazine-4a(3H)-carboxylate [1] reaction mass of (S)- Indoxacarb and (R)- Indoxacarb 75:25; methyl 7-chloro-2-{(methoxycarbonyl)[4-(trifluoromethoxy)phenyl]carbamoyl}-2,5-dihydroindeno[1,2-e][1,3,4]oxadiazine-4a(3H)-carboxylate [2]",Indoxacarb (216)
-inpyrfluxam,,,,Inpyrfluxam (329)
+inpyrfluxam,,Inpyrfluxam (S-2399 ),,Inpyrfluxam (329)
 ipconazole,125225-28-7,Ipconazole,"ipconazole (ISO); (1RS,2SR,5RS;1RS,2SR,5SR)-2-(4-chlorobenzyl)-5-isopropyl-1-(1H-1,2,4-triazol-1-ylmethyl)cyclopentanol [1] ipconazole (ISO); (1RS,2SR,5RS;1RS,2SR,5SR)-2-(4-chlorobenzyl)-5-isopropyl-1-(1H-1,2,4-triazol-1-ylmethyl)cyclopentanol [2] ipconazole (ISO); (1RS,2SR,5RS;1RS,2SR,5SR)-2-(4-chlorobenzyl)-5-isopropyl-1-(1H-1,2,4-triazol-1-ylmethyl)cyclopentanol [3]",
 ipfencarbazone,,,,
 ipflufenoquin,1314008-27-9,Ipflufenoquin,,
@@ -124,16 +124,16 @@ iprobenfos,26087-47-8,Iprobenfos,iprobenfos(ISO); S-benzyl diisopropyl phosphoro
 iprovalicarb,140923-17-7,Iprovalicarb,iprovalicarb (ISO); isopropyl [(2S)-3-methyl-1-{[1-(4-methylphenyl)ethyl]amino}-1-oxobutan-2-yl]carbamate,
 isocycloseram,,,,Isocycloseram (334)
 isopyrazam,881685-58-1,Isopyrazam,"Reaction mass of 3-(difluoromethyl)-1-methyl-N-[(1RS,4SR,9RS)-1,2,3,4-tetrahydro-9-isopropyl-1,4-methanonaphthalen-5-yl]pyrazole-4-carboxamide and 3-(difluoromethyl)-1-methyl-N-[(1RS,4SR,9SR)-1,2,3,4-tetrahydro-9-isopropyl-1,4-methanonaphthalen-5-yl]pyrazole-4-carboxamide [≥ 78 % syn isomers ≤ 15 % anti isomers relative content]; isopyrazam",Isopyrazam (249)
-kasugamycin,,,,
+kasugamycin,,Kasugamycin,,
 kresoxim-methyl,143390-89-0,Kresoxim-methyl,kresoxim-methyl (ISO); methyl (E)-2-methoxyimino-[2-(o-tolyloxymethyl)phenyl]acetate,Kresoxim-Methyl (199)
 lambda-cyhalothrin,91465-08-6,lambda-Cyhalothrin,"lambda-cyhalothrin (ISO); reaction mass of (S)-α-cyano-3-phenoxybenzyl(Z)-(1R)-cis-3-(2-chloro-3,3,3-trifluoropropenyl)-2,2-dimethylcyclopropanecarboxylate and (R)-α-cyano-3-phenoxybenzyl (Z)-(1S)-cis-3-(2-chloro-3,3,3-trifluoropropenyl)-2,2-dimethylcyclopropanecarboxylate (1:1)",Cyhalothrin (includes lambda-cyhalothrin) (146)
-lime sulfur,,,,
+lime sulfur,,Lime sulphur (calcium polysulphid),calcium polysulphides,
 lufenuron,103055-07-8,Lufenuron,"lufenuron (ISO); N-[2,5-dichloro-4-(1,1,2,3,3,3-hexafluoropropoxy)-phenyl-aminocarbonyl]-2,6-difluorobenzamide",Lufenuron (286)
 mancozeb,8018-01-7,Mancozeb,mancozeb (ISO); manganese ethylenebis(dithiocarbamate) (polymeric) complex with zinc salt,Dithiocarbamates (105)
 mandipropamid,374726-62-2,Mandipropamid,mandipropamid (ISO); 2-(4-chlorophenyl)-N-{2-[3-methoxy-4-(prop-2-yn-1-yloxy)phenyl]ethyl}-2-(prop-2-yn-1-yloxy)acetamide,Mandipropamid (231)
 mefentrifluconazole,1417782-03-6,Mefentrifluconazole,"(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol; mefentrifluconazole",Mefentrifluconazole (320)
-mepiquat chloride,24307-26-4,,"mepiquat chloride (ISO); 1,1-dimethylpiperidinium chloride",Mepiquat Chloride (336)
-meptyldinocap,,,,Meptyldinocap (244)
+mepiquat chloride,24307-26-4,Mepiquat,"mepiquat chloride (ISO); 1,1-dimethylpiperidinium chloride",Mepiquat Chloride (336)
+meptyldinocap,,Meptyldinocap,,Meptyldinocap (244)
 mesotrione,104206-82-8,Mesotrione,"mesotrione (ISO); 2-[4-(methylsulfonyl)-2-nitrobenzoyl]-1,3-cyclohexanedione",Mesotrione (277)
 metalaxyl,57837-19-1,Metalaxyl,"metalaxyl (ISO); methyl-N-(2,6-dimethylphenyl)-N-(methoxyacetyl)-DL-alaninate",Metalaxyl (138)
 metalaxyl-m,70630-17-0,Metalaxyl-M,"metalaxyl-M (ISO); mefenoxam; (R)-2-[(2,6-dimethylphenyl)-methoxyacetylamino]propionic acid methyl ester",Metalaxyl (138)
@@ -155,7 +155,7 @@ oxathiapiprolin,1003318-67-9,Oxathiapiprolin,"oxathiapiprolin (ISO); 1-(4-{4-[5-
 oxydemeton-methyl,301-12-2,Oxydemeton-methyl,"oxydemeton-methyl; S-2-(ethylsulphinyl)ethyl O,O-dimethyl phosphorothioate",Oxydemeton-Methyl (166)
 oxyfluorfen,42874-03-3,Oxyfluorfen,,
 paclobutrazol,76738-62-0,Paclobutrazol,"paclobutrazol (ISO); (2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl-2-(1H-1,2,4-triazol-1-yl)pentan-3-ol",
-paraquat,4685-14-7,Paraquat,,Paraquat (57)
+paraquat,4685-14-7,Paraquat,"paraquat dichloride; 1,1-dimethyl-4,4'-bipyridinium dichloride [1] paraquat dimethylsulfate; 1,1-dimethyl-4,4'-bipyridinium dimethyl sulphate [2]",Paraquat (57)
 penconazole,66246-88-6,Penconazole,"penconazole (ISO); 1-[2-(2,4-dichlorophenyl)pentyl]-1H-1,2,4-triazole",Penconazole (182)
 pencycuron,66063-05-6,Pencycuron,pencycuron (ISO); 1-[(4-chlorophenyl)methyl]-1-cyclopentyl-3-phenylurea,
 pendimethalin,40487-42-1,Pendimethalin,"pendimethalin (ISO); N-(1-ethylpropyl)-2,6-dinitro-3,4-xylidene",Pendimethalin (292)
@@ -169,11 +169,11 @@ picoxystrobin,117428-22-5,Picoxystrobin,,Picoxystrobin (258)
 polyoxorim-zinc,,,,
 prochloraz,67747-09-5,Prochloraz,"prochloraz (ISO); N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]-1H-imidazole-1-carboxamide",Prochloraz (142)
 profenofos,41198-08-7,Profenofos,O-(4-bromo-2-chlorophenyl) O-ethyl S-propyl phosphorothioate; profenofos (ISO),Profenofos (171)
-propamocarb hydrochloride,,,,Propamocarb (148)
+propamocarb hydrochloride,,Propamocarb,,Propamocarb (148)
 propaquizafop,111479-05-1,Propaquizafop,,
 propargite,2312-35-8,Propargite,propargite (ISO); 2-(4-tert-butylphenoxy) cyclohexyl prop-2-ynyl sulphite,Propargite (113)
 propiconazole,60207-90-1,Propiconazole,"propiconazole (ISO); (2RS,4RS;2RS,4SR)-1-{[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2-yl]methyl}-1H-1,2,4-triazole",Propiconazole (160)
-propineb,,,,Dithiocarbamates (105)
+propineb,,Propineb,propineb (ISO); polymeric zinc propylenebis(dithiocarbamate),Dithiocarbamates (105)
 propyrisulfuron,570415-88-2,Propyrisulfuron,,
 pydiflumetofen,1228284-64-7,Pydiflumetofen,"N-methoxy-N-[1-methyl-2-(2,4,6-trichlorophenyl)-ethyl]-3-(difluoromethyl)-1-methylpyrazole-4-carboxamide; pydiflumetofen",Pydiflumetofen (309)
 pymetrozine,123312-89-0,Pymetrozine,"pymetrozine (ISO); (E)-4,5-dihydro-6-methyl-4-(3-pyridylmethyleneamino)-1,2,4-triazin-3(2H)-one",
@@ -193,12 +193,12 @@ quinclorac,84087-01-4,Quinclorac,"quinclorac (ISO); 3,7-dichloroquinoline-8-carb
 saflufenacil,372137-35-4,Saflufenacil,,Saflufenacil (251)
 sedaxane,874967-67-6,Sedaxane,"N-{2-[[1,1'-bi(cyclopropyl)]-2-yl]phenyl}-3-(difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide; sedaxane",Sedaxane (259)
 spinetoram,187166-40-1,Spinetoram,,Spinetoram (233)
-spinosad,,,,Spinosad (203)
+spinosad,,Spinosad,"spinosad (ISO) (reaction mass of spinosyn A and spinosyn D in ratios between 95:5 to 50:50); reaction mass of 50-95 % of (2R, 3aS, 5aR, 5bS, 9S, 13S, 14R, 16aS, 16bR)-2-(6-deoxy-2,3,4-tri-O-methyl-α-l-mannopyranosyloxy)-13-(4-dimethylamino-2,3,4,6-tetradeoxy-β-d-erythropyranosyloxy)-9-ethyl-2,3,3a,5a,5b,6,7,9,10,11,12,13,14,15,16a,16b-hexadecahydro-14-methyl-1H-8-oxacyclododeca[b]as-indacene-7,15-dione and 50-5 % (2S, 3aR, 5aS, 5bS, 9S, 13S, 14R, 16aS, 16bS)-2-(6-deoxy-2,3,4-tri-O-methyl-α-l-mannopyranosyloxy)-13-(4-dimethylamino-2,3,4,6-tetradeoxy-β-d-erythropyranosyloxy)-9-ethyl-2,3,3a,5a,5b,6,7,9,10,11,12,13,14,15,16a,16b-hexadecahydro-4,14-dimethyl-1H-8-oxacyclododeca[b]as-indacene-7,15-dione [1] spinosyn A [2] spinosyn D [3]",Spinosad (203)
 spiropidion,,,,Spiropidion (323)
 spirotetramat,203313-25-1,Spirotetramat,"spirotetramat (ISO); (5s,8s)-3-(2,5-dimethylphenyl)-8-methoxy-2-oxo-1-azaspiro[4,5]dec-3-en-4-yl ethyl carbonate",Spirotetramat (234)
 streptomycin,57-92-1,Streptomycin,,
 sulfentrazone,122836-35-5,Sulfentrazone,,
-sulfur,7704-34-9,,sulfur,
+sulfur,7704-34-9,Sulphur,sulfur,
 tebuconazole,107534-96-3,Tebuconazole,"tebuconazole (ISO); 1-(4-chlorophenyl)-4,4-dimethyl-3-(1,2,4-triazol-1-ylmethyl)pentan-3-ol",Tebuconazole (189)
 tebufenpyrad,119168-77-3,Tebufenpyrad,tebufenpyrad (ISO); N-(4-tertbutylbenzyl)-4-chloro-3-ethyl-1-methyl-1Hpyrazole-5- carboxamide,
 tembotrione,335104-84-2,Tembotrione,"tembotrione (ISO); 2-{2-chloro-4-(methylsulfonyl)-3-[(2,2,2-trifluoroethoxy)methyl]benzoyl}cyclohexane-1,3-dione",
@@ -217,11 +217,11 @@ triafamone,,,,
 triasulfuron,82097-50-5,Triasulfuron,"triasulfuron (ISO); 1-[2-(2-chloroethoxy)phenylsulfonyl]-3-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)urea",
 tricyclazole,41814-78-2,Tricyclazole,"tricyclazole (ISO); 5-methyl-1,2,4-triazolo(3,4-b)benzo-1,3-thiazole",Tricyclazole (337)
 trifloxystrobin,141517-21-7,Trifloxystrobin,"trifloxystrobin (ISO); methyl (E)-methoxyimino-{(E)-α-[1-(α,α,α-trifluoro-m-tolyl)ethylideneaminooxy]-o-tolyl}acetate",Trifloxystrobin (213)
-trifloxysulfuron-sodium,,,,
+trifloxysulfuron-sodium,,Trifloxysulfuron,,
 triflumezopyrim,1263133-33-0,Triflumezopyrim,,Triflumezopyrim (303)
-triflumizole,,,,Triflumizole (270)
-triticonazole,,,,
-valifenalate,,,,Valifenalate (318)
+triflumizole,,Triflumizole,triflumizole (ISO); (1E)-N-[4-chloro-2-(trifluoromethyl)phenyl]-1-(1H-imidazol-1-yl)-2-propoxyethanimine,Triflumizole (270)
+triticonazole,,Triticonazole,"triticonazole (ISO); (RS)-(E)-5-(4-chlorobenzylidene)-2,2-dimethyl-1-(1H-1,2,4-triazol-1-methyl)cyclopentanol",
+valifenalate,,Valifenalate (formerly Valiphenal),methyl N-(isopropoxycarbonyl)-L-valyl-(3RS)-3-(4-chlorophenyl)-β-alaninate; valifenalate,Valifenalate (318)
 zineb,12122-67-7,Zineb,zineb (ISO); zinc ethylenebis(dithiocarbamate) (polymeric),Dithiocarbamates (105)
 ziram,137-30-4,Ziram,ziram (ISO); zinc bis dimethyldithiocarbamate,Dithiocarbamates (105)
 zoxamide,156052-68-5,Zoxamide,"zoxamide (ISO); (RS)-3,5-dichloro-N-(3-chloro-1-ethyl-1-methyl-2-oxopropyl)-p-toluamide",Zoxamide (227)

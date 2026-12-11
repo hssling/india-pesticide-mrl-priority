@@ -25,16 +25,18 @@ carbofuran,carbofuran,0.00015,numeric,eu,,Carbofuran
 carbon tetrachloride,carbon tetrachloride,,none,eu,,Carbon tetrachloride
 carbosulfan,carbosulfan,0.005,numeric,eu,,Carbosulfan
 carboxin,carboxin,0.008,numeric,eu,,Carboxin
+cartap hydrochloride,cartap hydrochloride,,none,eu,,Cartap
 chlorantraniliprole,chlorantraniliprole,1.56,numeric,eu,2013.0,Chlorantraniliprole
 chlorfenapyr,chlorfenapyr,0.015,numeric,eu,,Chlorfenapyr
 chlorfluazuron,chlorfluazuron,,none,eu,,Chlorfluazuron
+chlorimuron-ethyl,chlorimuron-ethyl,,none,eu,,Chlorimuron
 chlorothalonil,chlorothalonil,0.015,numeric,eu,2019.0,Chlorothalonil
 chlorpyrifos,chlorpyrifos,,none,eu,2020.0,Chlorpyrifos
 clethodim,clethodim,0.16,numeric,eu,,Clethodim
 clodinafop-propargyl,clodinafop-propargyl,0.003,numeric,eu,,Clodinafop
 clomazone,clomazone,0.133,numeric,eu,,Clomazone
 clothianidin,clothianidin,0.097,numeric,eu,,Clothianidin
-copper hydroxide,copper hydroxide,,none,eu,,Copper hydroxide
+cyanamide,cyanamide,0.002,numeric,eu,,Cyanamide (H & Ca cyanamide)
 cyantraniliprole,cyantraniliprole,0.01,numeric,eu,2016.0,Cyantraniliprole
 cyclanilide,cyclanilide,0.0075,numeric,eu,,Cyclanilide
 cyclaniliprole,cyclaniliprole,,none,eu,,Cyclaniliprole
@@ -47,17 +49,20 @@ deltamethrin,deltamethrin,0.01,numeric,eu,,Deltamethrin
 diafenthiuron,diafenthiuron,,none,eu,,Diafenthiuron
 dicamba,dicamba,0.3,numeric,eu,,Dicamba
 difenoconazole,difenoconazole,0.01,numeric,eu,,Difenoconazole
+diflovidazin,diflovidazin,,none,eu,,Flufenzin (ISO: diflovidazin)
 diflufenican,diflufenican,0.2,numeric,eu,,Diflufenican
 dimethenamid-p,dimethenamid-p,0.04,numeric,eu,2019.0,Dimethenamid-P
 dimethoate,dimethoate,,none,eu,2019.0,Dimethoate
 dimpropyridaz,dimpropyridaz,,none,eu,,Dimpropyridaz
 dinotefuran,dinotefuran,,none,eu,,Dinotefuran
+emamectin benzoate,emamectin benzoate,0.0005,numeric,eu,2012.0,Emamectin
 epoxiconazole,epoxiconazole,0.008,numeric,eu,,Epoxiconazole
 ethaboxam,ethaboxam,,none,eu,,Ethaboxam
 ethalfluralin,ethalfluralin,,none,eu,,Ethalfluralin
 ethephon,ethephon,0.02,numeric,eu,2023.0,Ethephon
 ethiprole,ethiprole,0.002,numeric,eu,,Ethiprole
 ethoxysulfuron,ethoxysulfuron,0.04,numeric,eu,,Ethoxysulfuron
+ethylene dichloride,ethylene dichloride,,none,eu,,"1,2-Dichloroethane"
 etoxazole,etoxazole,0.04,numeric,eu,2020.0,Etoxazole
 fenazaquin,fenazaquin,0.005,numeric,eu,2018.0,Fenazaquin
 fenpyroximate,fenpyroximate,0.01,numeric,eu,2013.0,Fenpyroximate
@@ -75,6 +80,7 @@ fluopicolide,fluopicolide,0.08,numeric,eu,2010.0,Fluopicolide
 fluopyram,fluopyram,0.012,numeric,eu,2013.0,Fluopyram
 fluoxapiprolin,fluoxapiprolin,,none,eu,,Fluoxapiprolin
 flupyradifurone,flupyradifurone,0.064,numeric,eu,2015.0,Flupyradifurone
+fluroxypyr-meptyl,fluroxypyr-meptyl,0.8,numeric,eu,2017.0,Fluroxypyr
 flutriafol,flutriafol,0.01,numeric,eu,,Flutriafol
 fluxapyroxad,fluxapyroxad,0.02,numeric,eu,,Fluxapyroxad
 fomesafen,fomesafen,,none,eu,,Fomesafen
@@ -83,6 +89,7 @@ gibberellic acid,gibberellic acid,0.23,numeric,eu,2025.0,Gibberellic acid
 glufosinate-ammonium,glufosinate-ammonium,0.021,numeric,eu,,Glufosinate
 glyphosate,glyphosate,0.5,numeric,eu,2023.0,Glyphosate
 halauxifen-methyl,halauxifen-methyl,0.058,numeric,eu,2015.0,Halauxifen-methyl
+haloxyfop-p-methyl,haloxyfop-p-methyl,0.00065,numeric,eu,2015.0,Haloxyfop-P (Haloxyfop-R)
 hexaconazole,hexaconazole,0.005,numeric,eu,1990.0,Hexaconazole
 hexythiazox,hexythiazox,0.03,numeric,eu,,Hexythiazox
 imazamox,imazamox,3.0,numeric,eu,2017.0,Imazamox
@@ -93,17 +100,22 @@ imazosulfuron,imazosulfuron,0.75,numeric,eu,,Imazosulfuron
 imidacloprid,imidacloprid,0.06,numeric,eu,,Imidacloprid
 indaziflam,indaziflam,,none,eu,,Indaziflam
 indoxacarb,indoxacarb,0.005,numeric,eu,2021.0,Indoxacarb
+inpyrfluxam,inpyrfluxam,,none,eu,,Inpyrfluxam (S-2399 )
 ipconazole,ipconazole,0.015,numeric,eu,2013.0,Ipconazole
 ipflufenoquin,ipflufenoquin,,none,eu,,Ipflufenoquin
 iprobenfos,iprobenfos,,none,eu,,Iprobenfos
 iprovalicarb,iprovalicarb,0.015,numeric,eu,2016.0,Iprovalicarb
 isopyrazam,isopyrazam,0.03,numeric,eu,,Isopyrazam
+kasugamycin,kasugamycin,,none,eu,,Kasugamycin
 kresoxim-methyl,kresoxim-methyl,0.4,numeric,eu,,Kresoxim-methyl
 lambda-cyhalothrin,lambda-cyhalothrin,0.0025,numeric,eu,2016.0,lambda-Cyhalothrin
+lime sulfur,lime sulfur,,not_specified,eu,,Lime sulphur (calcium polysulphid)
 lufenuron,lufenuron,0.015,numeric,eu,,Lufenuron
 mancozeb,mancozeb,0.023,numeric,eu,2020.0,Mancozeb
 mandipropamid,mandipropamid,0.15,numeric,eu,2018.0,Mandipropamid
 mefentrifluconazole,mefentrifluconazole,0.035,numeric,eu,2019.0,Mefentrifluconazole
+mepiquat chloride,mepiquat chloride,0.065,numeric,eu,2025.0,Mepiquat
+meptyldinocap,meptyldinocap,0.016,numeric,eu,2014.0,Meptyldinocap
 mesotrione,mesotrione,0.01,numeric,eu,2017.0,Mesotrione
 metalaxyl,metalaxyl,0.08,numeric,eu,2010.0,Metalaxyl
 metalaxyl-m,metalaxyl-m,0.08,numeric,eu,2020.0,Metalaxyl-M
@@ -135,9 +147,11 @@ phosmet,phosmet,0.001,numeric,eu,2022.0,Phosmet
 picoxystrobin,picoxystrobin,,none,eu,2017.0,Picoxystrobin
 prochloraz,prochloraz,0.01,numeric,eu,,Prochloraz
 profenofos,profenofos,0.03,numeric,eu,2007.0,Profenofos
+propamocarb hydrochloride,propamocarb hydrochloride,0.29,numeric,eu,,Propamocarb
 propaquizafop,propaquizafop,0.015,numeric,eu,,Propaquizafop
 propargite,propargite,0.03,numeric,eu,2018.0,Propargite
 propiconazole,propiconazole,0.04,numeric,eu,2018.0,Propiconazole
+propineb,propineb,0.025,numeric,eu,2018.0,Propineb
 propyrisulfuron,propyrisulfuron,,none,eu,,Propyrisulfuron
 pydiflumetofen,pydiflumetofen,,none,eu,,Pydiflumetofen
 pymetrozine,pymetrozine,0.03,numeric,eu,2018.0,Pymetrozine
@@ -155,9 +169,11 @@ quinclorac,quinclorac,,none,eu,,Quinclorac
 saflufenacil,saflufenacil,,none,eu,,Saflufenacil
 sedaxane,sedaxane,0.11,numeric,eu,2013.0,Sedaxane
 spinetoram,spinetoram,0.025,numeric,eu,2013.0,Spinetoram
+spinosad,spinosad,0.024,numeric,eu,2026.0,Spinosad
 spirotetramat,spirotetramat,0.05,numeric,eu,2013.0,Spirotetramat
 streptomycin,streptomycin,,none,eu,,Streptomycin
 sulfentrazone,sulfentrazone,,none,eu,,Sulfentrazone
+sulfur,sulfur,,not_specified,eu,,Sulphur
 tebuconazole,tebuconazole,0.03,numeric,eu,,Tebuconazole
 tebufenpyrad,tebufenpyrad,0.01,numeric,eu,,Tebufenpyrad
 tembotrione,tembotrione,0.0004,numeric,eu,2013.0,Tembotrione
@@ -171,7 +187,15 @@ topramezone,topramezone,0.001,numeric,eu,2014.0,Topramezone
 triasulfuron,triasulfuron,,none,eu,2016.0,Triasulfuron
 tricyclazole,tricyclazole,0.05,numeric,eu,2023.0,Tricyclazole
 trifloxystrobin,trifloxystrobin,0.1,numeric,eu,2018.0,Trifloxystrobin
+trifloxysulfuron-sodium,trifloxysulfuron-sodium,,none,eu,,Trifloxysulfuron
 triflumezopyrim,triflumezopyrim,,none,eu,,Triflumezopyrim
+triflumizole,triflumizole,0.05,numeric,eu,2010.0,Triflumizole
+triticonazole,triticonazole,0.025,numeric,eu,,Triticonazole
+valifenalate,valifenalate,0.07,numeric,eu,2013.0,Valifenalate (formerly Valiphenal)
 zineb,zineb,0.03,numeric,eu,1993.0,Zineb
 ziram,ziram,0.006,numeric,eu,,Ziram
 zoxamide,zoxamide,0.5,numeric,eu,2018.0,Zoxamide
+copper compounds,copper hydroxide,0.07,group,eu,2023.0,Copper compounds
+copper compounds,copper oxychloride,0.07,group,eu,2023.0,Copper compounds
+copper compounds,copper sulfate,0.07,group,eu,2023.0,Copper compounds
+copper compounds,copper sulfate tribasic,0.07,group,eu,2023.0,Copper compounds

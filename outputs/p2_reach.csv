@@ -8,10 +8,10 @@ abamectin,tea,none,,False,3.194515977,0,mapped,False
 abamectin,tomato,codex_commodity,0.05,False,25.96598978,36,mapped,False
 acephate,cardamom,codex_group,0.2,False,0.8091106757,0,grouped,False
 acephate,chilli,none,,False,26.58238878,34,mapped,False
-acephate,maize,none,,False,0.9664682062,0,mapped,False
+acephate,maize,none,,False,1.428413934,0,mapped,False
 acephate,okra,none,,False,9.722848488,11,mapped,False
 acephate,sugarcane,none,,False,225.2821437,36,mapped,False
-acetamiprid,maize,none,,True,0.9664682062,0,mapped,False
+acetamiprid,maize,none,,True,1.428413934,0,mapped,False
 acetamiprid,soybean,codex_commodity,0.01,True,20.61771211,18,grouped,True
 acetamiprid,tea,none,,True,3.194515977,0,mapped,False
 acetamiprid,tomato,codex_group,0.2,True,25.96598978,36,mapped,False
@@ -21,7 +21,7 @@ afidopyropen,brinjal,codex_group,0.15,False,13.64509226,23,mapped,False
 afidopyropen,cottonseed,codex_commodity,0.08,False,26.50848699,26,grouped,True
 afidopyropen,cucumber,codex_commodity,0.7,False,6.406510758,13,grouped,True
 aluminium phosphide,group:dry fruits,codex_commodity,0.01,False,1.965498314,0,grouped,False
-aluminium phosphide,group:food grains,codex_group,0.1,False,417.6512075,36,grouped,False
+aluminium phosphide,group:food grains,codex_group,0.1,False,420.6897392,36,grouped,False
 aluminium phosphide,group:nuts,codex_commodity,0.01,False,1.036232471,0,grouped,False
 aluminium phosphide,group:oil seeds,none,,False,4.876567111,0,grouped,False
 aluminium phosphide,group:processed food,none,,False,0,0,no_diet_data,False
@@ -74,7 +74,7 @@ broflanilide,brinjal,none,,False,13.64509226,23,mapped,False
 broflanilide,cabbage,codex_commodity,2,False,8.15565038,14,mapped,False
 broflanilide,chilli,none,,False,26.58238878,34,mapped,False
 broflanilide,cottonseed,none,,False,26.50848699,26,grouped,True
-broflanilide,maize,codex_group,0.001,False,0.9664682062,0,mapped,False
+broflanilide,maize,codex_group,0.001,False,1.428413934,0,mapped,False
 broflanilide,okra,none,,False,9.722848488,11,mapped,False
 broflanilide,pigeon pea,none,,False,6.3139158,2,mapped,False
 broflanilide,pomegranate,none,,False,0.215896569,0,grouped,True
@@ -93,11 +93,11 @@ bupirimate,watermelon,eu,0.3,False,9.074797929,10,mapped,False
 captan,cumin,none,,False,1.106452022,0,mapped,False
 carbendazim,soybean,eu,0.2,False,20.61771211,18,grouped,True
 carbofuran,tea,none,,False,3.194515977,0,mapped,False
-carbon tetrachloride,group:food grains,none,,False,417.6512075,36,grouped,False
+carbon tetrachloride,group:food grains,none,,False,420.6897392,36,grouped,False
 carbosulfan,brinjal,none,,False,13.64509226,23,mapped,False
 carbosulfan,cottonseed,eu,0.1,True,26.50848699,26,grouped,True
 carbosulfan,cumin,none,,False,1.106452022,0,mapped,False
-carboxin,barley,none,,False,0.02004731452,0,mapped,False
+carboxin,barley,none,,False,0.02953678037,0,mapped,False
 carboxin,cottonseed,none,,False,26.50848699,26,grouped,True
 carboxin,groundnut,none,,False,6.154231119,4,mapped,False
 carboxin,pigeon pea,none,,False,6.3139158,2,mapped,False
@@ -185,14 +185,14 @@ cyantraniliprole,bitter gourd,codex_group,0.3,False,3.880252427,0,grouped,True
 cyantraniliprole,capsicum,codex_group,0.5,False,6.406510758,13,grouped,True
 cyantraniliprole,cucumber,codex_group,0.3,False,6.406510758,13,grouped,True
 cyantraniliprole,group:citrus,codex_commodity,0.7,False,7.967085494,16,grouped,False
-cyantraniliprole,maize,codex_commodity,0.01,False,0.9664682062,0,mapped,False
+cyantraniliprole,maize,codex_commodity,0.01,False,1.428413934,0,mapped,False
 cyantraniliprole,potato,codex_commodity,0.05,False,57.24780798,35,mapped,False
 cyantraniliprole,rice,codex_commodity,0.01,False,242.6864916,36,mapped,False
 cyantraniliprole,ridge gourd,codex_group,0.3,False,3.880252427,0,grouped,True
 cyantraniliprole,watermelon,codex_group,0.3,False,9.074797929,10,mapped,False
 cyclanilide,cottonseed,none,,False,26.50848699,26,grouped,True
 cyclaniliprole,chickpea,none,,False,6.421477268,2,mapped,False
-cyclaniliprole,maize,none,,False,0.9664682062,0,mapped,False
+cyclaniliprole,maize,none,,False,1.428413934,0,mapped,False
 cyclaniliprole,rice,none,,False,242.6864916,36,mapped,False
 cyclaniliprole,soybean,none,,False,20.61771211,18,grouped,True
 cyclaniliprole,sugarcane,none,,False,225.2821437,36,mapped,False
@@ -209,14 +209,14 @@ cyflufenamid,black gram,none,,False,2.541700145,0,mapped,False
 cyflufenamid,chilli,none,,False,26.58238878,34,mapped,False
 cyflufenamid,grape,eu,0.2,False,3.224565944,0,mapped,False
 cypermethrin,chilli,codex_commodity,2,False,26.58238878,34,mapped,False
-cypermethrin,maize,codex_group,0.3,False,0.9664682062,0,mapped,False
+cypermethrin,maize,codex_group,0.3,False,1.428413934,0,mapped,False
 cypermethrin,sugarcane,codex_commodity,0.2,False,225.2821437,36,mapped,False
 cyproconazole,banana,none,,False,22.20745015,36,mapped,False
 cyproconazole,black gram,codex_group,0.02,False,2.541700145,0,mapped,False
 cyproconazole,chilli,none,,False,26.58238878,34,mapped,False
 cyproconazole,cottonseed,none,,False,26.50848699,26,grouped,True
 cyproconazole,groundnut,none,,False,6.154231119,4,mapped,False
-cyproconazole,maize,eu,0.1,False,0.9664682062,0,mapped,False
+cyproconazole,maize,eu,0.1,False,1.428413934,0,mapped,False
 cyproconazole,rice,eu,0.1,False,242.6864916,36,mapped,False
 cyproconazole,soybean,codex_commodity,0.07,False,20.61771211,18,grouped,True
 cyproconazole,wheat,codex_group,0.08,False,141.8839766,33,mapped,False
@@ -228,7 +228,7 @@ diafenthiuron,potato,none,,False,57.24780798,35,mapped,False
 diafenthiuron,soybean,none,,False,20.61771211,18,grouped,True
 diafenthiuron,tomato,none,,False,25.96598978,36,mapped,False
 diafenthiuron,watermelon,none,,False,9.074797929,10,mapped,False
-dicamba,maize,codex_commodity,0.01,False,0.9664682062,0,mapped,False
+dicamba,maize,codex_commodity,0.01,False,1.428413934,0,mapped,False
 dicamba,wheat,codex_commodity,2,False,141.8839766,33,mapped,False
 diclosulam,groundnut,none,,False,6.154231119,4,mapped,False
 diclosulam,sugarcane,none,,False,225.2821437,36,mapped,False
@@ -247,12 +247,12 @@ difenoconazole,turmeric,eu,3,False,1.642939363,0,mapped,False
 diflovidazin,brinjal,none,,False,13.64509226,23,mapped,False
 diflovidazin,tea,none,,False,3.194515977,0,mapped,False
 diflufenican,wheat,eu,0.02,False,141.8839766,33,mapped,False
-dimethenamid-p,maize,codex_commodity,0.01,True,0.9664682062,0,mapped,False
+dimethenamid-p,maize,codex_commodity,0.01,True,1.428413934,0,mapped,False
 dimethoate,cottonseed,none,,True,26.50848699,26,grouped,True
-dimethoate,maize,none,,True,0.9664682062,0,mapped,False
-dimethoate,pearl millet,none,,True,2.995840064,2,mapped,False
+dimethoate,maize,none,,True,1.428413934,0,mapped,False
+dimethoate,pearl millet,none,,True,4.259876332,2,mapped,False
 dimethoate,safflower,none,,True,15.46328408,16,grouped,True
-dimethoate,sorghum,none,,True,1.767522999,1,mapped,False
+dimethoate,sorghum,none,,True,2.58173424,1,mapped,False
 dimpropyridaz,brinjal,none,,False,13.64509226,23,mapped,False
 dimpropyridaz,chilli,none,,False,26.58238878,34,mapped,False
 dimpropyridaz,cottonseed,none,,False,26.50848699,26,grouped,True
@@ -267,7 +267,7 @@ emamectin benzoate,chickpea,none,,False,6.421477268,2,mapped,False
 emamectin benzoate,chilli,codex_group,0.02,False,26.58238878,34,mapped,False
 emamectin benzoate,grape,codex_commodity,0.03,False,3.224565944,0,mapped,False
 emamectin benzoate,green gram,none,,False,3.488812116,0,mapped,False
-emamectin benzoate,maize,none,,False,0.9664682062,0,mapped,False
+emamectin benzoate,maize,none,,False,1.428413934,0,mapped,False
 emamectin benzoate,pigeon pea,none,,False,6.3139158,2,mapped,False
 emamectin benzoate,rice,none,,False,242.6864916,36,mapped,False
 emamectin benzoate,soybean,codex_commodity,0.001,False,20.61771211,18,grouped,True
@@ -281,9 +281,9 @@ ethalfluralin,potato,none,,False,57.24780798,35,mapped,False
 ethalfluralin,soybean,none,,False,20.61771211,18,grouped,True
 ethephon,banana,none,,False,22.20745015,36,mapped,False
 ethephon,grape,codex_commodity,0.8,False,3.224565944,0,mapped,False
-ethiprole,rice,codex_commodity,3,False,242.6864916,36,mapped,False
+ethiprole,rice,codex_commodity,0.4,False,242.6864916,36,mapped,False
 ethoxysulfuron,sugarcane,none,,False,225.2821437,36,mapped,False
-ethylene dichloride,group:food grains,none,,False,417.6512075,36,grouped,False
+ethylene dichloride,group:food grains,none,,False,420.6897392,36,grouped,False
 etoxazole,apple,codex_group,0.07,False,7.702284466,12,mapped,False
 fenazaquin,cottonseed,none,,False,26.50848699,26,grouped,True
 fenmezoditiaz,rice,none,,False,242.6864916,36,mapped,False
@@ -308,19 +308,19 @@ flonicamid,potato,codex_commodity,0.015,False,57.24780798,35,mapped,False
 flonicamid,soybean,none,,False,20.61771211,18,grouped,True
 flonicamid,tomato,codex_group,0.4,False,25.96598978,36,mapped,False
 florasulam,wheat,none,,False,141.8839766,33,mapped,False
-florpyrauxifen-benzyl,rice,codex_commodity,0.3,False,242.6864916,36,mapped,False
+florpyrauxifen-benzyl,rice,codex_commodity,0.01,False,242.6864916,36,mapped,False
 flubendiamide,cardamom,none,,False,0.8091106757,0,grouped,False
 flubendiamide,cucumber,codex_group,0.2,False,6.406510758,13,grouped,True
 flubendiamide,gherkin,codex_group,0.2,False,6.406510758,13,grouped,True
 flubendiamide,groundnut,codex_group,0.04,False,6.154231119,4,mapped,False
-flubendiamide,maize,codex_commodity,0.02,False,0.9664682062,0,mapped,False
+flubendiamide,maize,codex_commodity,0.02,False,1.428413934,0,mapped,False
 flubendiamide,okra,none,,False,9.722848488,11,mapped,False
 flubendiamide,sugarcane,none,,False,225.2821437,36,mapped,False
 fludioxonil,apple,codex_group,5,False,7.702284466,12,mapped,False
 fludioxonil,chickpea,codex_group,0.3,False,6.421477268,2,mapped,False
 fludioxonil,cottonseed,codex_commodity,0.05,False,26.50848699,26,grouped,True
 fludioxonil,group:citrus,codex_commodity,10,False,7.967085494,16,grouped,False
-fludioxonil,maize,codex_group,0.05,False,0.9664682062,0,mapped,False
+fludioxonil,maize,codex_group,0.05,False,1.428413934,0,mapped,False
 fludioxonil,mango,codex_commodity,7,False,7.809870123,4,mapped,False
 fludioxonil,potato,codex_commodity,5,False,57.24780798,35,mapped,False
 fludioxonil,soybean,codex_commodity,0.2,False,20.61771211,18,grouped,True
@@ -348,7 +348,7 @@ fluopyram,mango,codex_commodity,1,False,7.809870123,4,mapped,False
 fluopyram,okra,none,,False,9.722848488,11,mapped,False
 fluopyram,onion,codex_commodity,0.07,False,34.74989016,36,mapped,False
 fluopyram,pomegranate,none,,False,0.215896569,0,grouped,True
-fluopyram,rice,codex_commodity,4,False,242.6864916,36,mapped,False
+fluopyram,rice,codex_commodity,0.5,False,242.6864916,36,mapped,False
 fluopyram,tomato,codex_group,0.5,False,25.96598978,36,mapped,False
 fluoxapiprolin,cucumber,none,,False,6.406510758,13,grouped,True
 fluoxapiprolin,grape,codex_commodity,0.15,False,3.224565944,0,mapped,False
@@ -359,7 +359,7 @@ flupyrimin,rice,none,,False,242.6864916,36,mapped,False
 fluroxypyr-meptyl,onion,none,,False,34.74989016,36,mapped,False
 fluroxypyr-meptyl,wheat,none,,False,141.8839766,33,mapped,False
 fluthiacet-methyl,soybean,none,,False,20.61771211,18,grouped,True
-flutriafol,rice,codex_commodity,4,False,242.6864916,36,mapped,False
+flutriafol,rice,codex_commodity,1.5,False,242.6864916,36,mapped,False
 fluxametamide,brinjal,none,,False,13.64509226,23,mapped,False
 fluxametamide,cabbage,none,,False,8.15565038,14,mapped,False
 fluxametamide,chilli,none,,False,26.58238878,34,mapped,False
@@ -373,11 +373,11 @@ fluxapyroxad,cottonseed,codex_commodity,0.5,False,26.50848699,26,grouped,True
 fluxapyroxad,cucumber,codex_group,0.2,False,6.406510758,13,grouped,True
 fluxapyroxad,cumin,none,,False,1.106452022,0,mapped,False
 fluxapyroxad,groundnut,codex_commodity,0.01,False,6.154231119,4,mapped,False
-fluxapyroxad,maize,codex_commodity,0.01,False,0.9664682062,0,mapped,False
+fluxapyroxad,maize,codex_commodity,0.01,False,1.428413934,0,mapped,False
 fluxapyroxad,mango,codex_commodity,0.6,False,7.809870123,4,mapped,False
 fluxapyroxad,onion,codex_commodity,0.6,False,34.74989016,36,mapped,False
 fluxapyroxad,pomegranate,none,,False,0.215896569,0,grouped,True
-fluxapyroxad,sorghum,codex_commodity,0.7,False,1.767522999,1,mapped,False
+fluxapyroxad,sorghum,codex_commodity,0.7,False,2.58173424,1,mapped,False
 fluxapyroxad,soybean,codex_commodity,0.15,False,20.61771211,18,grouped,True
 fluxapyroxad,tomato,codex_group,0.6,False,25.96598978,36,mapped,False
 fluxapyroxad,wheat,codex_commodity,0.3,False,141.8839766,33,mapped,False
@@ -394,7 +394,7 @@ gibberellic acid,cottonseed,none,,False,26.50848699,26,grouped,True
 gibberellic acid,grape,none,,False,3.224565944,0,mapped,False
 gibberellic acid,grapefruit,none,,False,0.215896569,0,grouped,True
 gibberellic acid,groundnut,none,,False,6.154231119,4,mapped,False
-gibberellic acid,maize,none,,False,0.9664682062,0,mapped,False
+gibberellic acid,maize,none,,False,1.428413934,0,mapped,False
 gibberellic acid,okra,none,,False,9.722848488,11,mapped,False
 gibberellic acid,onion,none,,False,34.74989016,36,mapped,False
 gibberellic acid,potato,none,,False,57.24780798,35,mapped,False
@@ -415,7 +415,7 @@ haloxyfop-p-methyl,onion,codex_commodity,0.2,True,34.74989016,36,mapped,False
 hexaconazole,coffee,none,,False,0.1228231514,0,mapped,False
 hexaconazole,cottonseed,none,,False,26.50848699,26,grouped,True
 hexaconazole,cumin,none,,False,1.106452022,0,mapped,False
-hexaconazole,maize,none,,False,0.9664682062,0,mapped,False
+hexaconazole,maize,none,,False,1.428413934,0,mapped,False
 hexaconazole,pomegranate,none,,False,0.215896569,0,grouped,True
 hexaconazole,tomato,none,,False,25.96598978,36,mapped,False
 hexaconazole,wheat,none,,False,141.8839766,33,mapped,False
@@ -428,7 +428,7 @@ imazamox,soybean,codex_commodity,0.01,False,20.61771211,18,grouped,True
 imazapic,mustard,codex_commodity,0.05,False,34.19399497,24,mapped,False
 imazapic,rice,codex_commodity,0.05,False,242.6864916,36,mapped,False
 imazapyr,mustard,codex_commodity,0.05,False,34.19399497,24,mapped,False
-imazapyr,rice,codex_commodity,0.06,False,242.6864916,36,mapped,False
+imazapyr,rice,codex_commodity,0.05,False,242.6864916,36,mapped,False
 imazethapyr,black gram,none,,True,2.541700145,0,mapped,False
 imazethapyr,cluster bean,none,,True,1.308266049,0,grouped,True
 imazethapyr,green gram,none,,True,3.488812116,0,mapped,False
@@ -441,12 +441,12 @@ imidacloprid,black gram,codex_group,2,True,2.541700145,0,mapped,False
 imidacloprid,cashew,codex_group,0.01,True,0.4556722615,0,mapped,False
 imidacloprid,chickpea,codex_group,2,True,6.421477268,2,mapped,False
 imidacloprid,cumin,none,,True,1.106452022,0,mapped,False
-imidacloprid,maize,codex_group,0.05,True,0.9664682062,0,mapped,False
+imidacloprid,maize,codex_group,0.05,True,1.428413934,0,mapped,False
 imidacloprid,mustard,codex_commodity,0.05,True,34.19399497,24,mapped,False
 imidacloprid,pea,codex_commodity,5,True,4.91067758,6,mapped,False
-imidacloprid,pearl millet,codex_group,0.05,True,2.995840064,2,mapped,False
+imidacloprid,pearl millet,codex_group,0.05,True,4.259876332,2,mapped,False
 imidacloprid,potato,codex_group,0.5,True,57.24780798,35,mapped,False
-imidacloprid,sorghum,codex_group,0.05,True,1.767522999,1,mapped,False
+imidacloprid,sorghum,codex_group,0.05,True,2.58173424,1,mapped,False
 imidacloprid,tea,codex_commodity,50,True,3.194515977,0,mapped,False
 imidacloprid,wheat,codex_group,0.05,True,141.8839766,33,mapped,False
 indaziflam,grape,none,,False,3.224565944,0,mapped,False
@@ -456,7 +456,7 @@ indoxacarb,groundnut,codex_commodity,0.02,True,6.154231119,4,mapped,False
 inpyrfluxam,rice,codex_commodity,0.01,False,242.6864916,36,mapped,False
 ipconazole,cottonseed,none,,False,26.50848699,26,grouped,True
 ipconazole,groundnut,none,,False,6.154231119,4,mapped,False
-ipconazole,maize,none,,False,0.9664682062,0,mapped,False
+ipconazole,maize,none,,False,1.428413934,0,mapped,False
 ipconazole,soybean,none,,False,20.61771211,18,grouped,True
 ipfencarbazone,rice,none,,False,242.6864916,36,mapped,False
 ipflufenoquin,rice,none,,False,242.6864916,36,mapped,False
@@ -476,7 +476,7 @@ isocycloseram,cabbage,codex_commodity,4,False,8.15565038,14,mapped,False
 isocycloseram,chilli,codex_commodity,0.6,False,26.58238878,34,mapped,False
 isocycloseram,cottonseed,codex_commodity,0.5,False,26.50848699,26,grouped,True
 isocycloseram,groundnut,none,,False,6.154231119,4,mapped,False
-isocycloseram,maize,codex_commodity,0.01,False,0.9664682062,0,mapped,False
+isocycloseram,maize,codex_commodity,0.01,False,1.428413934,0,mapped,False
 isocycloseram,pigeon pea,none,,False,6.3139158,2,mapped,False
 isocycloseram,rice,none,,False,242.6864916,36,mapped,False
 isocycloseram,soybean,codex_commodity,0.15,False,20.61771211,18,grouped,True
@@ -506,7 +506,7 @@ lime sulfur,peach,none,,False,0.215896569,0,grouped,True
 lime sulfur,pear,none,,False,0.1157810115,0,mapped,False
 lime sulfur,plum,none,,False,0.215896569,0,grouped,True
 lufenuron,brinjal,eu,0.3,False,13.64509226,23,mapped,False
-lufenuron,maize,codex_commodity,0.01,False,0.9664682062,0,mapped,False
+lufenuron,maize,codex_commodity,0.01,False,1.428413934,0,mapped,False
 lufenuron,rice,none,,False,242.6864916,36,mapped,False
 lufenuron,soybean,codex_commodity,0.01,False,20.61771211,18,grouped,True
 lufenuron,tea,none,,False,3.194515977,0,mapped,False
@@ -520,8 +520,8 @@ mandipropamid,watermelon,codex_group,0.4,False,9.074797929,10,mapped,False
 mefentrifluconazole,chilli,codex_group,1.5,False,26.58238878,34,mapped,False
 mefentrifluconazole,cottonseed,codex_commodity,0.2,False,26.50848699,26,grouped,True
 mefentrifluconazole,groundnut,codex_commodity,0.01,False,6.154231119,4,mapped,False
-mefentrifluconazole,maize,codex_commodity,0.01,False,0.9664682062,0,mapped,False
-mefentrifluconazole,rice,codex_commodity,5,False,242.6864916,36,mapped,False
+mefentrifluconazole,maize,codex_commodity,0.01,False,1.428413934,0,mapped,False
+mefentrifluconazole,rice,codex_commodity,1.5,False,242.6864916,36,mapped,False
 mefentrifluconazole,soybean,codex_commodity,0.4,False,20.61771211,18,grouped,True
 mefentrifluconazole,tomato,codex_group,0.7,False,25.96598978,36,mapped,False
 mepiquat chloride,brinjal,none,,False,13.64509226,23,mapped,False
@@ -537,7 +537,7 @@ meptyldinocap,chilli,none,,False,26.58238878,34,mapped,False
 meptyldinocap,grape,codex_commodity,0.2,False,3.224565944,0,mapped,False
 meptyldinocap,mango,none,,False,7.809870123,4,mapped,False
 meptyldinocap,pea,none,,False,4.91067758,6,mapped,False
-mesotrione,maize,codex_commodity,0.01,False,0.9664682062,0,mapped,False
+mesotrione,maize,codex_commodity,0.01,False,1.428413934,0,mapped,False
 mesotrione,sugarcane,codex_commodity,0.01,False,225.2821437,36,mapped,False
 metalaxyl,black pepper,codex_commodity,2,False,0.2640533173,0,mapped,False
 metalaxyl,cottonseed,none,,False,26.50848699,26,grouped,True
@@ -550,11 +550,11 @@ metalaxyl,sunflower,codex_commodity,0.01,False,10.30885605,12,grouped,True
 metalaxyl,tomato,codex_group,0.3,False,25.96598978,36,mapped,False
 metalaxyl-m,ginger,none,,False,2.682823805,0,mapped,False
 metalaxyl-m,group:citrus,codex_commodity,5,False,7.967085494,16,grouped,False
-metalaxyl-m,maize,none,,False,0.9664682062,0,mapped,False
+metalaxyl-m,maize,none,,False,1.428413934,0,mapped,False
 metalaxyl-m,onion,codex_commodity,0.03,False,34.74989016,36,mapped,False
-metalaxyl-m,pearl millet,none,,False,2.995840064,2,mapped,False
+metalaxyl-m,pearl millet,none,,False,4.259876332,2,mapped,False
 metalaxyl-m,pomegranate,none,,False,0.215896569,0,grouped,True
-metalaxyl-m,sorghum,none,,False,1.767522999,1,mapped,False
+metalaxyl-m,sorghum,none,,False,2.58173424,1,mapped,False
 metalaxyl-m,sunflower,codex_commodity,0.01,False,10.30885605,12,grouped,True
 metaldehyde,group:citrus,none,,False,7.967085494,16,grouped,False
 metaldehyde,group:vegetables,none,,False,242.1063257,36,grouped,False
@@ -574,7 +574,7 @@ methoxyfenozide,groundnut,codex_commodity,0.03,False,6.154231119,4,mapped,False
 methoxyfenozide,rice,none,,False,242.6864916,36,mapped,False
 methoxyfenozide,sugarcane,codex_commodity,0.015,False,225.2821437,36,mapped,False
 methyl bromide,group:dry fruits,none,,False,1.965498314,0,grouped,False
-methyl bromide,group:food grains,none,,False,417.6512075,36,grouped,False
+methyl bromide,group:food grains,none,,False,420.6897392,36,grouped,False
 methyl bromide,group:nuts,none,,False,1.036232471,0,grouped,False
 methyl bromide,group:oil seeds,none,,False,4.876567111,0,grouped,False
 methyl bromide,group:spices,none,,False,15.58020584,33,grouped,False
@@ -583,7 +583,7 @@ metiram,mango,codex_commodity,2,False,7.809870123,4,mapped,False
 metiram,soybean,codex_commodity,0.3,False,20.61771211,18,grouped,True
 metolachlor,cottonseed,none,,False,26.50848699,26,grouped,True
 metolachlor,grape,none,,False,3.224565944,0,mapped,False
-metolachlor,maize,none,,False,0.9664682062,0,mapped,False
+metolachlor,maize,none,,False,1.428413934,0,mapped,False
 metolachlor,soybean,none,,False,20.61771211,18,grouped,True
 metrafenone,apple,codex_group,1,False,7.702284466,12,mapped,False
 metrafenone,chilli,codex_commodity,2,False,26.58238878,34,mapped,False
@@ -598,9 +598,9 @@ nitrobenzene,tomato,none,,False,25.96598978,36,mapped,False
 novaluron,black gram,none,,False,2.541700145,0,mapped,False
 novaluron,brinjal,codex_group,0.7,False,13.64509226,23,mapped,False
 novaluron,groundnut,none,,False,6.154231119,4,mapped,False
-novaluron,maize,none,,False,0.9664682062,0,mapped,False
+novaluron,maize,none,,False,1.428413934,0,mapped,False
 novaluron,pigeon pea,none,,False,6.3139158,2,mapped,False
-novaluron,rice,codex_commodity,5,False,242.6864916,36,mapped,False
+novaluron,rice,codex_commodity,0.15,False,242.6864916,36,mapped,False
 novaluron,soybean,none,,False,20.61771211,18,grouped,True
 oxadiargyl,cabbage,none,,False,8.15565038,14,mapped,False
 oxathiapiprolin,black pepper,none,,False,0.2640533173,0,mapped,False
@@ -644,10 +644,10 @@ penflufen,groundnut,none,,False,6.154231119,4,mapped,False
 penflufen,potato,none,,False,57.24780798,35,mapped,False
 penflufen,rice,none,,False,242.6864916,36,mapped,False
 penflufen,soybean,none,,False,20.61771211,18,grouped,True
-permethrin,maize,codex_group,2,False,0.9664682062,0,mapped,False
+permethrin,maize,codex_group,2,False,1.428413934,0,mapped,False
 phenthoate,chilli,none,,False,26.58238878,34,mapped,False
-phosalone,barley,none,,False,0.02004731452,0,mapped,False
-phosalone,sorghum,none,,False,1.767522999,1,mapped,False
+phosalone,barley,none,,False,0.02953678037,0,mapped,False
+phosalone,sorghum,none,,False,2.58173424,1,mapped,False
 phosalone,tea,none,,False,3.194515977,0,mapped,False
 phosmet,apple,codex_group,3,True,7.702284466,12,mapped,False
 phosmet,chilli,none,,True,26.58238878,34,mapped,False
@@ -657,7 +657,7 @@ picarbutrazox,grape,none,,False,3.224565944,0,mapped,False
 picarbutrazox,potato,none,,False,57.24780798,35,mapped,False
 picarbutrazox,tomato,none,,False,25.96598978,36,mapped,False
 picoxystrobin,cottonseed,codex_commodity,2,False,26.50848699,26,grouped,True
-picoxystrobin,maize,codex_commodity,0.015,False,0.9664682062,0,mapped,False
+picoxystrobin,maize,codex_commodity,0.015,False,1.428413934,0,mapped,False
 picoxystrobin,onion,none,,False,34.74989016,36,mapped,False
 picoxystrobin,potato,none,,False,57.24780798,35,mapped,False
 picoxystrobin,tomato,none,,False,25.96598978,36,mapped,False
@@ -671,7 +671,7 @@ prochloraz,groundnut,none,,True,6.154231119,4,mapped,False
 prochloraz,rice,none,,True,242.6864916,36,mapped,False
 profenofos,brinjal,none,,False,13.64509226,23,mapped,False
 profenofos,chilli,codex_commodity,3,False,26.58238878,34,mapped,False
-profenofos,maize,none,,False,0.9664682062,0,mapped,False
+profenofos,maize,none,,False,1.428413934,0,mapped,False
 profenofos,onion,none,,False,34.74989016,36,mapped,False
 profenofos,rice,none,,False,242.6864916,36,mapped,False
 profenofos,sugarcane,none,,False,225.2821437,36,mapped,False
@@ -691,7 +691,7 @@ propargite,tomato,codex_commodity,2,False,25.96598978,36,mapped,False
 propiconazole,banana,codex_commodity,0.1,False,22.20745015,36,mapped,False
 propiconazole,black gram,none,,False,2.541700145,0,mapped,False
 propiconazole,cottonseed,none,,False,26.50848699,26,grouped,True
-propiconazole,maize,codex_commodity,0.05,False,0.9664682062,0,mapped,False
+propiconazole,maize,codex_commodity,0.05,False,1.428413934,0,mapped,False
 propiconazole,mango,none,,False,7.809870123,4,mapped,False
 propiconazole,onion,none,,False,34.74989016,36,mapped,False
 propineb,cottonseed,codex_commodity,0.4,False,26.50848699,26,grouped,True
@@ -716,14 +716,14 @@ pyridaben,brinjal,eu,0.15,False,13.64509226,23,mapped,False
 pyridaben,chilli,none,,False,26.58238878,34,mapped,False
 pyridaben,cottonseed,none,,False,26.50848699,26,grouped,True
 pyridaben,tea,none,,False,3.194515977,0,mapped,False
-pyridalyl,maize,none,,False,0.9664682062,0,mapped,False
+pyridalyl,maize,none,,False,1.428413934,0,mapped,False
 pyrifluquinazon,cottonseed,none,,False,26.50848699,26,grouped,True
 pyriftalid,rice,none,,False,242.6864916,36,mapped,False
 pyriofenone,chilli,none,,False,26.58238878,34,mapped,False
 pyriofenone,grape,codex_group,0.8,False,3.224565944,0,mapped,False
 pyriproxyfen,green gram,none,,False,3.488812116,0,mapped,False
 pyriproxyfen,soybean,none,,False,20.61771211,18,grouped,True
-pyroxasulfone,maize,none,,False,0.9664682062,0,mapped,False
+pyroxasulfone,maize,none,,False,1.428413934,0,mapped,False
 pyroxasulfone,soybean,none,,False,20.61771211,18,grouped,True
 pyroxasulfone,sugarcane,none,,False,225.2821437,36,mapped,False
 pyroxasulfone,wheat,none,,False,141.8839766,33,mapped,False
@@ -740,12 +740,12 @@ quinalphos,safflower,none,,False,15.46328408,16,grouped,True
 quinalphos,sesame,none,,False,0.5944284452,0,grouped,False
 quinalphos,tomato,none,,False,25.96598978,36,mapped,False
 quinalphos,wheat,none,,False,141.8839766,33,mapped,False
-quinclorac,rice,codex_commodity,10,False,242.6864916,36,mapped,False
-saflufenacil,maize,codex_group,0.01,False,0.9664682062,0,mapped,False
+quinclorac,rice,codex_commodity,8,False,242.6864916,36,mapped,False
+saflufenacil,maize,codex_group,0.01,False,1.428413934,0,mapped,False
 saflufenacil,tea,none,,False,3.194515977,0,mapped,False
 sedaxane,chickpea,codex_group,0.01,False,6.421477268,2,mapped,False
 sedaxane,cottonseed,none,,False,26.50848699,26,grouped,True
-sedaxane,maize,codex_group,0.01,False,0.9664682062,0,mapped,False
+sedaxane,maize,codex_group,0.01,False,1.428413934,0,mapped,False
 sedaxane,potato,codex_commodity,0.02,False,57.24780798,35,mapped,False
 sedaxane,rice,codex_group,0.01,False,242.6864916,36,mapped,False
 sedaxane,soybean,codex_group,0.01,False,20.61771211,18,grouped,True
@@ -756,7 +756,7 @@ spinetoram,cabbage,codex_group,0.3,False,8.15565038,14,mapped,False
 spinetoram,cauliflower,codex_group,0.3,False,12.40497635,25,mapped,False
 spinetoram,chickpea,none,,False,6.421477268,2,mapped,False
 spinetoram,grape,codex_commodity,0.3,False,3.224565944,0,mapped,False
-spinetoram,maize,codex_commodity,0.01,False,0.9664682062,0,mapped,False
+spinetoram,maize,codex_commodity,0.01,False,1.428413934,0,mapped,False
 spinetoram,mango,codex_commodity,0.01,False,7.809870123,4,mapped,False
 spinetoram,okra,none,,False,9.722848488,11,mapped,False
 spinetoram,pigeon pea,none,,False,6.3139158,2,mapped,False
@@ -801,7 +801,7 @@ sulfur,pea,none,,False,4.91067758,6,mapped,False
 sulfur,poppy,none,,False,0.02454286654,0,mapped,False
 sulfur,potato,none,,False,57.24780798,35,mapped,False
 sulfur,rice,none,,False,242.6864916,36,mapped,False
-sulfur,sorghum,none,,False,1.767522999,1,mapped,False
+sulfur,sorghum,none,,False,2.58173424,1,mapped,False
 sulfur,soybean,none,,False,20.61771211,18,grouped,True
 sulfur,tomato,none,,False,25.96598978,36,mapped,False
 sulfur,wheat,none,,False,141.8839766,33,mapped,False
@@ -836,7 +836,7 @@ tetracycline,tomato,none,,False,25.96598978,36,mapped,False
 tetraniliprole,brinjal,codex_group,0.4,False,13.64509226,23,mapped,False
 tetraniliprole,cabbage,codex_commodity,2,False,8.15565038,14,mapped,False
 tetraniliprole,chilli,codex_group,0.4,False,26.58238878,34,mapped,False
-tetraniliprole,maize,codex_group,0.015,False,0.9664682062,0,mapped,False
+tetraniliprole,maize,codex_group,0.015,False,1.428413934,0,mapped,False
 tetraniliprole,okra,codex_group,0.4,False,9.722848488,11,mapped,False
 tetraniliprole,rice,codex_commodity,0.02,False,242.6864916,36,mapped,False
 tetraniliprole,soybean,codex_commodity,0.2,False,20.61771211,18,grouped,True
@@ -844,7 +844,7 @@ tetraniliprole,sugarcane,none,,False,225.2821437,36,mapped,False
 tetraniliprole,tomato,codex_group,0.4,False,25.96598978,36,mapped,False
 thiamethoxam,grape,codex_group,0.5,True,3.224565944,0,mapped,False
 thiamethoxam,green gram,codex_group,0.04,True,3.488812116,0,mapped,False
-thiamethoxam,sorghum,codex_commodity,0.6,True,1.767522999,1,mapped,False
+thiamethoxam,sorghum,codex_commodity,0.6,True,2.58173424,1,mapped,False
 thiamethoxam,sunflower,codex_group,0.02,True,10.30885605,12,grouped,True
 thifluzamide,potato,none,,False,57.24780798,35,mapped,False
 thifluzamide,tomato,none,,False,25.96598978,36,mapped,False
@@ -852,7 +852,7 @@ thiophanate-methyl,chilli,none,,True,26.58238878,34,mapped,False
 thiophanate-methyl,cottonseed,none,,True,26.50848699,26,grouped,True
 thiophanate-methyl,garlic,none,,True,3.23317517,0,mapped,False
 thiophanate-methyl,groundnut,none,,True,6.154231119,4,mapped,False
-thiophanate-methyl,maize,none,,True,0.9664682062,0,mapped,False
+thiophanate-methyl,maize,none,,True,1.428413934,0,mapped,False
 thiophanate-methyl,okra,eu,1,False,9.722848488,11,mapped,False
 thiophanate-methyl,potato,none,,True,57.24780798,35,mapped,False
 thiophanate-methyl,rice,none,,True,242.6864916,36,mapped,False
@@ -870,7 +870,7 @@ tolfenpyrad,mango,none,,False,7.809870123,4,mapped,False
 tolfenpyrad,onion,codex_group,0.09,False,34.74989016,36,mapped,False
 tolfenpyrad,pomegranate,none,,False,0.215896569,0,grouped,True
 tolfenpyrad,rice,none,,False,242.6864916,36,mapped,False
-tolpyralate,maize,none,,False,0.9664682062,0,mapped,False
+tolpyralate,maize,none,,False,1.428413934,0,mapped,False
 topramezone,sugarcane,none,,False,225.2821437,36,mapped,False
 triacontanol,chilli,none,,False,26.58238878,34,mapped,False
 triacontanol,cottonseed,none,,False,26.50848699,26,grouped,True
@@ -896,7 +896,7 @@ trifloxystrobin,soybean,codex_commodity,0.05,False,20.61771211,18,grouped,True
 trifloxystrobin,tea,none,,False,3.194515977,0,mapped,False
 trifloxysulfuron-sodium,sugarcane,none,,False,225.2821437,36,mapped,False
 triflumezopyrim,mango,none,,True,7.809870123,4,mapped,False
-triflumezopyrim,rice,codex_commodity,0.2,True,242.6864916,36,mapped,False
+triflumezopyrim,rice,codex_commodity,0.01,True,242.6864916,36,mapped,False
 triflumizole,chilli,none,,False,26.58238878,34,mapped,False
 triticonazole,wheat,none,,False,141.8839766,33,mapped,False
 valifenalate,cucumber,none,,False,6.406510758,13,grouped,True

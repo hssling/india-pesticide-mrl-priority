@@ -1,20 +1,16 @@
 residue_def_key,adi_mg_kg_bw,adi_type,adi_source,pct_adi_national_S0_law,pct_adi_national_S1_codex_eu,pct_adi_max_state_S0_law,pct_adi_max_state_S1_codex_eu,n_states_over100_S0_law,n_states_over100_S1_codex_eu
 chlorpyrifos,0.0003,none,ttc,853.6344075,853.6344075,1739.969005,1739.969005,36,36
-sum of oxydemeton methyl demeton s methyl and demeton s methylsulphon expressed as oxydemeton methyl the residue definition and mrls are based on the use of oxydemeton methyl only,0.0003,group,jmpr,335.5841513,335.5841513,575.2427686,575.2427686,36,36
-dimethoate,0.001,numeric,jmpr,311.4340102,311.4340102,515.7144041,515.7144041,35,35
-ethiprole,0.005,numeric,jmpr,0.8089549719,242.6864916,1.875953315,562.7859946,0,31
-novaluron,0.01,numeric,jmpr,3.747025572,207.1504767,8.046522906,472.9517437,0,30
-fluopyram,0.01,numeric,jmpr,1.67854084,181.2294631,3.473974868,401.4425859,0,29
-flutriafol,0.01,numeric,jmpr,0.404477486,161.7909944,0.9379766576,375.1906631,0,29
+sum of oxydemeton methyl demeton s methyl and demeton s methylsulphon expressed as oxydemeton methyl the residue definition and mrls are based on the use of oxydemeton methyl only,0.0003,group,jmpr,335.7259466,335.7259466,575.2427686,575.2427686,36,36
+dimethoate,0.001,numeric,jmpr,311.4763468,311.4763468,515.7144041,515.7144041,35,35
+iprobenfos,0.0003,none,ttc,277.8731317,277.8731317,631.1867321,631.1867321,32,32
 haloxyfop-p-methyl,0.0007,numeric,jmpr,99.92822719,159.1980728,219.1326576,327.2705802,14,16
-deltamethrin,0.01,numeric,jmpr,144.6959392,145.130478,197.6969095,198.2435882,35,35
-carbofuran,0.001,numeric,jmpr,143.7532197,143.7532197,164.8476797,164.8476797,36,36
-fluxapyroxad,0.02,numeric,jmpr,102.7807041,117.9465451,235.4503321,247.5704904,25,25
+deltamethrin,0.01,numeric,jmpr,145.7087831,146.1433219,197.6969095,198.2435882,35,35
+carbofuran,0.001,numeric,jmpr,144.1781668,144.1781668,164.8476797,164.8476797,36,36
+ziram,0.003,numeric,jmpr,13.18418218,131.6531738,25.95038109,278.0656072,0,34
+fluxapyroxad,0.02,numeric,jmpr,102.7817676,117.9944257,235.4503321,247.5704904,25,25
 quinalphos,0.0003,none,ttc,83.17031749,83.17031749,118.0529639,118.0529639,7,7
-cypermethrin sum of isomers the residue is fat soluble used also as veterinary drug,0.02,group,jmpr,66.49148715,74.49005688,97.7665415,106.5355603,0,1
-ziram,0.003,numeric,jmpr,6.565827777,65.56432956,12.92349656,138.478888,0,3
+total dithiocarbamates determined as cs2 evolved during acid digestion and expressed as mg cs2 kg for the estimation of dietary intake in plant and animal commodities mancozeb plus ethylenethiourea etu dithiocarbamate residues are not fat soluble,0.03,group,jmpr,77.01175522,78.5171231,106.2832198,106.8689743,1,1
+cypermethrin sum of isomers the residue is fat soluble used also as veterinary drug,0.02,group,jmpr,66.49187211,74.50160552,97.7665415,106.5355603,0,1
 diafenthiuron,0.0015,none,ttc,58.73623675,58.73623675,111.4838746,111.4838746,2,2
-trifloxystrobin,0.04,numeric,jmpr,3.75491367,57.32278849,5.470836973,121.505385,0,5
-iprobenfos,0.0015,none,ttc,55.57462634,55.57462634,126.2373464,126.2373464,8,8
-carbendazim,0.02,numeric,eu,53.6689451,53.99539221,104.3063206,104.4391084,2,2
-mefentrifluconazole,0.04,numeric,jmpr,0.1456174036,53.54592596,0.2722190675,120.5794541,0,5
+trifloxystrobin,0.04,numeric,jmpr,3.756838444,57.32471327,5.470836973,121.505385,0,5
+carbendazim,0.02,numeric,eu,53.68858824,54.01503535,104.3063206,104.4391084,2,2

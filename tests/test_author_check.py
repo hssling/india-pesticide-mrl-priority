@@ -53,3 +53,28 @@ def test_crop_sheet_shows_the_share_of_a_shared_basket_that_the_crop_gets(check)
     reach = pd.read_csv(ROOT / "outputs" / "p2_reach.csv").drop_duplicates("crop_key").set_index("crop_key")
     for crop in shown.index:
         assert shown[crop] == pytest.approx(reach.at[crop, "g_day_national"], abs=0.006), crop
+
+
+def test_top_limits_show_the_published_limit_and_the_commodity_it_is_for(check):
+    rows = check["_top_limits"]().set_index(["Pesticide", "Crop"])
+    row = rows.loc[("flutriafol", "rice")]
+    assert float(row["Limit used in the screen (mg/kg)"]) == 1.5
+    assert row["Codex entry"].endswith("Rice, polished")
+
+
+def test_recheck_asks_only_for_rows_that_changed(check, tmp_path):
+    sheets = check["build"]()
+    first = sheets["pesticides"].iloc[0]["Pesticide"]
+    sheets["pesticides"].loc[sheets["pesticides"].index[0], "Hazard tier given"] = "9"
+    old = tmp_path / "old.xlsx"
+    check["write"](sheets, old)
+    again = check["build_recheck"](old)
+    assert list(again) == ["changed_pesticides", "top20_limits"]
+    assert again["changed_pesticides"]["Pesticide"].tolist() == [first]
+    assert again["changed_pesticides"]["What changed"].str.startswith("Hazard tier given").all()
+    assert len(again["top20_limits"]) == 20
+
+
+def test_a_curated_match_shows_the_source_entry(check):
+    shown = check["build"]()["pesticides"][list(check["SOURCES"].values())]
+    assert not shown.eq("curated").any().any()

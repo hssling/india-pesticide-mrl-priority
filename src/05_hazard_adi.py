@@ -47,6 +47,45 @@ SOURCE_READERS = {
     "irac_moa": irac_records,
 }
 IDENTITY_SOURCES = ("eu_active_substances", "echa_annex_vi", "iarc_list", "who_hazard_2019")
+# Organophosphates and carbamates outside the IRAC insecticide groups (iprobenfos is an OP fungicide, FRAC 6).
+NON_IRAC_ACHE = {"iprobenfos": "organophosphate"}
+# Dithiocarbamate limits (FSSAI, Codex, EU) are in mg CS2/kg; their ADIs are for the parent compound.
+# Factor = molecular weight per unit / (CS2 units x 76.14). Mancozeb stands for the mancozeb group definition.
+CS2_FACTORS = {"ziram": 305.8 / (2 * 76.14), "thiram": 240.4 / (2 * 76.14), "propineb": 289.8 / (2 * 76.14),
+               "mancozeb": 541.0 / (4 * 76.14)}
+COPPER_SALTS = ("copper hydroxide", "copper oxychloride", "copper sulfate", "copper sulfate tribasic")
+
+
+def load_curated_matches(path: Path) -> dict[tuple[str, str], str]:
+    """Source record names settled by two independent hand builds (data/hazard_name_matches*.csv)."""
+    table = pd.read_csv(path, dtype=str, keep_default_na=False)
+    return {(row.pesticide_key, row.source_id): row.source_name for row in table.itertuples(index=False)}
+
+
+def _curated_row(key: str, source_id: str, rows: list[SourceRecord], name: str):
+    found = [row for row in rows if row.name == name]
+    if not found:
+        raise ValueError(f"Curated match not in {source_id}: {key!r} -> {name!r}")
+    # The most informative record when a name repeats: an ADI, then the most CLP categories.
+    best = max(found, key=lambda row: (bool(row.values.get("tox_value_adi")), len(row.values.get("categories", ""))))
+    if source_id == "eu_active_substances":
+        links = sorted({row.values.get("pesticide_residue_linked", "") for row in found} - {""})
+        best = SourceRecord(best.name, best.cas, best.locator,
+                            {**best.values, "pesticide_residue_linked": " | ".join(links)})
+    return "curated", found, best
+
+
+def apply_copper_group(eu: pd.DataFrame, eu_rows: list[SourceRecord]) -> pd.DataFrame:
+    """The EU sets one ADI for copper compounds; the member salts carry none of their own."""
+    group = next(row for row in eu_rows
+                 if row.name == "Copper compounds" and parse_adi_value(row.values["tox_value_adi"]) is not None)
+    year = re.search(r"\b20\d{2}\b", group.values["tox_source_adi"])
+    rows = [{"residue_def_key": "copper compounds", "pesticide_keys": key,
+             "adi_mg_kg_bw": parse_adi_value(group.values["tox_value_adi"]), "adi_type": "group",
+             "adi_source": "eu", "adi_year": int(year[0]) if year else None,
+             "residue_definition_text": "Copper compounds"} for key in COPPER_SALTS]
+    kept = eu[~eu["pesticide_keys"].isin(COPPER_SALTS)]
+    return pd.concat([kept, pd.DataFrame(rows, columns=ADI_COLUMNS)], ignore_index=True)
 
 
 class _CodexIndexParser:
@@ -173,7 +212,8 @@ def _match_rows(key: str, cas: str, source_id: str, rows: list[SourceRecord] | N
     return status, candidates, selected
 
 
-def build_assessments(pinned: pd.DataFrame, sources: dict[str, list[SourceRecord] | None]):
+def build_assessments(pinned: pd.DataFrame, sources: dict[str, list[SourceRecord] | None], curated=None):
+    curated = curated or {}
     identities = []
     hazards = []
     audit = []
@@ -199,7 +239,9 @@ def build_assessments(pinned: pd.DataFrame, sources: dict[str, list[SourceRecord
         assessed_sources = 0
         for source_id, source_rows in sources.items():
             status, candidates, chosen = _match_rows(key, cas, source_id, source_rows)
-            if chosen and not cas and evidence and chosen.cas:
+            if source_rows and (key, source_id) in curated:
+                status, candidates, chosen = _curated_row(key, source_id, source_rows, curated[key, source_id])
+            elif chosen and not cas and evidence and chosen.cas:
                 status, chosen = "ambiguous_identity", None
             assessed = False
             if chosen:
@@ -238,6 +280,9 @@ def build_assessments(pinned: pd.DataFrame, sources: dict[str, list[SourceRecord
                     for candidate in candidates
                 ], ensure_ascii=False),
             })
+        if key in NON_IRAC_ACHE:
+            flags["ache_inhibitor"] = "yes"
+            chemical_classes[key] = NON_IRAC_ACHE[key]
         flags["n_sources_assessed"] = assessed_sources
         flags["tier"] = hazard_tier(flags)
         identities.append(ids)
@@ -290,11 +335,14 @@ def build_eu_adi_partial(matches: dict[str, dict[str, str]]) -> pd.DataFrame:
     for key, record in matches.items():
         raw = record["tox_value_adi"]
         year = re.search(r"\b(?:19|20)\d{2}\b", record["tox_source_adi"])
+        adi_type = parse_adi_type(raw)
+        if raw.strip().casefold().startswith("not appl") and record.get("substance_status") == "Approved":
+            adi_type = "not_specified"  # approved with no ADI considered necessary (e.g. sulfur)
         rows.append({
             "residue_def_key": key,
             "pesticide_keys": key,
             "adi_mg_kg_bw": parse_adi_value(raw),
-            "adi_type": parse_adi_type(raw),
+            "adi_type": adi_type,
             "adi_source": "eu",
             "adi_year": int(year[0]) if year else None,
             # MRL definitions linked to the active-substance record have a different scope.
@@ -324,12 +372,17 @@ def build_adi(ids: pd.DataFrame, jmpr: pd.DataFrame, eu: pd.DataFrame, classes: 
             groups[group] = {**selected, "residue_def_key": group}
     result = pd.DataFrame(groups.values(), columns=ADI_COLUMNS)
     result["adi_year"] = result["adi_year"].astype("Int64")
+    result["cs2_factor"] = [
+        round(next((CS2_FACTORS[key] for key in str(row).split(";") if key in CS2_FACTORS), 1.0), 3)
+        for row in result["pesticide_keys"]
+    ]
     return result
 
 
 def main() -> int:
     sources = _read_official_sources()
-    ids, hazards, audit, eu_matches, classes = build_assessments(_pinned_keys(), sources)
+    curated = load_curated_matches(DATA / "hazard_name_matches.csv")
+    ids, hazards, audit, eu_matches, classes = build_assessments(_pinned_keys(), sources, curated)
     ids.to_csv(DATA / "pesticide_ids.csv", index=False)
     audit.to_csv(DATA / "pesticide_source_matches.csv", index=False)
     matched_columns = [
@@ -345,7 +398,7 @@ def main() -> int:
     database = pd.read_csv(DATA / "jmpr_database.csv", dtype=str).fillna("").to_dict("records")
     partial = apply_jmpr_database(partial, database)
     partial.to_csv(DATA / "pesticide_adi_jmpr_partial.csv", index=False)
-    eu_partial = build_eu_adi_partial(eu_matches)
+    eu_partial = apply_copper_group(build_eu_adi_partial(eu_matches), sources["eu_active_substances"])
     eu_partial.to_csv(DATA / "pesticide_adi_eu_partial.csv", index=False)
 
     missing = [source for source, rows in sources.items() if rows is None]

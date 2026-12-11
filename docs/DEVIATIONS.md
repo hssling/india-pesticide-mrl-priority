@@ -65,3 +65,22 @@ benchmarks on some uncovered pairs are higher than the legal default. No pilot c
 The complete suite passes with `C:\Python314\python.exe -m pytest -q`. Python 3.14's scikit-learn 1.7.2 is installed
 in its user site; Python's `-I` isolated mode hides that user site. Use the non-isolated test command for the complete
 suite. The numbered data runners may still use isolated mode when their dependencies are available to the interpreter.
+
+## Corrections after independent review (11 December 2026, after results had been seen)
+
+Two independent reviews (code; manuscript) found errors. Every change below was made after the first results had been
+seen. Before and after values are national screening results with an ADI; the earlier values are in git history.
+
+| Date | Item | Change and effect |
+|---|---|---|
+| 11 Dec 2026 | Rice commodity basis | The Codex limit for paddy ("Rice") had been applied to milled rice converted back to paddy, although Codex sets limits for polished and husked rice. S1 now takes the polished limit, else the husked limit, applied to the weight of milled rice (0.66 of paddy); husked limits on polished rice overstate residues. Nine benchmark rows changed. The registered approach is kept as sensitivity `X_rice_paddy`. |
+| 11 Dec 2026 | Coarse grains | 35% of households with coarse-grain consumption recorded only the total (items 001, 002). The unrecorded part is now shared over the named grains within each domain. |
+| 11 Dec 2026 | Source identity | Name matching had discarded entries when no single CAS number could be resolved. Two independent hand builds of source record names (`data/hazard_name_matches*.csv`; the first was written after reading the second builder's summary of doubtful cases) now override it. 29 tiers changed; data-poor pesticides fell from 49 to 24. |
+| 11 Dec 2026 | Copper salts | The four salts now form one definition with the EU ADI for copper compounds (0.07 mg/kg bw/day), replacing the surrogate threshold. |
+| 11 Dec 2026 | Sulfur, lime sulfur | Approved in the EU with no ADI considered necessary: treated as "not specified" (the threshold of toxicological concern does not cover inorganics). |
+| 11 Dec 2026 | Iprobenfos | An organophosphate outside the IRAC list: given the cholinesterase flag (tier 2) and the 0.0003 mg/kg bw/day surrogate. |
+| 11 Dec 2026 | Dithiocarbamates | Limits are expressed as CS2 and ADIs as the parent compound. Intake is now multiplied by molecular weight per unit / (CS2 units x 76.14): ziram 2.01, thiram 1.58, propineb 1.90, mancozeb group 1.78. |
+| 11 Dec 2026 | Shared definitions in `X_unregistered` | Methamidophos (acephate) and ferbam (ziram) had been dropped silently; both now join their definition. |
+| 11 Dec 2026 | Set cover | Added a weighting that does not depend on the size of a foreign limit (hazard weight x consumption), at the reviewer's request. Post hoc. |
+| 11 Dec 2026 | Author check | The crop sheet showed whole survey baskets, not each crop's share (19 rows marked N for this reason only). The author confirmed the mappings and factors; the display is fixed. 23 of 23 sampled pesticide matches were confirmed before the matching correction; rows that changed went back to the author. |
+| 11 Dec 2026 | Headline effect | Above the ADI with Codex or EU limits adopted: 10 before, 7 after (current law: 5 before, 5 after). Decisions covering half the hazard-weighted gap: 5 before, 13 after. |

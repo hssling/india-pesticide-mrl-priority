@@ -24,7 +24,8 @@ def pair_contribution(limits: pd.DataFrame, cons: pd.DataFrame, adi: pd.DataFram
     result["g_day"] = result["crop_key"].map(grams).fillna(0.0)
     value = pd.to_numeric(result["pesticide_key"].map(info["adi_mg_kg_bw"]), errors="coerce")
     result["low_concern"] = result["pesticide_key"].map(info["adi_type"]).eq("not_specified")
-    pct = 100 * result["limit"] * result["g_day"] / (1000 * bw) / value
+    factor = pd.to_numeric(result["pesticide_key"].map(info["cs2_factor"])).fillna(1.0) if "cs2_factor" in info else 1.0
+    pct = 100 * result["limit"] * factor * result["g_day"] / (1000 * bw) / value
     result["pct_adi"] = pct.where(~result["low_concern"], 0.0)
     if result["pct_adi"].isna().any():
         raise ValueError("Pairs without a usable ADI or surrogate threshold")

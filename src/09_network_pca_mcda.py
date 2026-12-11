@@ -38,7 +38,7 @@ INPUTS = [
 
 def _per_pesticide_adi(adi: pd.DataFrame) -> pd.DataFrame:
     long = adi.assign(pesticide_keys=adi["pesticide_keys"].str.split(";")).explode("pesticide_keys")
-    return long[["pesticide_keys", "adi_mg_kg_bw", "adi_type", "adi_source"]]
+    return long[["pesticide_keys", "adi_mg_kg_bw", "adi_type", "adi_source", "cs2_factor"]]
 
 
 def _score(table: pd.DataFrame, method: str = "topsis", weights=None) -> np.ndarray:

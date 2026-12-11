@@ -1,5 +1,5 @@
 criterion,equal,entropy,log_transformed
-tier,0.25,0.04313112434,False
-pct_adi,0.25,0.6620985486,True
-reach,0.25,0.2654904972,False
-n_products,0.25,0.02927982981,True
+tier,0.25,0.04128348289,False
+pct_adi,0.25,0.6713839052,True
+reach,0.25,0.2587767547,False
+n_products,0.25,0.02855585724,True

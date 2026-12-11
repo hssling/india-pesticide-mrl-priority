@@ -13,14 +13,14 @@ aureofungin,,,,,,,,,,,0,data_poor,aureofungin,0.0015,none,ttc,5,5,0
 azoxystrobin,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1,azoxystrobin,0.03,numeric,jmpr,13,24,0
 beflubutamid,,,,,,,,,,Approved,1,1,beflubutamid,0.02,numeric,eu,1,1,0
 benalaxyl,,,,,,,III,,,Not approved,2,1,benalaxyl,0.07,group,jmpr,1,1,0
-benalaxyl-m,,,,,,Likely To Be Carcinogenic To Humans.,,,,Approved,1,3,benalaxyl,0.07,group,jmpr,1,1,0
-benzpyrimoxan,,,,,,,,,,,0,data_poor,benzpyrimoxan,0.1,numeric,jmpr,1,1,0
-beta-cyfluthrin,,,,,,,Ib,,,Not approved,2,3,cyfluthrin sum of isomers the residue is fat soluble used also as veterinary drug,0.04,group,jmpr,5,8,0
+benalaxyl-m,,,,,,Likely To Be Carcinogenic To Humans.,III,,,Approved,3,3,benalaxyl,0.07,group,jmpr,1,1,0
+benzpyrimoxan,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,,1,1,benzpyrimoxan,0.1,numeric,jmpr,1,1,0
+beta-cyfluthrin,,,,,,Not Likely To Be Carcinogenic To Humans.,Ib,,,Not approved,3,3,cyfluthrin sum of isomers the residue is fat soluble used also as veterinary drug,0.04,group,jmpr,5,8,0
 bifenazate,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1,bifenazate,0.01,numeric,jmpr,1,1,0
 bifenthrin,2,,,yes,,Group C--Possible Human Carcinogen.,II,,,Not approved,3,2,bifenthrin,0.01,numeric,jmpr,7,12,0
 bixlozone,,,,,,,,,,Approved,1,1,bixlozone,0.29,numeric,eu,2,2,0
 boscalid,,,,,,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient To Assess Human Carcinogenic Potential.",U,,,Approved,2,2,boscalid,0.04,numeric,jmpr,4,5,0
-broflanilide,,,,,,,,,,,0,data_poor,broflanilide,0.02,numeric,jmpr,10,10,0
+broflanilide,,,,,,Likely To Be Carcinogenic To Humans.,,,,,1,3,broflanilide,0.02,numeric,jmpr,10,10,0
 bromadiolone,,,1B,,,,Ia,,,Not approved,2,3,bromadiolone,0.0015,none,ttc,6,6,0
 bupirimate,2,,,,,,III,,,Approved,2,2,bupirimate,0.05,numeric,eu,4,4,0
 captan,2,,2,,3,"Likely To Be Carcinogenic To Humans: At Prolonged, High- Level Exposures; Not Likely To Be Carcinogenic To Humans: At Doses That Do Not Cause Cytotoxicity And Regenerative Cell Hyperplasia.",U,,,Approved,4,3,captan,0.3,numeric,jmpr,1,15,0
@@ -29,29 +29,29 @@ carbofuran,,,,,,Not Likely To Be Carcinogenic To Humans.,Ib,,yes,Not approved,4,
 carbon tetrachloride,2,,,,2B,,,,,Not approved,2,2,carbon tetrachloride,0.0015,none,ttc,1,1,0
 carbosulfan,,,,,,,II,,yes,Not approved,3,2,carbosulfan,0.01,numeric,jmpr,3,5,0
 carboxin,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,3,1,carboxin,0.008,numeric,eu,7,7,0
-cartap hydrochloride,,,,,,,,,,,1,1,cartap hydrochloride,0.1,numeric,jmpr,1,2,0
+cartap hydrochloride,,,,,,,II,,,Not approved,2,2,cartap hydrochloride,0.1,numeric,jmpr,1,2,0
 chlorantraniliprole,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,2,1,chlorantraniliprole,2,numeric,jmpr,3,18,0
 chlorfenapyr,,,,,,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient To Assess Human Carcinogenic Potential.",II,,,Not approved,3,2,chlorfenapyr,0.03,numeric,jmpr,5,7,0
 chlorfluazuron,,,,,,,U,,,Not approved,1,1,chlorfluazuron,0.0015,none,ttc,3,5,0
-chlorimuron-ethyl,,,,,,,,,,,0,data_poor,chlorimuron-ethyl,0.0015,none,ttc,1,3,0
+chlorimuron-ethyl,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,2,1,chlorimuron-ethyl,0.0015,none,ttc,1,3,0
 chlorothalonil,2,,,,2B,Likely To Be Carcinogenic To Humans.,U,,,Not approved,4,3,chlorothalonil,0.02,numeric,jmpr,11,13,0
 chlorpyrifos,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,yes,Not approved,4,2,chlorpyrifos,0.0003,none,ttc,3,14,0
 clethodim,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,1,clethodim,0.2,numeric,jmpr,3,3,0
 clodinafop-propargyl,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Approved,2,2,clodinafop-propargyl,0.003,numeric,eu,6,8,0
 clomazone,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2,clomazone,0.133,numeric,eu,1,3,0
 clothianidin,,,2,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,2,clothianidin,0.1,numeric,jmpr,5,9,0
-copper hydroxide,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,II,,,Approved,3,2,copper hydroxide,0.0015,none,ttc,7,7,0
-copper oxychloride,,,,,,,,,,,0,data_poor,copper oxychloride,0.0015,none,ttc,14,14,1
-copper sulfate,,,,,,,II,,,,2,2,copper sulfate,0.0015,none,ttc,9,9,0
-copper sulfate tribasic,,,,,,,,,,,0,data_poor,copper sulfate tribasic,0.0015,none,ttc,4,4,0
-cyanamide,,,,,,,,yes,,,1,3,cyanamide,0.0015,none,ttc,1,3,0
+copper hydroxide,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,II,,,Approved,3,2,copper compounds,0.07,group,eu,7,7,0
+copper oxychloride,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,II,,,Approved,3,2,copper compounds,0.07,group,eu,14,14,1
+copper sulfate,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,II,,,Approved,3,2,copper compounds,0.07,group,eu,9,9,0
+copper sulfate tribasic,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,,,,Approved,2,1,copper compounds,0.07,group,eu,4,4,0
+cyanamide,2,,2,,,Group C--Possible Human Carcinogen.,,yes,,Not approved,3,3,cyanamide,0.002,numeric,eu,1,3,0
 cyantraniliprole,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,2,1,cyantraniliprole,0.03,numeric,jmpr,9,18,0
 cyclanilide,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,2,1,cyclanilide,0.0075,numeric,eu,1,1,0
 cyclaniliprole,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,2,1,cyclaniliprole,0.04,numeric,jmpr,5,5,0
 cyclobutrifluram,,,,,,,,,,,0,data_poor,cyclobutrifluram,0.2,numeric,jmpr,6,6,0
 cyenopyrafen,,,,,,,,,,Not approved,0,data_poor,cyenopyrafen,0.0015,none,ttc,3,3,0
 cyflufenamid,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Approved,1,2,cyflufenamid,0.04,numeric,eu,3,3,0
-cypermethrin,,,,,,Group C--Possible Human Carcinogen.,II,,,Approved,2,2,cypermethrin sum of isomers the residue is fat soluble used also as veterinary drug,0.02,group,jmpr,3,10,0
+cypermethrin,,,,yes,,Group C--Possible Human Carcinogen.,II,,,Approved,3,2,cypermethrin sum of isomers the residue is fat soluble used also as veterinary drug,0.02,group,jmpr,3,10,0
 cyproconazole,,,1B,,,Not Likely To Be Carcinogenic To Humans: At Doses That Do Not Cause A Mitogenic Response In The Liver.,II,,,Not approved,3,3,cyproconazole,0.02,numeric,jmpr,9,9,0
 dazomet,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,II,,,Approved,3,2,dazomet,0.01,numeric,eu,1,1,0
 deltamethrin,,,,,3,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,4,2,deltamethrin,0.01,numeric,jmpr,2,15,0
@@ -59,20 +59,20 @@ diafenthiuron,,,,,,,III,,,Not approved,1,1,diafenthiuron,0.0015,none,ttc,5,11,0
 dicamba,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2,dicamba,0.3,numeric,jmpr,2,2,0
 diclosulam,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,,2,1,diclosulam,0.0015,none,ttc,2,3,0
 difenoconazole,2,,,,,Suggestive Evidence Of Carcinogenic Potential.,II,,,Approved,3,2,difenoconazole,0.01,numeric,jmpr,12,20,0
-diflovidazin,,,,,,,,,,,0,data_poor,diflovidazin,0.0015,none,ttc,2,2,0
+diflovidazin,,,,,,,,,,Pending,0,data_poor,diflovidazin,0.0015,none,ttc,2,2,0
 diflufenican,,,,,,,III,,,Approved,2,1,diflufenican,0.2,numeric,eu,1,1,0
-dimethenamid-p,,,,,,,,,,Approved,1,1,dimethenamid-p,0.07,numeric,jmpr,1,1,0
+dimethenamid-p,,,,,,Group C--Possible Human Carcinogen.,II,,,Approved,3,2,dimethenamid-p,0.07,numeric,jmpr,1,1,0
 dimethoate,,,,,,Group C--Possible Human Carcinogen.,II,,yes,Not approved,4,2,dimethoate,0.001,numeric,jmpr,5,10,0
 dimpropyridaz,,,,,,,,,,Pending,0,data_poor,dimpropyridaz,0.2,numeric,jmpr,5,5,0
 dinotefuran,,,,,,Not Likely To Be Carcinogenic To Humans.,III,no,,Not approved,4,1,dinotefuran,0.2,numeric,jmpr,2,4,0
-emamectin benzoate,,,,yes,,,II,,,,2,2,emamectin benzoate,0.0005,numeric,jmpr,12,15,0
+emamectin benzoate,,,,yes,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2,emamectin benzoate,0.0005,numeric,jmpr,12,15,0
 epoxiconazole,2,,1B,,,Likely To Be Carcinogenic To Humans.,,,,Not approved,2,3,epoxiconazole,0.008,numeric,eu,2,8,0
 ethaboxam,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Not approved,1,2,ethaboxam,0.0015,none,ttc,2,2,0
 ethalfluralin,,,,,,Group C--Possible Human Carcinogen.,U,,,Not approved,2,2,ethalfluralin,0.0015,none,ttc,3,3,0
 ethephon,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,III,,,Approved,3,1,ethephon,0.05,numeric,jmpr,2,7,0
 ethiprole,,,,,,Suggestive Evidence Of Carcinogenic Potential.,U,,,Not approved,2,2,ethiprole,0.005,numeric,jmpr,1,1,0
 ethoxysulfuron,,,,,,,,,,Not approved,1,1,ethoxysulfuron,0.04,numeric,eu,1,2,0
-ethylene dichloride,,,,,,,,,,,0,data_poor,ethylene dichloride,0.0015,none,ttc,1,1,0
+ethylene dichloride,1B,,,,2B,,,,,Not approved,2,3,ethylene dichloride,0.0015,none,ttc,1,1,0
 etoxazole,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,1,etoxazole,0.05,numeric,jmpr,1,3,0
 fenazaquin,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2,fenazaquin,0.05,numeric,jmpr,1,7,0
 fenmezoditiaz,,,,,,,,,,,0,data_poor,fenmezoditiaz,0.04,numeric,jmpr,1,1,0
@@ -94,10 +94,10 @@ fluopyram,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,1,fluop
 fluoxapiprolin,,,,,,,,,,Pending,0,data_poor,fluoxapiprolin,,not_specified,jmpr,4,4,0
 flupyradifurone,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2,flupyradifurone,0.08,numeric,jmpr,1,2,0
 flupyrimin,,,,,,,,,,,0,data_poor,flupyrimin,0.0015,none,ttc,1,1,0
-fluroxypyr-meptyl,,,,,,,,,,,0,data_poor,fluroxypyr-meptyl,0.0015,none,ttc,2,2,0
-fluthiacet-methyl,,,,,,,,,,,0,data_poor,fluthiacet-methyl,0.0015,none,ttc,1,1,0
+fluroxypyr-meptyl,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1,fluroxypyr-meptyl,0.8,numeric,eu,2,2,0
+fluthiacet-methyl,,,,,,Likely To Be Carcinogenic To Humans.,U,,,,2,3,fluthiacet-methyl,0.0015,none,ttc,1,1,0
 flutriafol,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,2,2,flutriafol,0.01,numeric,jmpr,1,1,0
-fluxametamide,,,,,,,,,,,0,data_poor,fluxametamide,0.0015,none,ttc,6,6,0
+fluxametamide,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,,1,2,fluxametamide,0.0015,none,ttc,6,6,0
 fluxapyroxad,,,,,,Not Likely To Be Carcinogenic To Humans: Below A Defined Dose Range.,III,,,Approved,3,1,fluxapyroxad,0.02,numeric,jmpr,15,18,0
 fomesafen,,,,,,,II,,,Not approved,2,2,fomesafen,0.0015,none,ttc,2,4,0
 forchlorfenuron,2,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,2,forchlorfenuron,0.05,numeric,eu,1,2,0
@@ -105,38 +105,38 @@ gibberellic acid,,,,,,,U,,,Approved,1,1,gibberellic acid,0.23,numeric,eu,19,19,0
 glufosinate-ammonium,,,1B,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,3,glufosinate-ammonium,0.01,numeric,jmpr,1,3,0
 glyphosate,,,,,2A,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,4,3,glyphosate,1,numeric,jmpr,1,2,0
 halauxifen-methyl,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,1,1,halauxifen-methyl,0.058,numeric,eu,1,1,0
-haloxyfop-p-methyl,,,,,,,,,,,0,data_poor,haloxyfop-p-methyl,0.0007,numeric,jmpr,6,7,1
+haloxyfop-p-methyl,,,,,,Group B--Probable Human Carcinogen.,II,,,Not approved,3,3,haloxyfop-p-methyl,0.0007,numeric,jmpr,6,7,1
 hexaconazole,,,,,,Group C--Possible Human Carcinogen.,III,,,Not approved,3,2,hexaconazole,0.005,numeric,jmpr,7,17,0
 hexythiazox,,,,,,Likely To Be Carcinogenic To Humans.,U,,,Approved,3,3,hexythiazox,0.03,numeric,jmpr,3,6,0
 imazamox,,,2,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,2,imazamox,3,numeric,jmpr,3,4,0
-imazapic,,,,,,,III,,,Not approved,1,1,imazapic,0.7,numeric,jmpr,2,2,0
+imazapic,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,III,,,Not approved,2,1,imazapic,0.7,numeric,jmpr,2,2,0
 imazapyr,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,U,,,Not approved,3,1,imazapyr,3,numeric,jmpr,2,2,0
 imazethapyr,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Not approved,2,1,imazethapyr,0.6,numeric,jmpr,7,8,0
 imazosulfuron,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,1,1,imazosulfuron,0.75,numeric,eu,1,1,0
-imidacloprid,,,,,,,II,,,Not approved,2,2,imidacloprid,0.06,numeric,jmpr,12,27,0
+imidacloprid,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,,Not approved,3,2,imidacloprid,0.06,numeric,jmpr,12,27,0
 indaziflam,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,1,1,indaziflam,0.0015,none,ttc,2,2,0
 indoxacarb,,,,yes,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,2,indoxacarb,0.01,numeric,jmpr,2,10,0
-inpyrfluxam,,,,,,,,,,,0,data_poor,inpyrfluxam,0.06,numeric,jmpr,1,1,0
+inpyrfluxam,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Pending,1,1,inpyrfluxam,0.06,numeric,jmpr,1,1,0
 ipconazole,,,1B,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,2,3,ipconazole,0.015,numeric,eu,4,4,0
 ipfencarbazone,,,,,,,,,,,0,data_poor,ipfencarbazone,0.0015,none,ttc,1,1,0
 ipflufenoquin,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Pending,1,1,ipflufenoquin,0.07,numeric,jmpr,1,1,0
-iprobenfos,,,,,,,II,,,Not approved,2,2,iprobenfos,0.0015,none,ttc,6,7,0
+iprobenfos,,,,,,,II,,yes,Not approved,2,2,iprobenfos,0.0003,none,ttc,6,7,0
 iprovalicarb,2,,,,,Likely To Be Carcinogenic To Humans.,U,,,Approved,3,3,iprovalicarb,0.015,numeric,eu,5,5,0
 isocycloseram,,,,,,,,,,,0,data_poor,isocycloseram,0.02,numeric,jmpr,9,9,0
 isopyrazam,2,,1B,,,Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,3,isopyrazam,0.06,numeric,jmpr,1,1,0
-kasugamycin,,,,,,,,,,,0,data_poor,kasugamycin,0.0015,none,ttc,5,7,0
+kasugamycin,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Not approved,2,1,kasugamycin,0.0015,none,ttc,5,7,0
 kresoxim-methyl,2,,,,,Likely To Be Carcinogenic To Humans.,III,,,Approved,3,3,kresoxim-methyl,0.3,numeric,jmpr,7,13,0
 lambda-cyhalothrin,,,,,,,II,,,Approved,2,2,lambda-cyhalothrin,0.02,numeric,jmpr,5,20,0
-lime sulfur,,,,,,,,,,,0,data_poor,lime sulfur,0.0015,none,ttc,7,7,0
+lime sulfur,,,,,,,,,,Approved,1,1,lime sulfur,,not_specified,eu,7,7,0
 lufenuron,,,,,,,III,,,Not approved,2,1,lufenuron,0.02,numeric,jmpr,6,12,0
 mancozeb,2,,1B,yes,,Group B--Probable Human Carcinogen.,U,,,Not approved,3,3,total dithiocarbamates determined as cs2 evolved during acid digestion and expressed as mg cs2 kg for the estimation of dietary intake in plant and animal commodities mancozeb plus ethylenethiourea etu dithiocarbamate residues are not fat soluble,0.03,group,jmpr,3,30,0
 mandipropamid,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1,mandipropamid,0.2,numeric,jmpr,3,6,0
 mefentrifluconazole,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,1,mefentrifluconazole,0.04,numeric,jmpr,7,7,0
-mepiquat chloride,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,,2,1,mepiquat chloride,0.3,numeric,jmpr,9,11,0
-meptyldinocap,,,,,,,,,,,0,data_poor,meptyldinocap,0.02,numeric,jmpr,4,4,0
+mepiquat chloride,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2,mepiquat chloride,0.3,numeric,jmpr,9,11,0
+meptyldinocap,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,III,,,Not approved,2,1,meptyldinocap,0.02,numeric,jmpr,4,4,0
 mesotrione,,,2,yes,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,2,mesotrione,0.5,numeric,jmpr,2,2,0
 metalaxyl,,,,,,Group E--Evidence Of Non-Carcinogenicity for Humans.,II,,,Approved,3,2,metalaxyl and metalaxyl m,0.08,group,jmpr,9,12,0
-metalaxyl-m,,,,,,,,,,Approved,1,1,metalaxyl and metalaxyl m,0.08,group,jmpr,8,14,0
+metalaxyl-m,,,,,,Group E--Evidence Of Non-Carcinogenicity for Humans.,II,,,Approved,3,2,metalaxyl and metalaxyl m,0.08,group,jmpr,8,14,0
 metaldehyde,,,2,,,Suggestive Evidence Of Carcinogenic Potential.,II,,,Approved,3,2,metaldehyde,0.02,numeric,eu,4,4,0
 metamifop,,,,,,,,,,Not approved,0,data_poor,metamifop,0.0015,none,ttc,3,3,0
 metamitron,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2,metamitron,0.03,numeric,eu,1,1,1
@@ -155,7 +155,7 @@ oxathiapiprolin,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,1,ox
 oxydemeton-methyl,,,,,,Not Likely To Be Carcinogenic To Humans.,Ib,,yes,Not approved,4,3,sum of oxydemeton methyl demeton s methyl and demeton s methylsulphon expressed as oxydemeton methyl the residue definition and mrls are based on the use of oxydemeton methyl only,0.0003,group,jmpr,12,17,0
 oxyfluorfen,,,,,,Likely To Be Carcinogenic To Humans.,U,,,Approved,2,3,oxyfluorfen,0.003,numeric,eu,1,5,0
 paclobutrazol,,,2,,,Group D--Not Classifiable As To Human Carcinogenicity.,II,,,Approved,3,2,paclobutrazol,0.1,numeric,jmpr,7,8,0
-paraquat,,,,,,,II,,,Not approved,1,2,paraquat,0.005,numeric,jmpr,1,9,0
+paraquat,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,,Not approved,3,2,paraquat,0.005,numeric,jmpr,1,9,0
 penconazole,,,2,,,,III,,,Approved,2,2,penconazole,0.03,numeric,jmpr,1,5,0
 pencycuron,,,,,,,U,,,Not approved,2,1,pencycuron,0.2,numeric,eu,1,2,0
 pendimethalin,,,2,,,Group C--Possible Human Carcinogen.,II,,,Approved,3,2,pendimethalin,0.1,numeric,jmpr,7,13,0
@@ -164,22 +164,22 @@ permethrin,,,,,3,Suggestive Evidence Of Carcinogenic Potential.,II,,,Not approve
 phenthoate,,,,,,,II,,yes,Not approved,3,2,phenthoate,0.003,numeric,jmpr,1,5,0
 phosalone,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,yes,Not approved,4,2,phosalone,0.02,numeric,jmpr,3,6,0
 phosmet,,,2,,,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient",II,,yes,Not approved,4,2,phosmet,0.006,numeric,jmpr,4,4,0
-picarbutrazox,,,,,,,,,,,0,data_poor,picarbutrazox,0.0015,none,ttc,3,3,0
+picarbutrazox,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,,1,2,picarbutrazox,0.0015,none,ttc,3,3,0
 picoxystrobin,,,,,,Suggestive Evidence Of Carcinogenic Potential.,III,,,Not approved,2,2,picoxystrobin,0.09,numeric,jmpr,5,11,0
 polyoxorim-zinc,,,,,,,,,,,0,data_poor,polyoxorim-zinc,0.0015,none,ttc,3,3,0
 prochloraz,,,,,,Group C--Possible Human Carcinogen.,II,,,Not approved,3,2,prochloraz,0.02,numeric,jmpr,5,5,0
 profenofos,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,yes,Not approved,4,2,profenofos,0.03,numeric,jmpr,6,8,0
-propamocarb hydrochloride,,,,,,,,,,,0,data_poor,propamocarb hydrochloride,0.4,numeric,jmpr,3,3,0
+propamocarb hydrochloride,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,2,1,propamocarb hydrochloride,0.4,numeric,jmpr,3,3,0
 propaquizafop,,,,,,,U,,,Approved,1,1,propaquizafop,0.015,numeric,eu,8,11,0
 propargite,2,,,,,Group B--Probable Human Carcinogen.,III,,,Not approved,3,3,propargite,0.01,numeric,jmpr,2,6,0
 propiconazole,,,1B,,,Group C--Possible Human Carcinogen.,II,yes,,Not approved,4,3,propiconazole,0.07,numeric,jmpr,6,11,0
-propineb,,,,,,,,,,,0,data_poor,propineb,0.007,numeric,jmpr,1,8,0
+propineb,,,,,,Likely to Be Carcinogenic to Humans.,U,,,Not approved,3,3,propineb,0.007,numeric,jmpr,1,8,0
 propyrisulfuron,,,,,,,,,,Not approved,0,data_poor,propyrisulfuron,0.0015,none,ttc,1,1,0
 pydiflumetofen,2,,2,,,Not Likely To Be Carcinogenic To Humans.,U,,,Pending,3,2,pydiflumetofen,0.1,numeric,jmpr,7,7,0
 pymetrozine,2,,2,,,Likely To Be Carcinogenic To Humans.,III,,,Not approved,3,3,pymetrozine,0.03,numeric,jmpr,1,2,0
 pyraclostrobin,,,2,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,2,pyraclostrobin,0.03,numeric,jmpr,4,22,0
 pyraflufen-ethyl,,,,,,Likely To Be Carcinogenic To Humans.,,,,Approved,2,3,pyraflufen-ethyl,0.2,numeric,eu,1,1,0
-pyrazosulfuron-ethyl,,,,,,,,,,,0,data_poor,pyrazosulfuron-ethyl,0.0015,none,ttc,1,2,0
+pyrazosulfuron-ethyl,,,,,,,U,,,,1,1,pyrazosulfuron-ethyl,0.0015,none,ttc,1,2,0
 pyribenzoxim,,,,,,,,,,,0,data_poor,pyribenzoxim,0.0015,none,ttc,1,1,0
 pyridaben,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,,Approved,3,2,pyridaben,0.01,numeric,eu,5,5,0
 pyridalyl,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,2,1,pyridalyl,0.03,numeric,eu,1,4,0
@@ -193,35 +193,35 @@ quinclorac,,,,,,Group D--Not Classifiable As To Human Carcinogenicity.,III,,,Not
 saflufenacil,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,2,1,saflufenacil,0.05,numeric,jmpr,2,2,0
 sedaxane,2,,,,,Suggestive Evidence Of Carcinogenic Potential.,U,,,Approved,3,2,sedaxane,0.1,numeric,jmpr,7,7,0
 spinetoram,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Not approved,2,1,spinetoram,0.05,numeric,jmpr,12,15,0
-spinosad,,,,,,,,,,,0,data_poor,spinosad,0.02,numeric,jmpr,2,7,0
-spiropidion,,,,,,,,,,,0,data_poor,spiropidion,0.02,numeric,jmpr,2,2,0
+spinosad,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,1,spinosad,0.02,numeric,jmpr,2,7,0
+spiropidion,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,,1,1,spiropidion,0.02,numeric,jmpr,2,2,0
 spirotetramat,,,2,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,3,2,spirotetramat,0.05,numeric,jmpr,6,9,0
 streptomycin,,,,,,,,,,Not approved,0,data_poor,streptomycin,0.0015,none,ttc,9,9,0
 sulfentrazone,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,,,,Not approved,1,1,sulfentrazone,0.0015,none,ttc,2,3,0
-sulfur,,,,,,,III,,,,2,1,sulfur,0.0015,none,ttc,22,22,0
+sulfur,,,,,,,III,,,Approved,2,1,sulfur,,not_specified,eu,22,22,0
 tebuconazole,,,2,,,Group C--Possible Human Carcinogen.,II,,,Approved,3,2,tebuconazole,0.03,numeric,jmpr,11,26,0
 tebufenpyrad,,,,,,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient To Assess Human Carcinogenic Potential.",II,,,Approved,3,2,tebufenpyrad,0.01,numeric,eu,2,2,0
 tembotrione,,,2,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Approved,2,2,tembotrione,0.0004,numeric,eu,1,2,0
 tetraconazole,,,,,,Not Likely To Be Carcinogenic To Humans: At Doses That Do Not Cause A Mitogenic Response In The Liver.,II,,,Approved,3,2,tetraconazole,0.004,numeric,eu,5,6,0
 tetracycline,,,,,,,,,,,0,data_poor,tetracycline,0.0015,none,ttc,9,9,0
-tetraniliprole,,,,,,,,,,,0,data_poor,tetraniliprole,2,numeric,jmpr,9,9,0
+tetraniliprole,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,,1,2,tetraniliprole,2,numeric,jmpr,9,9,0
 thiamethoxam,,,2,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,2,thiamethoxam,0.08,numeric,jmpr,4,22,0
 thifluzamide,,,,,,,U,,,,1,1,thifluzamide,0.0015,none,ttc,2,3,0
 thiophanate-methyl,2,2,,,,Likely To Be Carcinogenic To Humans.,U,,,Not approved,3,3,thiophanate-methyl,0.09,numeric,jmpr,10,15,0
 thiram,,,,,3,Not Likely To Be Carcinogenic To Humans.,II,no,,Not approved,5,2,thiram,0.01,numeric,jmpr,3,10,0
 tolfenpyrad,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,1,1,tolfenpyrad,0.006,numeric,jmpr,9,11,0
-tolpyralate,2,,2,,,,,,,Not approved,1,2,tolpyralate,0.0015,none,ttc,1,1,0
+tolpyralate,2,,2,,,Suggestive Evidence Of Carcinogenic Potential.,,,,Not approved,2,2,tolpyralate,0.0015,none,ttc,1,1,0
 topramezone,,,,,,Not Likely To Be Carcinogenic To Humans: At Doses That Do Not Alter Rat Thyroid Hormone Homeostasis.,,,,Not approved,1,1,topramezone,0.001,numeric,eu,1,2,0
 triacontanol,,,,,,,,,,,0,data_poor,triacontanol,0.0015,none,ttc,7,7,0
 triafamone,,,,,,,,,,,0,data_poor,triafamone,0.0015,none,ttc,1,1,0
 triasulfuron,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,U,,,Not approved,3,1,triasulfuron,0.0015,none,ttc,1,2,0
 tricyclazole,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,2,tricyclazole,0.05,numeric,jmpr,1,3,0
 trifloxystrobin,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1,trifloxystrobin,0.04,numeric,jmpr,12,21,0
-trifloxysulfuron-sodium,,,,,,,,,,,0,data_poor,trifloxysulfuron-sodium,0.0015,none,ttc,1,1,0
+trifloxysulfuron-sodium,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,1,1,trifloxysulfuron-sodium,0.0015,none,ttc,1,1,0
 triflumezopyrim,,,,,,Not Likely To Be Carcinogenic To Humans: At Dose Levels That Do Not Cause A Significant Induction In CYP2B Enzyme Activity.,III,,,Not approved,2,1,triflumezopyrim,0.2,numeric,jmpr,2,2,0
-triflumizole,,,,,,,,,,,0,data_poor,triflumizole,0.04,numeric,jmpr,1,1,0
-triticonazole,,,,,,,,,,,0,data_poor,triticonazole,0.0015,none,ttc,1,1,0
-valifenalate,,,,,,,,,,,0,data_poor,valifenalate,0.2,numeric,jmpr,4,4,0
+triflumizole,,,1B,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,,Not approved,3,3,triflumizole,0.04,numeric,jmpr,1,1,0
+triticonazole,,,2,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,2,triticonazole,0.025,numeric,eu,1,1,0
+valifenalate,2,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,2,valifenalate,0.2,numeric,jmpr,4,4,0
 zineb,,,,,3,,U,,,Not approved,3,1,total dithiocarbamates determined as cs2 evolved during acid digestion and expressed as mg cs2 kg for the estimation of dietary intake in plant and animal commodities mancozeb plus ethylenethiourea etu dithiocarbamate residues are not fat soluble,0.03,group,jmpr,7,21,0
 ziram,,,,,3,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient To Assess Human Carcinogenic Potential.",II,,,Approved,4,2,ziram,0.003,numeric,jmpr,3,4,0
 zoxamide,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1,zoxamide,0.5,numeric,jmpr,1,1,0

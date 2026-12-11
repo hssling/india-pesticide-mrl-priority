@@ -5,24 +5,24 @@ national,6-benzyladenine,1.283714078e-06,0.01283714078,1,numeric,S0_law,0.01,eu
 national,6-benzyladenine,1.283714078e-06,0.01283714078,1,numeric,S1_codex_eu,0.01,eu
 national,abamectin,3.48775841e-05,3.48775841,0.2878196819,numeric,S0_law,0.001,jmpr
 national,abamectin,6.128497213e-05,6.128497213,0.5946946197,numeric,S1_codex_eu,0.001,jmpr
-national,acephate,0.005490289906,18.30096635,0.008461485867,numeric,S0_law,0.03,jmpr
-national,acephate,0.005490289906,18.30096635,0.008461485867,numeric,S1_codex_eu,0.03,jmpr
-national,acetamiprid,0.001090519636,1.557885194,0.007755429064,numeric,S0_law,0.07,jmpr
-national,acetamiprid,0.00117274527,1.675350386,0.07732547238,numeric,S1_codex_eu,0.07,jmpr
+national,acephate,0.005490366897,18.30122299,0.008475390128,numeric,S0_law,0.03,jmpr
+national,acephate,0.005490366897,18.30122299,0.008475390128,numeric,S1_codex_eu,0.03,jmpr
+national,acetamiprid,0.001090596627,1.557995181,0.00782547683,numeric,S0_law,0.07,jmpr
+national,acetamiprid,0.001172822261,1.675460373,0.07738604216,numeric,S1_codex_eu,0.07,jmpr
 national,aclonifen,2.364732943e-05,0.03378189918,1,numeric,S0_law,0.07,eu
 national,aclonifen,2.364732943e-05,0.03378189918,1,numeric,S1_codex_eu,0.07,eu
 national,acynonapyr,5.324193295e-07,0.0005324193295,1,numeric,S0_law,0.1,jmpr
 national,acynonapyr,5.324193295e-07,0.0005324193295,1,numeric,S1_codex_eu,0.1,jmpr
 national,afidopyropen,7.760015002e-06,0.009700018752,1,numeric,S0_law,0.08,jmpr
 national,afidopyropen,0.0001442000055,0.1802500069,1,numeric,S1_codex_eu,0.08,jmpr
-national,aluminium phosphide,7.351828521e-05,0.3869383432,1,numeric,S0_law,0.019,eu
-national,aluminium phosphide,0.0006999950965,3.684184719,1,numeric,S1_codex_eu,0.019,eu
+national,aluminium phosphide,7.402470716e-05,0.3896037219,1,numeric,S0_law,0.019,eu
+national,aluminium phosphide,0.0007050593159,3.710838505,1,numeric,S1_codex_eu,0.019,eu
 national,amisulbrom,1.007872899e-05,0.01007872899,1,numeric,S0_law,0.1,eu
 national,amisulbrom,3.64126842e-05,0.0364126842,1,numeric,S1_codex_eu,0.1,eu
 national,aureofungin,5.313803924e-05,3.54253595,1,none,S0_law,0.0015,ttc
 national,aureofungin,5.313803924e-05,3.54253595,1,none,S1_codex_eu,0.0015,ttc
-national,azoxystrobin,0.00844277201,28.14257337,0.007086628743,numeric,S0_law,0.03,jmpr
-national,azoxystrobin,0.012095727,40.31909001,0.3069501967,numeric,S1_codex_eu,0.03,jmpr
+national,azoxystrobin,0.008443002983,28.14334328,0.007086434876,numeric,S0_law,0.03,jmpr
+national,azoxystrobin,0.01209595798,40.31985992,0.3069443355,numeric,S1_codex_eu,0.03,jmpr
 national,beflubutamid,4.04477486e-05,0.202238743,1,numeric,S0_law,0.02,eu
 national,beflubutamid,4.04477486e-05,0.202238743,1,numeric,S1_codex_eu,0.02,eu
 national,benalaxyl,1.60517945e-06,0.0022931135,1,group,S0_law,0.07,jmpr
@@ -37,28 +37,28 @@ national,bixlozone,6.409507802e-05,0.02210175104,1,numeric,S0_law,0.29,eu
 national,bixlozone,6.409507802e-05,0.02210175104,1,numeric,S1_codex_eu,0.29,eu
 national,boscalid,0.0002845472542,0.7113681355,0.05564427454,numeric,S0_law,0.04,jmpr
 national,boscalid,0.006048699753,15.12174938,0.9555749434,numeric,S1_codex_eu,0.04,jmpr
-national,broflanilide,2.311574156e-05,0.1155787078,1,numeric,S0_law,0.02,jmpr
-national,broflanilide,0.0002934665089,1.467332545,1,numeric,S1_codex_eu,0.02,jmpr
+national,broflanilide,2.319273252e-05,0.1159636626,1,numeric,S0_law,0.02,jmpr
+national,broflanilide,0.000293474208,1.46737104,1,numeric,S1_codex_eu,0.02,jmpr
 national,bromadiolone,0.0001065820288,7.105468586,1,none,S0_law,0.0015,ttc
 national,bromadiolone,0.0001065820288,7.105468586,1,none,S1_codex_eu,0.0015,ttc
 national,bupirimate,7.764006187e-06,0.01552801237,1,numeric,S0_law,0.05,eu
 national,bupirimate,0.0001689299587,0.3378599174,1,numeric,S1_codex_eu,0.05,eu
 national,captan,0.04294808574,14.31602858,4.293757618e-05,numeric,S0_law,0.3,jmpr
 national,captan,0.04294808574,14.31602858,4.293757618e-05,numeric,S1_codex_eu,0.3,jmpr
-national,carbendazim,0.01073378902,53.6689451,0.0003201372176,numeric,S0_law,0.02,eu
-national,carbendazim,0.01079907844,53.99539221,0.00636403443,numeric,S1_codex_eu,0.02,eu
-national,carbofuran,0.001437532197,143.7532197,0.0003703703685,numeric,S0_law,0.001,jmpr
-national,carbofuran,0.001437532197,143.7532197,0.0003703703685,numeric,S1_codex_eu,0.001,jmpr
-national,carbon tetrachloride,6.960853459e-05,4.640568973,1,none,S0_law,0.0015,ttc
-national,carbon tetrachloride,6.960853459e-05,4.640568973,1,none,S1_codex_eu,0.0015,ttc
+national,carbendazim,0.01073771765,53.68858824,0.0003200200884,numeric,S0_law,0.02,eu
+national,carbendazim,0.01080300707,54.01503535,0.006361720082,numeric,S1_codex_eu,0.02,eu
+national,carbofuran,0.001441781668,144.1781668,0.0003692787481,numeric,S0_law,0.001,jmpr
+national,carbofuran,0.001441781668,144.1781668,0.0003692787481,numeric,S1_codex_eu,0.001,jmpr
+national,carbon tetrachloride,7.011495653e-05,4.674330435,1,none,S0_law,0.0015,ttc
+national,carbon tetrachloride,7.011495653e-05,4.674330435,1,none,S1_codex_eu,0.0015,ttc
 national,carbosulfan,0.001703570948,17.03570948,0.005010856708,numeric,S0_law,0.01,jmpr
 national,carbosulfan,0.001743333678,17.43333678,0.02770501196,numeric,S1_codex_eu,0.01,jmpr
-national,carboxin,4.312436298e-05,0.5390545373,1,numeric,S0_law,0.008,eu
-national,carboxin,4.312436298e-05,0.5390545373,1,numeric,S1_codex_eu,0.008,eu
+national,carboxin,4.312594456e-05,0.539074307,1,numeric,S0_law,0.008,eu
+national,carboxin,4.312594456e-05,0.539074307,1,numeric,S1_codex_eu,0.008,eu
 national,cartap hydrochloride,0.002025823715,2.025823715,0.001696241053,numeric,S0_law,0.1,jmpr
 national,cartap hydrochloride,0.002025823715,2.025823715,0.001696241053,numeric,S1_codex_eu,0.1,jmpr
-national,chlorantraniliprole,0.004634810297,0.2317405148,0.0002491750538,numeric,S0_law,2,jmpr
-national,chlorantraniliprole,0.004706281555,0.2353140777,0.01543174498,numeric,S1_codex_eu,2,jmpr
+national,chlorantraniliprole,0.00463504127,0.2317520635,0.0002491626369,numeric,S0_law,2,jmpr
+national,chlorantraniliprole,0.004706512527,0.2353256264,0.01543098767,numeric,S1_codex_eu,2,jmpr
 national,chlorfenapyr,4.119948004e-05,0.1373316001,0.2973608905,numeric,S0_law,0.03,jmpr
 national,chlorfenapyr,6.52534775e-05,0.2175115917,0.5563705249,numeric,S1_codex_eu,0.03,jmpr
 national,chlorfluazuron,3.020518024e-05,2.013678683,0.4037171222,none,S0_law,0.0015,ttc
@@ -77,22 +77,16 @@ national,clomazone,8.143105789e-05,0.06122635932,0.4610897232,numeric,S0_law,0.1
 national,clomazone,8.143105789e-05,0.06122635932,0.4610897232,numeric,S1_codex_eu,0.133,eu
 national,clothianidin,0.003580262091,3.580262091,0.002761861427,numeric,S0_law,0.1,jmpr
 national,clothianidin,0.003651670524,3.651670524,0.02226285763,numeric,S1_codex_eu,0.1,jmpr
-national,copper hydroxide,6.08847118e-05,4.058980787,1,none,S0_law,0.0015,ttc
-national,copper hydroxide,6.08847118e-05,4.058980787,1,none,S1_codex_eu,0.0015,ttc
-national,copper oxychloride,6.971830725e-05,4.64788715,1,none,S0_law,0.0015,ttc
-national,copper oxychloride,6.971830725e-05,4.64788715,1,none,S1_codex_eu,0.0015,ttc
-national,copper sulfate,6.299983689e-05,4.199989126,1,none,S0_law,0.0015,ttc
-national,copper sulfate,6.299983689e-05,4.199989126,1,none,S1_codex_eu,0.0015,ttc
-national,copper sulfate tribasic,4.648332618e-05,3.098888412,1,none,S0_law,0.0015,ttc
-national,copper sulfate tribasic,4.648332618e-05,3.098888412,1,none,S1_codex_eu,0.0015,ttc
-national,cyanamide,0.0001144622136,7.630814238,0.01121517781,none,S0_law,0.0015,ttc
-national,cyanamide,0.0001144622136,7.630814238,0.01121517781,none,S1_codex_eu,0.0015,ttc
-national,cyantraniliprole,0.001556164499,5.187214997,0.03625539778,numeric,S0_law,0.03,jmpr
-national,cyantraniliprole,0.001850606457,6.168688192,0.189592617,numeric,S1_codex_eu,0.03,jmpr
+national,copper compounds,7.153444066e-05,0.1021920581,1,group,S0_law,0.07,eu
+national,copper compounds,7.153444066e-05,0.1021920581,1,group,S1_codex_eu,0.07,eu
+national,cyanamide,0.0001144622136,5.723110678,0.01121517781,numeric,S0_law,0.002,eu
+national,cyanamide,0.0001144622136,5.723110678,0.01121517781,numeric,S1_codex_eu,0.002,eu
+national,cyantraniliprole,0.00155624149,5.187471633,0.03630307651,numeric,S0_law,0.03,jmpr
+national,cyantraniliprole,0.001836931214,6.123104046,0.183559447,numeric,S1_codex_eu,0.03,jmpr
 national,cyclanilide,4.418081166e-06,0.05890774888,1,numeric,S0_law,0.0075,eu
 national,cyclanilide,4.418081166e-06,0.05890774888,1,numeric,S1_codex_eu,0.0075,eu
-national,cyclaniliprole,8.266238214e-05,0.2066559553,1,numeric,S0_law,0.04,jmpr
-national,cyclaniliprole,8.266238214e-05,0.2066559553,1,numeric,S1_codex_eu,0.04,jmpr
+national,cyclaniliprole,8.273937309e-05,0.2068484327,1,numeric,S0_law,0.04,jmpr
+national,cyclaniliprole,8.273937309e-05,0.2068484327,1,numeric,S1_codex_eu,0.04,jmpr
 national,cyclobutrifluram,5.219058698e-05,0.02609529349,1,numeric,S0_law,0.2,jmpr
 national,cyclobutrifluram,5.219058698e-05,0.02609529349,1,numeric,S1_codex_eu,0.2,jmpr
 national,cyenopyrafen,7.988294251e-06,0.5325529501,1,none,S0_law,0.0015,ttc
@@ -101,38 +95,38 @@ national,cyflufenamid,5.391442478e-06,0.0134786062,1,numeric,S0_law,0.04,eu
 national,cyflufenamid,1.560256797e-05,0.03900641992,1,numeric,S1_codex_eu,0.04,eu
 national,cyfluthrin sum of isomers the residue is fat soluble used also as veterinary drug,0.0003948120226,0.9870300564,0.0753620517,group,S0_law,0.04,jmpr
 national,cyfluthrin sum of isomers the residue is fat soluble used also as veterinary drug,0.000478989587,1.197473968,0.2378577982,group,S1_codex_eu,0.04,jmpr
-national,cypermethrin sum of isomers the residue is fat soluble used also as veterinary drug,0.01329829743,66.49148715,0.003168713915,group,S0_law,0.02,jmpr
-national,cypermethrin sum of isomers the residue is fat soluble used also as veterinary drug,0.01489801138,74.49005688,0.110206148,group,S1_codex_eu,0.02,jmpr
-national,cyproconazole,8.169148427e-05,0.4084574214,1,numeric,S0_law,0.02,jmpr
-national,cyproconazole,0.0006337435587,3.168717794,1,numeric,S1_codex_eu,0.02,jmpr
+national,cypermethrin sum of isomers the residue is fat soluble used also as veterinary drug,0.01329837442,66.49187211,0.00317448507,group,S0_law,0.02,jmpr
+national,cypermethrin sum of isomers the residue is fat soluble used also as veterinary drug,0.0149003211,74.50160552,0.1103440767,group,S1_codex_eu,0.02,jmpr
+national,cyproconazole,8.176847523e-05,0.4088423761,1,numeric,S0_law,0.02,jmpr
+national,cyproconazole,0.0006345134683,3.172567341,1,numeric,S1_codex_eu,0.02,jmpr
 national,dazomet,4.327664964e-06,0.04327664964,1,numeric,S0_law,0.01,eu
 national,dazomet,0.0001731065986,1.731065986,1,numeric,S1_codex_eu,0.01,eu
-national,deltamethrin,0.01446959392,144.6959392,0.0004740561616,numeric,S0_law,0.01,jmpr
-national,deltamethrin,0.0145130478,145.130478,0.003466761659,numeric,S1_codex_eu,0.01,jmpr
+national,deltamethrin,0.01457087831,145.7087831,0.0004707609252,numeric,S0_law,0.01,jmpr
+national,deltamethrin,0.01461433219,146.1433219,0.003442735325,numeric,S1_codex_eu,0.01,jmpr
 national,diafenthiuron,0.0008810435512,58.73623675,0.02319770991,none,S0_law,0.0015,ttc
 national,diafenthiuron,0.0008810435512,58.73623675,0.02319770991,none,S1_codex_eu,0.0015,ttc
-national,dicamba,2.380840746e-05,0.007936135821,1,numeric,S0_law,0.3,jmpr
-national,dicamba,0.004729626964,1.576542321,1,numeric,S1_codex_eu,0.3,jmpr
+national,dicamba,2.388539842e-05,0.007961799473,1,numeric,S0_law,0.3,jmpr
+national,dicamba,0.004729703955,1.576567985,1,numeric,S1_codex_eu,0.3,jmpr
 national,diclosulam,5.575415589e-05,3.716943726,0.6918359451,none,S0_law,0.0015,ttc
 national,diclosulam,5.575415589e-05,3.716943726,0.6918359451,none,S1_codex_eu,0.0015,ttc
-national,difenoconazole,0.0004075936038,4.075936038,0.1553404865,numeric,S0_law,0.01,jmpr
-national,difenoconazole,0.0008091498781,8.091498781,0.5745191041,numeric,S1_codex_eu,0.01,jmpr
+national,difenoconazole,0.0004076705947,4.076705947,0.1553111495,numeric,S0_law,0.01,jmpr
+national,difenoconazole,0.0008092268691,8.092268691,0.5744644435,numeric,S1_codex_eu,0.01,jmpr
 national,diflovidazin,2.806601373e-06,0.1871067582,1,none,S0_law,0.0015,ttc
 national,diflovidazin,2.806601373e-06,0.1871067582,1,none,S1_codex_eu,0.0015,ttc
 national,diflufenican,2.364732943e-05,0.01182366471,1,numeric,S0_law,0.2,eu
 national,diflufenican,4.729465886e-05,0.02364732943,1,numeric,S1_codex_eu,0.2,eu
-national,dimethenamid-p,1.610780344e-07,0.0002301114777,1,numeric,S0_law,0.07,jmpr
-national,dimethenamid-p,1.610780344e-07,0.0002301114777,1,numeric,S1_codex_eu,0.07,jmpr
-national,dimethoate,0.003114340102,311.4340102,0.002552793464,numeric,S0_law,0.001,jmpr
-national,dimethoate,0.003114340102,311.4340102,0.002552793464,numeric,S1_codex_eu,0.001,jmpr
+national,dimethenamid-p,2.380689891e-07,0.0003400985558,1,numeric,S0_law,0.07,jmpr
+national,dimethenamid-p,2.380689891e-07,0.0003400985558,1,numeric,S1_codex_eu,0.07,jmpr
+national,dimethoate,0.003114763468,311.4763468,0.002688368694,numeric,S0_law,0.001,jmpr
+national,dimethoate,0.003114763468,311.4763468,0.002688368694,numeric,S1_codex_eu,0.001,jmpr
 national,dimpropyridaz,1.65180781e-05,0.008259039048,1,numeric,S0_law,0.2,jmpr
 national,dimpropyridaz,1.65180781e-05,0.008259039048,1,numeric,S1_codex_eu,0.2,jmpr
 national,dinotefuran,0.03238699386,16.19349693,0.0002070145875,numeric,S0_law,0.2,jmpr
 national,dinotefuran,0.03271551829,16.35775915,0.01024678887,numeric,S1_codex_eu,0.2,jmpr
-national,emamectin benzoate,7.92165455e-05,15.8433091,0.7794532027,numeric,S0_law,0.0005,jmpr
-national,emamectin benzoate,8.761074031e-05,17.52214806,0.8005843195,numeric,S1_codex_eu,0.0005,jmpr
-national,epoxiconazole,0.0002482422854,3.103028567,0.01904166678,numeric,S0_law,0.008,eu
-national,epoxiconazole,0.0002482422854,3.103028567,0.01904166678,numeric,S1_codex_eu,0.008,eu
+national,emamectin benzoate,7.929353645e-05,15.85870729,0.7796673451,numeric,S0_law,0.0005,jmpr
+national,emamectin benzoate,8.768773127e-05,17.53754625,0.800759409,numeric,S1_codex_eu,0.0005,jmpr
+national,epoxiconazole,0.0002483192763,3.103990954,0.01903576294,numeric,S0_law,0.008,eu
+national,epoxiconazole,0.0002483192763,3.103990954,0.01903576294,numeric,S1_codex_eu,0.008,eu
 national,ethaboxam,1.007872899e-05,0.6719152659,1,none,S0_law,0.0015,ttc
 national,ethaboxam,1.007872899e-05,0.6719152659,1,none,S1_codex_eu,0.0015,ttc
 national,ethalfluralin,1.739566785e-05,1.15971119,1,none,S0_law,0.0015,ttc
@@ -140,11 +134,11 @@ national,ethalfluralin,1.739566785e-05,1.15971119,1,none,S1_codex_eu,0.0015,ttc
 national,ethephon,0.001147155711,2.294311423,0.003694938103,numeric,S0_law,0.05,jmpr
 national,ethephon,0.001189612496,2.379224993,0.03925265952,numeric,S1_codex_eu,0.05,jmpr
 national,ethiprole,4.04477486e-05,0.8089549719,1,numeric,S0_law,0.005,jmpr
-national,ethiprole,0.01213432458,242.6864916,1,numeric,S1_codex_eu,0.005,jmpr
+national,ethiprole,0.001067820563,21.35641126,1,numeric,S1_codex_eu,0.005,jmpr
 national,ethoxysulfuron,7.799477254e-05,0.1949869313,0.481404365,numeric,S0_law,0.04,eu
 national,ethoxysulfuron,7.799477254e-05,0.1949869313,0.481404365,numeric,S1_codex_eu,0.04,eu
-national,ethylene dichloride,6.960853459e-05,4.640568973,1,none,S0_law,0.0015,ttc
-national,ethylene dichloride,6.960853459e-05,4.640568973,1,none,S1_codex_eu,0.0015,ttc
+national,ethylene dichloride,7.011495653e-05,4.674330435,1,none,S0_law,0.0015,ttc
+national,ethylene dichloride,7.011495653e-05,4.674330435,1,none,S1_codex_eu,0.0015,ttc
 national,etoxazole,0.0008453963492,1.690792698,0.001518476013,numeric,S0_law,0.05,jmpr
 national,etoxazole,0.0008530986336,1.706197267,0.01053336413,numeric,S1_codex_eu,0.05,jmpr
 national,fenazaquin,0.0004195603898,0.8391207796,0.0105302628,numeric,S0_law,0.05,jmpr
@@ -166,11 +160,11 @@ national,flonicamid,0.0007362335831,1.051762262,0.713304432,numeric,S1_codex_eu,
 national,florasulam,2.364732943e-05,0.04729465886,1,numeric,S0_law,0.05,eu
 national,florasulam,2.364732943e-05,0.04729465886,1,numeric,S1_codex_eu,0.05,eu
 national,florpyrauxifen-benzyl,4.04477486e-05,,1,not_specified,S0_law,,jmpr
-national,florpyrauxifen-benzyl,0.001213432458,,1,not_specified,S1_codex_eu,,jmpr
-national,flubendiamide,0.005492642464,27.46321232,0.007981277423,numeric,S0_law,0.02,jmpr
-national,flubendiamide,0.005536455226,27.68227613,0.01583162176,numeric,S1_codex_eu,0.02,jmpr
-national,fludioxonil,4.61875282e-05,0.01154688205,1,numeric,S0_law,0.4,jmpr
-national,fludioxonil,0.007893472337,1.973368084,1,numeric,S1_codex_eu,0.4,jmpr
+national,florpyrauxifen-benzyl,2.669551407e-05,,1,not_specified,S1_codex_eu,,jmpr
+national,flubendiamide,0.005492719455,27.46359727,0.00799518246,numeric,S0_law,0.02,jmpr
+national,flubendiamide,0.005536609208,27.68304604,0.01585899305,numeric,S1_codex_eu,0.02,jmpr
+national,fludioxonil,4.626451916e-05,0.01156612979,1,numeric,S0_law,0.4,jmpr
+national,fludioxonil,0.007893857292,1.973464323,1,numeric,S1_codex_eu,0.4,jmpr
 national,fluensulfone,7.051874266e-06,0.07051874266,1,numeric,S0_law,0.01,jmpr
 national,fluensulfone,0.0004911483881,4.911483881,1,numeric,S1_codex_eu,0.01,jmpr
 national,fluindapyr,4.04477486e-05,0.1011193715,1,numeric,S0_law,0.04,jmpr
@@ -180,29 +174,29 @@ national,flumioxazin,0.0009998559057,4.999279528,1,numeric,S1_codex_eu,0.02,jmpr
 national,fluopicolide,0.0001295624157,0.1619530196,0.1703957442,numeric,S0_law,0.08,jmpr
 national,fluopicolide,0.001202776875,1.503471094,0.9106355188,numeric,S1_codex_eu,0.08,jmpr
 national,fluopyram,0.000167854084,1.67854084,0.3596489945,numeric,S0_law,0.01,jmpr
-national,fluopyram,0.01812294631,181.2294631,0.9940690918,numeric,S1_codex_eu,0.01,jmpr
+national,fluopyram,0.003278622575,32.78622575,0.9672162535,numeric,S1_codex_eu,0.01,jmpr
 national,fluoxapiprolin,1.547414575e-05,,1,not_specified,S0_law,,jmpr
 national,fluoxapiprolin,6.194711762e-05,,1,not_specified,S1_codex_eu,,jmpr
 national,flupyradifurone,0.0001301703992,0.162712999,0.004090172058,numeric,S0_law,0.08,jmpr
 national,flupyradifurone,0.0001301703992,0.162712999,0.004090172058,numeric,S1_codex_eu,0.08,jmpr
 national,flupyrimin,4.04477486e-05,2.696516573,1,none,S0_law,0.0015,ttc
 national,flupyrimin,4.04477486e-05,2.696516573,1,none,S1_codex_eu,0.0015,ttc
-national,fluroxypyr-meptyl,2.943897779e-05,1.962598519,1,none,S0_law,0.0015,ttc
-national,fluroxypyr-meptyl,2.943897779e-05,1.962598519,1,none,S1_codex_eu,0.0015,ttc
+national,fluroxypyr-meptyl,2.943897779e-05,0.003679872224,1,numeric,S0_law,0.8,eu
+national,fluroxypyr-meptyl,2.943897779e-05,0.003679872224,1,numeric,S1_codex_eu,0.8,eu
 national,fluthiacet-methyl,3.436285351e-06,0.2290856901,1,none,S0_law,0.0015,ttc
 national,fluthiacet-methyl,3.436285351e-06,0.2290856901,1,none,S1_codex_eu,0.0015,ttc
 national,flutriafol,4.04477486e-05,0.404477486,1,numeric,S0_law,0.01,jmpr
-national,flutriafol,0.01617909944,161.7909944,1,numeric,S1_codex_eu,0.01,jmpr
+national,flutriafol,0.004004327111,40.04327111,1,numeric,S1_codex_eu,0.01,jmpr
 national,fluxametamide,1.506431425e-05,1.004287617,1,none,S0_law,0.0015,ttc
 national,fluxametamide,1.506431425e-05,1.004287617,1,none,S1_codex_eu,0.0015,ttc
-national,fluxapyroxad,0.02055614082,102.7807041,0.002700115589,numeric,S0_law,0.02,jmpr
-national,fluxapyroxad,0.02358930903,117.9465451,0.1309352538,numeric,S1_codex_eu,0.02,jmpr
+national,fluxapyroxad,0.02055635351,102.7817676,0.002710434469,numeric,S0_law,0.02,jmpr
+national,fluxapyroxad,0.02359888515,117.9944257,0.1312879091,numeric,S1_codex_eu,0.02,jmpr
 national,fomesafen,9.929066452e-06,0.6619377635,0.1012265737,none,S0_law,0.0015,ttc
 national,fomesafen,9.929066452e-06,0.6619377635,0.1012265737,none,S1_codex_eu,0.0015,ttc
 national,forchlorfenuron,1.589746957e-06,0.003179493915,0.6619413833,numeric,S0_law,0.05,eu
 national,forchlorfenuron,1.589746957e-06,0.003179493915,0.6619413833,numeric,S1_codex_eu,0.05,eu
-national,gibberellic acid,0.0001403557772,0.06102425096,1,numeric,S0_law,0.23,eu
-national,gibberellic acid,0.0001403557772,0.06102425096,1,numeric,S1_codex_eu,0.23,eu
+national,gibberellic acid,0.0001404327682,0.06105772529,1,numeric,S0_law,0.23,eu
+national,gibberellic acid,0.0001404327682,0.06105772529,1,numeric,S1_codex_eu,0.23,eu
 national,glufosinate-ammonium,2.316025282e-05,0.2316025282,0.02320474054,numeric,S0_law,0.01,jmpr
 national,glufosinate-ammonium,3.068424002e-05,0.3068424002,0.2627216726,numeric,S1_codex_eu,0.01,jmpr
 national,glyphosate,5.37793606e-05,0.00537793606,0.009993195369,numeric,S0_law,1,jmpr
@@ -211,8 +205,8 @@ national,halauxifen-methyl,2.364732943e-05,0.04077125764,1,numeric,S0_law,0.058,
 national,halauxifen-methyl,2.364732943e-05,0.04077125764,1,numeric,S1_codex_eu,0.058,eu
 national,haloxyfop-p-methyl,0.0006994975903,99.92822719,0.01749901681,numeric,S0_law,0.0007,jmpr
 national,haloxyfop-p-methyl,0.00111438651,159.1980728,0.3832866207,numeric,S1_codex_eu,0.0007,jmpr
-national,hexaconazole,0.0003871798438,7.743596875,0.08898886174,numeric,S0_law,0.005,jmpr
-national,hexaconazole,0.0003871798438,7.743596875,0.08898886174,numeric,S1_codex_eu,0.005,jmpr
+national,hexaconazole,0.0003872568347,7.745136694,0.08916998086,numeric,S0_law,0.005,jmpr
+national,hexaconazole,0.0003872568347,7.745136694,0.08916998086,numeric,S1_codex_eu,0.005,jmpr
 national,hexythiazox,0.0008460028991,2.820009664,0.005238852554,numeric,S0_law,0.03,jmpr
 national,hexythiazox,0.0009196758756,3.065586252,0.0849267258,numeric,S1_codex_eu,0.03,jmpr
 national,imazamox,5.732354179e-06,0.0001910784726,0.821067374,numeric,S0_law,3,jmpr
@@ -220,55 +214,55 @@ national,imazamox,5.732354179e-06,0.0001910784726,0.821067374,numeric,S1_codex_e
 national,imazapic,4.614674776e-05,0.006592392537,1,numeric,S0_law,0.7,jmpr
 national,imazapic,0.0002307337388,0.03296196268,1,numeric,S1_codex_eu,0.7,jmpr
 national,imazapyr,4.614674776e-05,0.001538224925,1,numeric,S0_law,3,jmpr
-national,imazapyr,0.0002711814874,0.009039382913,1,numeric,S1_codex_eu,3,jmpr
+national,imazapyr,0.0001619725662,0.005399085539,1,numeric,S1_codex_eu,3,jmpr
 national,imazethapyr,7.770508828e-05,0.01295084805,0.8673335777,numeric,S0_law,0.6,jmpr
 national,imazethapyr,0.0004509661723,0.07516102872,0.9771405114,numeric,S1_codex_eu,0.6,jmpr
 national,imazosulfuron,4.04477486e-05,0.005393033146,1,numeric,S0_law,0.75,eu
 national,imazosulfuron,4.04477486e-05,0.005393033146,1,numeric,S1_codex_eu,0.75,eu
-national,imidacloprid,0.003118362643,5.197271071,0.01430473857,numeric,S0_law,0.06,jmpr
-national,imidacloprid,0.007074339241,11.7905654,0.5655063779,numeric,S1_codex_eu,0.06,jmpr
+national,imidacloprid,0.003118786008,5.197976681,0.01443854365,numeric,S0_law,0.06,jmpr
+national,imidacloprid,0.007076456069,11.79409345,0.5656363509,numeric,S1_codex_eu,0.06,jmpr
 national,indaziflam,1.069846987e-06,0.07132313245,1,none,S0_law,0.0015,ttc
 national,indaziflam,1.069846987e-06,0.07132313245,1,none,S1_codex_eu,0.0015,ttc
 national,indoxacarb,0.001477834732,14.77834732,0.000980706331,numeric,S0_law,0.01,jmpr
 national,indoxacarb,0.00148224937,14.8224937,0.003956122841,numeric,S1_codex_eu,0.01,jmpr
 national,inpyrfluxam,4.04477486e-05,0.06741291433,1,numeric,S0_law,0.06,jmpr
-national,inpyrfluxam,4.04477486e-05,0.06741291433,1,numeric,S1_codex_eu,0.06,jmpr
-national,ipconazole,9.041149738e-06,0.06027433158,1,numeric,S0_law,0.015,eu
-national,ipconazole,9.041149738e-06,0.06027433158,1,numeric,S1_codex_eu,0.015,eu
+national,inpyrfluxam,2.669551407e-05,0.04449252345,1,numeric,S1_codex_eu,0.06,jmpr
+national,ipconazole,9.118140692e-06,0.06078760462,1,numeric,S0_law,0.015,eu
+national,ipconazole,9.118140692e-06,0.06078760462,1,numeric,S1_codex_eu,0.015,eu
 national,ipfencarbazone,4.04477486e-05,2.696516573,1,none,S0_law,0.0015,ttc
 national,ipfencarbazone,4.04477486e-05,2.696516573,1,none,S1_codex_eu,0.0015,ttc
 national,ipflufenoquin,4.04477486e-05,0.05778249799,1,numeric,S0_law,0.07,jmpr
 national,ipflufenoquin,4.04477486e-05,0.05778249799,1,numeric,S1_codex_eu,0.07,jmpr
-national,iprobenfos,0.0008336193951,55.57462634,0.02958715134,none,S0_law,0.0015,ttc
-national,iprobenfos,0.0008336193951,55.57462634,0.02958715134,none,S1_codex_eu,0.0015,ttc
+national,iprobenfos,0.0008336193951,277.8731317,0.02958715134,none,S0_law,0.0003,ttc
+national,iprobenfos,0.0008336193951,277.8731317,0.02958715134,none,S1_codex_eu,0.0003,ttc
 national,iprovalicarb,1.551012851e-05,0.1034008567,1,numeric,S0_law,0.015,eu
 national,iprovalicarb,0.000430676881,2.871179206,1,numeric,S1_codex_eu,0.015,eu
-national,isocycloseram,5.860507287e-05,0.2930253643,1,numeric,S0_law,0.02,jmpr
-national,isocycloseram,0.001192894564,5.964472821,1,numeric,S1_codex_eu,0.02,jmpr
+national,isocycloseram,5.868206382e-05,0.2934103191,1,numeric,S0_law,0.02,jmpr
+national,isocycloseram,0.001192971555,5.964857775,1,numeric,S1_codex_eu,0.02,jmpr
 national,isopyrazam,4.04477486e-05,0.06741291433,1,numeric,S0_law,0.06,jmpr
 national,isopyrazam,4.04477486e-05,0.06741291433,1,numeric,S1_codex_eu,0.06,jmpr
 national,kasugamycin,0.0002397814527,15.98543018,0.06632867038,none,S0_law,0.0015,ttc
 national,kasugamycin,0.0002397814527,15.98543018,0.06632867038,none,S1_codex_eu,0.0015,ttc
-national,kresoxim-methyl,0.0002698048774,0.08993495912,0.1853145392,numeric,S0_law,0.3,jmpr
-national,kresoxim-methyl,0.0006231858283,0.2077286094,0.6472864098,numeric,S1_codex_eu,0.3,jmpr
-national,lambda-cyhalothrin,0.004584399254,22.92199627,0.006569471001,numeric,S0_law,0.02,jmpr
-national,lambda-cyhalothrin,0.004650741802,23.25370901,0.0207406968,numeric,S1_codex_eu,0.02,jmpr
-national,lime sulfur,2.166431196e-06,0.1444287464,1,none,S0_law,0.0015,ttc
-national,lime sulfur,2.166431196e-06,0.1444287464,1,none,S1_codex_eu,0.0015,ttc
-national,lufenuron,0.0001411022153,0.7055110765,0.3627113735,numeric,S0_law,0.02,jmpr
-national,lufenuron,0.0003758324282,1.879162141,0.7607368863,numeric,S1_codex_eu,0.02,jmpr
+national,kresoxim-methyl,0.0002699588593,0.08998628643,0.1852088375,numeric,S0_law,0.3,jmpr
+national,kresoxim-methyl,0.0006233398102,0.2077799367,0.6471265124,numeric,S1_codex_eu,0.3,jmpr
+national,lambda-cyhalothrin,0.004584476245,22.92238122,0.006569360674,numeric,S0_law,0.02,jmpr
+national,lambda-cyhalothrin,0.004650818792,23.25409396,0.02074035346,numeric,S1_codex_eu,0.02,jmpr
+national,lime sulfur,2.166431196e-06,,1,not_specified,S0_law,,eu
+national,lime sulfur,2.166431196e-06,,1,not_specified,S1_codex_eu,,eu
+national,lufenuron,0.0001411792063,0.7058960313,0.3630589138,numeric,S0_law,0.02,jmpr
+national,lufenuron,0.0003759094191,1.879547096,0.7607858904,numeric,S1_codex_eu,0.02,jmpr
 national,mandipropamid,0.0002882489139,0.1441244569,0.01119493152,numeric,S0_law,0.2,jmpr
 national,mandipropamid,0.0003798098505,0.1899049253,0.2495666275,numeric,S1_codex_eu,0.2,jmpr
-national,mefentrifluconazole,5.824696143e-05,0.1456174036,1,numeric,S0_law,0.04,jmpr
-national,mefentrifluconazole,0.02141837039,53.54592596,1,numeric,S1_codex_eu,0.04,jmpr
+national,mefentrifluconazole,5.832395238e-05,0.145809881,1,numeric,S0_law,0.04,jmpr
+national,mefentrifluconazole,0.005198900189,12.99725047,1,numeric,S1_codex_eu,0.04,jmpr
 national,mepiquat chloride,0.0003974747782,0.1324915927,0.2041832868,numeric,S0_law,0.3,jmpr
 national,mepiquat chloride,0.007468026277,2.489342092,0.9576438192,numeric,S1_codex_eu,0.3,jmpr
 national,meptyldinocap,7.087917071e-06,0.03543958536,1,numeric,S0_law,0.02,jmpr
 national,meptyldinocap,1.729904256e-05,0.0864952128,1,numeric,S1_codex_eu,0.02,jmpr
-national,mesotrione,3.770810198e-05,0.007541620396,1,numeric,S0_law,0.5,jmpr
-national,mesotrione,3.770810198e-05,0.007541620396,1,numeric,S1_codex_eu,0.5,jmpr
-national,metalaxyl and metalaxyl m,0.0003681940187,0.4602425234,0.07829132891,group,S0_law,0.08,jmpr
-national,metalaxyl and metalaxyl m,0.001069244642,1.336555802,0.6826099412,group,S1_codex_eu,0.08,jmpr
+national,mesotrione,3.778509293e-05,0.007557018587,1,numeric,S0_law,0.5,jmpr
+national,mesotrione,3.778509293e-05,0.007557018587,1,numeric,S1_codex_eu,0.5,jmpr
+national,metalaxyl and metalaxyl m,0.0003703108464,0.462888558,0.077843788,group,S0_law,0.08,jmpr
+national,metalaxyl and metalaxyl m,0.00107136147,1.339201837,0.6812612203,group,S1_codex_eu,0.08,jmpr
 national,metaldehyde,8.203304164e-05,0.4101652082,1,numeric,S0_law,0.02,eu
 national,metaldehyde,8.203304164e-05,0.4101652082,1,numeric,S1_codex_eu,0.02,eu
 national,metamifop,4.490973913e-05,2.993982609,1,none,S0_law,0.0015,ttc
@@ -279,10 +273,10 @@ national,metazosulfuron,4.04477486e-05,2.696516573,1,none,S0_law,0.0015,ttc
 national,metazosulfuron,4.04477486e-05,2.696516573,1,none,S1_codex_eu,0.0015,ttc
 national,methoxyfenozide,8.837150988e-05,0.08837150988,1,numeric,S0_law,0.1,jmpr
 national,methoxyfenozide,0.001993420994,1.993420994,1,numeric,S1_codex_eu,0.1,jmpr
-national,methyl bromide,7.351828521e-05,0.0183795713,1,numeric,S0_law,0.4,eu
-national,methyl bromide,7.351828521e-05,0.0183795713,1,numeric,S1_codex_eu,0.4,eu
-national,metolachlor,8.552872208e-06,0.5701914806,1,none,S0_law,0.0015,ttc
-national,metolachlor,8.552872208e-06,0.5701914806,1,none,S1_codex_eu,0.0015,ttc
+national,methyl bromide,7.402470716e-05,0.01850617679,1,numeric,S0_law,0.4,eu
+national,methyl bromide,7.402470716e-05,0.01850617679,1,numeric,S1_codex_eu,0.4,eu
+national,metolachlor,8.629863163e-06,0.5753242109,1,none,S0_law,0.0015,ttc
+national,metolachlor,8.629863163e-06,0.5753242109,1,none,S1_codex_eu,0.0015,ttc
 national,metrafenone,0.0002767973377,0.09226577923,0.02920370943,numeric,S0_law,0.3,jmpr
 national,metrafenone,0.001337854097,0.4459513657,0.7991456398,numeric,S1_codex_eu,0.3,jmpr
 national,metribuzin,0.0001823224484,14.02480372,0.0246190455,numeric,S0_law,0.0013,eu
@@ -291,8 +285,8 @@ national,nitenpyram,4.486582976e-05,2.991055317,1,none,S0_law,0.0015,ttc
 national,nitenpyram,4.486582976e-05,2.991055317,1,none,S1_codex_eu,0.0015,ttc
 national,nitrobenzene,4.477541356e-05,2.985027571,1,none,S0_law,0.0015,ttc
 national,nitrobenzene,4.477541356e-05,2.985027571,1,none,S1_codex_eu,0.0015,ttc
-national,novaluron,0.0003747025572,3.747025572,0.130292506,numeric,S0_law,0.01,jmpr
-national,novaluron,0.02071504767,207.1504767,0.9842683624,numeric,S1_codex_eu,0.01,jmpr
+national,novaluron,0.0003747795482,3.747795482,0.13047117,numeric,S0_law,0.01,jmpr
+national,novaluron,0.0008916830717,8.916830717,0.6345320076,numeric,S1_codex_eu,0.01,jmpr
 national,oxadiargyl,0.0004431068789,5.538835986,0.003067600907,numeric,S0_law,0.008,eu
 national,oxadiargyl,0.0004431068789,5.538835986,0.003067600907,numeric,S1_codex_eu,0.008,eu
 national,oxathiapiprolin,1.684600221e-05,0.0004211500553,1,numeric,S0_law,4,jmpr
@@ -301,8 +295,8 @@ national,oxyfluorfen,0.0002462634525,8.208781751,0.01794046628,numeric,S0_law,0.
 national,oxyfluorfen,0.0002462634525,8.208781751,0.01794046628,numeric,S1_codex_eu,0.003,eu
 national,paclobutrazol,5.300148146e-05,0.05300148146,0.9754413465,numeric,S0_law,0.1,jmpr
 national,paclobutrazol,5.813633777e-05,0.05813633777,0.9776104744,numeric,S1_codex_eu,0.1,jmpr
-national,paraquat,0.001736778386,34.73556772,1.178649239e-05,numeric,S0_law,0.005,jmpr
-national,paraquat,0.001736778386,34.73556772,1.178649239e-05,numeric,S1_codex_eu,0.005,jmpr
+national,paraquat,0.001737548296,34.75096591,1.178126979e-05,numeric,S0_law,0.005,jmpr
+national,paraquat,0.001737548296,34.75096591,1.178126979e-05,numeric,S1_codex_eu,0.005,jmpr
 national,penconazole,4.227117424e-05,0.1409039141,0.01375567858,numeric,S0_law,0.03,jmpr
 national,penconazole,4.227117424e-05,0.1409039141,0.01375567858,numeric,S1_codex_eu,0.03,jmpr
 national,pencycuron,4.998904993e-05,0.02499452496,0.190867827,numeric,S0_law,0.2,eu
@@ -311,42 +305,42 @@ national,pendimethalin,0.0006285896064,0.6285896064,0.04286467456,numeric,S0_law
 national,pendimethalin,0.0006746288546,0.6746288546,0.1081832427,numeric,S1_codex_eu,0.1,jmpr
 national,penflufen,5.552128667e-05,0.1388032167,1,numeric,S0_law,0.04,eu
 national,penflufen,5.552128667e-05,0.1388032167,1,numeric,S1_codex_eu,0.04,eu
-national,permethrin,0.0002210651363,0.4421302726,0.0007286451272,numeric,S0_law,0.05,jmpr
-national,permethrin,0.0002531196652,0.5062393303,0.1272742158,numeric,S1_codex_eu,0.05,jmpr
-national,phenthoate,0.0002189508345,7.298361151,0.02023467113,numeric,S0_law,0.003,jmpr
-national,phenthoate,0.0002189508345,7.298361151,0.02023467113,numeric,S1_codex_eu,0.003,jmpr
-national,phosalone,0.0007969425548,3.984712774,0.001041916648,numeric,S0_law,0.02,jmpr
-national,phosalone,0.0007969425548,3.984712774,0.001041916648,numeric,S1_codex_eu,0.02,jmpr
+national,permethrin,0.0002211421273,0.4422842545,0.001076542909,numeric,S0_law,0.05,jmpr
+national,permethrin,0.0002685178561,0.5370357122,0.1773207879,numeric,S1_codex_eu,0.05,jmpr
+national,phenthoate,0.0002196293439,7.32097813,0.02017215938,numeric,S0_law,0.003,jmpr
+national,phenthoate,0.0002196293439,7.32097813,0.02017215938,numeric,S1_codex_eu,0.003,jmpr
+national,phosalone,0.0007970798382,3.985399191,0.001213970195,numeric,S0_law,0.02,jmpr
+national,phosalone,0.0007970798382,3.985399191,0.001213970195,numeric,S1_codex_eu,0.02,jmpr
 national,phosmet,5.057994197e-05,0.8429990328,1,numeric,S0_law,0.006,jmpr
 national,phosmet,0.0004520827759,7.534712931,1,numeric,S1_codex_eu,0.006,jmpr
 national,picarbutrazox,1.440639395e-05,0.9604262635,1,none,S0_law,0.0015,ttc
 national,picarbutrazox,1.440639395e-05,0.9604262635,1,none,S1_codex_eu,0.0015,ttc
-national,picoxystrobin,0.000387657763,0.4307308478,0.06252879774,numeric,S0_law,0.09,jmpr
-national,picoxystrobin,0.001266936454,1.407707171,0.7131521569,numeric,S1_codex_eu,0.09,jmpr
+national,picoxystrobin,0.000387734754,0.4308163933,0.06271494768,numeric,S0_law,0.09,jmpr
+national,picoxystrobin,0.00126705194,1.407835489,0.7131783019,numeric,S1_codex_eu,0.09,jmpr
 national,polyoxorim-zinc,4.541557438e-05,3.027704959,1,none,S0_law,0.0015,ttc
 national,polyoxorim-zinc,4.541557438e-05,3.027704959,1,none,S1_codex_eu,0.0015,ttc
 national,prochloraz,4.739771481e-05,0.2369885741,1,numeric,S0_law,0.02,jmpr
 national,prochloraz,4.739771481e-05,0.2369885741,1,numeric,S1_codex_eu,0.02,jmpr
-national,profenofos,0.001419512714,4.731709047,0.06386140695,numeric,S0_law,0.03,jmpr
-national,profenofos,0.002744201755,9.147339183,0.5157569473,numeric,S1_codex_eu,0.03,jmpr
+national,profenofos,0.001419589705,4.731965684,0.0639121781,numeric,S0_law,0.03,jmpr
+national,profenofos,0.002744278746,9.14759582,0.5157705328,numeric,S1_codex_eu,0.03,jmpr
 national,propamocarb hydrochloride,1.966061466e-05,0.004915153664,1,numeric,S0_law,0.4,jmpr
 national,propamocarb hydrochloride,0.002310101705,0.5775254262,1,numeric,S1_codex_eu,0.4,jmpr
 national,propaquizafop,2.582223049e-05,0.1721482033,0.6262309561,numeric,S0_law,0.015,eu
 national,propaquizafop,0.0001032302989,0.6882019924,0.9065046744,numeric,S1_codex_eu,0.015,eu
 national,propargite,0.002264397727,22.64397727,0.002626808727,numeric,S0_law,0.01,jmpr
 national,propargite,0.003125603055,31.25603055,0.2774355708,numeric,S1_codex_eu,0.01,jmpr
-national,propiconazole,0.0003759079437,0.5370113481,0.04202441376,numeric,S0_law,0.07,jmpr
-national,propiconazole,0.0004098634311,0.5855191872,0.1213887226,numeric,S1_codex_eu,0.07,jmpr
-national,propineb,0.001430331089,20.43330127,0.003088852085,numeric,S0_law,0.007,jmpr
-national,propineb,0.001602636254,22.89480363,0.1102703412,numeric,S1_codex_eu,0.007,jmpr
+national,propiconazole,0.0003759849347,0.5371213352,0.04222057975,numeric,S0_law,0.07,jmpr
+national,propiconazole,0.0004102483858,0.5860691226,0.1222131636,numeric,S1_codex_eu,0.07,jmpr
+national,propineb,0.002721920062,38.88457232,0.003088852085,numeric,S0_law,0.007,jmpr
+national,propineb,0.003049816792,43.56881131,0.1102703412,numeric,S1_codex_eu,0.007,jmpr
 national,propyrisulfuron,4.04477486e-05,2.696516573,1,none,S0_law,0.0015,ttc
 national,propyrisulfuron,4.04477486e-05,2.696516573,1,none,S1_codex_eu,0.0015,ttc
 national,pydiflumetofen,4.182289188e-05,0.04182289188,1,numeric,S0_law,0.1,jmpr
 national,pydiflumetofen,0.00187207529,1.87207529,1,numeric,S1_codex_eu,0.1,jmpr
 national,pymetrozine,4.174939362e-05,0.1391646454,0.03117757907,numeric,S0_law,0.03,jmpr
 national,pymetrozine,4.174939362e-05,0.1391646454,0.03117757907,numeric,S1_codex_eu,0.03,jmpr
-national,pyraclostrobin,0.001405813254,4.686044181,0.002498853573,numeric,S0_law,0.03,jmpr
-national,pyraclostrobin,0.001522868819,5.076229398,0.07917194501,numeric,S1_codex_eu,0.03,jmpr
+national,pyraclostrobin,0.001405967236,4.686557454,0.002498579898,numeric,S0_law,0.03,jmpr
+national,pyraclostrobin,0.001523022801,5.076742671,0.0791639405,numeric,S1_codex_eu,0.03,jmpr
 national,pyraflufen-ethyl,4.418081166e-06,0.002209040583,1,numeric,S0_law,0.2,eu
 national,pyraflufen-ethyl,4.418081166e-06,0.002209040583,1,numeric,S1_codex_eu,0.2,eu
 national,pyrazosulfuron-ethyl,7.799477254e-05,5.199651503,0.481404365,none,S0_law,0.0015,ttc
@@ -355,8 +349,8 @@ national,pyribenzoxim,4.04477486e-05,2.696516573,1,none,S0_law,0.0015,ttc
 national,pyribenzoxim,4.04477486e-05,2.696516573,1,none,S1_codex_eu,0.0015,ttc
 national,pyridaben,1.293879475e-05,0.1293879475,1,numeric,S0_law,0.01,eu
 national,pyridaben,6.274934044e-05,0.6274934044,1,numeric,S1_codex_eu,0.01,eu
-national,pyridalyl,1.495673999e-05,0.04985579996,0.01076959515,numeric,S0_law,0.03,eu
-national,pyridalyl,1.495673999e-05,0.04985579996,0.01076959515,numeric,S1_codex_eu,0.03,eu
+national,pyridalyl,1.503373094e-05,0.05011243648,0.01583565583,numeric,S0_law,0.03,eu
+national,pyridalyl,1.503373094e-05,0.05011243648,0.01583565583,numeric,S1_codex_eu,0.03,eu
 national,pyrifluquinazon,4.418081166e-06,0.08836162331,1,numeric,S0_law,0.005,jmpr
 national,pyrifluquinazon,4.418081166e-06,0.08836162331,1,numeric,S1_codex_eu,0.005,jmpr
 national,pyriftalid,4.04477486e-05,2.696516573,1,none,S0_law,0.0015,ttc
@@ -365,18 +359,18 @@ national,pyriofenone,4.967825787e-06,0.00551980643,1,numeric,S0_law,0.09,jmpr
 national,pyriofenone,4.742461072e-05,0.05269401191,1,numeric,S1_codex_eu,0.09,jmpr
 national,pyriproxyfen,4.437874446e-05,0.04437874446,0.09053329666,numeric,S0_law,0.1,jmpr
 national,pyriproxyfen,4.437874446e-05,0.04437874446,0.09053329666,numeric,S1_codex_eu,0.1,jmpr
-national,pyroxasulfone,6.479171676e-05,4.319447784,1,none,S0_law,0.0015,ttc
-national,pyroxasulfone,6.479171676e-05,4.319447784,1,none,S1_codex_eu,0.0015,ttc
+national,pyroxasulfone,6.486870771e-05,4.324580514,1,none,S0_law,0.0015,ttc
+national,pyroxasulfone,6.486870771e-05,4.324580514,1,none,S1_codex_eu,0.0015,ttc
 national,quinalphos,0.0002495109525,83.17031749,0.1881009232,none,S0_law,0.0003,ttc
 national,quinalphos,0.0002495109525,83.17031749,0.1881009232,none,S1_codex_eu,0.0003,ttc
 national,quinclorac,4.04477486e-05,0.01011193715,1,numeric,S0_law,0.4,jmpr
-national,quinclorac,0.0404477486,10.11193715,1,numeric,S1_codex_eu,0.4,jmpr
-national,saflufenacil,6.934973638e-07,0.001386994728,1,numeric,S0_law,0.05,jmpr
-national,saflufenacil,6.934973638e-07,0.001386994728,1,numeric,S1_codex_eu,0.05,jmpr
-national,sedaxane,8.272207012e-05,0.08272207012,1,numeric,S0_law,0.1,jmpr
-national,sedaxane,9.226337145e-05,0.09226337145,1,numeric,S1_codex_eu,0.1,jmpr
-national,spinetoram,9.450389807e-05,0.1890077961,0.5993739469,numeric,S0_law,0.05,jmpr
-national,spinetoram,0.0002806484643,0.5612969285,0.8650955608,numeric,S1_codex_eu,0.05,jmpr
+national,quinclorac,0.02135641126,5.339102815,1,numeric,S1_codex_eu,0.4,jmpr
+national,saflufenacil,7.704883185e-07,0.001540976637,1,numeric,S0_law,0.05,jmpr
+national,saflufenacil,7.704883185e-07,0.001540976637,1,numeric,S1_codex_eu,0.05,jmpr
+national,sedaxane,8.279906107e-05,0.08279906107,1,numeric,S0_law,0.1,jmpr
+national,sedaxane,9.23403624e-05,0.0923403624,1,numeric,S1_codex_eu,0.1,jmpr
+national,spinetoram,9.458088903e-05,0.1891617781,0.5997000655,numeric,S0_law,0.05,jmpr
+national,spinetoram,0.0002532209862,0.5064419724,0.850483468,numeric,S1_codex_eu,0.05,jmpr
 national,spinosad,0.0002931204942,1.465602471,0.009591992903,numeric,S0_law,0.02,jmpr
 national,spinosad,0.0004763730104,2.381865052,0.3905849446,numeric,S1_codex_eu,0.02,jmpr
 national,spiropidion,8.74574613e-06,0.04372873065,1,numeric,S0_law,0.02,jmpr
@@ -387,38 +381,38 @@ national,streptomycin,6.652721952e-05,4.435147968,1,none,S0_law,0.0015,ttc
 national,streptomycin,6.652721952e-05,4.435147968,1,none,S1_codex_eu,0.0015,ttc
 national,sulfentrazone,0.0001467204796,9.781365304,0.5315874973,none,S0_law,0.0015,ttc
 national,sulfentrazone,0.0001467204796,9.781365304,0.5315874973,none,S1_codex_eu,0.0015,ttc
-national,sulfur,9.635413806e-05,6.423609204,1,none,S0_law,0.0015,ttc
-national,sulfur,9.635413806e-05,6.423609204,1,none,S1_codex_eu,0.0015,ttc
-national,sum of oxydemeton methyl demeton s methyl and demeton s methylsulphon expressed as oxydemeton methyl the residue definition and mrls are based on the use of oxydemeton methyl only,0.001006752454,335.5841513,0.03421687138,group,S0_law,0.0003,jmpr
-national,sum of oxydemeton methyl demeton s methyl and demeton s methylsulphon expressed as oxydemeton methyl the residue definition and mrls are based on the use of oxydemeton methyl only,0.001006752454,335.5841513,0.03421687138,group,S1_codex_eu,0.0003,jmpr
-national,tebuconazole,0.009704885214,32.34961738,0.003466252167,numeric,S0_law,0.03,jmpr
-national,tebuconazole,0.009794810304,32.64936768,0.01261532032,numeric,S1_codex_eu,0.03,jmpr
+national,sulfur,9.648983993e-05,,1,not_specified,S0_law,,eu
+national,sulfur,9.648983993e-05,,1,not_specified,S1_codex_eu,,eu
+national,sum of oxydemeton methyl demeton s methyl and demeton s methylsulphon expressed as oxydemeton methyl the residue definition and mrls are based on the use of oxydemeton methyl only,0.00100717784,335.7259466,0.03420241975,group,S0_law,0.0003,jmpr
+national,sum of oxydemeton methyl demeton s methyl and demeton s methylsulphon expressed as oxydemeton methyl the residue definition and mrls are based on the use of oxydemeton methyl only,0.00100717784,335.7259466,0.03420241975,group,S1_codex_eu,0.0003,jmpr
+national,tebuconazole,0.009705270169,32.35090056,0.00346611468,numeric,S0_law,0.03,jmpr
+national,tebuconazole,0.009795195259,32.65065086,0.01261482454,numeric,S1_codex_eu,0.03,jmpr
 national,tebufenpyrad,4.860084293e-06,0.04860084293,1,numeric,S0_law,0.01,eu
 national,tebufenpyrad,0.0003467456164,3.467456164,1,numeric,S1_codex_eu,0.01,eu
-national,tembotrione,3.786918001e-05,9.467295003,0.991492922,numeric,S0_law,0.0004,eu
-national,tembotrione,3.786918001e-05,9.467295003,0.991492922,numeric,S1_codex_eu,0.0004,eu
+national,tembotrione,3.802316192e-05,9.50579048,0.9874776859,numeric,S0_law,0.0004,eu
+national,tembotrione,3.802316192e-05,9.50579048,0.9874776859,numeric,S1_codex_eu,0.0004,eu
 national,tetraconazole,9.369791288e-06,0.2342447822,0.838580575,numeric,S0_law,0.004,eu
 national,tetraconazole,2.754288233e-05,0.6885720583,0.9450868539,numeric,S1_codex_eu,0.004,eu
 national,tetracycline,6.652721952e-05,4.435147968,1,none,S0_law,0.0015,ttc
 national,tetracycline,6.652721952e-05,4.435147968,1,none,S1_codex_eu,0.0015,ttc
-national,tetraniliprole,9.560413087e-05,0.004780206544,1,numeric,S0_law,2,jmpr
-national,tetraniliprole,0.0009653736533,0.04826868266,1,numeric,S1_codex_eu,2,jmpr
-national,thiamethoxam,0.002540624353,3.175780441,0.001232620707,numeric,S0_law,0.08,jmpr
-national,thiamethoxam,0.0025878015,3.234751875,0.01944073877,numeric,S1_codex_eu,0.08,jmpr
+national,tetraniliprole,9.568112183e-05,0.004784056091,1,numeric,S0_law,2,jmpr
+national,tetraniliprole,0.0009379846707,0.04689923353,1,numeric,S1_codex_eu,2,jmpr
+national,thiamethoxam,0.00254114501,3.176431262,0.001285770016,numeric,S0_law,0.08,jmpr
+national,thiamethoxam,0.002596328567,3.245410709,0.02251289999,numeric,S1_codex_eu,0.08,jmpr
 national,thifluzamide,0.0002161077093,14.40718062,0.06417617558,none,S0_law,0.0015,ttc
 national,thifluzamide,0.0002161077093,14.40718062,0.06417617558,none,S1_codex_eu,0.0015,ttc
-national,thiophanate-methyl,0.001504012642,1.671125157,0.04650732188,numeric,S0_law,0.09,jmpr
-national,thiophanate-methyl,0.002192530748,2.436145276,0.3459316168,numeric,S1_codex_eu,0.09,jmpr
-national,thiram,0.003403620528,34.03620528,0.002609007565,numeric,S0_law,0.01,jmpr
-national,thiram,0.003684809315,36.84809315,0.07872018176,numeric,S1_codex_eu,0.01,jmpr
+national,thiophanate-methyl,0.001504089633,1.671210703,0.04655612902,numeric,S0_law,0.09,jmpr
+national,thiophanate-methyl,0.002192607739,2.436230821,0.3459545837,numeric,S1_codex_eu,0.09,jmpr
+national,thiram,0.005381083599,53.81083599,0.002605726702,numeric,S0_law,0.01,jmpr
+national,thiram,0.005825080694,58.25080694,0.07862873537,numeric,S1_codex_eu,0.01,jmpr
 national,tolfenpyrad,0.0001774037763,2.956729604,0.3529308685,numeric,S0_law,0.006,jmpr
 national,tolfenpyrad,0.0004408264715,7.347107859,0.7395970641,numeric,S1_codex_eu,0.006,jmpr
-national,tolpyralate,1.610780344e-07,0.01073853562,1,none,S0_law,0.0015,ttc
-national,tolpyralate,1.610780344e-07,0.01073853562,1,none,S1_codex_eu,0.0015,ttc
-national,topramezone,3.835241412e-05,3.835241412,0.9790002744,numeric,S0_law,0.001,eu
-national,topramezone,3.835241412e-05,3.835241412,0.9790002744,numeric,S1_codex_eu,0.001,eu
-national,total dithiocarbamates determined as cs2 evolved during acid digestion and expressed as mg cs2 kg for the estimation of dietary intake in plant and animal commodities mancozeb plus ethylenethiourea etu dithiocarbamate residues are not fat soluble,0.01299868371,43.32894569,0.000811352869,group,S0_law,0.03,jmpr
-national,total dithiocarbamates determined as cs2 evolved during acid digestion and expressed as mg cs2 kg for the estimation of dietary intake in plant and animal commodities mancozeb plus ethylenethiourea etu dithiocarbamate residues are not fat soluble,0.01325296882,44.17656274,0.01998281584,group,S1_codex_eu,0.03,jmpr
+national,tolpyralate,2.380689891e-07,0.01587126594,1,none,S0_law,0.0015,ttc
+national,tolpyralate,2.380689891e-07,0.01587126594,1,none,S1_codex_eu,0.0015,ttc
+national,topramezone,3.873736889e-05,3.873736889,0.9692714043,numeric,S0_law,0.001,eu
+national,topramezone,3.873736889e-05,3.873736889,0.9692714043,numeric,S1_codex_eu,0.001,eu
+national,total dithiocarbamates determined as cs2 evolved during acid digestion and expressed as mg cs2 kg for the estimation of dietary intake in plant and animal commodities mancozeb plus ethylenethiourea etu dithiocarbamate residues are not fat soluble,0.02310352656,77.01175522,0.0008107255079,group,S0_law,0.03,jmpr
+national,total dithiocarbamates determined as cs2 evolved during acid digestion and expressed as mg cs2 kg for the estimation of dietary intake in plant and animal commodities mancozeb plus ethylenethiourea etu dithiocarbamate residues are not fat soluble,0.02355513693,78.5171231,0.0199676608,group,S1_codex_eu,0.03,jmpr
 national,triacontanol,6.47233187e-05,4.314887913,1,none,S0_law,0.0015,ttc
 national,triacontanol,6.47233187e-05,4.314887913,1,none,S1_codex_eu,0.0015,ttc
 national,triafamone,4.04477486e-05,2.696516573,1,none,S0_law,0.0015,ttc
@@ -427,19 +421,19 @@ national,triasulfuron,2.417974876e-05,1.611983251,0.02201922505,none,S0_law,0.00
 national,triasulfuron,2.417974876e-05,1.611983251,0.02201922505,none,S1_codex_eu,0.0015,ttc
 national,tricyclazole,0.01227156419,24.54312837,0.000352657974,numeric,S0_law,0.05,jmpr
 national,tricyclazole,0.01227156419,24.54312837,0.000352657974,numeric,S1_codex_eu,0.05,jmpr
-national,trifloxystrobin,0.001501965468,3.75491367,0.04555565099,numeric,S0_law,0.04,jmpr
-national,trifloxystrobin,0.0229291154,57.32278849,0.9374793825,numeric,S1_codex_eu,0.04,jmpr
+national,trifloxystrobin,0.001502735377,3.756838444,0.04553231106,numeric,S0_law,0.04,jmpr
+national,trifloxystrobin,0.02292988531,57.32471327,0.9374479051,numeric,S1_codex_eu,0.04,jmpr
 national,trifloxysulfuron-sodium,3.754702394e-05,2.50313493,1,none,S0_law,0.0015,ttc
 national,trifloxysulfuron-sodium,3.754702394e-05,2.50313493,1,none,S1_codex_eu,0.0015,ttc
 national,triflumezopyrim,4.174939362e-05,0.02087469681,1,numeric,S0_law,0.2,jmpr
-national,triflumezopyrim,0.0008102566169,0.4051283085,1,numeric,S1_codex_eu,0.2,jmpr
+national,triflumezopyrim,2.799715909e-05,0.01399857955,1,numeric,S1_codex_eu,0.2,jmpr
 national,triflumizole,4.43039813e-06,0.01107599533,1,numeric,S0_law,0.04,jmpr
 national,triflumizole,4.43039813e-06,0.01107599533,1,numeric,S1_codex_eu,0.04,jmpr
-national,triticonazole,2.364732943e-05,1.576488629,1,none,S0_law,0.0015,ttc
-national,triticonazole,2.364732943e-05,1.576488629,1,none,S1_codex_eu,0.0015,ttc
+national,triticonazole,2.364732943e-05,0.09458931772,1,numeric,S0_law,0.025,eu
+national,triticonazole,2.364732943e-05,0.09458931772,1,numeric,S1_codex_eu,0.025,eu
 national,valifenalate,1.547414575e-05,0.007737072873,1,numeric,S0_law,0.2,jmpr
 national,valifenalate,0.0001998384814,0.0999192407,1,numeric,S1_codex_eu,0.2,jmpr
-national,ziram,0.0001969748333,6.565827777,0.03121620461,numeric,S0_law,0.003,jmpr
-national,ziram,0.001966929887,65.56432956,0.9029828018,numeric,S1_codex_eu,0.003,jmpr
+national,ziram,0.0003955254653,13.18418218,0.03121620461,numeric,S0_law,0.003,jmpr
+national,ziram,0.003949595213,131.6531738,0.9029828018,numeric,S1_codex_eu,0.003,jmpr
 national,zoxamide,5.374276573e-07,0.0001074855315,1,numeric,S0_law,0.5,jmpr
 national,zoxamide,0.0002687138287,0.05374276573,1,numeric,S1_codex_eu,0.5,jmpr
