@@ -68,7 +68,7 @@ suite. The numbered data runners may still use isolated mode when their dependen
 
 ## Corrections after independent review (11 December 2026, after results had been seen)
 
-Two independent reviews (code; manuscript) found errors. Every change below was made after the first results had been
+Two checks by AI review agents (code; manuscript) found errors. Every change below was made after the first results had been
 seen. Before and after values are national screening results with an ADI; the earlier values are in git history.
 
 | Date | Item | Change and effect |

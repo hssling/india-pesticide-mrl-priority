@@ -442,7 +442,7 @@ L 109.994867 180.610227
 " style="fill: none; stroke: #666666; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="text_52">
-    <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="91.051086" y="183.132431" transform="rotate(-0 91.051086 183.132431)">black gram</text>
+    <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="91.051086" y="183.132431" transform="rotate(-0 91.051086 183.132431)">black gram</text>
    </g>
    <g id="patch_12">
     <path d="M 250.65464 174.200818 

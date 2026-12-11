@@ -164,20 +164,22 @@ def figure_network() -> None:
     axis.scatter([], [], marker="o", c=OTHER, label="Pesticide")
     axis.scatter([], [], marker="s", c=OTHER, label="Crop (bold)")
     axis.legend(loc="lower left", frameon=False, fontsize=7)
-    figure.text(0.0, 0.985, "A  Uncovered pesticide-crop pairs", fontsize=9, va="top")
+    figure.text(0.0, 0.985, "A  Registered uses without a limit", fontsize=9, va="top")
 
     cover = _read("p4_cover")
     cover = cover[cover["weighting"].eq("W_primary")]
     inset = figure.add_axes([0.76, 0.52, 0.23, 0.36])
-    for measure, colour_, label in (("hazard_weighted_intake", SERIES[0], "Hazard-weighted intake"),
-                                    ("pair_count", SERIES[1], "Number of pairs")):
+    for measure, colour_, style, label in (
+            ("hazard_weighted_intake", SERIES[0], "-", "Gap weight (hazard × share of ADI)"),
+            ("hazard_consumption", SERIES[2], "--", "Hazard × quantity eaten"),
+            ("pair_count", SERIES[1], "-", "Number of uses")):
         line = cover[cover["measure"].eq(measure)]
-        inset.plot(line["step"], 100 * line["cum_share"], color=colour_, lw=1.8, label=label)
+        inset.plot(line["step"], 100 * line["cum_share"], color=colour_, ls=style, lw=1.8, label=label)
     for level in (50, 80):
         inset.axhline(level, color=GRID, lw=0.8, zorder=0)
     inset.set_xscale("log")
     inset.set_ylim(0, 100)
-    inset.set_xlabel("Decisions: pesticide x crop group\n(log scale)")
+    inset.set_xlabel("Decisions: pesticide × crop group\n(log scale)")
     inset.set_ylabel("Gap closed (%)")
     inset.set_title("B  Decisions needed", loc="left", fontsize=9)
     inset.legend(frameon=False, fontsize=6.5, loc="upper center", bbox_to_anchor=(0.45, -0.32))
@@ -241,18 +243,23 @@ def figure_actions() -> None:
         group = matrix[matrix["benchmark"].eq(has)]
         x = position + rng.uniform(-0.33, 0.33, len(group))
         points.update(zip(group.index, zip(x, group["score"])))
-        axis.scatter(x, group["score"], s=9, c=colour, marker=marker, alpha=0.55, linewidths=0)
+        # hollow symbols: no acceptable daily intake, so the intake criterion rests on a surrogate threshold
+        surrogate = group["adi_source"].eq("ttc").to_numpy()
+        axis.scatter(x[~surrogate], group["score"][~surrogate], s=9, c=colour, marker=marker, alpha=0.55,
+                     linewidths=0)
+        axis.scatter(x[surrogate], group["score"][surrogate], s=11, facecolors="none", edgecolors=colour,
+                     marker=marker, linewidths=0.7)
         high, low = group["high_priority"].sum(), (~group["high_priority"]).sum()
-        axis.text(position, 1.03, f"{'Limit to assess' if has else 'Needs residue data'}: {high} pairs",
+        axis.text(position, 1.03, f"{'Limit to assess' if has else 'Needs residue data'}: {high} uses",
                   ha="center", fontweight="bold", fontsize=8.5)
-        axis.text(position, -0.045, f"Lower priority: {low} pairs", ha="center", fontsize=7.5, color=MUTED)
+        axis.text(position, -0.045, f"Lower priority: {low} uses", ha="center", fontsize=7.5, color=MUTED)
     axis.axhline(cut, color=MUTED, lw=0.9, ls="--")
     axis.text(0.5, cut + 0.008, "top fifth of scores", ha="center", va="bottom", fontsize=7, color=MUTED)
     labelled = matrix[matrix["benchmark"]].sort_values("rank").head(8)
     for i, (index, row) in enumerate(labelled.iterrows()):
         axis.annotate(f"{label_text(row['pesticide_key'])}, {row['crop_key']}", points[index],
                       xytext=(0.52, 0.97 - 0.052 * i), fontsize=6.5, va="center",
-                      arrowprops={"arrowstyle": "-", "color": "#9a9a9a", "lw": 0.5, "shrinkB": 3})
+                      arrowprops={"arrowstyle": "-", "color": "#9a9a9a", "lw": 0.5, "shrinkB": 3, "relpos": (0, 0.5)})
     axis.set_xticks([0, 1], ["Codex or EU limit available", "No limit to adopt"])
     axis.set_xlim(-0.45, 1.45)
     axis.set_ylim(-0.08, 1.09)
@@ -270,11 +277,11 @@ def figure_dag() -> None:
     layout = {
         "registration": (0, 3), "label_use": (1.1, 3), "off_label_use": (1.1, 4.2), "use_intensity": (2.1, 3.6),
         "residue_on_crop": (3.3, 3.6), "processing": (4.4, 4.2), "dietary_intake": (5.4, 3),
-        "other_routes": (3.6, 5.2), "diet_pattern": (3.7, 2), "age": (4.7, 0.9), "tobacco": (6.1, 1.3),
+        "other_routes": (4.6, 5.4), "diet_pattern": (3.15, 2), "age": (4.7, 0.9), "tobacco": (6.1, 1.3),
         "ses": (2, 0.2), "health_outcome": (7.4, 3), "registry_coverage": (7.2, 0.4), "recorded_outcome": (8.6, 1.8),
     }
     names = {node: label_text(node.replace("_", " ")) for node in dag.DAG}
-    names.update({"ses": "Socio-economic\nstatus", "dietary_intake": "Theoretical\ndietary intake",
+    names.update({"ses": "Socio-economic\nstatus", "dietary_intake": "Dietary\nintake",
                   "residue_on_crop": "Residue\non crop", "off_label_use": "Off-label\nuse",
                   "label_use": "Label\nuse", "health_outcome": "Health\noutcome",
                   "processing": "Processing and\nwashing", "other_routes": "Occupational and\nwater routes",
@@ -326,7 +333,7 @@ def figure_biplot() -> None:
         axis.annotate("", xy=(x, y), xytext=(0, 0), arrowprops={"arrowstyle": "->", "color": MUTED, "lw": 0.7})
         name = row.commodity if len(row.commodity) < 22 else row.commodity.split(" + ")[0] + " group"
         axis.text(x * 1.09, y * 1.09 - (0.75 if row.commodity == "potato" else 0), name, fontsize=6.5,
-                  color=MUTED, ha="center")
+                  color=MUTED, ha="right" if row.commodity == "black gram" else "center")
     axis.axhline(0, color=GRID, lw=0.7, zorder=0)
     axis.axvline(0, color=GRID, lw=0.7, zorder=0)
     axis.set_xlabel("First component")
