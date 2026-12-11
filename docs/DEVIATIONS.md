@@ -100,11 +100,12 @@ In `outputs/p6_topsis.csv` and `outputs/p6_datapoor.csv` the column `limit` is t
 A blind review by an AI agent asked for these; each was checked against the primary source before it was added. None
 replaces a registered analysis.
 
-- **Body weight 50 kg** (`X_bw50`), the value in the FSSAI draft guidance on fixing maximum residue limits (2021). The
-  same guidance says screening intake should not exceed 80% of the ADI; counts at that threshold are reported.
+- **80% of the ADI and body weight 50 kg.** FSSAI's final guidance on fixing maximum residue limits (March 2022) uses
+  60 kg and says screening intake should not exceed 80% of the ADI, so counts at 80% are now reported. The 2021 draft
+  of that guidance used 50 kg; it is superseded and 50 kg is run only as a sensitivity analysis (`X_bw50`).
 - **Dried-chilli factor 7** (`X_chilli7`). The 2007 JMPR meeting recommends 7 where residues are measured on fresh
-  chilli and 10 where they come from sweet peppers. The registered factor of 10, which the FSSAI draft guidance also
-  uses for fresh chilli, is kept as the primary.
+  chilli and 10 where they come from sweet peppers. The registered factor of 10, which the 2022 FSSAI guidance also
+  gives for fresh peppers, is kept as the primary.
 - **Ranking without surrogate-threshold uses** (`X_no_surrogate`), because later guidance does not use a threshold of
   toxicological concern where toxicity data are legally required.
 - Figures redrawn to the target journal's artwork rules; no data changed.
