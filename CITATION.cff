@@ -7,6 +7,9 @@ date-released: "2026-12-11"
 doi: "10.5281/zenodo.25066270"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25086158"
+    description: "Version 1.0.0 (full results and deviations log)"
+  - type: doi
     value: "10.5281/zenodo.25066271"
     description: "Version 0.1.0 (pre-registered analysis plan)"
 authors:

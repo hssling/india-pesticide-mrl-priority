@@ -4,7 +4,7 @@ Code and derived outputs for a study by Siddalingaiah H S.
 
 **Status:** release v1.0.0 holds the full results. They follow Analysis Plan v1.0, registered as v0.1.0 before any full-data result was produced; departures are listed in `docs/DEVIATIONS.md`. The intake figures are screening values (every treated food assumed to carry the limit), not exposure or risk estimates.
 
-DOI: [10.5281/zenodo.25066271](https://doi.org/10.5281/zenodo.25066271) (v0.1.0); all versions: [10.5281/zenodo.25066270](https://doi.org/10.5281/zenodo.25066270).
+DOI: [10.5281/zenodo.25086158](https://doi.org/10.5281/zenodo.25086158) (v1.0.0, full results); [10.5281/zenodo.25066271](https://doi.org/10.5281/zenodo.25066271) (v0.1.0, analysis plan); all versions: [10.5281/zenodo.25066270](https://doi.org/10.5281/zenodo.25066270).
 
 Cached Codex pesticide pages are not redistributed: their addresses and SHA-256 hashes are in
 `data/study24/data/codex_pages.csv`.
