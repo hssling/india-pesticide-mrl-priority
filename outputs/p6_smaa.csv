@@ -1,838 +1,837 @@
 pesticide_key,crop_key,rank,score,p_top20,smaa_mean_rank
-trifloxystrobin,rice,1,0.8435206729,0.9033,22.3507
-flutriafol,rice,2,0.7703017558,0.8009,18.2719
-ziram,tomato,3,0.7557077052,0.7693,31.4754
-haloxyfop-p-methyl,cottonseed,4,0.7409545258,0.7644,39.4286
-ziram,apple,5,0.7114933978,0.657,93.7342
-ethiprole,rice,6,0.6923865567,0.7802,22.333
-chlorothalonil,chilli,7,0.6671560099,0.9057,9.7317
-haloxyfop-p-methyl,onion,8,0.6342548426,0.7874,28.0593
-chlorothalonil,tomato,9,0.6165696415,0.9679,9.2807
-fluopyram,rice,10,0.6036768919,0.6867,55.5838
-fluopyram,chilli,11,0.6012675441,0.6757,61.174
-ziram,grape,12,0.5925181001,0.5573,139.0923
-chlorpyrifos,sugarcane,13,0.5836307134,0.6895,47.6739
-emamectin benzoate,rice,14,0.5699250136,0.9293,16.0597
-mefentrifluconazole,rice,15,0.5565334836,0.6491,61.951
-tembotrione,sugarcane,16,0.538016243,0.6534,52.743
-propargite,tomato,17,0.5341108491,0.7338,36.6191
-mancozeb,tomato,18,0.5292476499,0.7624,11.9265
-quinalphos,wheat,19,0.506477141,0.5736,67.4185
-boscalid,onion,20,0.4965864941,0.5478,58.452
-chlorothalonil,cauliflower,21,0.4531475214,0.1299,52.5051
-fluxapyroxad,banana,22,0.4461342525,0.075,104.5516
-phosmet,apple,23,0.4448735849,0.2034,150.3605
-profenofos,chilli,24,0.4421819666,0.101,35.8663
-quinclorac,rice,25,0.440203607,0.0203,106.913
-ethylene dichloride,group:food grains,26,0.4401795495,0.1464,47.844
-zineb,tomato,27,0.4339992032,0.0036,109.6008
-chlorothalonil,onion,28,0.4296607315,0.1157,51.2347
-propineb,cottonseed,29,0.4289466489,0.069,78.7272
-carbon tetrachloride,group:food grains,30,0.4289379859,0.0061,71.0116
-flumioxazin,wheat,31,0.4257245055,0,83.8733
-cypermethrin,chilli,32,0.4175533093,0,82.908
-tolfenpyrad,chilli,33,0.4146624903,0.1632,68.8168
-novaluron,rice,34,0.410188653,0.0055,88.396
-aluminium phosphide,group:food grains,35,0.4089741602,0.0467,74.4285
-boscalid,chilli,36,0.3990410603,0.0243,45.4492
-cypermethrin,sugarcane,37,0.3971177668,0.0004,79.5422
-boscalid,tomato,38,0.3888925971,0.0017,57.2832
-topramezone,sugarcane,39,0.3886920734,0,126.1155
-emamectin benzoate,chilli,40,0.387883608,0.3448,45.9693
-tebufenpyrad,tomato,41,0.3858141134,0.0002,83.7961
-oxydemeton-methyl,potato,42,0.3854952021,0.066,64.35
-imidacloprid,tea,43,0.3833811474,0,170.3456
-bromadiolone,rice,44,0.3780360305,0.1345,43.0241
-fluxapyroxad,wheat,45,0.3747792628,0,147.1705
-iprobenfos,potato,46,0.3722248613,0,93.9271
-bromadiolone,sugarcane,47,0.3690070906,0.1175,46.9574
-fluensulfone,tomato,48,0.3678544036,0,90.9015
-flocoumafen,rice,49,0.3668905616,0.05255,67.8724
-nitrobenzene,rice,49,0.3668905616,0.05255,67.8724
-nitenpyram,rice,51,0.3640932017,0.0002,65.1915
-sulfentrazone,rice,52,0.3554812558,0,108.1369
-cyproconazole,rice,53,0.355172491,0.1668,43.5811
-azoxystrobin,cauliflower,54,0.3550632241,0,186.8116
-abamectin,tomato,55,0.352292396,0.0974,53.3101
-thiram,cottonseed,56,0.3470722905,0,102.6847
-sulfentrazone,sugarcane,57,0.3460797697,0,112.2355
-iprovalicarb,tomato,58,0.3448301864,0.0824,56.7226
-azoxystrobin,banana,59,0.3443038494,0,115.208
-chlorimuron-ethyl,sugarcane,60,0.3353902465,0,152.6497
-diclosulam,sugarcane,60,0.3353902465,0,152.6497
-pyrazosulfuron-ethyl,sugarcane,60,0.3353902465,0,152.6497
-pyroxasulfone,sugarcane,60,0.3353902465,0,152.6497
-trifloxysulfuron-sodium,sugarcane,60,0.3353902465,0,152.6497
-oxydemeton-methyl,onion,65,0.3299665495,0.0265,82.4743
-mepiquat chloride,wheat,66,0.3296913616,0,121.2839
-aluminium phosphide,rice,67,0.3267186651,0,124.5207
-bifenthrin,chilli,68,0.3209625742,0,71.4074
-fluopyram,tomato,69,0.3182672721,0,163.8799
-iprobenfos,onion,70,0.3141559048,0,114.5901
-emamectin benzoate,tomato,71,0.3129875213,0,86.5497
-bromadiolone,wheat,72,0.3129581877,0.036,72.4932
-pyroxasulfone,wheat,73,0.3084105,0.0283,113.255
-oxydemeton-methyl,tomato,74,0.3031985362,0.0112,95.8655
-dazomet,tomato,75,0.302938246,0,121.235
-oxydemeton-methyl,mustard,76,0.3007676468,0.0032,135.9169
-bifenthrin,tomato,77,0.2974868273,0.0082,81.4687
-quinalphos,tomato,78,0.2955826854,0,96.9099
-fluxapyroxad,onion,79,0.2947815166,0,178.8266
-spiropidion,tomato,80,0.2944096228,0,180.267
-zineb,onion,81,0.2934387865,0,181.8669
-oxydemeton-methyl,banana,82,0.2909596017,0.0084,102.8248
-difenoconazole,cottonseed,83,0.2885678896,0,133.5081
-iprobenfos,tomato,84,0.2858375033,0,133.6783
-dicamba,wheat,85,0.2852468965,0,147.2379
-fluxapyroxad,chilli,86,0.2848034629,0,135.0111
-mefentrifluconazole,chilli,87,0.2844682071,0,198.4881
-azoxystrobin,watermelon,88,0.283198185,0,290.3439
-iprobenfos,chilli,89,0.2819949338,0,144.9637
-chlorpyrifos,mustard,90,0.2814419582,0,184.3148
-quinalphos,mustard,90,0.2814419582,0,184.3148
-fluxapyroxad,tomato,92,0.2776661616,0,156.2169
-thiophanate-methyl,tomato,93,0.2734939902,0.1688,75.2358
-quinalphos,banana,94,0.2728292405,0,142.4026
-trifloxystrobin,cumin,95,0.2714134103,0,282.3158
-emamectin benzoate,brinjal,96,0.2695472297,0.1776,126.6903
-fipronil,tomato,97,0.2693261692,0.0029,96.6824
-cyproconazole,wheat,98,0.2646046682,0.0002,127.4323
-chlorothalonil,cucumber,99,0.2610582911,0,194.4722
-novaluron,brinjal,100,0.2590601842,0,221.7674
-fludioxonil,potato,101,0.258032207,0,216.8477
-kresoxim-methyl,rice,102,0.2566644705,0.2315,95.3199
-clethodim,soybean,103,0.2557923968,0,241.0543
-mancozeb,cottonseed,104,0.2514148399,0,163.2247
-difenoconazole,onion,105,0.2502857455,0.0014,112.9273
-abamectin,brinjal,106,0.2498400532,0,174.9645
-imidacloprid,potato,107,0.2498250989,0,127.6273
-thiram,soybean,108,0.249086166,0,229.7338
-thiophanate-methyl,rice,109,0.2489434326,0.131,101.9291
-lufenuron,tomato,110,0.2489272101,0,180.505
-spirotetramat,tomato,111,0.2488272065,0,160.2024
-broflanilide,cabbage,112,0.2459928959,0,203.217
-metiram,mango,113,0.2458258175,0,229.563
-pydiflumetofen,wheat,114,0.2439040582,0,179.4523
-sulfur,chilli,115,0.2438506313,0.1818,204.624
-fenpyroximate,brinjal,116,0.2425244104,0,219.7379
-triflumezopyrim,rice,117,0.2412858739,0.1632,193.103
-kresoxim-methyl,tomato,118,0.2409419987,0.0583,110.5631
-tolfenpyrad,onion,119,0.2399250948,0,231.5295
-imidacloprid,wheat,120,0.2394480907,0.1563,138.7103
-fluopicolide,onion,121,0.2394018866,0,170.6324
-tetraniliprole,rice,122,0.2389183158,0.1601,140.2352
-prochloraz,rice,123,0.2384284585,0.0566,126.8064
-fluxametamide,chilli,124,0.2371806238,0.0301,127.2944
-fluopicolide,tomato,125,0.2362410273,0,141.3552
-phosmet,rice,126,0.2360892759,0,174.8461
-mancozeb,soybean,127,0.2358481352,0.0539,149.1084
-methoxyfenozide,chilli,128,0.2337879184,0,249.8949
-nitrobenzene,tomato,129,0.2333563326,0.0009,151.5605
-benzpyrimoxan,rice,130,0.2327764901,0.122,202.179
-mefentrifluconazole,tomato,131,0.2324057368,0,242.6601
-fluxapyroxad,cottonseed,132,0.2318256123,0,235.1044
-thiophanate-methyl,chilli,133,0.2311122591,0.0402,138.4219
-florpyrauxifen-benzyl,rice,134,0.2310239522,0.108,209.9854
-isopyrazam,rice,135,0.2299041509,0.0166,137.7443
-ethaboxam,potato,136,0.2298686767,0,188.6031
-ethalfluralin,potato,136,0.2298686767,0,188.6031
-picarbutrazox,potato,136,0.2298686767,0,188.6031
-kasugamycin,potato,139,0.2295173998,0,208.4798
-thifluzamide,potato,139,0.2295173998,0,208.4798
-mesotrione,sugarcane,141,0.2287837136,0.0447,154.4481
-bifenthrin,soybean,142,0.2281640885,0,185.3437
-broflanilide,tomato,143,0.2278876342,0.0133,145.4286
-tolfenpyrad,rice,144,0.2267921756,0,252.1891
-iprovalicarb,potato,145,0.2264751776,0.0098,149.8562
-azoxystrobin,cottonseed,146,0.2261494329,0,242.6627
-difenoconazole,banana,147,0.225252714,0,155.3758
-spinetoram,rice,148,0.2250280695,0.0241,209.9268
-carboxin,wheat,149,0.2248828509,0,206.2965
-thiophanate-methyl,potato,150,0.2241865616,0.0085,159.6032
-azoxystrobin,sugarcane,151,0.2235460853,0,259.1377
-azoxystrobin,okra,152,0.2233730184,0,338.3397
-beta-cyfluthrin,chilli,153,0.2230254367,0,182.6896
-picoxystrobin,cottonseed,154,0.2229094965,0,228.2415
-penflufen,rice,155,0.2217319215,0.0004,159.2417
-propiconazole,banana,156,0.2215874662,0,186.7714
-broflanilide,chilli,157,0.2214188467,0.0056,167.8123
-epoxiconazole,banana,158,0.2213079664,0,189.055
-hexaconazole,tomato,159,0.2210325932,0.0002,162.3306
-hexaconazole,wheat,160,0.220561686,0,167.4781
-diafenthiuron,potato,161,0.2203236818,0,270.5552
-fluxametamide,tomato,162,0.2203044533,0,164.4327
-cyproconazole,banana,163,0.2201733378,0,195.4926
-propiconazole,onion,164,0.2197718171,0,198.7044
-copper hydroxide,rice,165,0.2197008168,0.0002,167.3451
-propiconazole,cottonseed,166,0.2194035864,0.0511,166.2976
-clomazone,sugarcane,167,0.2184065276,0.0002,173.1391
-fluopyram,onion,168,0.2180753089,0,227.6144
-bifenthrin,brinjal,169,0.217969665,0,204.632
-flonicamid,tomato,170,0.2179134722,0,171.963
-copper oxychloride,tomato,171,0.2174934204,0,178.6358
-zineb,cottonseed,172,0.2170163564,0,296.0138
-difenoconazole,sugarcane,173,0.2168318247,0,204.4254
-fluopicolide,potato,174,0.215146937,0,184.7999
-clodinafop-propargyl,onion,175,0.214903311,0,181.4241
-copper oxychloride,potato,176,0.2142221624,0,190.2627
-cyproconazole,chilli,177,0.2136458841,0,223.7083
-metalaxyl,tomato,178,0.2132752999,0,187.3766
-triflumizole,chilli,179,0.2132161209,0,226.8644
-chlorothalonil,grape,180,0.2123443041,0.0146,211.5945
-beta-cyfluthrin,wheat,181,0.211808637,0,228.581
-deltamethrin,onion,182,0.2117154277,0,217.0563
-picarbutrazox,tomato,183,0.2116535655,0,218.4939
-acetamiprid,tomato,184,0.2113239721,0,194.6963
-azoxystrobin,soybean,185,0.211177319,0.0691,244.5221
-diafenthiuron,tomato,186,0.2108939361,0,247.22
-thifluzamide,tomato,186,0.2108939361,0,247.22
-acephate,chilli,188,0.2106798508,0,202.2012
-flonicamid,chilli,189,0.2105126887,0,191.1259
-clodinafop-propargyl,potato,190,0.2094227201,0,226.9596
-gibberellic acid,rice,191,0.2092429306,0,256.9837
-pydiflumetofen,tomato,192,0.2076242688,0,232.2588
-sedaxane,wheat,193,0.2074385703,0,211.7663
-metaldehyde,rice,194,0.2068687579,0,236.1417
-metaldehyde,group:vegetables,195,0.2068431553,0,237.2716
-mepiquat chloride,rice,196,0.2064494015,0,218.2243
-tetraniliprole,tomato,197,0.2062629326,0,220.3414
-flumioxazin,sugarcane,198,0.2061072782,0,241.0123
-beflubutamid,rice,199,0.2060075313,0,266.4788
-oxathiapiprolin,potato,200,0.2048214223,0,275.1585
-pyraclostrobin,groundnut,201,0.2047532927,0.1524,279.1974
-thiophanate-methyl,soybean,202,0.2045360379,0.0367,195.6485
-metrafenone,chilli,203,0.2040838957,0,247.2332
-clodinafop-propargyl,tomato,204,0.2039113393,0,249.8693
-carbendazim,soybean,205,0.2037526744,0.016,190.362
-profenofos,rice,206,0.2034535795,0,252.9326
-tebuconazole,potato,207,0.2033116759,0,230.3779
-metalaxyl,potato,208,0.2029934953,0,233.1213
-acephate,sugarcane,209,0.2029915049,0,256.5237
-profenofos,sugarcane,209,0.2029915049,0,256.5237
-amisulbrom,potato,211,0.2024383174,0,238.0523
-propamocarb hydrochloride,onion,212,0.2021532044,0,313.9341
-flazasulfuron,sugarcane,213,0.2021092051,0,315.26
-chlorfluazuron,tomato,214,0.2020911155,0,316.4875
-valifenalate,tomato,215,0.2012250064,0,266.8349
-cyantraniliprole,rice,216,0.2003635461,0,293.7772
-copper oxychloride,rice,217,0.1999965752,0,275.3679
-copper sulfate,rice,217,0.1999965752,0,275.3679
-pyridaben,chilli,219,0.1999264765,0,242.2626
-pydiflumetofen,chilli,220,0.1998643853,0,268.3626
-paclobutrazol,rice,221,0.1992959367,0,281.9585
-sedaxane,rice,221,0.1992959367,0,281.9585
-prochloraz,chilli,223,0.1990354687,0,248.7327
-ipflufenoquin,rice,224,0.1990045297,0,302.3966
-metiram,soybean,225,0.1985881624,0,239.2841
-metalaxyl-m,onion,226,0.1985744908,0,288.404
-pendimethalin,tomato,227,0.1985714778,0,289.4258
-profenofos,onion,228,0.1984843199,0,291.0707
-copper hydroxide,chilli,229,0.198433383,0,253.8481
-copper sulfate,chilli,229,0.198433383,0,253.8481
-fludioxonil,wheat,231,0.1982949678,0,292.6595
-methoxyfenozide,rice,232,0.1982924113,0,308.1984
-tricyclazole,tomato,233,0.1980941931,0,295.6146
-propamocarb hydrochloride,tomato,234,0.1980586468,0,334.5619
-picoxystrobin,onion,235,0.1980144966,0,297.4019
-copper hydroxide,tomato,236,0.1980054586,0,298.9996
-copper sulfate,tomato,236,0.1980054586,0,298.9996
-copper oxychloride,banana,238,0.1979735224,0,300.8015
-picoxystrobin,tomato,239,0.1979564674,0,301.9837
-mepiquat chloride,onion,240,0.197854553,0,304.1367
-tetraniliprole,sugarcane,241,0.1978526782,0,305.1593
-lufenuron,rice,242,0.1973056385,0,339.661
-trifloxystrobin,onion,243,0.1972872011,0,315.6675
-oxathiapiprolin,tomato,244,0.1969153744,0,319.0207
-gibberellic acid,tomato,245,0.1968276196,0,320.5935
-sulfur,rice,246,0.1967606086,0,322.5966
-sulfur,tomato,246,0.1967606086,0,322.5966
-flubendiamide,sugarcane,248,0.1965479262,0,344.4862
-phenthoate,chilli,249,0.1960023376,0,290.3744
-aclonifen,wheat,250,0.1955760239,0,259.5577
-quinalphos,brinjal,251,0.1951036399,0,272.5987
-penflufen,potato,252,0.194648523,0,312.6477
-fluensulfone,okra,253,0.1945379995,0,304.0531
-flonicamid,potato,254,0.1945220049,0,314.7015
-sedaxane,potato,255,0.1944717757,0,316.1024
-clethodim,onion,256,0.1943971139,0,356.537
-propaquizafop,tomato,257,0.1943712153,0,357.7149
-copper hydroxide,potato,258,0.1942730401,0,319.039
-copper sulfate,potato,258,0.1942730401,0,319.039
-picoxystrobin,potato,260,0.1941641532,0,321.3576
-pendimethalin,potato,261,0.1941263019,0,322.6933
-chlorfluazuron,chilli,262,0.1939849921,0,349.2811
-kasugamycin,chilli,262,0.1939849921,0,349.2811
-valifenalate,potato,264,0.1939576474,0,325.2495
-sulfur,grape,265,0.193261819,0.126,364.7111
-dinotefuran,chilli,266,0.193056804,0,322.7517
-emamectin benzoate,maize,267,0.192660122,0.1261,297.6899
-phosmet,chilli,268,0.1925964131,0,315.1357
-oxyfluorfen,cottonseed,269,0.1925179605,0,255.4923
-thiophanate-methyl,groundnut,270,0.1923874386,0.0983,245.4894
-cyclaniliprole,rice,271,0.1923684431,0,372.0647
-fluindapyr,rice,271,0.1923684431,0,372.0647
-cyclaniliprole,sugarcane,273,0.1920486427,0,376.1989
-ethoxysulfuron,sugarcane,273,0.1920486427,0,376.1989
-carbosulfan,cottonseed,275,0.1918126763,0,235.5895
-imazethapyr,rice,276,0.1909265677,0,385.8366
-cyantraniliprole,potato,277,0.1907986206,0,376.3712
-clothianidin,chilli,278,0.1905449207,0,332.6381
-copper sulfate tribasic,rice,279,0.1905362231,0,389.9967
-methoxyfenozide,sugarcane,280,0.1904778438,0,391.3971
-metalaxyl-m,group:citrus,281,0.190395588,0,252.0051
-spinetoram,tomato,282,0.1903040098,0,393.6581
-iprovalicarb,grape,283,0.1901883724,0,252.9056
-cyflufenamid,chilli,284,0.1901459502,0,336.9859
-bupirimate,chilli,285,0.1900679845,0,339.0986
-tetraniliprole,chilli,285,0.1900679845,0,339.0986
-inpyrfluxam,rice,287,0.1900142241,0,396.9042
-copper oxychloride,chilli,288,0.1899796379,0,341.385
-pyriofenone,chilli,289,0.1899309075,0,342.8115
-zineb,cucurbits,290,0.1898907,0,398.9627
-imazapic,rice,291,0.1894270539,0,403.5889
-triticonazole,wheat,292,0.1894096712,0,323.4439
-methyl bromide,group:food grains,293,0.1890175017,0,407.9664
-gibberellic acid,sugarcane,294,0.1889750236,0,409.269
-bixlozone,rice,295,0.1888916703,0,410.9227
-carboxin,potato,296,0.188889108,0,393.1779
-ethephon,banana,297,0.1886658107,0,413.7019
-hexythiazox,brinjal,298,0.1886617831,0,236.8486
-imazosulfuron,rice,299,0.1885975447,0,415.2988
-imazapyr,rice,300,0.1885656585,0,416.5478
-gibberellic acid,onion,301,0.188500766,0,417.951
-gibberellic acid,banana,302,0.1884703896,0,419.1818
-fluroxypyr-meptyl,onion,303,0.1884409034,0,420.3095
-ipconazole,cottonseed,304,0.1873507701,0,276.4787
-broflanilide,cottonseed,305,0.1870793519,0,279.0488
-cyproconazole,cottonseed,305,0.1870793519,0,279.0488
-propamocarb hydrochloride,potato,307,0.1867983073,0,412.6421
-thiophanate-methyl,cottonseed,308,0.1864729824,0,283.1863
-pyraflufen-ethyl,cottonseed,309,0.1863812121,0,284.6743
-fluopyram,mango,310,0.1862829301,0,399.1005
-broflanilide,brinjal,311,0.1860674132,0,246.9301
-spinosad,brinjal,312,0.185932907,0,348.2533
-trifloxystrobin,potato,313,0.1858447231,0,421.3591
-halauxifen-methyl,wheat,314,0.1858152688,0,354.3223
-spirotetramat,cottonseed,315,0.1855267632,0,249.215
-diflufenican,wheat,316,0.1851633332,0,358.7074
-metolachlor,cottonseed,317,0.1851315352,0,290.5981
-aluminium phosphide,group:spices,318,0.184800998,0,361.1768
-fluroxypyr-meptyl,wheat,319,0.1844271077,0,363.627
-sulfur,wheat,320,0.1843267115,0,365.0474
-pencycuron,potato,321,0.1843006594,0,433.9269
-gibberellic acid,potato,322,0.1842800173,0,435.0029
-sulfur,potato,323,0.1841437274,0,436.4424
-fluthiacet-methyl,soybean,324,0.1821515842,0,240.2899
-nitenpyram,cottonseed,325,0.1815551514,0,260.2007
-quinalphos,safflower,326,0.1815256441,0,302.414
-dimethoate,cottonseed,327,0.1814956055,0,293.3703
-propaquizafop,chilli,328,0.1808239639,0,440.5748
-meptyldinocap,chilli,329,0.1805617708,0,443.4937
-copper sulfate tribasic,chilli,330,0.1800245945,0,447.9139
-fluxametamide,brinjal,331,0.1773314764,0,259.1234
-emamectin benzoate,cauliflower,332,0.1772783628,0,269.5153
-oxydemeton-methyl,okra,333,0.1771670853,0,283.5929
-mesotrione,maize,334,0.1771513751,0.0968,320.381
-florasulam,wheat,335,0.1770860427,0,446.5007
-phosmet,cottonseed,336,0.1762174707,0,306.4714
-gibberellic acid,wheat,337,0.1757737099,0,455.7306
-bixlozone,wheat,338,0.175704126,0,457.0291
-imazethapyr,wheat,339,0.1755682595,0,458.5746
-methyl bromide,group:spices,340,0.175463912,0,459.8668
-pyridaben,brinjal,341,0.1730394664,0,274.4018
-difenoconazole,soybean,342,0.1728189108,0,255.4345
-pendimethalin,soybean,343,0.1721993359,0,277.4761
-flocoumafen,soybean,344,0.1721466496,0,289.8923
-broflanilide,soybean,345,0.1718453674,0,273.5325
-ethalfluralin,cottonseed,346,0.1712205711,0,322.7949
-methoxyfenozide,cabbage,347,0.1706678173,0,384.9212
-oxydemeton-methyl,apple,348,0.1705205106,0,291.8437
-pydiflumetofen,cottonseed,349,0.1693230554,0,330.1164
-sedaxane,cottonseed,350,0.166601812,0,319.3636
-cyproconazole,soybean,351,0.166304533,0,311.0153
-fipronil,okra,352,0.1639200164,0,340.5025
-difenoconazole,groundnut,353,0.1634059863,0.0525,324.4028
-clothianidin,groundnut,354,0.1631412598,0.0374,326.4205
-bromadiolone,coconut,355,0.1631060512,0,284.1531
-zineb,cumin,356,0.1630925629,0,437.7972
-fluensulfone,cucumber,357,0.16272531,0,334.1733
-ipconazole,soybean,358,0.1623165008,0,329.6893
-tetraconazole,cottonseed,359,0.1606930329,0,367.2509
-dinotefuran,brinjal,360,0.1604660453,0,363.0674
-fenpyroximate,cottonseed,361,0.1596921975,0,374.5443
-hexaconazole,cottonseed,361,0.1596921975,0,374.5443
-metalaxyl,mustard,363,0.1586599085,0,335.7752
-oxydemeton-methyl,mango,364,0.1585426134,0,326.6041
-spirotetramat,cabbage,365,0.1585390779,0,297.7942
-propaquizafop,cottonseed,366,0.1582473294,0,422.1248
-afidopyropen,cottonseed,367,0.157909419,0,387.9489
-pyridaben,cottonseed,367,0.157909419,0,387.9489
-pyrifluquinazon,cottonseed,369,0.1573176436,0,399.9893
-chlorfenapyr,cottonseed,370,0.1568989716,0,396.8782
-chlorothalonil,apple,371,0.1568344215,0,308.9206
-fenazaquin,cottonseed,372,0.1567152888,0,399.3125
-tolfenpyrad,cottonseed,373,0.1566779348,0,404.4112
-metalaxyl,cottonseed,374,0.156614759,0,401.1568
-paclobutrazol,cottonseed,375,0.1565816999,0,402.5339
-emamectin benzoate,soybean,376,0.1562420415,0,305.6639
-chlorothalonil,group:citrus,377,0.1562302615,0,346.5196
-carboxin,cottonseed,378,0.1559273521,0,409.4904
-fludioxonil,cottonseed,379,0.1541958458,0,419.4591
-gibberellic acid,cottonseed,380,0.154088255,0,420.889
-mefentrifluconazole,cottonseed,381,0.1534784864,0,443.2072
-chlorothalonil,watermelon,382,0.1528921228,0,323.5225
-fluxapyroxad,soybean,383,0.1527706305,0,353.0653
-sulfur,pea,384,0.1523233346,0.01,400.4204
-trifloxystrobin,brinjal,385,0.1522131498,0,419.9632
-flocoumafen,coconut,386,0.1522055338,0,341.5673
-thiophanate-methyl,okra,387,0.1516602283,0,344.4298
-oxydemeton-methyl,groundnut,388,0.1514948869,0,342.5327
-abamectin,apple,389,0.1511086242,0,347.9563
-thiram,groundnut,390,0.1509337082,0,325.6898
-iprovalicarb,cucumber,391,0.1508558921,0,352.3417
-abamectin,okra,392,0.1506622539,0,349.2028
-difenoconazole,turmeric,393,0.1504630425,0,385.0778
-imazethapyr,groundnut,394,0.1502874801,0.001,410.7242
-sulfur,mango,395,0.1502382603,0,411.9287
-quinalphos,okra,396,0.1500119311,0,317.6621
-boscalid,apple,397,0.1495878677,0,357.7943
-imidacloprid,mustard,398,0.1494385733,0,404.9984
-flonicamid,brinjal,399,0.148746917,0,389.1984
-beta-cyfluthrin,cucumber,400,0.1484923591,0,366.9031
-cyanamide,apple,401,0.1482473811,0,363.0711
-pendimethalin,mustard,402,0.1480626239,0,416.9334
-lufenuron,brinjal,403,0.1477593946,0,435.2262
-clethodim,cottonseed,404,0.1474549531,0,477.4645
-bromadiolone,groundnut,405,0.1466379075,0,335.6946
-kresoxim-methyl,apple,406,0.1462837713,0,375.5683
-tebuconazole,brinjal,407,0.146237695,0,405.4554
-fluopyram,apple,408,0.1462206807,0,380.6685
-bromadiolone,chickpea,409,0.1452910826,0,342.9558
-cyclanilide,cottonseed,410,0.1452551192,0,494.8344
-afidopyropen,brinjal,411,0.1449499704,0,415.4718
-glufosinate-ammonium,grape,412,0.1449297829,0,345.4264
-propargite,okra,413,0.1443814658,0,382.0724
-carbosulfan,brinjal,414,0.1442783366,0,421.5573
-broflanilide,okra,415,0.1441448828,0,384.5738
-haloxyfop-p-methyl,black gram,416,0.1441128757,0,351.1337
-hexythiazox,okra,417,0.1440690591,0,386.2108
-spiropidion,cottonseed,418,0.143976453,0,505.5019
-clothianidin,brinjal,419,0.1439306685,0,425.3464
-chlorfenapyr,brinjal,420,0.1438208051,0,427.7943
-profenofos,brinjal,420,0.1438208051,0,427.7943
-tetraniliprole,brinjal,422,0.143735119,0,430.0827
-mepiquat chloride,brinjal,423,0.143630793,0,432.1544
-spinetoram,cauliflower,424,0.1432965514,0,483.6993
-kresoxim-methyl,grape,425,0.1429156077,0,358.7901
-cyproconazole,black gram,426,0.1422391698,0,364.2524
-glyphosate,grape,427,0.1421968768,0,365.5269
-fipronil,soybean,428,0.1421090752,0,367.3079
-copper oxychloride,grape,429,0.1416554622,0,372.0264
-quinalphos,groundnut,430,0.1410572239,0,327.1812
-imidacloprid,pea,431,0.140764652,0,385.4589
-gibberellic acid,brinjal,432,0.1406304709,0,446.7553
-tolfenpyrad,cauliflower,433,0.1395566052,0,510.9462
-zineb,cauliflower,434,0.1388704128,0,516.2386
-haloxyfop-p-methyl,groundnut,435,0.1388124456,0,385.0685
-mefentrifluconazole,soybean,436,0.1385963385,0,396.2334
-methoxyfenozide,cauliflower,437,0.138592133,0,518.4269
-gibberellic acid,cauliflower,438,0.1385616501,0,519.5085
-hexythiazox,grape,439,0.1383199363,0,391.0526
-metribuzin,soybean,440,0.1359930315,0,387.1287
-emamectin benzoate,cabbage,441,0.1349151812,0,346.4816
-imazamox,soybean,442,0.1347866157,0,379.0044
-fipronil,groundnut,443,0.1340099383,0,353.8783
-imazapic,mustard,444,0.1337864993,0,527.4774
-imazapyr,mustard,445,0.1337067143,0,528.7645
-haloxyfop-p-methyl,green gram,446,0.1334911014,0,417.8013
-ethalfluralin,soybean,447,0.1334794971,0,396.8662
-epoxiconazole,groundnut,448,0.1333021001,0,417.6858
-ipconazole,groundnut,449,0.1331414529,0,420.1925
-cyproconazole,groundnut,450,0.1330970951,0,421.668
-pymetrozine,mango,451,0.133076837,0,422.86
-propiconazole,mango,452,0.1330141971,0,424.3944
-kresoxim-methyl,groundnut,453,0.1329765777,0,425.9634
-abamectin,tea,454,0.1323275657,0,427.8713
-carbofuran,tea,454,0.1323275657,0,427.8713
-oxydemeton-methyl,sesame,456,0.1316440142,0,434.6863
-broflanilide,pigeon pea,457,0.1315836986,0,435.6206
-benalaxyl-m,grape,458,0.1313394876,0,438.7235
-chlorothalonil,ginger,459,0.1313197087,0,439.9345
-oxydemeton-methyl,peach,460,0.131029629,0,443.762
-cyproconazole,maize,461,0.131027198,0,444.7903
-chlorothalonil,cumin,462,0.1309562484,0,446.5207
-oxydemeton-methyl,coffee,463,0.1308943101,0,448.3476
-azoxystrobin,groundnut,464,0.1308479573,0,435.385
-metiram,bitter gourd,465,0.1308188484,0,450.3168
-propiconazole,maize,466,0.1307665431,0,451.7029
-ipconazole,maize,467,0.1307637874,0,452.7158
-beta-cyfluthrin,tea,468,0.130757574,0,453.741
-captan,cumin,469,0.1307402773,0,455.3217
-kresoxim-methyl,cumin,469,0.1307402773,0,455.3217
-propiconazole,black gram,471,0.1307400481,0,456.8235
-thiophanate-methyl,garlic,472,0.1307398934,0,457.8241
-thiophanate-methyl,maize,473,0.1307318676,0,458.8885
-iprovalicarb,pomegranate,474,0.130731277,0,459.8904
-beta-cyfluthrin,cashew,475,0.1307300784,0,460.8933
-broflanilide,pomegranate,476,0.1307298401,0,461.894
-kresoxim-methyl,tea,477,0.1307297816,0,462.894
-broflanilide,maize,478,0.1307283823,0,463.8993
-haloxyfop-p-methyl,mint,479,0.1307255346,0,464.9043
-lambda-cyhalothrin,cabbage,480,0.1299435658,0,362.3122
-tolfenpyrad,brinjal,481,0.1298655602,0,530.5956
-metolachlor,soybean,482,0.1295942525,0,426.4145
-pyroxasulfone,soybean,482,0.1295942525,0,426.4145
-emamectin benzoate,chickpea,484,0.1294382166,0,360.3002
-spinetoram,brinjal,485,0.1293865615,0,535.4755
-zineb,brinjal,486,0.1291205327,0,538.4218
-tetraconazole,cucumber,487,0.1287763054,0,392.0263
-sulfur,groundnut,488,0.1285627186,0,447.1522
-quinalphos,apple,489,0.1281851912,0,395.4887
-pydiflumetofen,soybean,490,0.1277448539,0,421.9139
-dimethoate,safflower,491,0.1274930158,0,407.3374
-azoxystrobin,black gram,492,0.1264058005,0,463.7067
-oxathiapiprolin,grape,493,0.1261828624,0,465.6509
-chlorfenapyr,soybean,494,0.1254225406,0,436.0743
-fluopyram,cucumber,495,0.1233816872,0,464.4298
-flumioxazin,soybean,496,0.1231607724,0,454.0217
-tebuconazole,chickpea,497,0.1229077881,0,385.2266
-penflufen,soybean,498,0.122408438,0,462.2486
-acetamiprid,soybean,499,0.12231555,0,464.79
-flonicamid,soybean,499,0.12231555,0,464.79
-metalaxyl,soybean,501,0.1223004328,0,466.4539
-cartap hydrochloride,soybean,502,0.1222794442,0,469.1421
-paclobutrazol,soybean,502,0.1222794442,0,469.1421
-sedaxane,soybean,502,0.1222794442,0,469.1421
-tetraniliprole,soybean,502,0.1222794442,0,469.1429
-mepiquat chloride,soybean,506,0.1222244793,0,472.4355
-sulfur,apple,507,0.119208364,0,449.6913
-trifloxystrobin,soybean,508,0.1192066462,0,476.7759
-fomesafen,green gram,509,0.1191713315,0,408.6938
-lambda-cyhalothrin,group:citrus,510,0.1191279859,0,443.6129
-spirotetramat,group:citrus,510,0.1191279859,0,443.6587
-amisulbrom,grape,512,0.118785758,0,412.9066
-fluopicolide,cucumber,513,0.1187471794,0,401.5805
-clodinafop-propargyl,green gram,514,0.1185631587,0,415.7712
-copper sulfate,grape,515,0.1180798659,0,421.0798
-trifloxystrobin,okra,516,0.1163201001,0,458.2512
-chlorfluazuron,soybean,517,0.1153155201,0,507.0339
-diafenthiuron,soybean,517,0.1153155201,0,507.0339
-bifenthrin,okra,519,0.1150234758,0,429.351
-fludioxonil,group:citrus,520,0.1145837666,0,492.2366
-metaldehyde,group:citrus,521,0.113943884,0,485.4613
-copper oxychloride,group:citrus,522,0.1138338308,0,488.5821
-copper sulfate,group:citrus,522,0.1138338308,0,488.5821
-thiamethoxam,sunflower,524,0.1133253137,0,425.2943
-copper sulfate,apple,525,0.1132677432,0,426.8477
-deltamethrin,cucumber,526,0.1125799956,0,442.1843
-difenoconazole,cucumber,526,0.1125799956,0,442.1843
-cyantraniliprole,group:citrus,528,0.1125148842,0,500.0451
-fenpyroximate,coconut,529,0.1113807611,0,441.7924
-tebuconazole,okra,530,0.1101574153,0,435.5055
-fluxametamide,cabbage,531,0.1087644266,0,472.0968
-pyridaben,apple,532,0.1073132067,0,459.5255
-oxadiargyl,cabbage,533,0.1060001757,0,498.2331
-tetraniliprole,cabbage,534,0.1059131186,0,500.3148
-afidopyropen,cucumber,535,0.1049330079,0,480.9346
-carboxin,soybean,536,0.1045503277,0,570.1384
-cyantraniliprole,capsicum,537,0.1044470943,0,478.8722
-novaluron,soybean,538,0.104268585,0,573.5695
-tebuconazole,cucumber,539,0.1038993946,0,490.5015
-fludioxonil,soybean,540,0.1037768567,0,579.1019
-lufenuron,soybean,540,0.1037768567,0,579.0577
-cyclaniliprole,soybean,542,0.1035680581,0,582.3077
-pyriproxyfen,soybean,543,0.1034549761,0,584.3365
-sulfur,soybean,544,0.1033847467,0,585.631
-emamectin benzoate,pigeon pea,545,0.1026035898,0,428.0104
-spirotetramat,grape,546,0.1020417299,0,432.5818
-metrafenone,cucumber,547,0.1020363899,0,509.4096
-copper hydroxide,cucumber,548,0.1016592055,0,517.148
-copper oxychloride,cucumber,548,0.1016592055,0,517.148
-copper sulfate,cucumber,548,0.1016592055,0,517.148
-valifenalate,cucumber,551,0.101639293,0,519.6334
-flubendiamide,groundnut,552,0.1013556111,0,499.3325
-fluxapyroxad,groundnut,553,0.1009767583,0,502.5328
-bupirimate,apple,554,0.1002853174,0,500.3637
-chlorpyrifos,groundnut,555,0.09981758085,0,462.9302
-fluxapyroxad,cucumber,556,0.09981026195,0,500.1536
-imidacloprid,chickpea,557,0.09916142219,0,469.2696
-novaluron,pigeon pea,558,0.09900653969,0,514.6009
-metrafenone,apple,559,0.09890965487,0,513.3647
-fluxametamide,okra,560,0.09812636316,0,498.5266
-lufenuron,maize,561,0.09792303211,0,524.549
-cyantraniliprole,maize,562,0.09791527842,0,525.5973
-gibberellic acid,grape,563,0.0979044406,0,526.6459
-sulfur,cowpea,564,0.09789995345,0,528.1678
-sulfur,cumin,564,0.09789995345,0,528.1678
-paclobutrazol,apple,566,0.09788700811,0,527.849
-metalaxyl,sunflower,567,0.09779885269,0,531.2346
-metalaxyl-m,sunflower,567,0.09779885269,0,531.2346
-flonicamid,okra,569,0.09730169048,0,505.5527
-mandipropamid,cucumber,570,0.09592083233,0,525.4913
-bifenthrin,groundnut,571,0.09490735114,0,462.6556
-emamectin benzoate,grape,572,0.09436648719,0,488.2463
-clothianidin,okra,573,0.09417231031,0,538.8231
-acephate,okra,574,0.09411552115,0,540.9628
-copper oxychloride,coconut,575,0.09408845143,0,542.5092
-tetraniliprole,okra,576,0.09407218936,0,543.815
-mepiquat chloride,okra,577,0.09402066609,0,546.1228
-bupirimate,watermelon,578,0.09362960998,0,516.7665
-prochloraz,groundnut,579,0.09353340708,0,476.5133
-pendimethalin,groundnut,580,0.09345209045,0,478.8936
-oxathiapiprolin,group:citrus,581,0.09283725223,0,602.1548
-sulfur,group:citrus,582,0.0928342652,0,603.163
-quinalphos,french bean,583,0.0925936333,0,476.9313
-tebuconazole,cumin,584,0.09184688472,0,483.7818
-pyriofenone,grape,585,0.09155613552,0,487.5187
-gibberellic acid,apple,586,0.09143466958,0,538.2656
-imidacloprid,pearl millet,587,0.09127982872,0,491.4005
-pyraclostrobin,mango,588,0.09119236151,0,488.375
-hexaconazole,cumin,589,0.09117473909,0,492.0958
-fomesafen,black gram,590,0.09090488601,0,496.4928
-difenoconazole,black gram,591,0.09070650903,0,500.0136
-imidacloprid,sorghum,592,0.0905963236,0,500.1467
-phosalone,sorghum,593,0.09056891944,0,501.721
-cyantraniliprole,watermelon,594,0.09049992812,0,515.2359
-metalaxyl-m,ginger,595,0.09034105419,0,506.9682
-tebuconazole,coffee,596,0.09028512965,0,509.3908
-copper hydroxide,grape,597,0.0902487955,0,511.4011
-dimethenamid-p,maize,598,0.09024109427,0,512.638
-metalaxyl-m,maize,599,0.09024033302,0,513.6662
-lambda-cyhalothrin,pomegranate,600,0.09023822997,0,514.742
-tebuconazole,pomegranate,601,0.09023716045,0,515.777
-copper sulfate,pomegranate,602,0.09023594006,0,516.8286
-kasugamycin,cabbage,603,0.08531694718,0,593.447
-spinetoram,cabbage,604,0.08484179901,0,597.817
-gibberellic acid,cabbage,605,0.08206392851,0,621.8476
-cyantraniliprole,cucumber,606,0.08087230782,0,599.291
-flubendiamide,cucumber,606,0.08087230782,0,599.291
-flubendiamide,gherkin,606,0.08087230782,0,599.291
-iprobenfos,grape,609,0.07981811336,0,538.3865
-tebuconazole,pea,610,0.07968165413,0,553.0303
-fludioxonil,apple,611,0.07950816465,0,589.4418
-bifenthrin,green gram,612,0.0794047775,0,541.0255
-bupirimate,grape,613,0.07827434334,0,546.793
-fluxapyroxad,mango,614,0.07781235129,0,565.8274
-difenoconazole,mango,615,0.07711811204,0,550.0843
-imidacloprid,black gram,616,0.07665580365,0,556.2215
-quinalphos,black gram,616,0.07665580365,0,556.2215
-benalaxyl,cucumber,618,0.07660122637,0,636.0314
-copper sulfate tribasic,cucumber,618,0.07660122637,0,636.0314
-oxathiapiprolin,cucumber,620,0.07658581518,0,637.6536
-spirotetramat,mango,621,0.07639891038,0,556.6111
-lambda-cyhalothrin,cardamom,622,0.07616802185,0,560.4215
-emamectin benzoate,green gram,623,0.07482110389,0,569.4748
-clodinafop-propargyl,groundnut,624,0.0745210664,0,575.8572
-tetraconazole,mango,625,0.07446833001,0,577.7304
-pyraclostrobin,bitter gourd,626,0.07424478697,0,574.2983
-indoxacarb,groundnut,627,0.07412534967,0,584.4527
-flumioxazin,groundnut,628,0.07389216681,0,590.2693
-pydiflumetofen,groundnut,629,0.07379660695,0,593.9386
-metalaxyl,grape,630,0.07379025491,0,578.4786
-penflufen,groundnut,631,0.07375417119,0,596.3463
-copper oxychloride,mango,632,0.07374313675,0,598.3523
-flonicamid,mango,632,0.07374313675,0,598.3523
-metalaxyl,groundnut,634,0.07373429978,0,600.2754
-paclobutrazol,groundnut,635,0.07373043359,0,601.4448
-metrafenone,mango,636,0.07372164833,0,603.0064
-mepiquat chloride,groundnut,637,0.07372030022,0,604.1278
-metribuzin,pigeon pea,638,0.07371644249,0,573.3129
-permethrin,maize,639,0.07344513129,0,582.2684
-tetraconazole,grape,640,0.07337336089,0,583.898
-dimethoate,pearl millet,641,0.07319198473,0,579.2459
-fluxametamide,pigeon pea,642,0.07314955623,0,580.5897
-pydiflumetofen,grape,643,0.07259562162,0,592.2055
-flumioxazin,chickpea,644,0.07176382068,0,596.488
-etoxazole,apple,645,0.07138587452,0,645.0252
-difenoconazole,cumin,646,0.07134934661,0,606.3165
-bifenazate,grape,647,0.07127788212,0,592.2384
-dimethoate,sorghum,648,0.07118080154,0,605.5604
-pendimethalin,chickpea,649,0.07115021056,0,611.1224
-azoxystrobin,apple,650,0.07110798406,0,649.171
-lime sulfur,apple,651,0.0710429163,0,650.8459
-prochloraz,chickpea,652,0.0709370364,0,619.4568
-chlorfenapyr,chickpea,653,0.07090777792,0,621.7792
-chlorfenapyr,pigeon pea,654,0.07090682911,0,622.809
-penflufen,chickpea,655,0.07089382855,0,624.3816
-forchlorfenuron,pigeon pea,656,0.07088513678,0,625.9128
-sedaxane,chickpea,657,0.07086986604,0,628.0013
-paclobutrazol,pigeon pea,658,0.07086960679,0,629.0206
-metalaxyl-m,pearl millet,659,0.07086723156,0,630.1561
-mepiquat chloride,chickpea,660,0.07085969041,0,631.9444
-imazamox,pigeon pea,661,0.07085519854,0,633.5182
-thiamethoxam,sorghum,662,0.0708102852,0,614.8821
-indoxacarb,black gram,663,0.07067795256,0,616.921
-clothianidin,grape,664,0.070660495,0,618.2568
-ethaboxam,grape,665,0.07059970933,0,620.7805
-picarbutrazox,grape,665,0.07059970933,0,620.7805
-cypermethrin,maize,667,0.07059575895,0,622.3789
-thiamethoxam,grape,668,0.07052609445,0,624.7503
-quinalphos,sesame,669,0.0705079246,0,626.1287
-trifloxystrobin,pea,670,0.07041423106,0,582.5461
-pyraclostrobin,garlic,671,0.07032328678,0,630.6812
-cyflufenamid,grape,672,0.07032122675,0,631.7269
-dimethoate,maize,673,0.07023583888,0,634.3262
-diafenthiuron,okra,674,0.07016451484,0,623.3536
-carbosulfan,cumin,675,0.0700986937,0,638.3272
-metalaxyl-m,sorghum,676,0.07008212846,0,645.2333
-tolpyralate,maize,677,0.07003866015,0,640.8263
-clodinafop-propargyl,black gram,678,0.06999987081,0,642.7655
-tetraconazole,tea,679,0.06998250482,0,644.2257
-iprobenfos,pomegranate,680,0.06995507658,0,646.4308
-quinalphos,pomegranate,680,0.06995507658,0,646.4308
-metalaxyl,black pepper,682,0.06993505117,0,648.5047
-lambda-cyhalothrin,black gram,683,0.06992690216,0,649.7403
-acephate,cardamom,684,0.0698961493,0,651.7114
-valifenalate,grape,685,0.06987897147,0,653.2997
-tebuconazole,kidney bean,686,0.06984521072,0,655.6133
-pyridaben,tea,687,0.06983121428,0,657.7761
-tebufenpyrad,tea,687,0.06983121428,0,657.7761
-hexaconazole,maize,689,0.06982192828,0,659.6888
-imidacloprid,cumin,690,0.06979517535,0,661.9273
-thiamethoxam,green gram,691,0.06979263122,0,663.0403
-metaldehyde,tea,692,0.0697889048,0,664.7502
-phosalone,tea,692,0.0697889048,0,664.7502
-prochloraz,black gram,694,0.06978076325,0,666.6579
-imidacloprid,maize,695,0.06977878162,0,667.7526
-penconazole,green gram,696,0.06977810937,0,668.7878
-pendimethalin,cumin,697,0.06977672772,0,669.8714
-tebuconazole,tea,698,0.06977571314,0,670.9103
-fluopicolide,cardamom,699,0.06977441407,0,671.9605
-cyflufenamid,black gram,700,0.06976540686,0,673.4351
-acephate,maize,701,0.06976165962,0,675.1092
-profenofos,maize,701,0.06976165962,0,675.1092
-acetamiprid,tea,703,0.06976119719,0,677.1321
-copper hydroxide,tea,703,0.06976119719,0,677.1321
-hexaconazole,pomegranate,705,0.0697606237,0,678.6533
-flupyradifurone,tea,706,0.069759867,0,679.6841
-mepiquat chloride,cumin,707,0.06975915803,0,680.7186
-hexaconazole,coffee,708,0.06975630995,0,682.3696
-paraquat,coffee,708,0.06975630995,0,682.3696
-picoxystrobin,maize,710,0.06975613554,0,683.8763
-fluensulfone,pomegranate,711,0.06975562573,0,684.8988
-acetamiprid,maize,712,0.06975535388,0,685.9176
-sedaxane,maize,713,0.06975395161,0,686.9476
-difenoconazole,coffee,714,0.06975349438,0,687.9572
-copper oxychloride,cardamom,715,0.06975332927,0,688.9613
-imidacloprid,cashew,716,0.06975242621,0,689.9838
-dicamba,maize,717,0.06975178236,0,690.9941
-copper oxychloride,pomegranate,718,0.06975140184,0,692.005
-metalaxyl-m,pomegranate,719,0.06975131443,0,693.0074
-paclobutrazol,pomegranate,720,0.0697511921,0,694.0127
-copper oxychloride,coffee,721,0.06975110049,0,695.0152
-phosalone,barley,722,0.06975103757,0,696.0153
-tetraniliprole,maize,723,0.06975094573,0,697.0155
-imazamox,cluster bean,724,0.06975080193,0,698.0156
-copper oxychloride,betel leaf,725,0.06975070325,0,699.5157
-metamitron,sugar beet,725,0.06975070325,0,699.5157
-diclosulam,groundnut,727,0.06622304916,0,581.7924
-fluopyram,okra,728,0.06574180402,0,658.0151
-flubendiamide,okra,729,0.06557522995,0,660.988
-spinetoram,okra,730,0.06549492016,0,662.9847
-gibberellic acid,okra,731,0.06545894723,0,664.3083
-sulfur,okra,732,0.06544968113,0,665.3758
-diafenthiuron,watermelon,733,0.06422965383,0,637.7993
-propaquizafop,groundnut,734,0.06398449531,0,599.7244
-trifloxystrobin,groundnut,735,0.06395570565,0,601.0103
-methoxyfenozide,groundnut,736,0.06392370854,0,602.3377
-mefentrifluconazole,groundnut,737,0.06391614561,0,603.4085
-trifloxystrobin,chickpea,738,0.06206515408,0,603.5002
-zoxamide,grape,739,0.06078064162,0,613.7582
-mandipropamid,watermelon,740,0.06047312892,0,665.4835
-imazethapyr,pigeon pea,741,0.06044882027,0,620.771
-sulfur,sorghum,742,0.05951574236,0,629.2667
-metolachlor,maize,743,0.05942641757,0,628.3816
-aluminium phosphide,group:oil seeds,744,0.05920543864,0,632.7673
-propaquizafop,green gram,745,0.05919950473,0,633.8738
-flubendiamide,maize,746,0.05917840634,0,635.8106
-novaluron,maize,746,0.05917840634,0,635.8106
-aluminium phosphide,group:dry fruits,748,0.05916965571,0,637.4486
-propaquizafop,cluster bean,749,0.05916614141,0,638.4999
-aluminium phosphide,group:nuts,750,0.05915922607,0,639.6238
-chlorantraniliprole,green gram,751,0.05915876693,0,640.6323
-spinetoram,maize,752,0.05915388394,0,641.753
-azoxystrobin,pomegranate,753,0.05914958982,0,642.8883
-imazethapyr,black gram,754,0.05914900227,0,643.9029
-imazethapyr,cluster bean,755,0.05914859532,0,644.9178
-aluminium phosphide,group:processed food,756,0.05914816461,0,646.9415
-sulfur,black gram,756,0.05914816461,0,646.9415
-sulfur,green gram,756,0.05914816461,0,646.9415
-fludioxonil,mango,759,0.05225326477,0,628.5221
-meptyldinocap,pea,760,0.03663909646,0,704.8631
-propaquizafop,chickpea,761,0.03242137281,0,685.0477
-fluxapyroxad,sorghum,762,0.03207508853,0,688.7784
-spinosad,grape,763,0.02825286053,0,702.709
-tolfenpyrad,mango,764,0.02518854978,0,724.3248
-carboxin,groundnut,765,0.02486029877,0,728.4068
-novaluron,groundnut,766,0.02479181846,0,730.15
-meptyldinocap,mango,767,0.024713599,0,732.3769
-spinetoram,mango,768,0.02466018985,0,734.4324
-triflumezopyrim,mango,769,0.02464435142,0,735.8615
-gibberellic acid,groundnut,770,0.02464311207,0,736.907
-ethephon,grape,771,0.01850303117,0,730.7291
-methoxyfenozide,chickpea,772,0.01711295674,0,733.7581
-cyantraniliprole,bitter gourd,773,0.01406165424,0,743.8327
-cyantraniliprole,ridge gourd,773,0.01406165424,0,743.8327
-carboxin,pigeon pea,775,0.01280681569,0,755.9322
-fludioxonil,chickpea,776,0.01258719139,0,759.0446
-cyclaniliprole,chickpea,777,0.01246254722,0,761.8318
-spinetoram,chickpea,778,0.01245614565,0,763.013
-spinetoram,pigeon pea,779,0.01245575661,0,764.0232
-meptyldinocap,grape,780,0.01174887668,0,751.6558
-indaziflam,grape,781,0.007903128532,0,763.8897
-kasugamycin,grape,781,0.007903128532,0,763.8897
-metolachlor,grape,781,0.007903128532,0,763.8897
-indaziflam,tea,784,0.007830796695,0,766.5848
-triasulfuron,tea,784,0.007830796695,0,766.5848
-spinetoram,grape,786,0.007125691357,0,769.9446
-tolfenpyrad,cumin,787,0.00679700718,0,771.6901
-pyroxasulfone,maize,788,0.003536599562,0,780.9933
-fluopyram,kidney bean,789,0.002063442253,0,785.4777
-fluxapyroxad,cumin,790,0.002061622655,0,786.4821
-azoxystrobin,turmeric,791,0.00204092792,0,787.5297
-flubendiamide,cardamom,792,0.001509521441,0,789.6012
-mandipropamid,bitter gourd,793,0.001448048409,0,790.7182
-novaluron,black gram,794,0.0009496158873,0,792.5931
-chlorantraniliprole,grape,795,0.0006028552176,0,794.2599
-lufenuron,tea,796,0.0005972449093,0,795.2777
-kasugamycin,pomegranate,797,0.0005382587164,0,796.3874
-fluxapyroxad,coffee,798,0.0003446453222,0,797.6912
-trifloxystrobin,tea,799,0.0002988284454,0,798.7394
-fluxapyroxad,maize,800,0.0002672591735,0,799.7739
-saflufenacil,tea,801,0.0002390957501,0,800.7972
-spinetoram,black gram,802,0.0001902567646,0,801.8495
-pyridalyl,maize,803,0.0001782094411,0,802.8704
-copper sulfate tribasic,grape,804,0.000172415744,0,803.8756
-propaquizafop,sesame,805,0.0001483324548,0,804.901
-tolfenpyrad,pomegranate,806,0.000134690212,0,805.9156
-cyclaniliprole,maize,807,0.0001336708334,0,807.417
-mefentrifluconazole,maize,807,0.0001336708334,0,807.417
-pyriproxyfen,green gram,809,0.0001305940041,0,808.9187
-saflufenacil,maize,810,0.0001069432693,0,809.9414
-methoxyfenozide,black gram,811,9.514928486e-05,0,810.9476
-fluopyram,pomegranate,812,8.082418357e-05,0,811.9603
-fludioxonil,maize,813,6.684573454e-05,0,812.9679
-gibberellic acid,tea,814,5.199980684e-05,0,813.9796
-azoxystrobin,coffee,815,4.598442631e-05,0,814.9835
-methyl bromide,group:oil seeds,816,4.56441466e-05,0,815.9835
-fluxapyroxad,pomegranate,817,4.041586399e-05,0,816.9846
-gibberellic acid,maize,818,2.325303158e-05,0,817.992
-imazethapyr,green gram,819,2.177113934e-05,0,818.9927
-methyl bromide,group:dry fruits,820,1.839801183e-05,0,819.9956
-trifloxystrobin,coffee,821,1.724530462e-05,0,820.9963
-chlorantraniliprole,pomegranate,822,1.61672511e-05,0,821.9971
-carboxin,barley,823,1.382407128e-05,0,822.9974
-methyl bromide,group:nuts,824,9.699830399e-06,0,823.9982
-gibberellic acid,cherry,825,3.514722519e-06,0,825.4994
-gibberellic acid,grapefruit,825,3.514722519e-06,0,825.4994
-oxathiapiprolin,black pepper,827,2.471769982e-07,0,827
-lime sulfur,bean,828,0,0,832.5
-lime sulfur,cherry,828,0,0,832.5
-lime sulfur,grape,828,0,0,832.5
-lime sulfur,peach,828,0,0,832.5
-lime sulfur,pear,828,0,0,832.5
-lime sulfur,plum,828,0,0,832.5
-sulfur,bean,828,0,0,832.5
-sulfur,cluster bean,828,0,0,832.5
-sulfur,coriander,828,0,0,832.5
-sulfur,poppy,828,0,0,832.5
+trifloxystrobin,rice,1,0.8437778206,0.9037,22.2972
+flutriafol,rice,2,0.7706147117,0.8012,18.237
+ziram,tomato,3,0.7560745039,0.7698,31.4124
+haloxyfop-p-methyl,cottonseed,4,0.7413042664,0.7646,39.3209
+ziram,apple,5,0.7118474498,0.6577,93.475
+ethiprole,rice,6,0.6926074778,0.7807,22.2971
+chlorothalonil,chilli,7,0.667244307,0.9059,9.7279
+haloxyfop-p-methyl,onion,8,0.6344678015,0.7874,28.0183
+chlorothalonil,tomato,9,0.6165685306,0.9681,9.2843
+fluopyram,rice,10,0.6038639723,0.687,55.4624
+fluopyram,chilli,11,0.6014565832,0.6759,61.0407
+ziram,grape,12,0.592782076,0.5574,138.7537
+chlorpyrifos,sugarcane,13,0.5838262913,0.6903,47.6055
+emamectin benzoate,rice,14,0.5698756163,0.9295,16.0548
+mefentrifluconazole,rice,15,0.5566784241,0.6496,61.851
+tembotrione,sugarcane,16,0.5381687493,0.654,52.6612
+propargite,tomato,17,0.5342183723,0.734,36.5864
+mancozeb,tomato,18,0.5290409652,0.762,11.9394
+quinalphos,wheat,19,0.5066098438,0.5743,67.2818
+boscalid,onion,20,0.4967029804,0.5485,58.3711
+chlorothalonil,cauliflower,21,0.4531504409,0.1293,52.3964
+fluxapyroxad,banana,22,0.4462471215,0.075,104.3892
+phosmet,apple,23,0.4450102133,0.2039,149.9587
+profenofos,chilli,24,0.4421592927,0.1008,35.8423
+quinclorac,rice,25,0.4403116312,0.0203,106.7398
+ethylene dichloride,group:food grains,26,0.4402002496,0.1463,47.8033
+zineb,tomato,27,0.4341021929,0.0036,109.4141
+chlorothalonil,onion,28,0.4296719376,0.1153,51.201
+carbon tetrachloride,group:food grains,29,0.4289998018,0.0061,70.9319
+propineb,cottonseed,30,0.428984646,0.0691,78.5178
+flumioxazin,wheat,31,0.4257933253,0,83.723
+cypermethrin,chilli,32,0.4176127217,0,82.7676
+tolfenpyrad,chilli,33,0.4146251911,0.1633,68.7219
+novaluron,rice,34,0.4102237642,0.0055,88.2862
+aluminium phosphide,group:food grains,35,0.4089649099,0.0468,74.3419
+boscalid,chilli,36,0.3989914688,0.0243,45.4307
+cypermethrin,sugarcane,37,0.3971547773,0.0004,79.4626
+boscalid,tomato,38,0.3888744029,0.0019,57.2469
+topramezone,sugarcane,39,0.3887591015,0,125.924
+emamectin benzoate,chilli,40,0.3876046511,0.3441,45.654
+tebufenpyrad,tomato,41,0.3858423451,0.0002,83.711
+oxydemeton-methyl,potato,42,0.3854693008,0.0662,64.2883
+imidacloprid,tea,43,0.3834499988,0,169.9429
+bromadiolone,rice,44,0.3779522319,0.1344,43.0257
+fluxapyroxad,wheat,45,0.374846846,0,146.7407
+iprobenfos,potato,46,0.3722461814,0,93.7902
+bromadiolone,sugarcane,47,0.3689158288,0.1171,46.9593
+fluensulfone,tomato,48,0.3678686563,0,90.8133
+flocoumafen,rice,49,0.3668443659,0.05245,67.8376
+nitrobenzene,rice,49,0.3668443659,0.05245,67.8376
+nitenpyram,rice,51,0.36405799,0.0002,65.153
+sulfentrazone,rice,52,0.355478096,0,108.0244
+azoxystrobin,cauliflower,53,0.3551460062,0,186.1716
+cyproconazole,rice,54,0.3550280918,0.1666,43.2804
+abamectin,tomato,55,0.3521870584,0.0974,53.0097
+thiram,cottonseed,56,0.347060821,0,102.3705
+sulfentrazone,sugarcane,57,0.34606994,0,112.1238
+iprovalicarb,tomato,58,0.3447184491,0.0822,56.3675
+azoxystrobin,banana,59,0.3442927541,0,114.8132
+chlorimuron-ethyl,sugarcane,60,0.335415713,0,151.9725
+diclosulam,sugarcane,60,0.335415713,0,151.9725
+pyroxasulfone,sugarcane,60,0.335415713,0,151.9725
+trifloxysulfuron-sodium,sugarcane,60,0.335415713,0,151.9725
+oxydemeton-methyl,onion,64,0.3298851311,0.0264,81.9196
+mepiquat chloride,wheat,65,0.3296876348,0,120.5643
+aluminium phosphide,rice,66,0.3266949195,0,123.8171
+bifenthrin,chilli,67,0.3208598505,0,70.9268
+fluopyram,tomato,68,0.3182792704,0,162.6792
+iprobenfos,onion,69,0.3141274498,0,113.8568
+emamectin benzoate,tomato,70,0.3129155415,0,86.0044
+bromadiolone,wheat,71,0.3128273078,0.0359,72.0028
+pyroxasulfone,wheat,72,0.3082989819,0.0285,112.5804
+oxydemeton-methyl,tomato,73,0.3030905713,0.0113,95.2298
+dazomet,tomato,74,0.302900568,0,120.4636
+oxydemeton-methyl,mustard,75,0.3006977973,0.0033,135.1863
+bifenthrin,tomato,76,0.2973595201,0.0084,80.9283
+quinalphos,tomato,77,0.2954974817,0,96.3173
+fluxapyroxad,onion,78,0.2947747525,0,177.6282
+spiropidion,tomato,79,0.2944025581,0,179.0672
+zineb,onion,80,0.2934309365,0,180.6572
+oxydemeton-methyl,banana,81,0.2908392284,0.0084,102.1808
+difenoconazole,cottonseed,82,0.2885180141,0,132.7828
+iprobenfos,tomato,83,0.2857854915,0,132.8684
+dicamba,wheat,84,0.2852078959,0,146.3565
+fluxapyroxad,chilli,85,0.2847119257,0,134.2532
+mefentrifluconazole,chilli,86,0.2844629103,0,197.2831
+azoxystrobin,watermelon,87,0.2832847544,0,289.2024
+iprobenfos,chilli,88,0.2819487261,0,144.0921
+chlorpyrifos,mustard,89,0.2814389643,0,183.3735
+quinalphos,mustard,89,0.2814389643,0,183.3735
+fluxapyroxad,tomato,91,0.2776055819,0,155.3621
+thiophanate-methyl,tomato,92,0.2732477095,0.1687,74.7763
+quinalphos,banana,93,0.2727660886,0,141.5786
+trifloxystrobin,cumin,94,0.2714669516,0,281.2745
+emamectin benzoate,brinjal,95,0.2693160427,0.1772,126.1239
+fipronil,tomato,96,0.2691768158,0.0029,96.1035
+cyproconazole,wheat,97,0.2644671363,0.0002,126.7123
+chlorothalonil,cucumber,98,0.2609815225,0,193.6878
+novaluron,brinjal,99,0.2590465013,0,220.729
+fludioxonil,potato,100,0.2580003315,0,215.6363
+kresoxim-methyl,rice,101,0.2563912319,0.2309,94.8803
+clethodim,soybean,102,0.2557973087,0,239.9953
+mancozeb,cottonseed,103,0.2512870435,0,162.4563
+difenoconazole,onion,104,0.2501217553,0.0015,112.3408
+abamectin,brinjal,105,0.2497207743,0,174.1805
+imidacloprid,potato,106,0.249707654,0,126.9492
+thiram,soybean,107,0.2490840944,0,228.7428
+lufenuron,tomato,108,0.2488438136,0,179.611
+spirotetramat,tomato,109,0.2487430198,0,159.3397
+thiophanate-methyl,rice,110,0.2486892838,0.1309,101.4655
+broflanilide,cabbage,111,0.2458974442,0,202.4194
+metiram,mango,112,0.2457517568,0,228.7548
+pydiflumetofen,wheat,113,0.2438298479,0,178.5408
+sulfur,chilli,114,0.2435995466,0.1816,204.0183
+fenpyroximate,brinjal,115,0.2424967421,0,218.7646
+triflumezopyrim,rice,116,0.2410554303,0.1631,192.4769
+kresoxim-methyl,tomato,117,0.2407106188,0.0582,110.0631
+tolfenpyrad,onion,118,0.239872456,0,230.3223
+fluopicolide,onion,119,0.239309355,0,169.7715
+imidacloprid,wheat,120,0.2392127186,0.1561,138.1934
+tetraniliprole,rice,121,0.2386865068,0.1598,139.7184
+prochloraz,rice,122,0.2382209065,0.0563,126.2537
+fluxametamide,chilli,123,0.2369742765,0.0302,126.7306
+fluopicolide,tomato,124,0.2361087959,0,140.675
+phosmet,rice,125,0.2359938211,0,173.9798
+mancozeb,soybean,126,0.2355921853,0.0537,148.5726
+methoxyfenozide,chilli,127,0.2337409948,0,248.6777
+nitrobenzene,tomato,128,0.2331800924,0.0009,150.8554
+benzpyrimoxan,rice,129,0.2325675468,0.1217,201.5209
+mefentrifluconazole,tomato,130,0.2323465873,0,241.4598
+fluxapyroxad,cottonseed,131,0.2317788992,0,234.0716
+thiophanate-methyl,chilli,132,0.2308795072,0.0403,137.9369
+florpyrauxifen-benzyl,rice,133,0.2308155677,0.1077,209.3352
+ethaboxam,potato,134,0.229772401,0,187.7135
+ethalfluralin,potato,134,0.229772401,0,187.7135
+picarbutrazox,potato,134,0.229772401,0,187.7135
+isopyrazam,rice,137,0.2296985732,0.0165,137.199
+kasugamycin,potato,138,0.2294231941,0,207.5517
+thifluzamide,potato,138,0.2294231941,0,207.5517
+mesotrione,sugarcane,140,0.2285760631,0.0446,153.9114
+bifenthrin,soybean,141,0.2280444551,0,184.6246
+broflanilide,tomato,142,0.2276823022,0.0133,144.8866
+tolfenpyrad,rice,143,0.2267281579,0,250.9854
+iprovalicarb,potato,144,0.226268721,0.0098,149.3066
+azoxystrobin,cottonseed,145,0.2260984552,0,241.6248
+difenoconazole,banana,146,0.2251124623,0,154.6901
+spinetoram,rice,147,0.22484525,0.0239,209.2237
+carboxin,wheat,148,0.2247036893,0,205.5643
+thiophanate-methyl,potato,149,0.2239804892,0.0086,159.0524
+azoxystrobin,sugarcane,150,0.2234792573,0,257.9408
+azoxystrobin,okra,151,0.2234286672,0,337.0887
+picoxystrobin,cottonseed,152,0.2228515172,0,227.2649
+beta-cyfluthrin,chilli,153,0.2228452631,0,181.9694
+penflufen,rice,154,0.2215522492,0.0004,158.6502
+propiconazole,banana,155,0.2214054483,0,186.0996
+broflanilide,chilli,156,0.2212117208,0.0056,167.2741
+epoxiconazole,banana,157,0.2211259261,0,188.3854
+hexaconazole,tomato,158,0.2208528665,0.0002,161.7456
+hexaconazole,wheat,159,0.2204288745,0,166.7627
+diafenthiuron,potato,160,0.2202595788,0,269.3208
+fluxametamide,tomato,161,0.2201610122,0,163.7496
+cyproconazole,banana,162,0.2199913089,0,194.8307
+propiconazole,onion,163,0.2195898369,0,198.0427
+copper hydroxide,rice,164,0.2195211013,0.0002,166.7709
+propiconazole,cottonseed,165,0.219135641,0.051,165.8389
+clomazone,sugarcane,166,0.2182269989,0.0002,172.5665
+fluopyram,onion,167,0.217967518,0,226.7009
+bifenthrin,brinjal,168,0.2178784127,0,203.8158
+flonicamid,tomato,169,0.2177686501,0,171.2716
+copper oxychloride,tomato,170,0.217314155,0,178.0681
+zineb,cottonseed,171,0.2170010099,0,294.8038
+difenoconazole,sugarcane,172,0.2167199839,0,203.564
+fluopicolide,potato,173,0.2149672536,0,184.2312
+clodinafop-propargyl,onion,174,0.2147569615,0,180.7443
+copper oxychloride,potato,175,0.2140427108,0,189.6941
+cyproconazole,chilli,176,0.2134622392,0,223.0327
+metalaxyl,tomato,177,0.2131282526,0,186.6966
+triflumizole,chilli,178,0.2130325289,0,226.1932
+chlorothalonil,grape,179,0.2121373743,0.0146,210.9775
+beta-cyfluthrin,wheat,180,0.2116241566,0,227.8948
+deltamethrin,onion,181,0.2115996799,0,216.1892
+picarbutrazox,tomato,182,0.2115377728,0,217.624
+acetamiprid,tomato,183,0.2111762456,0,194.028
+azoxystrobin,soybean,184,0.2109779363,0.069,243.77
+diafenthiuron,tomato,185,0.2107811029,0,246.3083
+thifluzamide,tomato,185,0.2107811029,0,246.3083
+acephate,chilli,187,0.2105002727,0,201.625
+flonicamid,chilli,188,0.2103693124,0,190.4303
+clodinafop-propargyl,potato,189,0.2093091978,0,226.0735
+gibberellic acid,rice,190,0.2090907352,0,256.2549
+pydiflumetofen,tomato,191,0.2075057141,0,231.402
+sedaxane,wheat,192,0.2072587417,0,211.1883
+metaldehyde,rice,193,0.2067497291,0,235.2872
+metaldehyde,group:vegetables,194,0.2067241107,0,236.4229
+mepiquat chloride,rice,195,0.2063011789,0,217.5747
+tetraniliprole,tomato,196,0.2061147443,0,219.6875
+flumioxazin,sugarcane,197,0.2059877891,0,240.1531
+beflubutamid,rice,198,0.205891723,0,265.5621
+oxathiapiprolin,potato,199,0.2046697628,0,274.4327
+pyraclostrobin,groundnut,200,0.2044310825,0.152,278.7044
+thiophanate-methyl,soybean,201,0.2042540504,0.0365,195.1523
+metrafenone,chilli,202,0.2039703466,0,246.3326
+clodinafop-propargyl,tomato,203,0.2037906397,0,249.0268
+carbendazim,soybean,204,0.2035058792,0.0158,189.8008
+profenofos,rice,205,0.2033326534,0,252.0852
+tebuconazole,potato,206,0.2031638697,0,229.7223
+acephate,sugarcane,207,0.2028703609,0,255.6787
+profenofos,sugarcane,207,0.2028703609,0,255.6787
+metalaxyl,potato,209,0.2028457175,0,232.4707
+amisulbrom,potato,210,0.2022906263,0,237.4014
+propamocarb hydrochloride,onion,211,0.2020685826,0,312.7286
+flazasulfuron,sugarcane,212,0.2020245499,0,314.0462
+chlorfluazuron,tomato,213,0.2020064466,0,315.2899
+valifenalate,tomato,214,0.2011031441,0,266.0007
+cyantraniliprole,rice,215,0.2002452355,0,292.9114
+copper oxychloride,rice,216,0.199874348,0,274.5343
+copper sulfate,rice,216,0.199874348,0,274.5343
+pyridaben,chilli,218,0.1997791427,0,241.6165
+pydiflumetofen,chilli,219,0.1997478014,0,267.4702
+paclobutrazol,rice,220,0.1991735656,0,281.1299
+sedaxane,rice,220,0.1991735656,0,281.1299
+prochloraz,chilli,222,0.1988881892,0,248.079
+ipflufenoquin,rice,223,0.1988858855,0,301.5346
+metalaxyl-m,onion,224,0.1984520322,0,287.5818
+pendimethalin,tomato,225,0.1984490189,0,288.6006
+metiram,soybean,226,0.1984236871,0,238.4986
+profenofos,onion,227,0.1983618553,0,290.2405
+copper hydroxide,chilli,228,0.1982862116,0,253.2058
+copper sulfate,chilli,228,0.1982862116,0,253.2058
+methoxyfenozide,rice,230,0.198173659,0,307.3495
+fludioxonil,wheat,231,0.1981438674,0,291.9179
+tricyclazole,tomato,232,0.1979717169,0,294.787
+propamocarb hydrochloride,tomato,233,0.1979710427,0,333.3931
+picoxystrobin,onion,234,0.1978920212,0,296.576
+copper hydroxide,tomato,235,0.1978829832,0,298.1774
+copper sulfate,tomato,235,0.1978829832,0,298.1774
+copper oxychloride,banana,237,0.1978510477,0,299.9782
+picoxystrobin,tomato,238,0.1978339931,0,301.163
+mepiquat chloride,onion,239,0.1977320822,0,303.3154
+tetraniliprole,sugarcane,240,0.1977302075,0,304.339
+lufenuron,rice,241,0.1972175206,0,338.4835
+trifloxystrobin,onion,242,0.197168397,0,314.832
+oxathiapiprolin,tomato,243,0.1967965876,0,318.1807
+gibberellic acid,tomato,244,0.1967088403,0,319.7537
+sulfur,rice,245,0.1966418359,0,321.7682
+sulfur,tomato,245,0.1966418359,0,321.7682
+flubendiamide,sugarcane,247,0.1964593052,0,343.2932
+phenthoate,chilli,248,0.1958833921,0,289.4951
+aclonifen,wheat,249,0.1954291768,0,258.9065
+quinalphos,brinjal,250,0.1950362147,0,271.6053
+penflufen,potato,251,0.1945268664,0,311.8111
+fluensulfone,okra,252,0.1945227145,0,303.0144
+flonicamid,potato,253,0.1944003392,0,313.8687
+sedaxane,potato,254,0.1943501071,0,315.2713
+clethodim,onion,255,0.1943071559,0,355.3815
+propaquizafop,tomato,256,0.1942812421,0,356.5626
+copper hydroxide,potato,257,0.1941513638,0,318.213
+copper sulfate,potato,257,0.1941513638,0,318.213
+picoxystrobin,potato,259,0.1940424756,0,320.5261
+pendimethalin,potato,260,0.1940046243,0,321.862
+chlorfluazuron,chilli,261,0.1939042482,0,348.0784
+kasugamycin,chilli,261,0.1939042482,0,348.0784
+valifenalate,potato,263,0.193835973,0,324.4189
+sulfur,grape,264,0.1929611866,0.126,364.1312
+dinotefuran,chilli,265,0.192941268,0,321.8783
+phosmet,chilli,266,0.1924759702,0,314.2858
+emamectin benzoate,maize,267,0.1923532094,0.1259,297.1661
+oxyfluorfen,cottonseed,268,0.1923275274,0,254.7725
+cyclaniliprole,rice,269,0.1922773871,0,370.933
+fluindapyr,rice,269,0.1922773871,0,370.933
+thiophanate-methyl,groundnut,271,0.1920734484,0.0979,245.0362
+cyclaniliprole,sugarcane,272,0.1919574325,0,375.0706
+ethoxysulfuron,sugarcane,272,0.1919574325,0,375.0706
+carbosulfan,cottonseed,274,0.1916847633,0,234.7992
+imazethapyr,rice,275,0.1908348682,0,384.7187
+cyantraniliprole,potato,276,0.190710743,0,375.2013
+copper sulfate tribasic,rice,277,0.1904443752,0,388.863
+clothianidin,chilli,278,0.1904240574,0,331.7943
+methoxyfenozide,sugarcane,279,0.1903859748,0,390.2664
+metalaxyl-m,group:citrus,280,0.1903106222,0,251.1586
+spinetoram,tomato,281,0.1902120797,0,392.5314
+cyflufenamid,chilli,282,0.1900250729,0,336.134
+iprovalicarb,grape,283,0.1900066416,0,252.2127
+bupirimate,chilli,284,0.1899471077,0,338.254
+tetraniliprole,chilli,284,0.1899471077,0,338.254
+inpyrfluxam,rice,286,0.1899221986,0,395.7961
+copper oxychloride,chilli,287,0.1898587633,0,340.5365
+pyriofenone,chilli,288,0.1898100347,0,341.966
+zineb,cucurbits,289,0.1897986364,0,397.849
+imazapic,rice,290,0.1893348617,0,402.4667
+triticonazole,wheat,291,0.1892903592,0,322.5784
+methyl bromide,group:food grains,292,0.1889252175,0,406.8696
+gibberellic acid,sugarcane,293,0.1888827311,0,408.1625
+carboxin,potato,294,0.1888001153,0,392.0313
+bixlozone,rice,295,0.1887993623,0,409.8036
+ethephon,banana,296,0.1885734659,0,412.5922
+imazosulfuron,rice,297,0.1885051904,0,414.2029
+imazapyr,rice,298,0.1884732999,0,415.4495
+hexythiazox,brinjal,299,0.1884412611,0,236.2481
+gibberellic acid,onion,300,0.1884083994,0,416.845
+gibberellic acid,banana,301,0.1883780195,0,418.0792
+fluroxypyr-meptyl,onion,302,0.18834853,0,419.2039
+ipconazole,cottonseed,303,0.1871586824,0,275.78
+broflanilide,cottonseed,304,0.1868872983,0,278.3458
+cyproconazole,cottonseed,304,0.1868872983,0,278.3458
+propamocarb hydrochloride,potato,306,0.1867083009,0,411.524
+fluopyram,mango,307,0.1863389944,0,397.8261
+thiophanate-methyl,cottonseed,308,0.1862810798,0,282.4868
+pyraflufen-ethyl,cottonseed,309,0.1861893425,0,283.9687
+spinosad,brinjal,310,0.1859113652,0,347.018
+broflanilide,brinjal,311,0.1858473111,0,246.3333
+trifloxystrobin,potato,312,0.1857543581,0,420.2304
+halauxifen-methyl,wheat,313,0.1857001524,0,353.4495
+spirotetramat,cottonseed,314,0.1853934187,0,248.4466
+diflufenican,wheat,315,0.1850481661,0,357.8588
+metolachlor,cottonseed,316,0.1849896357,0,289.7581
+aluminium phosphide,group:spices,317,0.1846858317,0,360.312
+fluroxypyr-meptyl,wheat,318,0.1843119679,0,362.768
+sulfur,wheat,319,0.1842115838,0,364.2014
+pencycuron,potato,320,0.1842099249,0,432.8305
+gibberellic acid,potato,321,0.1841892803,0,433.9025
+sulfur,potato,322,0.1840529751,0,435.3362
+fluthiacet-methyl,soybean,323,0.181928255,0,239.6491
+quinalphos,safflower,324,0.1814805057,0,301.4109
+nitenpyram,cottonseed,325,0.1814185372,0,259.4318
+dimethoate,cottonseed,326,0.1813997533,0,292.4099
+propaquizafop,chilli,327,0.1807350671,0,439.4639
+meptyldinocap,chilli,328,0.180472811,0,442.3957
+copper sulfate tribasic,chilli,329,0.1799355385,0,446.8232
+fluxametamide,brinjal,330,0.1771488121,0,258.4839
+emamectin benzoate,cauliflower,331,0.17714205,0,268.7426
+florasulam,wheat,332,0.1769990635,0,445.3954
+oxydemeton-methyl,okra,333,0.1769922503,0,282.8096
+mesotrione,maize,334,0.1768635575,0.0966,319.8711
+phosmet,cottonseed,335,0.1761166778,0,305.5208
+gibberellic acid,wheat,336,0.1756863935,0,454.6299
+bixlozone,wheat,337,0.1756167992,0,455.9282
+imazethapyr,wheat,338,0.1754809152,0,457.4634
+methyl bromide,group:spices,339,0.1753765568,0,458.7628
+pyridaben,brinjal,340,0.1729073992,0,273.6003
+difenoconazole,soybean,341,0.172643817,0,254.7424
+pendimethalin,soybean,342,0.1719748256,0,276.8919
+flocoumafen,soybean,343,0.1719490461,0,289.1319
+broflanilide,soybean,344,0.1716173017,0,272.9277
+ethalfluralin,cottonseed,345,0.1711152258,0,321.8463
+methoxyfenozide,cabbage,346,0.1706856235,0,383.6918
+oxydemeton-methyl,apple,347,0.1703335854,0,291.0571
+pydiflumetofen,cottonseed,348,0.1692160426,0,329.1875
+sedaxane,cottonseed,349,0.166457682,0,318.6523
+cyproconazole,soybean,350,0.1661016324,0,310.2772
+fipronil,okra,351,0.1638806762,0,339.4901
+zineb,cumin,352,0.1631437079,0,436.5469
+difenoconazole,groundnut,353,0.1631388962,0.0523,323.8564
+clothianidin,groundnut,354,0.1628744316,0.0372,325.8667
+bromadiolone,coconut,355,0.1628707643,0,283.5189
+fluensulfone,cucumber,356,0.1626768925,0,333.1672
+ipconazole,soybean,357,0.1621122934,0,328.981
+tetraconazole,cottonseed,358,0.1605794843,0,366.3434
+dinotefuran,brinjal,359,0.1603167304,0,362.2582
+fenpyroximate,cottonseed,360,0.1595781201,0,373.6502
+hexaconazole,cottonseed,360,0.1595781201,0,373.6502
+metalaxyl,mustard,362,0.1585160431,0,335.0427
+spirotetramat,cabbage,363,0.1584311695,0,296.9528
+oxydemeton-methyl,mango,364,0.1583525412,0,325.8198
+propaquizafop,cottonseed,365,0.1581837096,0,420.9428
+afidopyropen,cottonseed,366,0.1577946763,0,387.0559
+pyridaben,cottonseed,366,0.1577946763,0,387.0559
+pyrifluquinazon,cottonseed,368,0.1572120418,0,399.0484
+chlorfenapyr,cottonseed,369,0.1567841051,0,396.001
+fenazaquin,cottonseed,370,0.1566004304,0,398.4334
+chlorothalonil,apple,371,0.1565967435,0,308.3152
+tolfenpyrad,cottonseed,372,0.156572079,0,403.4741
+metalaxyl,cottonseed,373,0.1564999103,0,400.2824
+paclobutrazol,cottonseed,374,0.1564668551,0,401.6611
+emamectin benzoate,soybean,375,0.1560537879,0,305.023
+chlorothalonil,group:citrus,376,0.1560227329,0,345.8152
+carboxin,cottonseed,377,0.1558212588,0,408.5532
+fludioxonil,cottonseed,378,0.1540895922,0,418.5422
+gibberellic acid,cottonseed,379,0.1539820188,0,419.9711
+mefentrifluconazole,cottonseed,380,0.1534109157,0,442.0257
+chlorothalonil,watermelon,381,0.1526514835,0,322.936
+fluxapyroxad,soybean,382,0.1526285683,0,352.2085
+trifloxystrobin,brinjal,383,0.152164075,0,418.7518
+sulfur,pea,384,0.1520835016,0.01,399.7557
+flocoumafen,coconut,385,0.1519948889,0,340.8416
+thiophanate-methyl,okra,386,0.15144893,0,343.703
+oxydemeton-methyl,groundnut,387,0.1512932668,0,341.76
+abamectin,apple,388,0.1508959538,0,347.2202
+thiram,groundnut,389,0.1506972996,0,325.0924
+iprovalicarb,cucumber,390,0.1506430872,0,351.6231
+abamectin,okra,391,0.1504498094,0,348.4791
+difenoconazole,turmeric,392,0.1504369769,0,384.0297
+imazethapyr,groundnut,393,0.1500467935,0.001,410.0729
+sulfur,mango,394,0.1499976248,0,411.2805
+quinalphos,okra,395,0.1499063975,0,316.8163
+boscalid,apple,396,0.1495314777,0,356.7811
+imidacloprid,mustard,397,0.1493250751,0,404.1119
+flonicamid,brinjal,398,0.1486359303,0,388.2812
+beta-cyfluthrin,cucumber,399,0.1482795703,0,366.21
+cyanamide,apple,400,0.1480327383,0,362.3593
+pendimethalin,mustard,401,0.147948981,0,416.0446
+lufenuron,brinjal,402,0.1477064652,0,434.0407
+clethodim,cottonseed,403,0.1473829145,0,476.316
+bromadiolone,groundnut,404,0.1463912718,0,335.0922
+fluopyram,apple,405,0.1461791234,0,379.605
+tebuconazole,brinjal,406,0.1461251702,0,404.547
+kresoxim-methyl,apple,407,0.1460691752,0,374.8593
+cyclanilide,cottonseed,408,0.1451818339,0,493.7196
+bromadiolone,chickpea,409,0.1450441477,0,342.3563
+afidopyropen,brinjal,410,0.1448369484,0,414.5794
+glufosinate-ammonium,grape,411,0.1446836152,0,344.8207
+carbosulfan,brinjal,412,0.144165198,0,420.6686
+propargite,okra,413,0.1441650362,0,381.3743
+broflanilide,okra,414,0.1439285698,0,383.8764
+spiropidion,cottonseed,415,0.1439026881,0,504.3954
+haloxyfop-p-methyl,black gram,416,0.1438663717,0,350.5361
+hexythiazox,okra,417,0.1438527942,0,385.522
+clothianidin,brinjal,418,0.1438175283,0,424.4693
+chlorfenapyr,brinjal,419,0.1437076751,0,426.912
+profenofos,brinjal,419,0.1437076751,0,426.912
+tetraniliprole,brinjal,421,0.1436220012,0,429.1983
+mepiquat chloride,brinjal,422,0.1435176954,0,431.2746
+spinetoram,cauliflower,423,0.1432271503,0,482.557
+kresoxim-methyl,grape,424,0.1426690998,0,358.1972
+fipronil,soybean,425,0.1420154883,0,366.3339
+cyproconazole,black gram,426,0.1419930839,0,363.6624
+glyphosate,grape,427,0.1419508329,0,364.9399
+copper oxychloride,grape,428,0.1414170533,0,371.4771
+quinalphos,groundnut,429,0.1408771714,0,326.4816
+imidacloprid,pea,430,0.1407209312,0,384.4357
+gibberellic acid,brinjal,431,0.1405279536,0,445.8337
+tolfenpyrad,cauliflower,432,0.1394850993,0,509.8486
+zineb,cauliflower,433,0.1387987191,0,515.154
+haloxyfop-p-methyl,groundnut,434,0.1385914788,0,384.3537
+methoxyfenozide,cauliflower,435,0.1385204031,0,517.3364
+mefentrifluconazole,soybean,436,0.1385160362,0,395.1979
+gibberellic acid,cauliflower,437,0.1384899182,0,518.4183
+hexythiazox,grape,438,0.1381013698,0,390.3053
+metribuzin,soybean,439,0.1358928669,0,386.1737
+emamectin benzoate,cabbage,440,0.1347804455,0,345.6731
+imazamox,soybean,441,0.1346417563,0,378.261
+fipronil,groundnut,442,0.1339058416,0,353.0247
+imazapic,mustard,443,0.1337169639,0,526.3581
+imazapyr,mustard,444,0.1336371726,0,527.6567
+ethalfluralin,soybean,445,0.1333766691,0,395.9186
+haloxyfop-p-methyl,green gram,446,0.1332667186,0,417.089
+epoxiconazole,groundnut,447,0.1330772385,0,417.0076
+ipconazole,groundnut,448,0.1329166919,0,419.5128
+cyproconazole,groundnut,449,0.1328723677,0,420.9858
+pymetrozine,mango,450,0.1328521259,0,422.177
+propiconazole,mango,451,0.1327895404,0,423.7069
+kresoxim-methyl,groundnut,452,0.1327519565,0,425.2774
+abamectin,tea,453,0.132102436,0,427.18
+carbofuran,tea,453,0.132102436,0,427.18
+oxydemeton-methyl,sesame,455,0.1314187194,0,433.9977
+broflanilide,pigeon pea,456,0.1313583031,0,434.9331
+benalaxyl-m,grape,457,0.1311142196,0,438.0394
+chlorothalonil,ginger,458,0.1310944452,0,439.2477
+oxydemeton-methyl,peach,459,0.1308044773,0,443.0905
+cyproconazole,maize,460,0.1308020477,0,444.1166
+chlorothalonil,cumin,461,0.1307311406,0,445.8422
+oxydemeton-methyl,coffee,462,0.1306692449,0,447.664
+azoxystrobin,groundnut,463,0.1306396947,0,434.6702
+metiram,bitter gourd,464,0.1305938429,0,449.6355
+propiconazole,maize,465,0.1305415842,0,451.0207
+ipconazole,maize,466,0.1305388311,0,452.0338
+beta-cyfluthrin,tea,467,0.1305326236,0,453.0587
+captan,cumin,468,0.1305153437,0,454.6405
+kresoxim-methyl,cumin,468,0.1305153437,0,454.6405
+propiconazole,black gram,470,0.1305151146,0,456.1423
+thiophanate-methyl,garlic,471,0.1305149601,0,457.143
+thiophanate-methyl,maize,472,0.1305069422,0,458.2075
+iprovalicarb,pomegranate,473,0.1305063522,0,459.2096
+beta-cyfluthrin,cashew,474,0.1305051549,0,460.2125
+broflanilide,pomegranate,475,0.1305049168,0,461.2129
+kresoxim-methyl,tea,476,0.1305048584,0,462.2129
+broflanilide,maize,477,0.1305034604,0,463.217
+haloxyfop-p-methyl,mint,478,0.1305006156,0,464.2229
+lambda-cyhalothrin,cabbage,479,0.1298031506,0,361.5173
+tolfenpyrad,brinjal,480,0.1297985415,0,529.4816
+metolachlor,soybean,481,0.1295054037,0,425.4095
+pyroxasulfone,soybean,481,0.1295054037,0,425.4095
+spinetoram,brinjal,483,0.1293193743,0,534.3811
+emamectin benzoate,chickpea,484,0.1292439491,0,359.6171
+zineb,brinjal,485,0.1290532792,0,537.3221
+tetraconazole,cucumber,486,0.1286933245,0,391.0445
+sulfur,groundnut,487,0.1283546405,0,446.4584
+quinalphos,apple,488,0.1281062949,0,394.4994
+pydiflumetofen,soybean,489,0.1276363267,0,420.9918
+dimethoate,safflower,490,0.127393537,0,406.3896
+azoxystrobin,black gram,491,0.1261975874,0,463.0145
+oxathiapiprolin,grape,492,0.1259748446,0,464.9646
+chlorfenapyr,soybean,493,0.1253120881,0,435.1583
+fluopyram,cucumber,494,0.1233764965,0,463.1997
+flumioxazin,soybean,495,0.1230490792,0,453.121
+tebuconazole,chickpea,496,0.1227052801,0,384.5797
+penflufen,soybean,497,0.1222966802,0,461.3493
+acetamiprid,soybean,498,0.1222038102,0,463.8976
+flonicamid,soybean,498,0.1222038102,0,463.8976
+metalaxyl,soybean,500,0.1221886966,0,465.5629
+cartap hydrochloride,soybean,501,0.1221677136,0,468.2527
+paclobutrazol,soybean,501,0.1221677136,0,468.2527
+sedaxane,soybean,501,0.1221677136,0,468.2527
+tetraniliprole,soybean,501,0.1221677136,0,468.2535
+mepiquat chloride,soybean,505,0.1221127651,0,471.5335
+trifloxystrobin,soybean,506,0.1191095797,0,475.8339
+sulfur,apple,507,0.1190528636,0,448.9108
+lambda-cyhalothrin,group:citrus,508,0.1190194393,0,442.66075
+spirotetramat,group:citrus,508,0.1190194393,0,442.75565
+fomesafen,green gram,510,0.1189673309,0,408.0713
+fluopicolide,cucumber,511,0.1185986521,0,400.8337
+amisulbrom,grape,512,0.1185817632,0,412.2837
+clodinafop-propargyl,green gram,513,0.1183592263,0,415.1558
+copper sulfate,grape,514,0.1178762926,0,420.4538
+trifloxystrobin,okra,515,0.116163425,0,457.4613
+chlorfluazuron,soybean,516,0.1152694904,0,505.8741
+diafenthiuron,soybean,516,0.1152694904,0,505.8741
+bifenthrin,okra,518,0.1149333878,0,428.3742
+fludioxonil,group:citrus,519,0.1145518203,0,491.0417
+metaldehyde,group:citrus,520,0.1138319024,0,484.5817
+copper oxychloride,group:citrus,521,0.1137218813,0,487.6921
+copper sulfate,group:citrus,521,0.1137218813,0,487.6921
+thiamethoxam,sunflower,523,0.1131753524,0,424.5497
+copper sulfate,apple,524,0.1131178228,0,426.1064
+cyantraniliprole,group:citrus,525,0.112481187,0,498.8285
+deltamethrin,cucumber,526,0.1124774479,0,441.2293
+difenoconazole,cucumber,526,0.1124774479,0,441.2293
+fenpyroximate,coconut,528,0.1112860103,0,440.8259
+tebuconazole,okra,529,0.1100062136,0,434.7742
+fluxametamide,cabbage,530,0.1086533359,0,471.1865
+pyridaben,apple,531,0.1072086156,0,458.5747
+oxadiargyl,cabbage,532,0.1058873445,0,497.3297
+tetraniliprole,cabbage,533,0.1058002873,0,499.4246
+afidopyropen,cucumber,534,0.1048215439,0,480.0093
+carboxin,soybean,535,0.1044954987,0,569.0477
+cyantraniliprole,capsicum,536,0.104360323,0,477.8937
+novaluron,soybean,537,0.1042136094,0,572.4919
+tebuconazole,cucumber,538,0.1037869725,0,489.5869
+fludioxonil,soybean,539,0.1037216798,0,578.13375
+lufenuron,soybean,539,0.1037216798,0,577.87165
+cyclaniliprole,soybean,541,0.1035128279,0,581.2435
+pyriproxyfen,soybean,542,0.1033997296,0,583.2727
+sulfur,soybean,543,0.103329496,0,584.5699
+emamectin benzoate,pigeon pea,544,0.1024576611,0,427.2268
+metrafenone,cucumber,545,0.1019228993,0,508.5134
+spirotetramat,grape,546,0.1018967706,0,431.7731
+copper hydroxide,cucumber,547,0.1015457765,0,516.2447
+copper oxychloride,cucumber,547,0.1015457765,0,516.2447
+copper sulfate,cucumber,547,0.1015457765,0,516.2447
+valifenalate,cucumber,550,0.101525874,0,518.7291
+flubendiamide,groundnut,551,0.1011914939,0,498.5641
+fluxapyroxad,groundnut,552,0.1008127878,0,501.7687
+bupirimate,apple,553,0.1001724048,0,499.4476
+chlorpyrifos,groundnut,554,0.09973261481,0,461.9601
+fluxapyroxad,cucumber,555,0.09971868398,0,499.1883
+imidacloprid,chickpea,556,0.09907936087,0,468.279
+novaluron,pigeon pea,557,0.09884163759,0,513.8481
+metrafenone,apple,558,0.09879562749,0,512.4617
+fluxametamide,okra,559,0.09801433788,0,497.5996
+paclobutrazol,apple,560,0.09777270365,0,526.9587
+lufenuron,maize,561,0.09775846646,0,523.8007
+cyantraniliprole,maize,562,0.09775072109,0,524.848
+gibberellic acid,grape,563,0.09773989528,0,525.8982
+sulfur,cowpea,564,0.09773541325,0,527.4187
+sulfur,cumin,564,0.09773541325,0,527.4187
+metalaxyl,sunflower,566,0.09768458242,0,530.3461
+metalaxyl-m,sunflower,566,0.09768458242,0,530.3461
+flonicamid,okra,568,0.09718871532,0,504.6407
+mandipropamid,cucumber,569,0.09582658257,0,524.5651
+bifenthrin,groundnut,570,0.09474777965,0,461.9024
+emamectin benzoate,grape,571,0.0942794492,0,487.2712
+clothianidin,okra,572,0.09405698351,0,537.9392
+acephate,okra,573,0.09400021103,0,540.0768
+copper oxychloride,coconut,574,0.0939731519,0,541.6253
+tetraniliprole,okra,575,0.0939568971,0,542.9334
+mepiquat chloride,okra,576,0.09390540184,0,545.2378
+bupirimate,watermelon,577,0.09351555967,0,515.8533
+prochloraz,groundnut,578,0.09337346501,0,475.7805
+pendimethalin,groundnut,579,0.09329222535,0,478.1613
+oxathiapiprolin,group:citrus,580,0.09278721234,0,601.0661
+sulfur,group:citrus,581,0.09278422526,0,602.0746
+quinalphos,french bean,582,0.092433955,0,476.1969
+tebuconazole,cumin,583,0.09168638637,0,483.0418
+pyriofenone,grape,584,0.09139537219,0,486.7826
+gibberellic acid,apple,585,0.09134061156,0,537.3537
+imidacloprid,pearl millet,586,0.09111866809,0,490.6726
+pyraclostrobin,mango,587,0.09109457285,0,487.4068
+hexaconazole,cumin,588,0.09101369707,0,491.3625
+fomesafen,black gram,589,0.0907437131,0,495.7632
+difenoconazole,black gram,590,0.09054529046,0,499.2822
+imidacloprid,sorghum,591,0.09043505193,0,499.4245
+cyantraniliprole,watermelon,592,0.09041261706,0,514.2614
+phosalone,sorghum,593,0.09040767503,0,501.0058
+metalaxyl-m,ginger,594,0.09017993692,0,506.2549
+tebuconazole,coffee,595,0.09012406193,0,508.6745
+copper hydroxide,grape,596,0.09008776742,0,510.6786
+dimethenamid-p,maize,597,0.09008007545,0,511.9191
+metalaxyl-m,maize,598,0.09007931513,0,512.9459
+lambda-cyhalothrin,pomegranate,599,0.09007721467,0,514.0231
+tebuconazole,pomegranate,600,0.09007614648,0,515.059
+copper sulfate,pomegranate,601,0.09007492761,0,516.1121
+kasugamycin,cabbage,602,0.0852745677,0,592.3322
+spinetoram,cabbage,603,0.08479902015,0,596.7024
+gibberellic acid,cabbage,604,0.08201932722,0,620.7873
+cyantraniliprole,cucumber,605,0.08083374627,0,598.1765
+flubendiamide,cucumber,605,0.08083374627,0,598.1765
+flubendiamide,gherkin,605,0.08083374627,0,598.1765
+iprobenfos,grape,608,0.07970706571,0,537.4393
+tebuconazole,pea,609,0.07956028127,0,552.1293
+fludioxonil,apple,610,0.07947637949,0,588.2732
+bifenthrin,green gram,611,0.07929298036,0,540.0838
+bupirimate,grape,612,0.07816048237,0,545.862
+fluxapyroxad,mango,613,0.07782799499,0,564.6162
+difenoconazole,mango,614,0.07699677866,0,549.1834
+benalaxyl,cucumber,615,0.07655943107,0,634.9656
+copper sulfate tribasic,cucumber,615,0.07655943107,0,634.9656
+oxathiapiprolin,cucumber,617,0.07654401914,0,636.5781
+imidacloprid,black gram,618,0.07653896095,0,555.2882
+quinalphos,black gram,618,0.07653896095,0,555.2882
+spirotetramat,mango,620,0.07627643042,0,555.7076
+lambda-cyhalothrin,cardamom,621,0.07605027741,0,559.492
+emamectin benzoate,green gram,622,0.07470087437,0,568.5606
+clodinafop-propargyl,groundnut,623,0.07439605437,0,574.9684
+tetraconazole,mango,624,0.07434326809,0,576.847
+pyraclostrobin,bitter gourd,625,0.0741235024,0,573.3849
+indoxacarb,groundnut,626,0.0740000326,0,583.5775
+flumioxazin,groundnut,627,0.07376678812,0,589.3968
+pydiflumetofen,groundnut,628,0.07367125302,0,593.067
+metalaxyl,grape,629,0.07366814531,0,577.5597
+penflufen,groundnut,630,0.07362884378,0,595.4746
+copper oxychloride,mango,631,0.07361781828,0,597.4783
+flonicamid,mango,631,0.07361781828,0,597.4783
+metalaxyl,groundnut,633,0.07360898918,0,599.4002
+paclobutrazol,groundnut,634,0.07360512664,0,600.5706
+metrafenone,mango,635,0.07359635017,0,602.1321
+mepiquat chloride,groundnut,636,0.07359500347,0,603.2536
+metribuzin,pigeon pea,637,0.0735925189,0,572.4205
+permethrin,maize,638,0.07332240117,0,581.3621
+tetraconazole,grape,639,0.07325050252,0,582.9859
+dimethoate,pearl millet,640,0.07306719611,0,578.3522
+fluxametamide,pigeon pea,641,0.07302469928,0,579.6976
+pydiflumetofen,grape,642,0.07247139683,0,591.3127
+flumioxazin,chickpea,643,0.07163698064,0,595.6039
+etoxazole,apple,644,0.07134705309,0,643.96
+bifenazate,grape,645,0.07129842917,0,591.0354
+difenoconazole,cumin,646,0.07122308836,0,605.4286
+azoxystrobin,apple,647,0.07106905742,0,648.1051
+dimethoate,sorghum,648,0.07105379863,0,604.6839
+pendimethalin,chickpea,649,0.07102285415,0,610.2518
+lime sulfur,apple,650,0.07100398314,0,649.785
+prochloraz,chickpea,651,0.07080967781,0,618.5917
+chlorfenapyr,chickpea,652,0.07078043622,0,620.9131
+chlorfenapyr,pigeon pea,653,0.07077948806,0,621.9455
+penflufen,chickpea,654,0.07076649716,0,623.5176
+forchlorfenuron,pigeon pea,655,0.07075781265,0,625.0515
+sedaxane,chickpea,656,0.07074255636,0,627.1393
+paclobutrazol,pigeon pea,657,0.07074229738,0,628.1581
+metalaxyl-m,pearl millet,658,0.07073992462,0,629.2926
+mepiquat chloride,chickpea,659,0.0707323917,0,631.0778
+imazamox,pigeon pea,660,0.07072790503,0,632.655
+thiamethoxam,sorghum,661,0.07068284386,0,614.0131
+indoxacarb,black gram,662,0.07055077098,0,616.0323
+clothianidin,grape,663,0.07053329242,0,617.3731
+ethaboxam,grape,664,0.07047243523,0,619.9005
+picarbutrazox,grape,664,0.07047243523,0,619.9005
+cypermethrin,maize,666,0.0704684803,0,621.498
+trifloxystrobin,pea,667,0.07041788596,0,581.3255
+thiamethoxam,grape,668,0.07039873743,0,623.8718
+quinalphos,sesame,669,0.07038054778,0,625.2509
+pyraclostrobin,garlic,670,0.07019572661,0,629.8082
+cyflufenamid,grape,671,0.07019366474,0,630.854
+diafenthiuron,okra,672,0.0701323658,0,622.2585
+dimethoate,maize,673,0.07010820559,0,633.458
+carbosulfan,cumin,674,0.06997096984,0,637.459
+metalaxyl-m,sorghum,675,0.06995439653,0,644.3762
+tolpyralate,maize,676,0.06991090858,0,639.9587
+clodinafop-propargyl,black gram,677,0.06987210625,0,641.9017
+tetraconazole,tea,678,0.06985473587,0,643.3603
+iprobenfos,pomegranate,679,0.06982730269,0,645.5632
+quinalphos,pomegranate,679,0.06982730269,0,645.5632
+metalaxyl,black pepper,681,0.06980727536,0,647.6372
+lambda-cyhalothrin,black gram,682,0.069799126,0,648.8766
+acephate,cardamom,683,0.06976837438,0,650.8451
+valifenalate,grape,684,0.06975119914,0,652.432
+tebuconazole,kidney bean,685,0.06971744802,0,654.7488
+pyridaben,tea,686,0.06970345757,0,656.9107
+tebufenpyrad,tea,686,0.06970345757,0,656.9107
+hexaconazole,maize,688,0.06969417628,0,658.8259
+imidacloprid,cumin,689,0.06966744052,0,661.0647
+thiamethoxam,green gram,690,0.06966489833,0,662.178
+metaldehyde,tea,691,0.06966117486,0,663.8867
+phosalone,tea,691,0.06966117486,0,663.8867
+prochloraz,black gram,693,0.06965304018,0,665.7936
+imidacloprid,maize,694,0.06965106032,0,666.8883
+penconazole,green gram,695,0.06965038868,0,667.9227
+pendimethalin,cumin,696,0.0696490083,0,669.0063
+tebuconazole,tea,697,0.06964799466,0,670.0457
+fluopicolide,cardamom,698,0.0696466968,0,671.0959
+cyflufenamid,black gram,699,0.06963769856,0,672.5695
+acephate,maize,700,0.06963395529,0,674.245
+profenofos,maize,700,0.06963395529,0,674.245
+acetamiprid,tea,702,0.06963349337,0,676.2679
+copper hydroxide,tea,702,0.06963349337,0,676.2679
+hexaconazole,pomegranate,704,0.06963292051,0,677.7893
+flupyradifurone,tea,705,0.06963216465,0,678.8197
+mepiquat chloride,cumin,706,0.06963145646,0,679.8546
+hexaconazole,coffee,707,0.0696286116,0,681.5059
+paraquat,coffee,707,0.0696286116,0,681.5059
+picoxystrobin,maize,709,0.06962843739,0,683.0126
+fluensulfone,pomegranate,710,0.06962792817,0,684.035
+acetamiprid,maize,711,0.06962765663,0,685.0533
+sedaxane,maize,712,0.069626256,0,686.0833
+difenoconazole,coffee,713,0.06962579931,0,687.0931
+copper oxychloride,cardamom,714,0.0696256344,0,688.0967
+imidacloprid,cashew,715,0.06962473241,0,689.1197
+dicamba,maize,716,0.06962408934,0,690.1301
+copper oxychloride,pomegranate,717,0.06962370927,0,691.1412
+metalaxyl-m,pomegranate,718,0.06962362197,0,692.1433
+paclobutrazol,pomegranate,719,0.06962349979,0,693.1487
+copper oxychloride,coffee,720,0.06962340828,0,694.1512
+phosalone,barley,721,0.06962334544,0,695.1514
+tetraniliprole,maize,722,0.06962325372,0,696.1516
+imazamox,cluster bean,723,0.06962311009,0,697.1518
+copper oxychloride,betel leaf,724,0.06962301153,0,698.6519
+metamitron,sugar beet,724,0.06962301153,0,698.6519
+diclosulam,groundnut,726,0.06612593139,0,580.8839
+fluopyram,okra,727,0.0657058909,0,656.9511
+flubendiamide,okra,728,0.06553924268,0,659.9488
+spinetoram,okra,729,0.06545891197,0,661.9422
+gibberellic acid,okra,730,0.06542293524,0,663.2567
+sulfur,okra,731,0.06541366896,0,664.3204
+diafenthiuron,watermelon,732,0.06420034371,0,636.6863
+propaquizafop,groundnut,733,0.06388488332,0,598.8366
+trifloxystrobin,groundnut,734,0.06385610076,0,600.122
+methoxyfenozide,groundnut,735,0.06382411812,0,601.4471
+mefentrifluconazole,groundnut,736,0.06381655983,0,602.5196
+trifloxystrobin,chickpea,737,0.06196547955,0,602.5975
+zoxamide,grape,738,0.06068068105,0,612.8621
+mandipropamid,watermelon,739,0.0604404709,0,664.4126
+imazethapyr,pigeon pea,740,0.06034753782,0,619.8936
+sulfur,sorghum,741,0.05941405532,0,628.3983
+metolachlor,maize,742,0.05932474534,0,627.5132
+aluminium phosphide,group:oil seeds,743,0.05910371942,0,631.9045
+propaquizafop,green gram,744,0.05909778819,0,633.0129
+flubendiamide,maize,745,0.05907670234,0,634.9506
+novaluron,maize,745,0.05907670234,0,634.9506
+aluminium phosphide,group:dry fruits,747,0.0590679585,0,636.59
+propaquizafop,cluster bean,748,0.05906444722,0,637.64
+aluminium phosphide,group:nuts,749,0.05905753838,0,638.7643
+chlorantraniliprole,green gram,750,0.05905707969,0,639.7729
+spinetoram,maize,751,0.05905220179,0,640.8934
+azoxystrobin,pomegranate,752,0.05904791249,0,642.0294
+imazethapyr,black gram,753,0.05904732564,0,643.0443
+imazethapyr,cluster bean,754,0.05904691916,0,644.0589
+aluminium phosphide,group:processed food,755,0.05904648896,0,646.0826
+sulfur,black gram,755,0.05904648896,0,646.0826
+sulfur,green gram,755,0.05904648896,0,646.0826
+fludioxonil,mango,758,0.05225800526,0,627.3513
+meptyldinocap,pea,759,0.03661857787,0,703.8222
+propaquizafop,chickpea,760,0.0324263051,0,683.9376
+fluxapyroxad,sorghum,761,0.03208296186,0,687.6397
+spinosad,grape,762,0.02826070687,0,701.5984
+tolfenpyrad,mango,763,0.02517511856,0,723.2851
+carboxin,groundnut,764,0.02484654962,0,727.3592
+novaluron,groundnut,765,0.02477800646,0,729.1048
+meptyldinocap,mango,766,0.02469971971,0,731.3431
+spinetoram,mango,767,0.02464627233,0,733.4006
+triflumezopyrim,mango,768,0.02463042716,0,734.8332
+gibberellic acid,groundnut,769,0.02462918759,0,735.8789
+ethephon,grape,770,0.0185081275,0,729.6582
+methoxyfenozide,chickpea,771,0.01710996591,0,732.7146
+cyantraniliprole,bitter gourd,772,0.0140655128,0,742.7848
+cyantraniliprole,ridge gourd,772,0.0140655128,0,742.7848
+carboxin,pigeon pea,774,0.01280010041,0,754.9096
+fludioxonil,chickpea,775,0.01258024942,0,758.0146
+cyclaniliprole,chickpea,776,0.0124554813,0,760.8144
+spinetoram,chickpea,777,0.01244907408,0,762.0014
+spinetoram,pigeon pea,778,0.01244868471,0,763.0117
+meptyldinocap,grape,779,0.01175209434,0,750.6137
+indaziflam,grape,780,0.00790528599,0,762.8638
+kasugamycin,grape,780,0.00790528599,0,762.8638
+metolachlor,grape,780,0.00790528599,0,762.8638
+indaziflam,tea,783,0.007832934278,0,765.5563
+triasulfuron,tea,783,0.007832934278,0,765.5563
+spinetoram,grape,785,0.007127635319,0,768.927
+tolfenpyrad,cumin,786,0.006798860964,0,770.6701
+pyroxasulfone,maize,787,0.003537561493,0,779.9784
+fluopyram,kidney bean,788,0.002064002806,0,784.4726
+fluxapyroxad,cumin,789,0.002062182713,0,785.4769
+azoxystrobin,turmeric,790,0.002041482346,0,786.5241
+flubendiamide,cardamom,791,0.001509931327,0,788.5976
+mandipropamid,bitter gourd,792,0.001448441583,0,789.7155
+novaluron,black gram,793,0.00094987362,0,791.5911
+chlorantraniliprole,grape,794,0.0006030187897,0,793.2596
+lufenuron,tea,795,0.0005974069584,0,794.2767
+kasugamycin,pomegranate,796,0.0005384047537,0,795.3867
+fluxapyroxad,coffee,797,0.0003447388144,0,796.691
+trifloxystrobin,tea,798,0.0002989095057,0,797.7391
+fluxapyroxad,maize,799,0.0002673316684,0,798.7738
+saflufenacil,tea,800,0.0002391606041,0,799.7967
+spinetoram,black gram,801,0.0001903083691,0,800.8493
+pyridalyl,maize,802,0.0001782577774,0,801.8701
+copper sulfate tribasic,grape,803,0.0001724625086,0,802.8754
+propaquizafop,sesame,804,0.0001483726865,0,803.9009
+tolfenpyrad,pomegranate,805,0.0001347267431,0,804.9153
+cyclaniliprole,maize,806,0.000133707088,0,806.4167
+mefentrifluconazole,maize,806,0.000133707088,0,806.4167
+pyriproxyfen,green gram,808,0.0001306294241,0,807.9186
+saflufenacil,maize,809,0.0001069722742,0,808.9414
+methoxyfenozide,black gram,810,9.517509071e-05,0,809.9476
+fluopyram,pomegranate,811,8.084610399e-05,0,810.9603
+fludioxonil,maize,812,6.686386364e-05,0,811.9679
+gibberellic acid,tea,813,5.201390943e-05,0,812.9796
+azoxystrobin,coffee,814,4.599689744e-05,0,813.9834
+methyl bromide,group:oil seeds,815,4.565652544e-05,0,814.9835
+fluxapyroxad,pomegranate,816,4.042682485e-05,0,815.9846
+gibberellic acid,maize,817,2.325933776e-05,0,816.9919
+imazethapyr,green gram,818,2.177704363e-05,0,817.9926
+methyl bromide,group:dry fruits,819,1.840300132e-05,0,818.9956
+trifloxystrobin,coffee,820,1.724998149e-05,0,819.9963
+chlorantraniliprole,pomegranate,821,1.61716356e-05,0,820.9971
+carboxin,barley,822,1.382782031e-05,0,821.9974
+methyl bromide,group:nuts,823,9.702460946e-06,0,822.9982
+gibberellic acid,cherry,824,3.51567569e-06,0,824.4994
+gibberellic acid,grapefruit,824,3.51567569e-06,0,824.4994
+oxathiapiprolin,black pepper,826,2.472440308e-07,0,826
+lime sulfur,bean,827,0,0,831.5
+lime sulfur,cherry,827,0,0,831.5
+lime sulfur,grape,827,0,0,831.5
+lime sulfur,peach,827,0,0,831.5
+lime sulfur,pear,827,0,0,831.5
+lime sulfur,plum,827,0,0,831.5
+sulfur,bean,827,0,0,831.5
+sulfur,cluster bean,827,0,0,831.5
+sulfur,coriander,827,0,0,831.5
+sulfur,poppy,827,0,0,831.5

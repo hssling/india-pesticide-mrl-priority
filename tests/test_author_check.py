@@ -55,11 +55,15 @@ def test_crop_sheet_shows_the_share_of_a_shared_basket_that_the_crop_gets(check)
         assert shown[crop] == pytest.approx(reach.at[crop, "g_day_national"], abs=0.006), crop
 
 
-def test_top_limits_show_the_published_limit_and_the_commodity_it_is_for(check):
+def test_top_limits_show_the_published_limit_and_what_the_screen_applied(check):
+    """Author recheck, 11 Dec 2026: the published rice limit sat under a heading saying the screen used it."""
     rows = check["_top_limits"]().set_index(["Pesticide", "Crop"])
     row = rows.loc[("flutriafol", "rice")]
-    assert float(row["Limit used in the screen (mg/kg)"]) == 1.5
+    assert float(row["Published limit (mg/kg)"]) == 1.5
+    assert float(row["Applied to paddy-equivalent weight (mg/kg)"]) == pytest.approx(0.99)
     assert row["Codex entry"].endswith("Rice, polished")
+    tomato = rows.loc[("ziram", "tomato")]
+    assert tomato["Published limit (mg/kg)"] == tomato["Applied to paddy-equivalent weight (mg/kg)"]
 
 
 def test_recheck_asks_only_for_rows_that_changed(check, tmp_path):
@@ -78,3 +82,13 @@ def test_recheck_asks_only_for_rows_that_changed(check, tmp_path):
 def test_a_curated_match_shows_the_source_entry(check):
     shown = check["build"]()["pesticides"][list(check["SOURCES"].values())]
     assert not shown.eq("curated").any().any()
+
+
+def test_marks_are_counted_from_the_filled_workbooks(check, tmp_path):
+    sheets = check["build"]()
+    marks = sheets["top20_limits"]
+    marks.loc[:, "Correct (Y/N)"] = ["N" if i < 3 else "Y" for i in range(len(marks))]
+    path = tmp_path / "filled.xlsx"
+    check["write"]({"top20_limits": marks}, path)
+    counted = check["summarise"]([path]).set_index("sheet")
+    assert counted.loc["top20_limits", ["rows", "yes", "no", "blank"]].tolist() == [20, 17, 3, 0]

@@ -33,7 +33,7 @@ cartap hydrochloride,,,,,,,II,,,Not approved,2,2
 chlorantraniliprole,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,2,1
 chlorfenapyr,,,,,,"Suggestive Evidence Of Carcinogenicity, But Not Sufficient To Assess Human Carcinogenic Potential.",II,,,Not approved,3,2
 chlorfluazuron,,,,,,,U,,,Not approved,1,1
-chlorimuron-ethyl,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Not approved,2,1
+chlorimuron-ethyl,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,1,1
 chlorothalonil,2,,,,2B,Likely To Be Carcinogenic To Humans.,U,,,Not approved,4,3
 chlorpyrifos,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,yes,Not approved,4,2
 clethodim,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,1
@@ -94,8 +94,8 @@ fluopyram,,,,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,1
 fluoxapiprolin,,,,,,,,,,Pending,0,data_poor
 flupyradifurone,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Approved,3,2
 flupyrimin,,,,,,,,,,,0,data_poor
-fluroxypyr-meptyl,,,,,,Not Likely To Be Carcinogenic To Humans.,U,,,Approved,3,1
-fluthiacet-methyl,,,,,,Likely To Be Carcinogenic To Humans.,U,,,,2,3
+fluroxypyr-meptyl,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,1
+fluthiacet-methyl,,,,,,Likely To Be Carcinogenic To Humans.,,,,,1,3
 flutriafol,,,,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,2,2
 fluxametamide,,,,,,Suggestive Evidence Of Carcinogenic Potential.,,,,,1,2
 fluxapyroxad,,,,,,Not Likely To Be Carcinogenic To Humans: Below A Defined Dose Range.,III,,,Approved,3,1
@@ -105,7 +105,7 @@ gibberellic acid,,,,,,,U,,,Approved,1,1
 glufosinate-ammonium,,,1B,,,Not Likely To Be Carcinogenic To Humans.,II,,,Not approved,3,3
 glyphosate,,,,,2A,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,4,3
 halauxifen-methyl,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,1,1
-haloxyfop-p-methyl,,,,,,Group B--Probable Human Carcinogen.,II,,,Not approved,3,3
+haloxyfop-p-methyl,,,,,,Group B--Probable Human Carcinogen.,,,,Not approved,2,3
 hexaconazole,,,,,,Group C--Possible Human Carcinogen.,III,,,Not approved,3,2
 hexythiazox,,,,,,Likely To Be Carcinogenic To Humans.,U,,,Approved,3,3
 imazamox,,,2,,,Not Likely To Be Carcinogenic To Humans.,III,,,Approved,3,2
@@ -179,7 +179,7 @@ pydiflumetofen,2,,2,,,Not Likely To Be Carcinogenic To Humans.,U,,,Pending,3,2
 pymetrozine,2,,2,,,Likely To Be Carcinogenic To Humans.,III,,,Not approved,3,3
 pyraclostrobin,,,2,,,Not Likely To Be Carcinogenic To Humans.,,,,Approved,2,2
 pyraflufen-ethyl,,,,,,Likely To Be Carcinogenic To Humans.,,,,Approved,2,3
-pyrazosulfuron-ethyl,,,,,,,U,,,,1,1
+pyrazosulfuron-ethyl,,,,,,,,,,,0,data_poor
 pyribenzoxim,,,,,,,,,,,0,data_poor
 pyridaben,,,,,,Group E--Evidence Of Non-Carcinogenicity For Humans.,II,,,Approved,3,2
 pyridalyl,,,,,,Not Likely To Be Carcinogenic To Humans.,,,,Not approved,2,1

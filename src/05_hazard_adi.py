@@ -62,6 +62,11 @@ def load_curated_matches(path: Path) -> dict[tuple[str, str], str]:
     return {(row.pesticide_key, row.source_id): row.source_name for row in table.itertuples(index=False)}
 
 
+def load_corrections(path: Path) -> pd.DataFrame:
+    """Corrections from the author's check: not_same_substance, note or cas, each with its reason."""
+    return pd.read_csv(path, dtype=str, keep_default_na=False)
+
+
 def _curated_row(key: str, source_id: str, rows: list[SourceRecord], name: str):
     found = [row for row in rows if row.name == name]
     if not found:
@@ -212,8 +217,12 @@ def _match_rows(key: str, cas: str, source_id: str, rows: list[SourceRecord] | N
     return status, candidates, selected
 
 
-def build_assessments(pinned: pd.DataFrame, sources: dict[str, list[SourceRecord] | None], curated=None):
+def build_assessments(pinned: pd.DataFrame, sources: dict[str, list[SourceRecord] | None], curated=None,
+                      corrections: pd.DataFrame | None = None):
     curated = curated or {}
+    fixes = {} if corrections is None else {
+        (row.pesticide_key, row.source_id): row for row in corrections.itertuples(index=False)}
+    applied = set()
     identities = []
     hazards = []
     audit = []
@@ -228,9 +237,15 @@ def build_assessments(pinned: pd.DataFrame, sources: dict[str, list[SourceRecord
         evidence = [values for values in cas_evidence.values() if values]
         cas_candidates = set.intersection(*evidence) if evidence else set()
         cas = next(iter(cas_candidates)) if len(cas_candidates) == 1 else ""
+        cas_status = "resolved" if cas else "ambiguous" if evidence else "unmatched"
+        identity_fix = fixes.get((key, "identity_cas"))
+        if identity_fix is not None:
+            cas, cas_status = identity_fix.value, "author_resolved"
+            applied.add((key, "identity_cas"))
         audit.append({
             "pesticide_key": key, "source_id": "identity_cas",
-            "match_status": "resolved" if cas else "ambiguous" if evidence else "unmatched",
+            "match_status": cas_status,
+            "match_note": identity_fix.reason if identity_fix is not None else "",
             "source_assessed": "", "selected_locator": "",
             "evidence": json.dumps({name: sorted(values) for name, values in cas_evidence.items()}),
         })
@@ -243,6 +258,16 @@ def build_assessments(pinned: pd.DataFrame, sources: dict[str, list[SourceRecord
                 status, candidates, chosen = _curated_row(key, source_id, source_rows, curated[key, source_id])
             elif chosen and not cas and evidence and chosen.cas:
                 status, chosen = "ambiguous_identity", None
+            note = ""
+            fix = fixes.get((key, source_id))
+            if fix is not None:
+                applied.add((key, source_id))
+                if fix.action == "not_same_substance":
+                    status, chosen, note = "not_same_substance", None, fix.reason
+                elif fix.action == "note" and chosen:
+                    note = fix.value
+                else:
+                    raise ValueError(f"Correction cannot be applied: {key!r} {source_id} {fix.action}")
             assessed = False
             if chosen:
                 fields = chosen.values
@@ -274,6 +299,7 @@ def build_assessments(pinned: pd.DataFrame, sources: dict[str, list[SourceRecord
             audit.append({
                 "pesticide_key": key, "source_id": source_id, "match_status": status,
                 "source_assessed": "yes" if assessed else "",
+                "match_note": note,
                 "selected_locator": chosen.locator if chosen else "",
                 "evidence": json.dumps([
                     {"name": candidate.name, "cas": candidate.cas, "locator": candidate.locator, **candidate.values}
@@ -287,6 +313,9 @@ def build_assessments(pinned: pd.DataFrame, sources: dict[str, list[SourceRecord
         flags["tier"] = hazard_tier(flags)
         identities.append(ids)
         hazards.append(flags)
+    unused = sorted(set(fixes) - applied)
+    if unused:
+        raise ValueError(f"Corrections that match no pesticide and source: {unused}")
     return (
         pd.DataFrame(identities, columns=IDENTITY_COLUMNS).fillna(""),
         pd.DataFrame(hazards, columns=HAZARD_COLUMNS).fillna(""),
@@ -382,7 +411,8 @@ def build_adi(ids: pd.DataFrame, jmpr: pd.DataFrame, eu: pd.DataFrame, classes: 
 def main() -> int:
     sources = _read_official_sources()
     curated = load_curated_matches(DATA / "hazard_name_matches.csv")
-    ids, hazards, audit, eu_matches, classes = build_assessments(_pinned_keys(), sources, curated)
+    corrections = load_corrections(DATA / "author_corrections.csv")
+    ids, hazards, audit, eu_matches, classes = build_assessments(_pinned_keys(), sources, curated, corrections)
     ids.to_csv(DATA / "pesticide_ids.csv", index=False)
     audit.to_csv(DATA / "pesticide_source_matches.csv", index=False)
     matched_columns = [

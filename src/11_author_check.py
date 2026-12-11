@@ -112,7 +112,8 @@ def _top_limits() -> pd.DataFrame:
         published = record.limit if record.s1_source == "none" else bench.at[key, "s1_limit"]
         rows.append({
             "Rank": position, "Pesticide": record.pesticide_key, "Crop": record.crop_key,
-            "Limit used in the screen (mg/kg)": float(published),
+            "Published limit (mg/kg)": float(published),
+            "Applied to paddy-equivalent weight (mg/kg)": round(float(record.limit), 4),
             "Where it came from": {"codex_commodity": "Codex limit for this crop",
                                    "codex_group": "Codex limit for the crop group",
                                    "eu": "EU limit", "none": "no limit; legal default"}[record.s1_source],
@@ -152,6 +153,22 @@ def build() -> dict[str, pd.DataFrame]:
         "top20_limits": _top_limits(),
     }
     return {name: frame.assign(**{ANSWER: "", NOTE: ""}) for name, frame in sheets.items()}
+
+
+def summarise(paths: list[Path]) -> pd.DataFrame:
+    """Count the author's marks in filled workbooks, without changing them."""
+    rows = []
+    for path in paths:
+        book = load_workbook(path, read_only=True, data_only=True)
+        for sheet in book.worksheets:
+            cells = list(sheet.iter_rows(values_only=True))
+            if sheet.title == "read_me" or not cells or ANSWER not in cells[0]:
+                continue
+            marks = [str(row[cells[0].index(ANSWER)] or "").strip().upper() for row in cells[1:]]
+            rows.append({"workbook": path.stem, "sheet": sheet.title, "rows": len(marks),
+                         "yes": marks.count("Y"), "no": marks.count("N"), "blank": marks.count("")})
+        book.close()
+    return pd.DataFrame(rows)
 
 
 GUIDE = [
@@ -200,6 +217,11 @@ def write(sheets: dict[str, pd.DataFrame], path: Path = OUT) -> None:
 
 def main() -> None:
     """First run writes the full check; once that exists, only the recheck (a new file, never an overwrite)."""
+    if "--summarise" in sys.argv:
+        counted = summarise([OUT, OUT.with_name("author_check_25b.xlsx")])
+        counted.to_csv(ROOT / "data" / "author_check_summary.csv", index=False, lineterminator="\n")
+        print(counted.to_string(index=False))
+        return
     path = OUT.with_name("author_check_25b.xlsx") if OUT.exists() else OUT
     sheets = build_recheck(OUT) if OUT.exists() else build()
     write(sheets, path)

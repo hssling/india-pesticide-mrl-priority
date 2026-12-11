@@ -1,6 +1,6 @@
 Hazard tier,Pesticides,Uncovered pairs,Residue definitions,With JMPR or EU ADI,Surrogate threshold only,Above 100% of ADI nationally,Above 100% of ADI nationally or in a State,Above surrogate threshold nationally or in a State
 Tier 3,35,129,34,29,5,3,5,0
 Tier 2,91,387,88,77,11,3,4,3
-Tier 1,76,321,73,60,13,1,2,1
-Data-poor,24,78,24,8,16,0,0,0
+Tier 1,75,320,72,60,12,1,2,1
+Data-poor,25,79,25,8,17,0,0,0
 All,226,915,219,174,45,7,11,4

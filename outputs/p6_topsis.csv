@@ -1,838 +1,837 @@
 pesticide_key,crop_key,limit,g_day,low_concern,pct_adi,n_states_top_fifth,s1_source,diet_status,n_products,tier_label,tier,reach,adi_source,score,p_top20,smaa_mean_rank,rank
-trifloxystrobin,rice,5,242.6864916,False,50.55968574,36,codex_commodity,mapped,7,1,1,36,jmpr,0.8435206729,0.9033,22.3507,1
-flutriafol,rice,0.99,242.6864916,False,40.04327111,36,codex_commodity,mapped,2,2,2,36,jmpr,0.7703017558,0.8009,18.2719,2
-ziram,tomato,2,25.96598978,False,57.93300832,36,codex_commodity,mapped,1,2,2,36,jmpr,0.7557077052,0.7693,31.4754,3
-haloxyfop-p-methyl,cottonseed,0.7,26.50848699,False,44.18081166,26,codex_commodity,grouped,1,3,3,26,jmpr,0.7409545258,0.7644,39.4286,4
-ziram,apple,5,7.702284466,False,42.96163113,12,codex_group,mapped,1,2,2,12,jmpr,0.7114933978,0.657,93.7342,5
-ethiprole,rice,0.264,242.6864916,False,21.35641126,36,codex_commodity,mapped,2,2,2,36,jmpr,0.6923865567,0.7802,22.333,6
-chlorothalonil,chilli,7,26.58238878,False,15.50639346,34,codex_group,mapped,3,3,3,34,jmpr,0.6671560099,0.9057,9.7317,7
-haloxyfop-p-methyl,onion,0.2,34.74989016,False,16.54756674,36,codex_commodity,mapped,1,3,3,36,jmpr,0.6342548426,0.7874,28.0593,8
-chlorothalonil,tomato,5,25.96598978,False,10.81916241,36,codex_commodity,mapped,4,3,3,36,jmpr,0.6165696415,0.9679,9.2807,9
-fluopyram,rice,0.33,242.6864916,False,13.34775704,36,codex_commodity,mapped,2,1,1,36,jmpr,0.6036768919,0.6867,55.5838,10
-fluopyram,chilli,3,26.58238878,False,13.29119439,34,codex_group,mapped,2,1,1,34,jmpr,0.6012675441,0.6757,61.174,11
-ziram,grape,5,3.224565944,False,17.98591226,0,codex_commodity,mapped,1,2,2,0,jmpr,0.5925181001,0.5573,139.0923,12
-chlorpyrifos,sugarcane,0.01,225.2821437,False,12.51567465,36,none,mapped,1,2,2,36,ttc,0.5836307134,0.6895,47.6739,13
-emamectin benzoate,rice,0.01,242.6864916,False,8.089549719,36,none,mapped,6,2,2,36,jmpr,0.5699250136,0.9293,16.0597,14
-mefentrifluconazole,rice,0.99,242.6864916,False,10.01081778,36,codex_commodity,mapped,2,1,1,36,jmpr,0.5565334836,0.6491,61.951,15
-tembotrione,sugarcane,0.01,225.2821437,False,9.386755986,36,none,mapped,1,2,2,36,eu,0.538016243,0.6534,52.743,16
-propargite,tomato,2,25.96598978,False,8.655329928,36,codex_commodity,mapped,1,3,3,36,jmpr,0.5341108491,0.7338,36.6191,17
-mancozeb,tomato,2,25.96598978,False,5.123955317,36,codex_commodity,mapped,13,3,3,36,jmpr,0.5292476499,0.7624,11.9265,18
-quinalphos,wheat,0.01,141.8839766,False,7.882443143,33,none,mapped,1,2,2,33,ttc,0.506477141,0.5736,67.4185,19
-boscalid,onion,5,34.74989016,False,7.23956045,36,codex_group,mapped,1,2,2,36,jmpr,0.4965864941,0.5478,58.452,20
-chlorothalonil,cauliflower,5,12.40497635,False,5.168740147,25,codex_group,mapped,2,3,3,25,jmpr,0.4531475214,0.1299,52.5051,21
-fluxapyroxad,banana,3,22.20745015,False,5.551862537,36,codex_commodity,mapped,1,1,1,36,jmpr,0.4461342525,0.075,104.5516,22
-phosmet,apple,3,7.702284466,False,6.418570388,12,codex_group,mapped,1,2,2,12,jmpr,0.4448735849,0.2034,150.3605,23
-profenofos,chilli,3,26.58238878,False,4.43039813,34,codex_commodity,mapped,3,2,2,34,jmpr,0.4421819666,0.101,35.8663,24
-quinclorac,rice,5.28,242.6864916,False,5.339102815,36,codex_commodity,mapped,1,1,1,36,jmpr,0.440203607,0.0203,106.913,25
-ethylene dichloride,group:food grains,0.01,420.6897392,False,4.674330435,36,none,grouped,1,3,3,36,ttc,0.4401795495,0.1464,47.844,26
-zineb,tomato,2,25.96598978,False,5.123955317,36,codex_commodity,mapped,1,1,1,36,jmpr,0.4339992032,0.0036,109.6008,27
-chlorothalonil,onion,1.5,34.74989016,False,4.34373627,36,codex_commodity,mapped,1,3,3,36,jmpr,0.4296607315,0.1157,51.2347,28
-propineb,cottonseed,0.4,26.50848699,False,4.80434769,26,codex_commodity,grouped,1,3,3,26,jmpr,0.4289466489,0.069,78.7272,29
-carbon tetrachloride,group:food grains,0.01,420.6897392,False,4.674330435,36,none,grouped,1,2,2,36,ttc,0.4289379859,0.0061,71.0116,30
-flumioxazin,wheat,0.4,141.8839766,False,4.729465886,33,codex_commodity,mapped,1,2,2,33,jmpr,0.4257245055,0,83.8733,31
-cypermethrin,chilli,2,26.58238878,False,4.43039813,34,codex_commodity,mapped,1,2,2,34,jmpr,0.4175533093,0,82.908,32
-tolfenpyrad,chilli,0.5,26.58238878,False,3.691998442,34,codex_group,mapped,4,1,1,34,jmpr,0.4146624903,0.1632,68.8168,33
-novaluron,rice,0.099,242.6864916,False,4.004327111,36,codex_commodity,mapped,2,1,1,36,jmpr,0.410188653,0.0055,88.396,34
-aluminium phosphide,group:food grains,0.1,420.6897392,False,3.69026087,36,codex_group,grouped,3,1,1,36,eu,0.4089741602,0.0467,74.4285,35
-boscalid,chilli,3,26.58238878,False,3.322798598,34,codex_group,mapped,3,2,2,34,jmpr,0.3990410603,0.0243,45.4492,36
-cypermethrin,sugarcane,0.2,225.2821437,False,3.754702394,36,codex_commodity,mapped,1,2,2,36,jmpr,0.3971177668,0.0004,79.5422,37
-boscalid,tomato,3,25.96598978,False,3.245748723,36,codex_group,mapped,2,2,2,36,jmpr,0.3888925971,0.0017,57.2832,38
-topramezone,sugarcane,0.01,225.2821437,False,3.754702394,36,none,mapped,1,1,1,36,eu,0.3886920734,0,126.1155,39
-emamectin benzoate,chilli,0.02,26.58238878,False,1.772159252,34,codex_group,mapped,13,2,2,34,jmpr,0.387883608,0.3448,45.9693,40
-tebufenpyrad,tomato,0.8,25.96598978,False,3.462131971,36,eu,mapped,1,2,2,36,eu,0.3858141134,0.0002,83.7961,41
-oxydemeton-methyl,potato,0.01,57.24780798,False,3.180433777,35,codex_commodity,mapped,1,3,3,35,jmpr,0.3854952021,0.066,64.35,42
-imidacloprid,tea,50,3.194515977,False,4.436827746,0,codex_commodity,mapped,2,2,2,0,jmpr,0.3833811474,0,170.3456,43
-bromadiolone,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,2,3,3,36,ttc,0.3780360305,0.1345,43.0241,44
-fluxapyroxad,wheat,0.3,141.8839766,False,3.547099414,33,codex_commodity,mapped,1,1,1,33,jmpr,0.3747792628,0,147.1705,45
-iprobenfos,potato,0.01,57.24780798,False,3.180433777,35,none,mapped,1,2,2,35,ttc,0.3722248613,0,93.9271,46
-bromadiolone,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,2,3,3,36,ttc,0.3690070906,0.1175,46.9574,47
-fluensulfone,tomato,0.7,25.96598978,False,3.029365475,36,codex_group,mapped,1,2,2,36,jmpr,0.3678544036,0,90.9015,48
-flocoumafen,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,3,3,36,ttc,0.3668905616,0.05255,67.8724,49
-nitrobenzene,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,3,3,36,ttc,0.3668905616,0.05255,67.8724,49
-nitenpyram,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,2,2,2,36,ttc,0.3640932017,0.0002,65.1915,51
-sulfentrazone,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,2,1,1,36,ttc,0.3554812558,0,108.1369,52
-cyproconazole,rice,0.1,242.6864916,False,2.02238743,36,eu,mapped,3,3,3,36,jmpr,0.355172491,0.1668,43.5811,53
-azoxystrobin,cauliflower,5,12.40497635,False,3.445826765,25,codex_group,mapped,1,1,1,25,jmpr,0.3550632241,0,186.8116,54
-abamectin,tomato,0.05,25.96598978,False,2.163832482,36,codex_commodity,mapped,2,3,3,36,jmpr,0.352292396,0.0974,53.3101,55
-thiram,cottonseed,0.4,26.50848699,False,2.790460064,26,codex_commodity,grouped,2,2,2,26,jmpr,0.3470722905,0,102.6847,56
-sulfentrazone,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,2,1,1,36,ttc,0.3460797697,0,112.2355,57
-iprovalicarb,tomato,0.7,25.96598978,False,2.019576983,36,eu,mapped,2,3,3,36,eu,0.3448301864,0.0824,56.7226,58
-azoxystrobin,banana,2,22.20745015,False,2.467494461,36,codex_commodity,mapped,2,1,1,36,jmpr,0.3443038494,0,115.208,59
-chlorimuron-ethyl,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,1,1,36,ttc,0.3353902465,0,152.6497,60
-diclosulam,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,1,1,36,ttc,0.3353902465,0,152.6497,60
-pyrazosulfuron-ethyl,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,1,1,36,ttc,0.3353902465,0,152.6497,60
-pyroxasulfone,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,1,1,36,ttc,0.3353902465,0,152.6497,60
-trifloxysulfuron-sodium,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,1,1,36,ttc,0.3353902465,0,152.6497,60
-oxydemeton-methyl,onion,0.01,34.74989016,False,1.930549453,36,none,mapped,1,3,3,36,jmpr,0.3299665495,0.0265,82.4743,65
-mepiquat chloride,wheat,3,141.8839766,False,2.364732943,33,eu,mapped,1,2,2,33,jmpr,0.3296913616,0,121.2839,66
-aluminium phosphide,rice,0.1,242.6864916,False,2.128828873,36,codex_group,mapped,2,1,1,36,eu,0.3267186651,0,124.5207,67
-bifenthrin,chilli,0.4,26.58238878,False,1.772159252,34,codex_group,mapped,3,2,2,34,jmpr,0.3209625742,0,71.4074,68
-fluopyram,tomato,0.5,25.96598978,False,2.163832482,36,codex_group,mapped,1,1,1,36,jmpr,0.3182672721,0,163.8799,69
-iprobenfos,onion,0.01,34.74989016,False,1.930549453,36,none,mapped,1,2,2,36,ttc,0.3141559048,0,114.5901,70
-emamectin benzoate,tomato,0.02,25.96598978,False,1.731065986,36,codex_group,mapped,2,2,2,36,jmpr,0.3129875213,0,86.5497,71
-bromadiolone,wheat,0.01,141.8839766,False,1.576488629,33,none,mapped,2,3,3,33,ttc,0.3129581877,0.036,72.4932,72
-pyroxasulfone,wheat,0.01,141.8839766,False,1.576488629,33,none,mapped,4,1,1,33,ttc,0.3084105,0.0283,113.255,73
-oxydemeton-methyl,tomato,0.01,25.96598978,False,1.442554988,36,none,mapped,1,3,3,36,jmpr,0.3031985362,0.0112,95.8655,74
-dazomet,tomato,0.4,25.96598978,False,1.731065986,36,eu,mapped,1,2,2,36,eu,0.302938246,0,121.235,75
-oxydemeton-methyl,mustard,0.01,34.19399497,False,1.899666387,24,none,mapped,1,3,3,24,jmpr,0.3007676468,0.0032,135.9169,76
-bifenthrin,tomato,0.3,25.96598978,False,1.298299489,36,codex_commodity,mapped,3,2,2,36,jmpr,0.2974868273,0.0082,81.4687,77
-quinalphos,tomato,0.01,25.96598978,False,1.442554988,36,none,mapped,2,2,2,36,ttc,0.2955826854,0,96.9099,78
-fluxapyroxad,onion,0.6,34.74989016,False,1.737494508,36,codex_commodity,mapped,1,1,1,36,jmpr,0.2947815166,0,178.8266,79
-spiropidion,tomato,0.8,25.96598978,False,1.731065986,36,codex_commodity,mapped,1,1,1,36,jmpr,0.2944096228,0,180.267,80
-zineb,onion,0.5,34.74989016,False,1.714327915,36,codex_commodity,mapped,1,1,1,36,jmpr,0.2934387865,0,181.8669,81
-oxydemeton-methyl,banana,0.01,22.20745015,False,1.23374723,36,none,mapped,1,3,3,36,jmpr,0.2909596017,0.0084,102.8248,82
-difenoconazole,cottonseed,0.4,26.50848699,False,1.767232466,26,codex_commodity,grouped,2,2,2,26,jmpr,0.2885678896,0,133.5081,83
-iprobenfos,tomato,0.01,25.96598978,False,1.442554988,36,none,mapped,1,2,2,36,ttc,0.2858375033,0,133.6783,84
-dicamba,wheat,2,141.8839766,False,1.576488629,33,codex_commodity,mapped,1,2,2,33,jmpr,0.2852468965,0,147.2379,85
-fluxapyroxad,chilli,0.6,26.58238878,False,1.329119439,34,codex_group,mapped,3,1,1,34,jmpr,0.2848034629,0,135.0111,86
-mefentrifluconazole,chilli,1.5,26.58238878,False,1.661399299,34,codex_group,mapped,1,1,1,34,jmpr,0.2844682071,0,198.4881,87
-azoxystrobin,watermelon,5,9.074797929,False,2.520777203,10,codex_commodity,mapped,1,1,1,10,jmpr,0.283198185,0,290.3439,88
-iprobenfos,chilli,0.01,26.58238878,False,1.476799377,34,none,mapped,1,2,2,34,ttc,0.2819949338,0,144.9637,89
-chlorpyrifos,mustard,0.01,34.19399497,False,1.899666387,24,none,mapped,1,2,2,24,ttc,0.2814419582,0,184.3148,90
-quinalphos,mustard,0.01,34.19399497,False,1.899666387,24,none,mapped,1,2,2,24,ttc,0.2814419582,0,184.3148,90
-fluxapyroxad,tomato,0.6,25.96598978,False,1.298299489,36,codex_group,mapped,2,1,1,36,jmpr,0.2776661616,0,156.2169,92
-thiophanate-methyl,tomato,1,25.96598978,False,0.4808516627,36,eu,mapped,4,3,3,36,jmpr,0.2734939902,0.1688,75.2358,93
-quinalphos,banana,0.01,22.20745015,False,1.23374723,36,none,mapped,1,2,2,36,ttc,0.2728292405,0,142.4026,94
-trifloxystrobin,cumin,50,1.106452022,False,2.305108379,0,eu,mapped,2,1,1,0,jmpr,0.2714134103,0,282.3158,95
-emamectin benzoate,brinjal,0.02,13.64509226,False,0.9096728173,23,codex_group,mapped,6,2,2,23,jmpr,0.2695472297,0.1776,126.6903,96
-fipronil,tomato,0.004,25.96598978,False,0.8655329928,36,codex_group,mapped,3,2,2,36,jmpr,0.2693261692,0.0029,96.6824,97
-cyproconazole,wheat,0.08,141.8839766,False,0.9458931772,33,codex_group,mapped,1,3,3,33,jmpr,0.2646046682,0.0002,127.4323,98
-chlorothalonil,cucumber,3,6.406510758,False,1.601627689,13,codex_commodity,grouped,1,3,3,13,jmpr,0.2610582911,0,194.4722,99
-novaluron,brinjal,0.7,13.64509226,False,1.59192743,23,codex_group,mapped,2,1,1,23,jmpr,0.2590601842,0,221.7674,100
-fludioxonil,potato,5,57.24780798,False,1.192662666,35,codex_commodity,mapped,1,1,1,35,jmpr,0.258032207,0,216.8477,101
-kresoxim-methyl,rice,0.01,242.6864916,False,0.01348258287,36,none,mapped,5,3,3,36,jmpr,0.2566644705,0.2315,95.3199,102
-clethodim,soybean,10,20.61771211,False,1.718142676,18,codex_commodity,grouped,2,1,1,18,jmpr,0.2557923968,0,241.0543,103
-mancozeb,cottonseed,0.4,26.50848699,False,1.04620162,26,codex_commodity,grouped,1,3,3,26,jmpr,0.2514148399,0,163.2247,104
-difenoconazole,onion,0.1,34.74989016,False,0.579164836,36,codex_commodity,mapped,3,2,2,36,jmpr,0.2502857455,0.0014,112.9273,105
-abamectin,brinjal,0.05,13.64509226,False,1.137091022,23,codex_commodity,mapped,1,3,3,23,jmpr,0.2498400532,0,174.9645,106
-imidacloprid,potato,0.5,57.24780798,False,0.7951084442,35,codex_group,mapped,2,2,2,35,jmpr,0.2498250989,0,127.6273,107
-thiram,soybean,0.3,20.61771211,False,1.627768371,18,codex_commodity,grouped,1,2,2,18,jmpr,0.249086166,0,229.7338,108
-thiophanate-methyl,rice,0.01,242.6864916,False,0.04494194288,36,none,mapped,4,3,3,36,jmpr,0.2489434326,0.131,101.9291,109
-lufenuron,tomato,0.4,25.96598978,False,0.8655329928,36,codex_commodity,mapped,2,1,1,36,jmpr,0.2489272101,0,180.505,110
-spirotetramat,tomato,1,25.96598978,False,0.8655329928,36,codex_group,mapped,1,2,2,36,jmpr,0.2488272065,0,160.2024,111
-broflanilide,cabbage,2,8.15565038,False,1.359275063,14,codex_commodity,mapped,1,3,3,14,jmpr,0.2459928959,0,203.217,112
-metiram,mango,2,7.809870123,False,1.541147704,4,codex_commodity,mapped,1,3,3,4,jmpr,0.2458258175,0,229.563,113
-pydiflumetofen,wheat,0.4,141.8839766,False,0.9458931772,33,codex_group,mapped,1,2,2,33,jmpr,0.2439040582,0,179.4523,114
-sulfur,chilli,0.01,26.58238878,True,0,34,none,mapped,7,1,1,34,eu,0.2438506313,0.1818,204.624,115
-fenpyroximate,brinjal,0.3,13.64509226,False,1.364509226,23,eu,mapped,1,2,2,23,jmpr,0.2425244104,0,219.7379,116
-triflumezopyrim,rice,0.0066,242.6864916,False,0.01334775704,36,codex_commodity,mapped,6,1,1,36,jmpr,0.2412858739,0.1632,193.103,117
-kresoxim-methyl,tomato,0.6,25.96598978,False,0.08655329928,36,eu,mapped,3,3,3,36,jmpr,0.2409419987,0.0583,110.5631,118
-tolfenpyrad,onion,0.09,34.74989016,False,0.868747254,36,codex_group,mapped,1,1,1,36,jmpr,0.2399250948,0,231.5295,119
-imidacloprid,wheat,0.05,141.8839766,False,0.1970610786,33,codex_group,mapped,5,2,2,33,jmpr,0.2394480907,0.1563,138.7103,120
-fluopicolide,onion,1,34.74989016,False,0.723956045,36,codex_commodity,mapped,1,2,2,36,jmpr,0.2394018866,0,170.6324,121
-tetraniliprole,rice,0.0132,242.6864916,False,0.002669551407,36,codex_commodity,mapped,5,2,2,36,jmpr,0.2389183158,0.1601,140.2352,122
-prochloraz,rice,0.01,242.6864916,False,0.202238743,36,none,mapped,4,2,2,36,jmpr,0.2384284585,0.0566,126.8064,123
-fluxametamide,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,4,2,2,34,ttc,0.2371806238,0.0301,127.2944,124
-fluopicolide,tomato,1,25.96598978,False,0.5409581205,36,codex_group,mapped,2,2,2,36,jmpr,0.2362410273,0,141.3552,125
-phosmet,rice,0.01,242.6864916,False,0.6741291433,36,none,mapped,1,2,2,36,jmpr,0.2360892759,0,174.8461,126
-mancozeb,soybean,0.3,20.61771211,False,0.6102842784,18,codex_commodity,grouped,4,3,3,18,jmpr,0.2358481352,0.0539,149.1084,127
-methoxyfenozide,chilli,2,26.58238878,False,0.886079626,34,codex_group,mapped,1,1,1,34,jmpr,0.2337879184,0,249.8949,128
-nitrobenzene,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,1,3,3,36,ttc,0.2333563326,0.0009,151.5605,129
-benzpyrimoxan,rice,0.01,242.6864916,False,0.0404477486,36,none,mapped,5,1,1,36,jmpr,0.2327764901,0.122,202.179,130
-mefentrifluconazole,tomato,0.7,25.96598978,False,0.7573413687,36,codex_group,mapped,1,1,1,36,jmpr,0.2324057368,0,242.6601,131
-fluxapyroxad,cottonseed,0.5,26.50848699,False,1.104520291,26,codex_commodity,grouped,2,1,1,26,jmpr,0.2318256123,0,235.1044,132
-thiophanate-methyl,chilli,0.01,26.58238878,False,0.004922664589,34,none,mapped,3,3,3,34,jmpr,0.2311122591,0.0402,138.4219,133
-florpyrauxifen-benzyl,rice,0.0066,242.6864916,True,0,36,codex_commodity,mapped,5,1,1,36,jmpr,0.2310239522,0.108,209.9854,134
-isopyrazam,rice,0.01,242.6864916,False,0.06741291433,36,none,mapped,2,3,3,36,jmpr,0.2299041509,0.0166,137.7443,135
-ethaboxam,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,2,2,35,ttc,0.2298686767,0,188.6031,136
-ethalfluralin,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,2,2,35,ttc,0.2298686767,0,188.6031,136
-picarbutrazox,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,2,2,35,ttc,0.2298686767,0,188.6031,136
-kasugamycin,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,2,1,1,35,ttc,0.2295173998,0,208.4798,139
-thifluzamide,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,2,1,1,35,ttc,0.2295173998,0,208.4798,139
-mesotrione,sugarcane,0.01,225.2821437,False,0.007509404789,36,codex_commodity,mapped,4,2,2,36,jmpr,0.2287837136,0.0447,154.4481,141
-bifenthrin,soybean,0.3,20.61771211,False,1.030885605,18,codex_group,grouped,3,2,2,18,jmpr,0.2281640885,0,185.3437,142
-broflanilide,tomato,0.01,25.96598978,False,0.02163832482,36,none,mapped,2,3,3,36,jmpr,0.2278876342,0.0133,145.4286,143
-tolfenpyrad,rice,0.01,242.6864916,False,0.6741291433,36,none,mapped,1,1,1,36,jmpr,0.2267921756,0,252.1891,144
-iprovalicarb,potato,0.01,57.24780798,False,0.06360867554,35,none,mapped,2,3,3,35,eu,0.2264751776,0.0098,149.8562,145
-azoxystrobin,cottonseed,0.7,26.50848699,False,1.030885605,26,codex_commodity,grouped,2,1,1,26,jmpr,0.2261494329,0,242.6627,146
-difenoconazole,banana,0.1,22.20745015,False,0.3701241691,36,codex_commodity,mapped,2,2,2,36,jmpr,0.225252714,0,155.3758,147
-spinetoram,rice,0.0132,242.6864916,False,0.1067820563,36,codex_commodity,mapped,4,1,1,36,jmpr,0.2250280695,0.0241,209.9268,148
-carboxin,wheat,0.01,141.8839766,False,0.2955916179,33,none,mapped,4,1,1,33,eu,0.2248828509,0,206.2965,149
-thiophanate-methyl,potato,0.01,57.24780798,False,0.01060144592,35,none,mapped,2,3,3,35,jmpr,0.2241865616,0.0085,159.6032,150
-azoxystrobin,sugarcane,0.05,225.2821437,False,0.6257837324,36,codex_commodity,mapped,1,1,1,36,jmpr,0.2235460853,0,259.1377,151
-azoxystrobin,okra,3,9.722848488,False,1.620474748,11,codex_group,mapped,1,1,1,11,jmpr,0.2233730184,0,338.3397,152
-beta-cyfluthrin,chilli,0.2,26.58238878,False,0.2215199065,34,codex_group,mapped,1,3,3,34,jmpr,0.2230254367,0,182.6896,153
-picoxystrobin,cottonseed,2,26.50848699,False,0.9817958146,26,codex_commodity,grouped,1,2,2,26,jmpr,0.2229094965,0,228.2415,154
-penflufen,rice,0.01,242.6864916,False,0.1011193715,36,none,mapped,3,2,2,36,eu,0.2217319215,0.0004,159.2417,155
-propiconazole,banana,0.1,22.20745015,False,0.0528748813,36,codex_commodity,mapped,1,3,3,36,jmpr,0.2215874662,0,186.7714,156
-broflanilide,chilli,0.01,26.58238878,False,0.02215199065,34,none,mapped,2,3,3,34,jmpr,0.2214188467,0.0056,167.8123,157
-epoxiconazole,banana,0.01,22.20745015,False,0.04626552114,36,none,mapped,1,3,3,36,eu,0.2213079664,0,189.055,158
-hexaconazole,tomato,0.01,25.96598978,False,0.08655329928,36,none,mapped,3,2,2,36,jmpr,0.2210325932,0.0002,162.3306,159
-hexaconazole,wheat,0.01,141.8839766,False,0.4729465886,33,none,mapped,2,2,2,33,jmpr,0.220561686,0,167.4781,160
-diafenthiuron,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,1,1,35,ttc,0.2203236818,0,270.5552,161
-fluxametamide,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,2,2,2,36,ttc,0.2203044533,0,164.4327,162
-cyproconazole,banana,0.01,22.20745015,False,0.01850620846,36,none,mapped,1,3,3,36,jmpr,0.2201733378,0,195.4926,163
-propiconazole,onion,0.01,34.74989016,False,0.008273783372,36,none,mapped,1,3,3,36,jmpr,0.2197718171,0,198.7044,164
-copper hydroxide,rice,0.01,242.6864916,False,0.05778249799,36,none,mapped,3,2,2,36,eu,0.2197008168,0.0002,167.3451,165
-propiconazole,cottonseed,0.01,26.50848699,False,0.006311544522,26,none,grouped,4,3,3,26,jmpr,0.2194035864,0.0511,166.2976,166
-clomazone,sugarcane,0.01,225.2821437,False,0.02823084507,36,none,mapped,3,2,2,36,eu,0.2184065276,0.0002,173.1391,167
-fluopyram,onion,0.07,34.74989016,False,0.4054153852,36,codex_commodity,mapped,2,1,1,36,jmpr,0.2180753089,0,227.6144,168
-bifenthrin,brinjal,0.4,13.64509226,False,0.9096728173,23,codex_group,mapped,2,2,2,23,jmpr,0.217969665,0,204.632,169
-flonicamid,tomato,0.4,25.96598978,False,0.2472951408,36,codex_group,mapped,2,2,2,36,jmpr,0.2179134722,0,171.963,170
-copper oxychloride,tomato,0.01,25.96598978,False,0.00618237852,36,none,mapped,3,2,2,36,eu,0.2174934204,0,178.6358,171
-zineb,cottonseed,0.4,26.50848699,False,1.04620162,26,codex_commodity,grouped,1,1,1,26,jmpr,0.2170163564,0,296.0138,172
-difenoconazole,sugarcane,0.01,225.2821437,False,0.3754702394,36,none,mapped,1,2,2,36,jmpr,0.2168318247,0,204.4254,173
-fluopicolide,potato,0.03,57.24780798,False,0.03577987999,35,eu,mapped,3,2,2,35,jmpr,0.215146937,0,184.7999,174
-clodinafop-propargyl,onion,0.01,34.74989016,False,0.1930549453,36,none,mapped,2,2,2,36,eu,0.214903311,0,181.4241,175
-copper oxychloride,potato,0.01,57.24780798,False,0.01363043047,35,none,mapped,3,2,2,35,eu,0.2142221624,0,190.2627,176
-cyproconazole,chilli,0.01,26.58238878,False,0.02215199065,34,none,mapped,1,3,3,34,jmpr,0.2136458841,0,223.7083,177
-metalaxyl,tomato,0.3,25.96598978,False,0.1622874361,36,codex_group,mapped,2,2,2,36,jmpr,0.2132752999,0,187.3766,178
-triflumizole,chilli,0.01,26.58238878,False,0.01107599533,34,none,mapped,1,3,3,34,jmpr,0.2132161209,0,226.8644,179
-chlorothalonil,grape,3,3.224565944,False,0.806141486,0,codex_commodity,mapped,3,3,3,0,jmpr,0.2123443041,0.0146,211.5945,180
-beta-cyfluthrin,wheat,0.01,141.8839766,False,0.05911832357,33,none,mapped,1,3,3,33,jmpr,0.211808637,0,228.581,181
-deltamethrin,onion,0.05,34.74989016,False,0.289582418,36,codex_commodity,mapped,1,2,2,36,jmpr,0.2117154277,0,217.0563,182
-picarbutrazox,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,1,2,2,36,ttc,0.2116535655,0,218.4939,183
-acetamiprid,tomato,0.2,25.96598978,False,0.1236475704,36,codex_group,mapped,2,2,2,36,jmpr,0.2113239721,0,194.6963,184
-azoxystrobin,soybean,0.5,20.61771211,False,0.5727142252,18,codex_commodity,grouped,5,1,1,18,jmpr,0.211177319,0.0691,244.5221,185
-diafenthiuron,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,2,1,1,36,ttc,0.2108939361,0,247.22,186
-thifluzamide,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,2,1,1,36,ttc,0.2108939361,0,247.22,186
-acephate,chilli,0.01,26.58238878,False,0.01476799377,34,none,mapped,3,2,2,34,jmpr,0.2106798508,0,202.2012,188
-flonicamid,chilli,0.4,26.58238878,False,0.2531656074,34,codex_group,mapped,2,2,2,34,jmpr,0.2105126887,0,191.1259,189
-clodinafop-propargyl,potato,0.01,57.24780798,False,0.3180433777,35,none,mapped,1,2,2,35,eu,0.2094227201,0,226.9596,190
-gibberellic acid,rice,0.01,242.6864916,False,0.01758597765,36,none,mapped,3,1,1,36,eu,0.2092429306,0,256.9837,191
-pydiflumetofen,tomato,0.5,25.96598978,False,0.2163832482,36,codex_group,mapped,1,2,2,36,jmpr,0.2076242688,0,232.2588,192
-sedaxane,wheat,0.01,141.8839766,False,0.02364732943,33,codex_group,mapped,3,2,2,33,jmpr,0.2074385703,0,211.7663,193
-metaldehyde,rice,0.01,242.6864916,False,0.202238743,36,none,mapped,1,2,2,36,eu,0.2068687579,0,236.1417,194
-metaldehyde,group:vegetables,0.01,242.1063257,False,0.2017552715,36,none,grouped,1,2,2,36,eu,0.2068431553,0,237.2716,195
-mepiquat chloride,rice,0.01,242.6864916,False,0.01348258287,36,none,mapped,2,2,2,36,jmpr,0.2064494015,0,218.2243,196
-tetraniliprole,tomato,0.4,25.96598978,False,0.008655329928,36,codex_group,mapped,2,2,2,36,jmpr,0.2062629326,0,220.3414,197
-flumioxazin,sugarcane,0.01,225.2821437,False,0.1877351197,36,none,mapped,1,2,2,36,jmpr,0.2061072782,0,241.0123,198
-beflubutamid,rice,0.01,242.6864916,False,0.202238743,36,none,mapped,2,1,1,36,eu,0.2060075313,0,266.4788,199
-oxathiapiprolin,potato,0.04,57.24780798,False,0.0009541301331,35,codex_group,mapped,3,1,1,35,jmpr,0.2048214223,0,275.1585,200
-pyraclostrobin,groundnut,0.02,6.154231119,False,0.006838034577,4,codex_commodity,mapped,8,2,2,4,jmpr,0.2047532927,0.1524,279.1974,201
-thiophanate-methyl,soybean,0.3,20.61771211,False,0.114542845,18,eu,grouped,4,3,3,18,jmpr,0.2045360379,0.0367,195.6485,202
-metrafenone,chilli,2,26.58238878,False,0.2953598753,34,codex_commodity,mapped,1,2,2,34,jmpr,0.2040838957,0,247.2332,203
-clodinafop-propargyl,tomato,0.01,25.96598978,False,0.1442554988,36,none,mapped,1,2,2,36,eu,0.2039113393,0,249.8693,204
-carbendazim,soybean,0.2,20.61771211,False,0.3436285351,18,eu,grouped,3,3,3,18,eu,0.2037526744,0.016,190.362,205
-profenofos,rice,0.01,242.6864916,False,0.1348258287,36,none,mapped,1,2,2,36,jmpr,0.2034535795,0,252.9326,206
-tebuconazole,potato,0.01,57.24780798,False,0.03180433777,35,none,mapped,2,2,2,35,jmpr,0.2033116759,0,230.3779,207
-metalaxyl,potato,0.02,57.24780798,False,0.02385325333,35,codex_commodity,mapped,2,2,2,35,jmpr,0.2029934953,0,233.1213,208
-acephate,sugarcane,0.01,225.2821437,False,0.1251567465,36,none,mapped,1,2,2,36,jmpr,0.2029915049,0,256.5237,209
-profenofos,sugarcane,0.01,225.2821437,False,0.1251567465,36,none,mapped,1,2,2,36,jmpr,0.2029915049,0,256.5237,209
-amisulbrom,potato,0.01,57.24780798,False,0.009541301331,35,none,mapped,2,2,2,35,eu,0.2024383174,0,238.0523,211
-propamocarb hydrochloride,onion,2,34.74989016,False,0.289582418,36,codex_commodity,mapped,1,1,1,36,jmpr,0.2021532044,0,313.9341,212
-flazasulfuron,sugarcane,0.01,225.2821437,False,0.2888232611,36,none,mapped,1,1,1,36,eu,0.2021092051,0,315.26,213
-chlorfluazuron,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,1,1,1,36,ttc,0.2020911155,0,316.4875,214
-valifenalate,tomato,0.4,25.96598978,False,0.08655329928,36,codex_commodity,mapped,1,2,2,36,jmpr,0.2012250064,0,266.8349,215
-cyantraniliprole,rice,0.0066,242.6864916,False,0.08898504691,36,codex_commodity,mapped,2,1,1,36,jmpr,0.2003635461,0,293.7772,216
-copper oxychloride,rice,0.01,242.6864916,False,0.05778249799,36,none,mapped,1,2,2,36,eu,0.1999965752,0,275.3679,217
-copper sulfate,rice,0.01,242.6864916,False,0.05778249799,36,none,mapped,1,2,2,36,eu,0.1999965752,0,275.3679,217
-pyridaben,chilli,0.01,26.58238878,False,0.0443039813,34,none,mapped,2,2,2,34,eu,0.1999264765,0,242.2626,219
-pydiflumetofen,chilli,0.5,26.58238878,False,0.2215199065,34,codex_group,mapped,1,2,2,34,jmpr,0.1998643853,0,268.3626,220
-paclobutrazol,rice,0.01,242.6864916,False,0.0404477486,36,none,mapped,1,2,2,36,jmpr,0.1992959367,0,281.9585,221
-sedaxane,rice,0.01,242.6864916,False,0.0404477486,36,codex_group,mapped,1,2,2,36,jmpr,0.1992959367,0,281.9585,221
-prochloraz,chilli,0.01,26.58238878,False,0.02215199065,34,none,mapped,2,2,2,34,jmpr,0.1990354687,0,248.7327,223
-ipflufenoquin,rice,0.01,242.6864916,False,0.05778249799,36,none,mapped,2,1,1,36,jmpr,0.1990045297,0,302.3966,224
-metiram,soybean,0.3,20.61771211,False,0.6102842784,18,codex_commodity,grouped,1,3,3,18,jmpr,0.1985881624,0,239.2841,225
-metalaxyl-m,onion,0.03,34.74989016,False,0.02171868135,36,codex_commodity,mapped,1,2,2,36,jmpr,0.1985744908,0,288.404,226
-pendimethalin,tomato,0.05,25.96598978,False,0.02163832482,36,codex_group,mapped,1,2,2,36,jmpr,0.1985714778,0,289.4258,227
-profenofos,onion,0.01,34.74989016,False,0.01930549453,36,none,mapped,1,2,2,36,jmpr,0.1984843199,0,291.0707,228
-copper hydroxide,chilli,0.01,26.58238878,False,0.006329140186,34,none,mapped,2,2,2,34,eu,0.198433383,0,253.8481,229
-copper sulfate,chilli,0.01,26.58238878,False,0.006329140186,34,none,mapped,2,2,2,34,eu,0.198433383,0,253.8481,229
-fludioxonil,wheat,0.05,141.8839766,False,0.02955916179,33,codex_group,mapped,3,1,1,33,jmpr,0.1982949678,0,292.6595,231
-methoxyfenozide,rice,0.01,242.6864916,False,0.0404477486,36,none,mapped,2,1,1,36,jmpr,0.1982924113,0,308.1984,232
-tricyclazole,tomato,0.01,25.96598978,False,0.008655329928,36,none,mapped,1,2,2,36,jmpr,0.1980941931,0,295.6146,233
-propamocarb hydrochloride,tomato,2,25.96598978,False,0.2163832482,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1980586468,0,334.5619,234
-picoxystrobin,onion,0.01,34.74989016,False,0.006435164845,36,none,mapped,1,2,2,36,jmpr,0.1980144966,0,297.4019,235
-copper hydroxide,tomato,0.01,25.96598978,False,0.00618237852,36,none,mapped,1,2,2,36,eu,0.1980054586,0,298.9996,236
-copper sulfate,tomato,0.01,25.96598978,False,0.00618237852,36,none,mapped,1,2,2,36,eu,0.1980054586,0,298.9996,236
-copper oxychloride,banana,0.01,22.20745015,False,0.00528748813,36,none,mapped,1,2,2,36,eu,0.1979735224,0,300.8015,238
-picoxystrobin,tomato,0.01,25.96598978,False,0.004808516627,36,none,mapped,1,2,2,36,jmpr,0.1979564674,0,301.9837,239
-mepiquat chloride,onion,0.01,34.74989016,False,0.001930549453,36,none,mapped,1,2,2,36,jmpr,0.197854553,0,304.1367,240
-tetraniliprole,sugarcane,0.01,225.2821437,False,0.001877351197,36,none,mapped,1,2,2,36,jmpr,0.1978526782,0,305.1593,241
-lufenuron,rice,0.01,242.6864916,False,0.202238743,36,none,mapped,1,1,1,36,jmpr,0.1973056385,0,339.661,242
-trifloxystrobin,onion,0.01,34.74989016,False,0.0144791209,36,none,mapped,2,1,1,36,jmpr,0.1972872011,0,315.6675,243
-oxathiapiprolin,tomato,0.4,25.96598978,False,0.004327664964,36,codex_group,mapped,2,1,1,36,jmpr,0.1969153744,0,319.0207,244
-gibberellic acid,tomato,0.01,25.96598978,False,0.001881593463,36,none,mapped,2,1,1,36,eu,0.1968276196,0,320.5935,245
-sulfur,rice,0.01,242.6864916,True,0,36,none,mapped,2,1,1,36,eu,0.1967606086,0,322.5966,246
-sulfur,tomato,0.01,25.96598978,True,0,36,none,mapped,2,1,1,36,eu,0.1967606086,0,322.5966,246
-flubendiamide,sugarcane,0.01,225.2821437,False,0.1877351197,36,none,mapped,1,1,1,36,jmpr,0.1965479262,0,344.4862,248
-phenthoate,chilli,0.01,26.58238878,False,0.1476799377,34,none,mapped,1,2,2,34,jmpr,0.1960023376,0,290.3744,249
-aclonifen,wheat,0.01,141.8839766,False,0.03378189918,33,none,mapped,2,2,2,33,eu,0.1955760239,0,259.5577,250
-quinalphos,brinjal,0.01,13.64509226,False,0.758060681,23,none,mapped,1,2,2,23,ttc,0.1951036399,0,272.5987,251
-penflufen,potato,0.01,57.24780798,False,0.02385325333,35,none,mapped,1,2,2,35,eu,0.194648523,0,312.6477,252
-fluensulfone,okra,0.7,9.722848488,False,1.134332324,11,codex_group,mapped,1,2,2,11,jmpr,0.1945379995,0,304.0531,253
-flonicamid,potato,0.015,57.24780798,False,0.02044564571,35,codex_commodity,mapped,1,2,2,35,jmpr,0.1945220049,0,314.7015,254
-sedaxane,potato,0.02,57.24780798,False,0.01908260266,35,codex_commodity,mapped,1,2,2,35,jmpr,0.1944717757,0,316.1024,255
-clethodim,onion,0.5,34.74989016,False,0.144791209,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1943971139,0,356.537,256
-propaquizafop,tomato,0.05,25.96598978,False,0.1442554988,36,eu,mapped,1,1,1,36,eu,0.1943712153,0,357.7149,257
-copper hydroxide,potato,0.01,57.24780798,False,0.01363043047,35,none,mapped,1,2,2,35,eu,0.1942730401,0,319.039,258
-copper sulfate,potato,0.01,57.24780798,False,0.01363043047,35,none,mapped,1,2,2,35,eu,0.1942730401,0,319.039,258
-picoxystrobin,potato,0.01,57.24780798,False,0.01060144592,35,none,mapped,1,2,2,35,jmpr,0.1941641532,0,321.3576,260
-pendimethalin,potato,0.01,57.24780798,False,0.009541301331,35,none,mapped,1,2,2,35,jmpr,0.1941263019,0,322.6933,261
-chlorfluazuron,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,1,1,34,ttc,0.1939849921,0,349.2811,262
-kasugamycin,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,1,1,34,ttc,0.1939849921,0,349.2811,262
-valifenalate,potato,0.01,57.24780798,False,0.004770650665,35,none,mapped,1,2,2,35,jmpr,0.1939576474,0,325.2495,264
-sulfur,grape,0.01,3.224565944,True,0,0,none,mapped,8,1,1,0,eu,0.193261819,0.126,364.7111,265
-dinotefuran,chilli,0.5,26.58238878,False,0.1107599533,34,codex_group,mapped,2,1,1,34,jmpr,0.193056804,0,322.7517,266
-emamectin benzoate,maize,0.01,1.428413934,False,0.04761379781,0,none,mapped,7,2,2,0,jmpr,0.192660122,0.1261,297.6899,267
-phosmet,chilli,0.01,26.58238878,False,0.07383996883,34,none,mapped,1,2,2,34,jmpr,0.1925964131,0,315.1357,268
-oxyfluorfen,cottonseed,0.01,26.50848699,False,0.1472693722,26,none,grouped,1,3,3,26,eu,0.1925179605,0,255.4923,269
-thiophanate-methyl,groundnut,0.01,6.154231119,False,0.001139672429,4,none,mapped,5,3,3,4,jmpr,0.1923874386,0.0983,245.4894,270
-cyclaniliprole,rice,0.01,242.6864916,False,0.1011193715,36,none,mapped,1,1,1,36,jmpr,0.1923684431,0,372.0647,271
-fluindapyr,rice,0.01,242.6864916,False,0.1011193715,36,none,mapped,1,1,1,36,jmpr,0.1923684431,0,372.0647,271
-cyclaniliprole,sugarcane,0.01,225.2821437,False,0.09386755986,36,none,mapped,1,1,1,36,jmpr,0.1920486427,0,376.1989,273
-ethoxysulfuron,sugarcane,0.01,225.2821437,False,0.09386755986,36,none,mapped,1,1,1,36,eu,0.1920486427,0,376.1989,273
-carbosulfan,cottonseed,0.1,26.50848699,False,0.4418081166,26,eu,grouped,2,2,2,26,jmpr,0.1918126763,0,235.5895,275
-imazethapyr,rice,0.1,242.6864916,False,0.06741291433,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1909265677,0,385.8366,276
-cyantraniliprole,potato,0.05,57.24780798,False,0.1590216888,35,codex_commodity,mapped,1,1,1,35,jmpr,0.1907986206,0,376.3712,277
-clothianidin,chilli,0.05,26.58238878,False,0.02215199065,34,codex_group,mapped,1,2,2,34,jmpr,0.1905449207,0,332.6381,278
-copper sulfate tribasic,rice,0.01,242.6864916,False,0.05778249799,36,none,mapped,1,1,1,36,eu,0.1905362231,0,389.9967,279
-methoxyfenozide,sugarcane,0.015,225.2821437,False,0.05632053592,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1904778438,0,391.3971,280
-metalaxyl-m,group:citrus,5,7.967085494,False,0.8299047389,16,codex_commodity,grouped,2,2,2,16,jmpr,0.190395588,0,252.0051,281
-spinetoram,tomato,0.06,25.96598978,False,0.05193197957,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1903040098,0,393.6581,282
-iprovalicarb,grape,2,3.224565944,False,0.7165702098,0,eu,mapped,2,3,3,0,eu,0.1901883724,0,252.9056,283
-cyflufenamid,chilli,0.01,26.58238878,False,0.01107599533,34,none,mapped,1,2,2,34,eu,0.1901459502,0,336.9859,284
-bupirimate,chilli,0.01,26.58238878,False,0.00886079626,34,none,mapped,1,2,2,34,eu,0.1900679845,0,339.0986,285
-tetraniliprole,chilli,0.4,26.58238878,False,0.00886079626,34,codex_group,mapped,1,2,2,34,jmpr,0.1900679845,0,339.0986,285
-inpyrfluxam,rice,0.0066,242.6864916,False,0.04449252345,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1900142241,0,396.9042,287
-copper oxychloride,chilli,0.01,26.58238878,False,0.006329140186,34,none,mapped,1,2,2,34,eu,0.1899796379,0,341.385,288
-pyriofenone,chilli,0.01,26.58238878,False,0.004922664589,34,none,mapped,1,2,2,34,jmpr,0.1899309075,0,342.8115,289
-zineb,cucurbits,0.01,41.82933306,False,0.04127160862,36,none,grouped,1,1,1,36,jmpr,0.1898907,0,398.9627,290
-imazapic,rice,0.05,242.6864916,False,0.028891249,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1894270539,0,403.5889,291
-triticonazole,wheat,0.01,141.8839766,False,0.09458931772,33,none,mapped,1,2,2,33,eu,0.1894096712,0,323.4439,292
-methyl bromide,group:food grains,0.01,420.6897392,False,0.01752873913,36,none,grouped,1,1,1,36,eu,0.1890175017,0,407.9664,293
-gibberellic acid,sugarcane,0.01,225.2821437,False,0.01632479302,36,none,mapped,1,1,1,36,eu,0.1889750236,0,409.269,294
-bixlozone,rice,0.01,242.6864916,False,0.01394749952,36,none,mapped,1,1,1,36,eu,0.1888916703,0,410.9227,295
-carboxin,potato,0.01,57.24780798,False,0.1192662666,35,none,mapped,1,1,1,35,eu,0.188889108,0,393.1779,296
-ethephon,banana,0.01,22.20745015,False,0.007402483382,36,none,mapped,1,1,1,36,jmpr,0.1886658107,0,413.7019,297
-hexythiazox,brinjal,0.1,13.64509226,False,0.0758060681,23,codex_commodity,mapped,2,3,3,23,jmpr,0.1886617831,0,236.8486,298
-imazosulfuron,rice,0.01,242.6864916,False,0.005393033146,36,none,mapped,1,1,1,36,eu,0.1885975447,0,415.2988,299
-imazapyr,rice,0.033,242.6864916,False,0.004449252345,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1885656585,0,416.5478,300
-gibberellic acid,onion,0.01,34.74989016,False,0.002518107983,36,none,mapped,1,1,1,36,eu,0.188500766,0,417.951,301
-gibberellic acid,banana,0.01,22.20745015,False,0.001609235518,36,none,mapped,1,1,1,36,eu,0.1884703896,0,419.1818,302
-fluroxypyr-meptyl,onion,0.01,34.74989016,False,0.000723956045,36,none,mapped,1,1,1,36,eu,0.1884409034,0,420.3095,303
-ipconazole,cottonseed,0.01,26.50848699,False,0.02945387444,26,none,grouped,1,3,3,26,eu,0.1873507701,0,276.4787,304
-broflanilide,cottonseed,0.01,26.50848699,False,0.02209040583,26,none,grouped,1,3,3,26,jmpr,0.1870793519,0,279.0488,305
-cyproconazole,cottonseed,0.01,26.50848699,False,0.02209040583,26,none,grouped,1,3,3,26,jmpr,0.1870793519,0,279.0488,305
-propamocarb hydrochloride,potato,0.3,57.24780798,False,0.07155975998,35,codex_commodity,mapped,1,1,1,35,jmpr,0.1867983073,0,412.6421,307
-thiophanate-methyl,cottonseed,0.01,26.50848699,False,0.004908979073,26,none,grouped,1,3,3,26,jmpr,0.1864729824,0,283.1863,308
-pyraflufen-ethyl,cottonseed,0.01,26.50848699,False,0.002209040583,26,none,grouped,1,3,3,26,eu,0.1863812121,0,284.6743,309
-fluopyram,mango,1,7.809870123,False,1.301645021,4,codex_commodity,mapped,1,1,1,4,jmpr,0.1862829301,0,399.1005,310
-broflanilide,brinjal,0.01,13.64509226,False,0.01137091022,23,none,mapped,2,3,3,23,jmpr,0.1860674132,0,246.9301,311
-spinosad,brinjal,0.7,13.64509226,False,0.7959637151,23,eu,mapped,1,1,1,23,jmpr,0.185932907,0,348.2533,312
-trifloxystrobin,potato,0.02,57.24780798,False,0.04770650665,35,codex_commodity,mapped,1,1,1,35,jmpr,0.1858447231,0,421.3591,313
-halauxifen-methyl,wheat,0.01,141.8839766,False,0.04077125764,33,none,mapped,2,1,1,33,eu,0.1858152688,0,354.3223,314
-spirotetramat,cottonseed,0.4,26.50848699,False,0.3534464933,26,codex_commodity,grouped,2,2,2,26,jmpr,0.1855267632,0,249.215,315
-diflufenican,wheat,0.02,141.8839766,False,0.02364732943,33,eu,mapped,2,1,1,33,eu,0.1851633332,0,358.7074,316
-metolachlor,cottonseed,0.01,26.50848699,False,0.2945387444,26,none,grouped,3,1,1,26,ttc,0.1851315352,0,290.5981,317
-aluminium phosphide,group:spices,0.01,15.58020584,False,0.01366684723,33,codex_commodity,grouped,2,1,1,33,eu,0.184800998,0,361.1768,318
-fluroxypyr-meptyl,wheat,0.01,141.8839766,False,0.002955916179,33,none,mapped,2,1,1,33,eu,0.1844271077,0,363.627,319
-sulfur,wheat,0.01,141.8839766,True,0,33,none,mapped,2,1,1,33,eu,0.1843267115,0,365.0474,320
-pencycuron,potato,0.01,57.24780798,False,0.004770650665,35,none,mapped,1,1,1,35,eu,0.1843006594,0,433.9269,321
-gibberellic acid,potato,0.01,57.24780798,False,0.004148391883,35,none,mapped,1,1,1,35,eu,0.1842800173,0,435.0029,322
-sulfur,potato,0.01,57.24780798,True,0,35,none,mapped,1,1,1,35,eu,0.1841437274,0,436.4424,323
-fluthiacet-methyl,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,2,3,3,18,ttc,0.1821515842,0,240.2899,324
-nitenpyram,cottonseed,0.01,26.50848699,False,0.2945387444,26,none,grouped,2,2,2,26,ttc,0.1815551514,0,260.2007,325
-quinalphos,safflower,0.01,15.46328408,False,0.8590713378,16,none,grouped,1,2,2,16,ttc,0.1815256441,0,302.414,326
-dimethoate,cottonseed,0.01,26.50848699,False,0.4418081166,26,none,grouped,1,2,2,26,jmpr,0.1814956055,0,293.3703,327
-propaquizafop,chilli,0.01,26.58238878,False,0.02953598753,34,none,mapped,1,1,1,34,eu,0.1808239639,0,440.5748,328
-meptyldinocap,chilli,0.01,26.58238878,False,0.02215199065,34,none,mapped,1,1,1,34,jmpr,0.1805617708,0,443.4937,329
-copper sulfate tribasic,chilli,0.01,26.58238878,False,0.006329140186,34,none,mapped,1,1,1,34,eu,0.1800245945,0,447.9139,330
-fluxametamide,brinjal,0.01,13.64509226,False,0.1516121362,23,none,mapped,3,2,2,23,ttc,0.1773314764,0,259.1234,331
-emamectin benzoate,cauliflower,0.007,12.40497635,False,0.2894494482,25,codex_group,mapped,2,2,2,25,jmpr,0.1772783628,0,269.5153,332
-oxydemeton-methyl,okra,0.01,9.722848488,False,0.5401582493,11,none,mapped,1,3,3,11,jmpr,0.1771670853,0,283.5929,333
-mesotrione,maize,0.01,1.428413934,False,4.761379781e-05,0,codex_commodity,mapped,6,2,2,0,jmpr,0.1771513751,0.0968,320.381,334
-florasulam,wheat,0.01,141.8839766,False,0.04729465886,33,none,mapped,1,1,1,33,eu,0.1770860427,0,446.5007,335
-phosmet,cottonseed,0.05,26.50848699,False,0.3681734305,26,codex_commodity,grouped,1,2,2,26,jmpr,0.1762174707,0,306.4714,336
-gibberellic acid,wheat,0.01,141.8839766,False,0.01028144758,33,none,mapped,1,1,1,33,eu,0.1757737099,0,455.7306,337
-bixlozone,wheat,0.01,141.8839766,False,0.008154251527,33,none,mapped,1,1,1,33,eu,0.175704126,0,457.0291,338
-imazethapyr,wheat,0.01,141.8839766,False,0.003941221571,33,none,mapped,1,1,1,33,jmpr,0.1755682595,0,458.5746,339
-methyl bromide,group:spices,0.01,15.58020584,False,0.0006491752434,33,none,grouped,1,1,1,33,eu,0.175463912,0,459.8668,340
-pyridaben,brinjal,0.15,13.64509226,False,0.3411273065,23,eu,mapped,2,2,2,23,eu,0.1730394664,0,274.4018,341
-difenoconazole,soybean,0.1,20.61771211,False,0.3436285351,18,codex_commodity,grouped,3,2,2,18,jmpr,0.1728189108,0,255.4345,342
-pendimethalin,soybean,0.05,20.61771211,False,0.01718142676,18,codex_commodity,grouped,4,2,2,18,jmpr,0.1721993359,0,277.4761,343
-flocoumafen,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,1,3,3,18,ttc,0.1721466496,0,289.8923,344
-broflanilide,soybean,0.01,20.61771211,False,0.01718142676,18,none,grouped,2,3,3,18,jmpr,0.1718453674,0,273.5325,345
-ethalfluralin,cottonseed,0.01,26.50848699,False,0.2945387444,26,none,grouped,1,2,2,26,ttc,0.1712205711,0,322.7949,346
-methoxyfenozide,cabbage,7,8.15565038,False,0.9514925443,14,codex_commodity,mapped,1,1,1,14,jmpr,0.1706678173,0,384.9212,347
-oxydemeton-methyl,apple,0.01,7.702284466,False,0.4279046926,12,none,mapped,1,3,3,12,jmpr,0.1705205106,0,291.8437,348
-pydiflumetofen,cottonseed,0.6,26.50848699,False,0.2650848699,26,codex_commodity,grouped,1,2,2,26,jmpr,0.1693230554,0,330.1164,349
-sedaxane,cottonseed,0.01,26.50848699,False,0.004418081166,26,none,grouped,2,2,2,26,jmpr,0.166601812,0,319.3636,350
-cyproconazole,soybean,0.07,20.61771211,False,0.1202699873,18,codex_commodity,grouped,1,3,3,18,jmpr,0.166304533,0,311.0153,351
-fipronil,okra,0.01,9.722848488,False,0.810237374,11,none,mapped,1,2,2,11,jmpr,0.1639200164,0,340.5025,352
-difenoconazole,groundnut,0.01,6.154231119,False,0.01025705187,4,codex_commodity,mapped,5,2,2,4,jmpr,0.1634059863,0.0525,324.4028,353
-clothianidin,groundnut,0.02,6.154231119,False,0.002051410373,4,codex_group,mapped,5,2,2,4,jmpr,0.1631412598,0.0374,326.4205,354
-bromadiolone,coconut,0.01,17.06385254,False,0.1895983616,11,none,mapped,2,3,3,11,ttc,0.1631060512,0,284.1531,355
-zineb,cumin,10,1.106452022,False,1.091699328,0,codex_commodity,mapped,1,1,1,0,jmpr,0.1630925629,0,437.7972,356
-fluensulfone,cucumber,0.7,6.406510758,False,0.7474262551,13,codex_commodity,grouped,1,2,2,13,jmpr,0.16272531,0,334.1733,357
-ipconazole,soybean,0.01,20.61771211,False,0.02290856901,18,none,grouped,1,3,3,18,eu,0.1623165008,0,329.6893,358
-tetraconazole,cottonseed,0.01,26.50848699,False,0.1104520291,26,none,grouped,1,2,2,26,eu,0.1606930329,0,367.2509,359
-dinotefuran,brinjal,0.5,13.64509226,False,0.05685455108,23,codex_group,mapped,3,1,1,23,jmpr,0.1604660453,0,363.0674,360
-fenpyroximate,cottonseed,0.01,26.50848699,False,0.08836162331,26,none,grouped,1,2,2,26,jmpr,0.1596921975,0,374.5443,361
-hexaconazole,cottonseed,0.01,26.50848699,False,0.08836162331,26,none,grouped,1,2,2,26,jmpr,0.1596921975,0,374.5443,361
-metalaxyl,mustard,0.01,34.19399497,False,0.007123748951,24,none,mapped,2,2,2,24,jmpr,0.1586599085,0,335.7752,363
-oxydemeton-methyl,mango,0.01,7.809870123,False,0.4338816735,4,none,mapped,1,3,3,4,jmpr,0.1585426134,0,326.6041,364
-spirotetramat,cabbage,2,8.15565038,False,0.5437100253,14,codex_commodity,mapped,2,2,2,14,jmpr,0.1585390779,0,297.7942,365
-propaquizafop,cottonseed,0.1,26.50848699,False,0.2945387444,26,eu,grouped,1,1,1,26,eu,0.1582473294,0,422.1248,366
-afidopyropen,cottonseed,0.08,26.50848699,False,0.04418081166,26,codex_commodity,grouped,1,2,2,26,jmpr,0.157909419,0,387.9489,367
-pyridaben,cottonseed,0.01,26.50848699,False,0.04418081166,26,none,grouped,1,2,2,26,eu,0.157909419,0,387.9489,367
-pyrifluquinazon,cottonseed,0.01,26.50848699,False,0.08836162331,26,none,grouped,2,1,1,26,jmpr,0.1573176436,0,399.9893,369
-chlorfenapyr,cottonseed,0.01,26.50848699,False,0.01472693722,26,none,grouped,1,2,2,26,jmpr,0.1568989716,0,396.8782,370
-chlorothalonil,apple,0.01,7.702284466,False,0.006418570388,12,none,mapped,2,3,3,12,jmpr,0.1568344215,0,308.9206,371
-fenazaquin,cottonseed,0.01,26.50848699,False,0.008836162331,26,none,grouped,1,2,2,26,jmpr,0.1567152888,0,399.3125,372
-tolfenpyrad,cottonseed,0.01,26.50848699,False,0.07363468609,26,none,grouped,2,1,1,26,jmpr,0.1566779348,0,404.4112,373
-metalaxyl,cottonseed,0.01,26.50848699,False,0.005522601457,26,none,grouped,1,2,2,26,jmpr,0.156614759,0,401.1568,374
-paclobutrazol,cottonseed,0.01,26.50848699,False,0.004418081166,26,none,grouped,1,2,2,26,jmpr,0.1565816999,0,402.5339,375
-emamectin benzoate,soybean,0.001,20.61771211,False,0.06872570702,18,codex_commodity,grouped,3,2,2,18,jmpr,0.1562420415,0,305.6639,376
-chlorothalonil,group:citrus,0.01,7.967085494,False,0.006639237912,16,none,grouped,1,3,3,16,jmpr,0.1562302615,0,346.5196,377
-carboxin,cottonseed,0.01,26.50848699,False,0.05522601457,26,none,grouped,2,1,1,26,eu,0.1559273521,0,409.4904,378
-fludioxonil,cottonseed,0.05,26.50848699,False,0.005522601457,26,codex_commodity,grouped,2,1,1,26,jmpr,0.1541958458,0,419.4591,379
-gibberellic acid,cottonseed,0.01,26.50848699,False,0.001920904855,26,none,grouped,2,1,1,26,eu,0.154088255,0,420.889,380
-mefentrifluconazole,cottonseed,0.2,26.50848699,False,0.2209040583,26,codex_commodity,grouped,1,1,1,26,jmpr,0.1534784864,0,443.2072,381
-chlorothalonil,watermelon,0.01,9.074797929,False,0.007562331608,10,none,mapped,2,3,3,10,jmpr,0.1528921228,0,323.5225,382
-fluxapyroxad,soybean,0.15,20.61771211,False,0.2577214013,18,codex_commodity,grouped,3,1,1,18,jmpr,0.1527706305,0,353.0653,383
-sulfur,pea,0.01,4.91067758,True,0,6,none,mapped,5,1,1,6,eu,0.1523233346,0.01,400.4204,384
-trifloxystrobin,brinjal,0.7,13.64509226,False,0.3979818575,23,codex_commodity,mapped,1,1,1,23,jmpr,0.1522131498,0,419.9632,385
-flocoumafen,coconut,0.01,17.06385254,False,0.1895983616,11,none,mapped,1,3,3,11,ttc,0.1522055338,0,341.5673,386
-thiophanate-methyl,okra,1,9.722848488,False,0.1800527498,11,eu,mapped,1,3,3,11,jmpr,0.1516602283,0,344.4298,387
-oxydemeton-methyl,groundnut,0.01,6.154231119,False,0.3419017288,4,none,mapped,1,3,3,4,jmpr,0.1514948869,0,342.5327,388
-abamectin,apple,0.01,7.702284466,False,0.1283714078,12,codex_group,mapped,1,3,3,12,jmpr,0.1511086242,0,347.9563,389
-thiram,groundnut,0.1,6.154231119,False,0.161958849,4,codex_commodity,mapped,4,2,2,4,jmpr,0.1509337082,0,325.6898,390
-iprovalicarb,cucumber,0.1,6.406510758,False,0.07118345286,13,eu,grouped,1,3,3,13,eu,0.1508558921,0,352.3417,391
-abamectin,okra,0.01,9.722848488,False,0.1620474748,11,none,mapped,1,3,3,11,jmpr,0.1506622539,0,349.2028,392
-difenoconazole,turmeric,3,1.642939363,False,0.8214696813,0,eu,mapped,1,2,2,0,jmpr,0.1504630425,0,385.0778,393
-imazethapyr,groundnut,0.1,6.154231119,False,0.001709508644,4,codex_commodity,mapped,5,1,1,4,jmpr,0.1502874801,0.001,410.7242,394
-sulfur,mango,0.01,7.809870123,True,0,4,none,mapped,5,1,1,4,eu,0.1502382603,0,411.9287,395
-quinalphos,okra,0.01,9.722848488,False,0.5401582493,11,none,mapped,2,2,2,11,ttc,0.1500119311,0,317.6621,396
-boscalid,apple,2,7.702284466,False,0.6418570388,12,codex_group,mapped,1,2,2,12,jmpr,0.1495878677,0,357.7943,397
-imidacloprid,mustard,0.05,34.19399497,False,0.04749165968,24,codex_commodity,mapped,1,2,2,24,jmpr,0.1494385733,0,404.9984,398
-flonicamid,brinjal,0.4,13.64509226,False,0.1299532596,23,codex_group,mapped,1,2,2,23,jmpr,0.148746917,0,389.1984,399
-beta-cyfluthrin,cucumber,0.01,6.406510758,False,0.002669379482,13,none,grouped,1,3,3,13,jmpr,0.1484923591,0,366.9031,400
-cyanamide,apple,0.01,7.702284466,False,0.06418570388,12,none,mapped,1,3,3,12,eu,0.1482473811,0,363.0711,401
-pendimethalin,mustard,0.01,34.19399497,False,0.005698999161,24,none,mapped,1,2,2,24,jmpr,0.1480626239,0,416.9334,402
-lufenuron,brinjal,0.3,13.64509226,False,0.3411273065,23,eu,mapped,1,1,1,23,jmpr,0.1477593946,0,435.2262,403
-clethodim,cottonseed,0.5,26.50848699,False,0.1104520291,26,codex_commodity,grouped,1,1,1,26,jmpr,0.1474549531,0,477.4645,404
-bromadiolone,groundnut,0.01,6.154231119,False,0.06838034577,4,none,mapped,2,3,3,4,ttc,0.1466379075,0,335.6946,405
-kresoxim-methyl,apple,0.15,7.702284466,False,0.006418570388,12,codex_group,mapped,1,3,3,12,jmpr,0.1462837713,0,375.5683,406
-tebuconazole,brinjal,0.1,13.64509226,False,0.0758060681,23,codex_commodity,mapped,1,2,2,23,jmpr,0.146237695,0,405.4554,407
-fluopyram,apple,0.5,7.702284466,False,0.6418570388,12,codex_group,mapped,2,1,1,12,jmpr,0.1462206807,0,380.6685,408
-bromadiolone,chickpea,0.01,6.421477268,False,0.07134974743,2,none,mapped,2,3,3,2,ttc,0.1452910826,0,342.9558,409
-cyclanilide,cottonseed,0.01,26.50848699,False,0.05890774888,26,none,grouped,1,1,1,26,eu,0.1452551192,0,494.8344,410
-afidopyropen,brinjal,0.15,13.64509226,False,0.04264091331,23,codex_group,mapped,1,2,2,23,jmpr,0.1449499704,0,415.4718,411
-glufosinate-ammonium,grape,0.15,3.224565944,False,0.0806141486,0,codex_commodity,mapped,2,3,3,0,jmpr,0.1449297829,0,345.4264,412
-propargite,okra,0.01,9.722848488,False,0.01620474748,11,none,mapped,1,3,3,11,jmpr,0.1443814658,0,382.0724,413
-carbosulfan,brinjal,0.01,13.64509226,False,0.02274182043,23,none,mapped,1,2,2,23,jmpr,0.1442783366,0,421.5573,414
-broflanilide,okra,0.01,9.722848488,False,0.00810237374,11,none,mapped,1,3,3,11,jmpr,0.1441448828,0,384.5738,415
-haloxyfop-p-methyl,black gram,0.01,2.541700145,False,0.06051667011,0,none,mapped,2,3,3,0,jmpr,0.1441128757,0,351.1337,416
-hexythiazox,okra,0.01,9.722848488,False,0.005401582493,11,none,mapped,1,3,3,11,jmpr,0.1440690591,0,386.2108,417
-spiropidion,cottonseed,0.01,26.50848699,False,0.02209040583,26,none,grouped,1,1,1,26,jmpr,0.143976453,0,505.5019,418
-clothianidin,brinjal,0.05,13.64509226,False,0.01137091022,23,codex_group,mapped,1,2,2,23,jmpr,0.1439306685,0,425.3464,419
-chlorfenapyr,brinjal,0.01,13.64509226,False,0.00758060681,23,none,mapped,1,2,2,23,jmpr,0.1438208051,0,427.7943,420
-profenofos,brinjal,0.01,13.64509226,False,0.00758060681,23,none,mapped,1,2,2,23,jmpr,0.1438208051,0,427.7943,420
-tetraniliprole,brinjal,0.4,13.64509226,False,0.004548364086,23,codex_group,mapped,1,2,2,23,jmpr,0.143735119,0,430.0827,422
-mepiquat chloride,brinjal,0.01,13.64509226,False,0.000758060681,23,none,mapped,1,2,2,23,jmpr,0.143630793,0,432.1544,423
-spinetoram,cauliflower,0.3,12.40497635,False,0.1240497635,25,codex_group,mapped,1,1,1,25,jmpr,0.1432965514,0,483.6993,424
-kresoxim-methyl,grape,1.5,3.224565944,False,0.02687138287,0,codex_commodity,mapped,2,3,3,0,jmpr,0.1429156077,0,358.7901,425
-cyproconazole,black gram,0.02,2.541700145,False,0.004236166908,0,codex_group,mapped,2,3,3,0,jmpr,0.1422391698,0,364.2524,426
-glyphosate,grape,0.5,3.224565944,False,0.002687138287,0,eu,mapped,2,3,3,0,jmpr,0.1421968768,0,365.5269,427
-fipronil,soybean,0.002,20.61771211,False,0.3436285351,18,codex_commodity,grouped,1,2,2,18,jmpr,0.1421090752,0,367.3079,428
-copper oxychloride,grape,0.01,3.224565944,False,0.0007677537962,0,none,mapped,4,2,2,0,eu,0.1416554622,0,372.0264,429
-quinalphos,groundnut,0.01,6.154231119,False,0.3419017288,4,none,mapped,3,2,2,4,ttc,0.1410572239,0,327.1812,430
-imidacloprid,pea,5,4.91067758,False,0.6820385528,6,codex_commodity,mapped,1,2,2,6,jmpr,0.140764652,0,385.4589,431
-gibberellic acid,brinjal,0.01,13.64509226,False,0.0009887748014,23,none,mapped,2,1,1,23,eu,0.1406304709,0,446.7553,432
-tolfenpyrad,cauliflower,0.01,12.40497635,False,0.03445826765,25,none,mapped,1,1,1,25,jmpr,0.1395566052,0,510.9462,433
-zineb,cauliflower,0.01,12.40497635,False,0.01223957667,25,none,mapped,1,1,1,25,jmpr,0.1388704128,0,516.2386,434
-haloxyfop-p-methyl,groundnut,0.01,6.154231119,False,0.1465293124,4,none,mapped,1,3,3,4,jmpr,0.1388124456,0,385.0685,435
-mefentrifluconazole,soybean,0.4,20.61771211,False,0.3436285351,18,codex_commodity,grouped,2,1,1,18,jmpr,0.1385963385,0,396.2334,436
-methoxyfenozide,cauliflower,0.01,12.40497635,False,0.002067496059,25,none,mapped,1,1,1,25,jmpr,0.138592133,0,518.4269,437
-gibberellic acid,cauliflower,0.01,12.40497635,False,0.00089891133,25,none,mapped,1,1,1,25,eu,0.1385616501,0,519.5085,438
-hexythiazox,grape,1,3.224565944,False,0.1791425524,0,codex_commodity,mapped,1,3,3,0,jmpr,0.1383199363,0,391.0526,439
-metribuzin,soybean,0.01,20.61771211,False,0.2643296424,18,none,grouped,1,2,2,18,eu,0.1359930315,0,387.1287,440
-emamectin benzoate,cabbage,0.01,8.15565038,False,0.2718550127,14,none,mapped,2,2,2,14,jmpr,0.1349151812,0,346.4816,441
-imazamox,soybean,0.01,20.61771211,False,0.000114542845,18,codex_commodity,grouped,2,2,2,18,jmpr,0.1347866157,0,379.0044,442
-fipronil,groundnut,0.01,6.154231119,False,0.5128525933,4,none,mapped,2,2,2,4,jmpr,0.1340099383,0,353.8783,443
-imazapic,mustard,0.05,34.19399497,False,0.004070713686,24,codex_commodity,mapped,1,1,1,24,jmpr,0.1337864993,0,527.4774,444
-imazapyr,mustard,0.05,34.19399497,False,0.0009498331935,24,codex_commodity,mapped,1,1,1,24,jmpr,0.1337067143,0,528.7645,445
-haloxyfop-p-methyl,green gram,0.01,3.488812116,False,0.08306695515,0,none,mapped,1,3,3,0,jmpr,0.1334911014,0,417.8013,446
-ethalfluralin,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,1,2,2,18,ttc,0.1334794971,0,396.8662,447
-epoxiconazole,groundnut,0.01,6.154231119,False,0.01282131483,4,none,mapped,1,3,3,4,eu,0.1333021001,0,417.6858,448
-ipconazole,groundnut,0.01,6.154231119,False,0.006838034577,4,none,mapped,1,3,3,4,eu,0.1331414529,0,420.1925,449
-cyproconazole,groundnut,0.01,6.154231119,False,0.005128525933,4,none,mapped,1,3,3,4,jmpr,0.1330970951,0,421.668,450
-pymetrozine,mango,0.01,7.809870123,False,0.004338816735,4,none,mapped,1,3,3,4,jmpr,0.133076837,0,422.86,451
-propiconazole,mango,0.01,7.809870123,False,0.001859492886,4,none,mapped,1,3,3,4,jmpr,0.1330141971,0,424.3944,452
-kresoxim-methyl,groundnut,0.01,6.154231119,False,0.0003419017288,4,none,mapped,1,3,3,4,jmpr,0.1329765777,0,425.9634,453
-abamectin,tea,0.01,3.194515977,False,0.05324193295,0,none,mapped,1,3,3,0,jmpr,0.1323275657,0,427.8713,454
-carbofuran,tea,0.01,3.194515977,False,0.05324193295,0,none,mapped,1,3,3,0,jmpr,0.1323275657,0,427.8713,454
-oxydemeton-methyl,sesame,0.01,0.5944284452,False,0.03302380251,0,none,grouped,1,3,3,0,jmpr,0.1316440142,0,434.6863,456
-broflanilide,pigeon pea,0.01,6.3139158,False,0.0052615965,2,none,mapped,1,3,3,2,jmpr,0.1315836986,0,435.6206,457
-benalaxyl-m,grape,0.3,3.224565944,False,0.02303261389,0,codex_commodity,mapped,1,3,3,0,jmpr,0.1313394876,0,438.7235,458
-chlorothalonil,ginger,0.1,2.682823805,False,0.02235686504,0,none,mapped,1,3,3,0,jmpr,0.1313197087,0,439.9345,459
-oxydemeton-methyl,peach,0.01,0.215896569,False,0.01199425383,0,none,grouped,1,3,3,0,jmpr,0.131029629,0,443.762,460
-cyproconazole,maize,0.1,1.428413934,False,0.01190344945,0,eu,mapped,1,3,3,0,jmpr,0.131027198,0,444.7903,461
-chlorothalonil,cumin,0.1,1.106452022,False,0.009220433515,0,none,mapped,1,3,3,0,jmpr,0.1309562484,0,446.5207,462
-oxydemeton-methyl,coffee,0.01,0.1228231514,False,0.006823508413,0,none,mapped,1,3,3,0,jmpr,0.1308943101,0,448.3476,463
-azoxystrobin,groundnut,0.2,6.154231119,False,0.06838034577,4,codex_commodity,mapped,4,1,1,4,jmpr,0.1308479573,0,435.385,464
-metiram,bitter gourd,0.01,3.880252427,False,0.003828515728,0,none,grouped,1,3,3,0,jmpr,0.1308188484,0,450.3168,465
-propiconazole,maize,0.05,1.428413934,False,0.001700492779,0,codex_commodity,mapped,1,3,3,0,jmpr,0.1307665431,0,451.7029,466
-ipconazole,maize,0.01,1.428413934,False,0.001587126594,0,none,mapped,1,3,3,0,eu,0.1307637874,0,452.7158,467
-beta-cyfluthrin,tea,0.01,3.194515977,False,0.001331048324,0,none,mapped,1,3,3,0,jmpr,0.130757574,0,453.741,468
-captan,cumin,0.1,1.106452022,False,0.0006146955677,0,none,mapped,1,3,3,0,jmpr,0.1307402773,0,455.3217,469
-kresoxim-methyl,cumin,0.1,1.106452022,False,0.0006146955677,0,none,mapped,1,3,3,0,jmpr,0.1307402773,0,455.3217,469
-propiconazole,black gram,0.01,2.541700145,False,0.0006051667011,0,none,mapped,1,3,3,0,jmpr,0.1307400481,0,456.8235,471
-thiophanate-methyl,garlic,0.01,3.23317517,False,0.0005987361427,0,none,mapped,1,3,3,0,jmpr,0.1307398934,0,457.8241,472
-thiophanate-methyl,maize,0.01,1.428413934,False,0.000264521099,0,none,mapped,1,3,3,0,jmpr,0.1307318676,0,458.8885,473
-iprovalicarb,pomegranate,0.01,0.215896569,False,0.0002398850766,0,none,grouped,1,3,3,0,eu,0.130731277,0,459.8904,474
-beta-cyfluthrin,cashew,0.01,0.4556722615,False,0.0001898634423,0,none,mapped,1,3,3,0,jmpr,0.1307300784,0,460.8933,475
-broflanilide,pomegranate,0.01,0.215896569,False,0.0001799138075,0,none,grouped,1,3,3,0,jmpr,0.1307298401,0,461.894,476
-kresoxim-methyl,tea,0.01,3.194515977,False,0.0001774731098,0,none,mapped,1,3,3,0,jmpr,0.1307297816,0,462.894,477
-broflanilide,maize,0.001,1.428413934,False,0.0001190344945,0,codex_group,mapped,1,3,3,0,jmpr,0.1307283823,0,463.8993,478
-haloxyfop-p-methyl,mint,0.1,0,False,0,0,none,no_diet_data,1,3,3,0,jmpr,0.1307255346,0,464.9043,479
-lambda-cyhalothrin,cabbage,0.3,8.15565038,False,0.2038912595,14,codex_commodity,mapped,2,2,2,14,jmpr,0.1299435658,0,362.3122,480
-tolfenpyrad,brinjal,0.01,13.64509226,False,0.03790303405,23,none,mapped,1,1,1,23,jmpr,0.1298655602,0,530.5956,481
-metolachlor,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,2,1,1,18,ttc,0.1295942525,0,426.4145,482
-pyroxasulfone,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,2,1,1,18,ttc,0.1295942525,0,426.4145,482
-emamectin benzoate,chickpea,0.01,6.421477268,False,0.2140492423,2,none,mapped,3,2,2,2,jmpr,0.1294382166,0,360.3002,484
-spinetoram,brinjal,0.05,13.64509226,False,0.02274182043,23,eu,mapped,1,1,1,23,jmpr,0.1293865615,0,535.4755,485
-zineb,brinjal,0.01,13.64509226,False,0.0134631577,23,none,mapped,1,1,1,23,jmpr,0.1291205327,0,538.4218,486
-tetraconazole,cucumber,0.15,6.406510758,False,0.4004069224,13,eu,grouped,1,2,2,13,eu,0.1287763054,0,392.0263,487
-sulfur,groundnut,0.01,6.154231119,True,0,4,none,mapped,4,1,1,4,eu,0.1285627186,0,447.1522,488
-quinalphos,apple,0.01,7.702284466,False,0.4279046926,12,none,mapped,1,2,2,12,ttc,0.1281851912,0,395.4887,489
-pydiflumetofen,soybean,0.4,20.61771211,False,0.137451414,18,codex_group,grouped,1,2,2,18,jmpr,0.1277448539,0,421.9139,490
-dimethoate,safflower,0.01,15.46328408,False,0.2577214013,16,none,grouped,1,2,2,16,jmpr,0.1274930158,0,407.3374,491
-azoxystrobin,black gram,0.07,2.541700145,False,0.009884389452,0,codex_group,mapped,4,1,1,0,jmpr,0.1264058005,0,463.7067,492
-oxathiapiprolin,grape,0.9,3.224565944,False,0.001209212229,0,codex_commodity,mapped,4,1,1,0,jmpr,0.1261828624,0,465.6509,493
-chlorfenapyr,soybean,0.08,20.61771211,False,0.09163427603,18,codex_commodity,grouped,1,2,2,18,jmpr,0.1254225406,0,436.0743,494
-fluopyram,cucumber,0.5,6.406510758,False,0.5338758965,13,codex_commodity,grouped,1,1,1,13,jmpr,0.1233816872,0,464.4298,495
-flumioxazin,soybean,0.02,20.61771211,False,0.03436285351,18,codex_commodity,grouped,1,2,2,18,jmpr,0.1231607724,0,454.0217,496
-tebuconazole,chickpea,0.3,6.421477268,False,0.1070246211,2,eu,mapped,3,2,2,2,jmpr,0.1229077881,0,385.2266,497
-penflufen,soybean,0.01,20.61771211,False,0.008590713378,18,none,grouped,1,2,2,18,eu,0.122408438,0,462.2486,498
-acetamiprid,soybean,0.01,20.61771211,False,0.004908979073,18,codex_commodity,grouped,1,2,2,18,jmpr,0.12231555,0,464.79,499
-flonicamid,soybean,0.01,20.61771211,False,0.004908979073,18,none,grouped,1,2,2,18,jmpr,0.12231555,0,464.79,499
-metalaxyl,soybean,0.01,20.61771211,False,0.004295356689,18,none,grouped,1,2,2,18,jmpr,0.1223004328,0,466.4539,501
-cartap hydrochloride,soybean,0.01,20.61771211,False,0.003436285351,18,none,grouped,1,2,2,18,jmpr,0.1222794442,0,469.1421,502
-paclobutrazol,soybean,0.01,20.61771211,False,0.003436285351,18,none,grouped,1,2,2,18,jmpr,0.1222794442,0,469.1421,502
-sedaxane,soybean,0.01,20.61771211,False,0.003436285351,18,codex_group,grouped,1,2,2,18,jmpr,0.1222794442,0,469.1421,502
-tetraniliprole,soybean,0.2,20.61771211,False,0.003436285351,18,codex_commodity,grouped,1,2,2,18,jmpr,0.1222794442,0,469.1429,502
-mepiquat chloride,soybean,0.01,20.61771211,False,0.00114542845,18,none,grouped,1,2,2,18,jmpr,0.1222244793,0,472.4355,506
-sulfur,apple,0.01,7.702284466,True,0,12,none,mapped,3,1,1,12,eu,0.119208364,0,449.6913,507
-trifloxystrobin,soybean,0.05,20.61771211,False,0.04295356689,18,codex_commodity,grouped,2,1,1,18,jmpr,0.1192066462,0,476.7759,508
-fomesafen,green gram,0.01,3.488812116,False,0.03876457907,0,none,mapped,3,2,2,0,ttc,0.1191713315,0,408.6938,509
-lambda-cyhalothrin,group:citrus,0.2,7.967085494,False,0.1327847582,16,codex_commodity,grouped,1,2,2,16,jmpr,0.1191279859,0,443.6129,510
-spirotetramat,group:citrus,0.5,7.967085494,False,0.1327847582,16,codex_commodity,grouped,1,2,2,16,jmpr,0.1191279859,0,443.6587,510
-amisulbrom,grape,0.5,3.224565944,False,0.02687138287,0,eu,mapped,3,2,2,0,eu,0.118785758,0,412.9066,512
-fluopicolide,cucumber,0.5,6.406510758,False,0.06673448706,13,codex_group,grouped,2,2,2,13,jmpr,0.1187471794,0,401.5805,513
-clodinafop-propargyl,green gram,0.01,3.488812116,False,0.01938228954,0,none,mapped,3,2,2,0,eu,0.1185631587,0,415.7712,514
-copper sulfate,grape,0.01,3.224565944,False,0.0007677537962,0,none,mapped,3,2,2,0,eu,0.1180798659,0,421.0798,515
-trifloxystrobin,okra,0.01,9.722848488,False,0.00405118687,11,none,mapped,3,1,1,11,jmpr,0.1163201001,0,458.2512,516
-chlorfluazuron,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,1,1,1,18,ttc,0.1153155201,0,507.0339,517
-diafenthiuron,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,1,1,1,18,ttc,0.1153155201,0,507.0339,517
-bifenthrin,okra,0.2,9.722848488,False,0.3240949496,11,eu,mapped,1,2,2,11,jmpr,0.1150234758,0,429.351,519
-fludioxonil,group:citrus,10,7.967085494,False,0.3319618956,16,codex_commodity,grouped,1,1,1,16,jmpr,0.1145837666,0,492.2366,520
-metaldehyde,group:citrus,0.01,7.967085494,False,0.006639237912,16,none,grouped,1,2,2,16,eu,0.113943884,0,485.4613,521
-copper oxychloride,group:citrus,0.01,7.967085494,False,0.001896925118,16,none,grouped,1,2,2,16,eu,0.1138338308,0,488.5821,522
-copper sulfate,group:citrus,0.01,7.967085494,False,0.001896925118,16,none,grouped,1,2,2,16,eu,0.1138338308,0,488.5821,522
-thiamethoxam,sunflower,0.02,10.30885605,False,0.004295356689,12,codex_group,grouped,2,2,2,12,jmpr,0.1133253137,0,425.2943,524
-copper sulfate,apple,0.01,7.702284466,False,0.001833877254,12,none,mapped,2,2,2,12,eu,0.1132677432,0,426.8477,525
-deltamethrin,cucumber,0.2,6.406510758,False,0.2135503586,13,codex_group,grouped,1,2,2,13,jmpr,0.1125799956,0,442.1843,526
-difenoconazole,cucumber,0.2,6.406510758,False,0.2135503586,13,codex_commodity,grouped,1,2,2,13,jmpr,0.1125799956,0,442.1843,526
-cyantraniliprole,group:citrus,0.7,7.967085494,False,0.3098311025,16,codex_commodity,grouped,1,1,1,16,jmpr,0.1125148842,0,500.0451,528
-fenpyroximate,coconut,0.05,17.06385254,False,0.2843975424,11,codex_group,mapped,1,2,2,11,jmpr,0.1113807611,0,441.7924,529
-tebuconazole,okra,0.01,9.722848488,False,0.005401582493,11,none,mapped,2,2,2,11,jmpr,0.1101574153,0,435.5055,530
-fluxametamide,cabbage,0.01,8.15565038,False,0.09061833756,14,none,mapped,1,2,2,14,ttc,0.1087644266,0,472.0968,531
-pyridaben,apple,0.15,7.702284466,False,0.1925571116,12,eu,mapped,1,2,2,12,eu,0.1073132067,0,459.5255,532
-oxadiargyl,cabbage,0.01,8.15565038,False,0.01699093829,14,none,mapped,1,2,2,14,eu,0.1060001757,0,498.2331,533
-tetraniliprole,cabbage,2,8.15565038,False,0.01359275063,14,codex_commodity,mapped,1,2,2,14,jmpr,0.1059131186,0,500.3148,534
-afidopyropen,cucumber,0.7,6.406510758,False,0.09342828189,13,codex_commodity,grouped,1,2,2,13,jmpr,0.1049330079,0,480.9346,535
-carboxin,soybean,0.01,20.61771211,False,0.04295356689,18,none,grouped,1,1,1,18,eu,0.1045503277,0,570.1384,536
-cyantraniliprole,capsicum,0.5,6.406510758,False,0.1779586322,13,codex_group,grouped,2,1,1,13,jmpr,0.1044470943,0,478.8722,537
-novaluron,soybean,0.01,20.61771211,False,0.03436285351,18,none,grouped,1,1,1,18,jmpr,0.104268585,0,573.5695,538
-tebuconazole,cucumber,0.2,6.406510758,False,0.07118345286,13,codex_commodity,grouped,1,2,2,13,jmpr,0.1038993946,0,490.5015,539
-fludioxonil,soybean,0.2,20.61771211,False,0.01718142676,18,codex_commodity,grouped,1,1,1,18,jmpr,0.1037768567,0,579.1019,540
-lufenuron,soybean,0.01,20.61771211,False,0.01718142676,18,codex_commodity,grouped,1,1,1,18,jmpr,0.1037768567,0,579.0577,540
-cyclaniliprole,soybean,0.01,20.61771211,False,0.008590713378,18,none,grouped,1,1,1,18,jmpr,0.1035680581,0,582.3077,542
-pyriproxyfen,soybean,0.01,20.61771211,False,0.003436285351,18,none,grouped,1,1,1,18,jmpr,0.1034549761,0,584.3365,543
-sulfur,soybean,0.01,20.61771211,True,0,18,none,grouped,1,1,1,18,eu,0.1033847467,0,585.631,544
-emamectin benzoate,pigeon pea,0.01,6.3139158,False,0.21046386,2,none,mapped,2,2,2,2,jmpr,0.1026035898,0,428.0104,545
-spirotetramat,grape,2,3.224565944,False,0.2149710629,0,codex_commodity,mapped,2,2,2,0,jmpr,0.1020417299,0,432.5818,546
-metrafenone,cucumber,0.5,6.406510758,False,0.01779586322,13,codex_group,grouped,1,2,2,13,jmpr,0.1020363899,0,509.4096,547
-copper hydroxide,cucumber,0.01,6.406510758,False,0.001525359704,13,none,grouped,1,2,2,13,eu,0.1016592055,0,517.148,548
-copper oxychloride,cucumber,0.01,6.406510758,False,0.001525359704,13,none,grouped,1,2,2,13,eu,0.1016592055,0,517.148,548
-copper sulfate,cucumber,0.01,6.406510758,False,0.001525359704,13,none,grouped,1,2,2,13,eu,0.1016592055,0,517.148,548
-valifenalate,cucumber,0.01,6.406510758,False,0.0005338758965,13,none,grouped,1,2,2,13,jmpr,0.101639293,0,519.6334,551
-flubendiamide,groundnut,0.04,6.154231119,False,0.02051410373,4,codex_group,mapped,3,1,1,4,jmpr,0.1013556111,0,499.3325,552
-fluxapyroxad,groundnut,0.01,6.154231119,False,0.005128525933,4,codex_commodity,mapped,3,1,1,4,jmpr,0.1009767583,0,502.5328,553
-bupirimate,apple,0.3,7.702284466,False,0.07702284466,12,eu,mapped,1,2,2,12,eu,0.1002853174,0,500.3637,554
-chlorpyrifos,groundnut,0.01,6.154231119,False,0.3419017288,4,none,mapped,1,2,2,4,ttc,0.09981758085,0,462.9302,555
-fluxapyroxad,cucumber,0.2,6.406510758,False,0.1067751793,13,codex_group,grouped,2,1,1,13,jmpr,0.09981026195,0,500.1536,556
-imidacloprid,chickpea,2,6.421477268,False,0.3567487371,2,codex_group,mapped,1,2,2,2,jmpr,0.09916142219,0,469.2696,557
-novaluron,pigeon pea,0.01,6.3139158,False,0.010523193,2,none,mapped,3,1,1,2,jmpr,0.09900653969,0,514.6009,558
-metrafenone,apple,1,7.702284466,False,0.04279046926,12,codex_group,mapped,1,2,2,12,jmpr,0.09890965487,0,513.3647,559
-fluxametamide,okra,0.01,9.722848488,False,0.1080316499,11,none,mapped,1,2,2,11,ttc,0.09812636316,0,498.5266,560
-lufenuron,maize,0.01,1.428413934,False,0.001190344945,0,codex_commodity,mapped,3,1,1,0,jmpr,0.09792303211,0,524.549,561
-cyantraniliprole,maize,0.01,1.428413934,False,0.0007935632969,0,codex_commodity,mapped,3,1,1,0,jmpr,0.09791527842,0,525.5973,562
-gibberellic acid,grape,0.01,3.224565944,False,0.0002336641988,0,none,mapped,3,1,1,0,eu,0.0979044406,0,526.6459,563
-sulfur,cowpea,0.01,1.677410464,True,0,0,none,grouped,3,1,1,0,eu,0.09789995345,0,528.1678,564
-sulfur,cumin,0.01,1.106452022,True,0,0,none,mapped,3,1,1,0,eu,0.09789995345,0,528.1678,564
-paclobutrazol,apple,0.05,7.702284466,False,0.006418570388,12,eu,mapped,1,2,2,12,jmpr,0.09788700811,0,527.849,566
-metalaxyl,sunflower,0.01,10.30885605,False,0.002147678344,12,codex_commodity,grouped,1,2,2,12,jmpr,0.09779885269,0,531.2346,567
-metalaxyl-m,sunflower,0.01,10.30885605,False,0.002147678344,12,codex_commodity,grouped,1,2,2,12,jmpr,0.09779885269,0,531.2346,567
-flonicamid,okra,0.4,9.722848488,False,0.09259855703,11,codex_group,mapped,1,2,2,11,jmpr,0.09730169048,0,505.5527,569
-mandipropamid,cucumber,0.2,6.406510758,False,0.01067751793,13,codex_group,grouped,2,1,1,13,jmpr,0.09592083233,0,525.4913,570
-bifenthrin,groundnut,0.05,6.154231119,False,0.05128525933,4,codex_commodity,mapped,2,2,2,4,jmpr,0.09490735114,0,462.6556,571
-emamectin benzoate,grape,0.03,3.224565944,False,0.3224565944,0,codex_commodity,mapped,1,2,2,0,jmpr,0.09436648719,0,488.2463,572
-clothianidin,okra,0.05,9.722848488,False,0.00810237374,11,codex_group,mapped,1,2,2,11,jmpr,0.09417231031,0,538.8231,573
-acephate,okra,0.01,9.722848488,False,0.005401582493,11,none,mapped,1,2,2,11,jmpr,0.09411552115,0,540.9628,574
-copper oxychloride,coconut,0.01,17.06385254,False,0.004062822034,11,none,mapped,1,2,2,11,eu,0.09408845143,0,542.5092,575
-tetraniliprole,okra,0.4,9.722848488,False,0.003240949496,11,codex_group,mapped,1,2,2,11,jmpr,0.09407218936,0,543.815,576
-mepiquat chloride,okra,0.01,9.722848488,False,0.0005401582493,11,none,mapped,1,2,2,11,jmpr,0.09402066609,0,546.1228,577
-bupirimate,watermelon,0.3,9.074797929,False,0.09074797929,10,eu,mapped,1,2,2,10,eu,0.09362960998,0,516.7665,578
-prochloraz,groundnut,0.01,6.154231119,False,0.005128525933,4,none,mapped,2,2,2,4,jmpr,0.09353340708,0,476.5133,579
-pendimethalin,groundnut,0.01,6.154231119,False,0.001025705187,4,none,mapped,2,2,2,4,jmpr,0.09345209045,0,478.8936,580
-oxathiapiprolin,group:citrus,0.05,7.967085494,False,0.0001659809478,16,codex_commodity,grouped,1,1,1,16,jmpr,0.09283725223,0,602.1548,581
-sulfur,group:citrus,0.01,7.967085494,True,0,16,none,grouped,1,1,1,16,eu,0.0928342652,0,603.163,582
-quinalphos,french bean,0.01,1.308266049,False,0.07268144714,0,none,grouped,2,2,2,0,ttc,0.0925936333,0,476.9313,583
-tebuconazole,cumin,0.9,1.106452022,False,0.05532260109,0,codex_commodity,mapped,2,2,2,0,jmpr,0.09184688472,0,483.7818,584
-pyriofenone,grape,0.8,3.224565944,False,0.04777134732,0,codex_group,mapped,2,2,2,0,jmpr,0.09155613552,0,487.5187,585
-gibberellic acid,apple,0.01,7.702284466,False,0.0005581365555,12,none,mapped,2,1,1,12,eu,0.09143466958,0,538.2656,586
-imidacloprid,pearl millet,0.05,4.259876332,False,0.005916494905,2,codex_group,mapped,2,2,2,2,jmpr,0.09127982872,0,491.4005,587
-pyraclostrobin,mango,0.6,7.809870123,False,0.2603290041,4,codex_commodity,mapped,1,2,2,4,jmpr,0.09119236151,0,488.375,588
-hexaconazole,cumin,0.1,1.106452022,False,0.03688173406,0,none,mapped,2,2,2,0,jmpr,0.09117473909,0,492.0958,589
-fomesafen,black gram,0.01,2.541700145,False,0.02824111272,0,none,mapped,2,2,2,0,ttc,0.09090488601,0,496.4928,590
-difenoconazole,black gram,0.05,2.541700145,False,0.02118083454,0,codex_group,mapped,2,2,2,0,jmpr,0.09070650903,0,500.0136,591
-imidacloprid,sorghum,0.05,2.58173424,False,0.003585742001,1,codex_group,mapped,2,2,2,1,jmpr,0.0905963236,0,500.1467,592
-phosalone,sorghum,0.01,2.58173424,False,0.0021514452,1,none,mapped,2,2,2,1,jmpr,0.09056891944,0,501.721,593
-cyantraniliprole,watermelon,0.3,9.074797929,False,0.1512466322,10,codex_group,mapped,2,1,1,10,jmpr,0.09049992812,0,515.2359,594
-metalaxyl-m,ginger,0.1,2.682823805,False,0.005589216259,0,none,mapped,2,2,2,0,jmpr,0.09034105419,0,506.9682,595
-tebuconazole,coffee,0.4,0.1228231514,False,0.002729403365,0,codex_commodity,mapped,2,2,2,0,jmpr,0.09028512965,0,509.3908,596
-copper hydroxide,grape,0.01,3.224565944,False,0.0007677537962,0,none,mapped,2,2,2,0,eu,0.0902487955,0,511.4011,597
-dimethenamid-p,maize,0.01,1.428413934,False,0.0003400985558,0,codex_commodity,mapped,2,2,2,0,jmpr,0.09024109427,0,512.638,598
-metalaxyl-m,maize,0.01,1.428413934,False,0.0002975862363,0,none,mapped,2,2,2,0,jmpr,0.09024033302,0,513.6662,599
-lambda-cyhalothrin,pomegranate,0.01,0.215896569,False,0.0001799138075,0,none,grouped,2,2,2,0,jmpr,0.09023822997,0,514.742,600
-tebuconazole,pomegranate,0.01,0.215896569,False,0.0001199425383,0,none,grouped,2,2,2,0,jmpr,0.09023716045,0,515.777,601
-copper sulfate,pomegranate,0.01,0.215896569,False,5.140394499e-05,0,none,grouped,2,2,2,0,eu,0.09023594006,0,516.8286,602
-kasugamycin,cabbage,0.01,8.15565038,False,0.09061833756,14,none,mapped,1,1,1,14,ttc,0.08531694718,0,593.447,603
-spinetoram,cabbage,0.3,8.15565038,False,0.0815565038,14,codex_group,mapped,1,1,1,14,jmpr,0.08484179901,0,597.817,604
-gibberellic acid,cabbage,0.01,8.15565038,False,0.000590989158,14,none,mapped,1,1,1,14,eu,0.08206392851,0,621.8476,605
-cyantraniliprole,cucumber,0.3,6.406510758,False,0.1067751793,13,codex_group,grouped,1,1,1,13,jmpr,0.08087230782,0,599.291,606
-flubendiamide,cucumber,0.2,6.406510758,False,0.1067751793,13,codex_group,grouped,1,1,1,13,jmpr,0.08087230782,0,599.291,606
-flubendiamide,gherkin,0.2,6.406510758,False,0.1067751793,13,codex_group,grouped,1,1,1,13,jmpr,0.08087230782,0,599.291,606
-iprobenfos,grape,0.01,3.224565944,False,0.1791425524,0,none,mapped,1,2,2,0,ttc,0.07981811336,0,538.3865,609
-tebuconazole,pea,0.2,4.91067758,False,0.05456308422,6,eu,mapped,1,2,2,6,jmpr,0.07968165413,0,553.0303,610
-fludioxonil,apple,5,7.702284466,False,0.1604642597,12,codex_group,mapped,1,1,1,12,jmpr,0.07950816465,0,589.4418,611
-bifenthrin,green gram,0.3,3.488812116,False,0.1744406058,0,codex_group,mapped,1,2,2,0,jmpr,0.0794047775,0,541.0255,612
-bupirimate,grape,1.5,3.224565944,False,0.1612282972,0,eu,mapped,1,2,2,0,eu,0.07827434334,0,546.793,613
-fluxapyroxad,mango,0.6,7.809870123,False,0.3904935062,4,codex_commodity,mapped,1,1,1,4,jmpr,0.07781235129,0,565.8274,614
-difenoconazole,mango,0.07,7.809870123,False,0.09111515144,4,codex_commodity,mapped,1,2,2,4,jmpr,0.07711811204,0,550.0843,615
-imidacloprid,black gram,2,2.541700145,False,0.1412055636,0,codex_group,mapped,1,2,2,0,jmpr,0.07665580365,0,556.2215,616
-quinalphos,black gram,0.01,2.541700145,False,0.1412055636,0,none,mapped,1,2,2,0,ttc,0.07665580365,0,556.2215,616
-benalaxyl,cucumber,0.01,6.406510758,False,0.001525359704,13,none,grouped,1,1,1,13,jmpr,0.07660122637,0,636.0314,618
-copper sulfate tribasic,cucumber,0.01,6.406510758,False,0.001525359704,13,none,grouped,1,1,1,13,eu,0.07660122637,0,636.0314,618
-oxathiapiprolin,cucumber,0.2,6.406510758,False,0.0005338758965,13,codex_group,grouped,1,1,1,13,jmpr,0.07658581518,0,637.6536,620
-spirotetramat,mango,0.3,7.809870123,False,0.07809870123,4,codex_commodity,mapped,1,2,2,4,jmpr,0.07639891038,0,556.6111,621
-lambda-cyhalothrin,cardamom,2,0.8091106757,False,0.1348517793,0,codex_commodity,grouped,1,2,2,0,jmpr,0.07616802185,0,560.4215,622
-emamectin benzoate,green gram,0.01,3.488812116,False,0.1162937372,0,none,mapped,1,2,2,0,jmpr,0.07482110389,0,569.4748,623
-clodinafop-propargyl,groundnut,0.01,6.154231119,False,0.03419017288,4,none,mapped,1,2,2,4,eu,0.0745210664,0,575.8572,624
-tetraconazole,mango,0.01,7.809870123,False,0.03254112551,4,none,mapped,1,2,2,4,eu,0.07446833001,0,577.7304,625
-pyraclostrobin,bitter gourd,0.5,3.880252427,False,0.1077847896,0,codex_group,grouped,1,2,2,0,jmpr,0.07424478697,0,574.2983,626
-indoxacarb,groundnut,0.02,6.154231119,False,0.02051410373,4,codex_commodity,mapped,1,2,2,4,jmpr,0.07412534967,0,584.4527,627
-flumioxazin,groundnut,0.02,6.154231119,False,0.01025705187,4,codex_commodity,mapped,1,2,2,4,jmpr,0.07389216681,0,590.2693,628
-pydiflumetofen,groundnut,0.05,6.154231119,False,0.005128525933,4,codex_commodity,mapped,1,2,2,4,jmpr,0.07379660695,0,593.9386,629
-metalaxyl,grape,1.5,3.224565944,False,0.1007676857,0,codex_commodity,mapped,1,2,2,0,jmpr,0.07379025491,0,578.4786,630
-penflufen,groundnut,0.01,6.154231119,False,0.002564262966,4,none,mapped,1,2,2,4,eu,0.07375417119,0,596.3463,631
-copper oxychloride,mango,0.01,7.809870123,False,0.001859492886,4,none,mapped,1,2,2,4,eu,0.07374313675,0,598.3523,632
-flonicamid,mango,0.01,7.809870123,False,0.001859492886,4,none,mapped,1,2,2,4,jmpr,0.07374313675,0,598.3523,632
-metalaxyl,groundnut,0.01,6.154231119,False,0.001282131483,4,none,mapped,1,2,2,4,jmpr,0.07373429978,0,600.2754,634
-paclobutrazol,groundnut,0.01,6.154231119,False,0.001025705187,4,none,mapped,1,2,2,4,jmpr,0.07373043359,0,601.4448,635
-metrafenone,mango,0.01,7.809870123,False,0.0004338816735,4,none,mapped,1,2,2,4,jmpr,0.07372164833,0,603.0064,636
-mepiquat chloride,groundnut,0.01,6.154231119,False,0.0003419017288,4,none,mapped,1,2,2,4,jmpr,0.07372030022,0,604.1278,637
-metribuzin,pigeon pea,0.01,6.3139158,False,0.08094763846,2,none,mapped,1,2,2,2,eu,0.07371644249,0,573.3129,638
-permethrin,maize,2,1.428413934,False,0.09522759563,0,codex_group,mapped,1,2,2,0,jmpr,0.07344513129,0,582.2684,639
-tetraconazole,grape,0.07,3.224565944,False,0.09404984003,0,eu,mapped,1,2,2,0,eu,0.07337336089,0,583.898,640
-dimethoate,pearl millet,0.01,4.259876332,False,0.07099793886,2,none,mapped,1,2,2,2,jmpr,0.07319198473,0,579.2459,641
-fluxametamide,pigeon pea,0.01,6.3139158,False,0.07015462,2,none,mapped,1,2,2,2,ttc,0.07314955623,0,580.5897,642
-pydiflumetofen,grape,1.5,3.224565944,False,0.0806141486,0,codex_group,mapped,1,2,2,0,jmpr,0.07259562162,0,592.2055,643
-flumioxazin,chickpea,0.07,6.421477268,False,0.0374586174,2,codex_commodity,mapped,1,2,2,2,jmpr,0.07176382068,0,596.488,644
-etoxazole,apple,0.07,7.702284466,False,0.01797199709,12,codex_group,mapped,1,1,1,12,jmpr,0.07138587452,0,645.0252,645
-difenoconazole,cumin,0.3,1.106452022,False,0.05532260109,0,eu,mapped,1,2,2,0,jmpr,0.07134934661,0,606.3165,646
-bifenazate,grape,0.7,3.224565944,False,0.3761993601,0,codex_commodity,mapped,1,1,1,0,jmpr,0.07127788212,0,592.2384,647
-dimethoate,sorghum,0.01,2.58173424,False,0.04302890401,1,none,mapped,1,2,2,1,jmpr,0.07118080154,0,605.5604,648
-pendimethalin,chickpea,0.15,6.421477268,False,0.01605369317,2,eu,mapped,1,2,2,2,jmpr,0.07115021056,0,611.1224,649
-azoxystrobin,apple,0.01,7.702284466,False,0.004279046926,12,none,mapped,1,1,1,12,jmpr,0.07110798406,0,649.171,650
-lime sulfur,apple,0.01,7.702284466,True,0,12,none,mapped,1,1,1,12,eu,0.0710429163,0,650.8459,651
-prochloraz,chickpea,0.01,6.421477268,False,0.005351231057,2,none,mapped,1,2,2,2,jmpr,0.0709370364,0,619.4568,652
-chlorfenapyr,chickpea,0.01,6.421477268,False,0.003567487371,2,none,mapped,1,2,2,2,jmpr,0.07090777792,0,621.7792,653
-chlorfenapyr,pigeon pea,0.01,6.3139158,False,0.003507731,2,none,mapped,1,2,2,2,jmpr,0.07090682911,0,622.809,654
-penflufen,chickpea,0.01,6.421477268,False,0.002675615529,2,none,mapped,1,2,2,2,eu,0.07089382855,0,624.3816,655
-forchlorfenuron,pigeon pea,0.01,6.3139158,False,0.0021046386,2,none,mapped,1,2,2,2,eu,0.07088513678,0,625.9128,656
-sedaxane,chickpea,0.01,6.421477268,False,0.001070246211,2,codex_group,mapped,1,2,2,2,jmpr,0.07086986604,0,628.0013,657
-paclobutrazol,pigeon pea,0.01,6.3139158,False,0.0010523193,2,none,mapped,1,2,2,2,jmpr,0.07086960679,0,629.0206,658
-metalaxyl-m,pearl millet,0.01,4.259876332,False,0.0008874742357,2,none,mapped,1,2,2,2,jmpr,0.07086723156,0,630.1561,659
-mepiquat chloride,chickpea,0.01,6.421477268,False,0.0003567487371,2,none,mapped,1,2,2,2,jmpr,0.07085969041,0,631.9444,660
-imazamox,pigeon pea,0.01,6.3139158,False,3.507731e-05,2,none,mapped,1,2,2,2,jmpr,0.07085519854,0,633.5182,661
-thiamethoxam,sorghum,0.6,2.58173424,False,0.032271678,1,codex_commodity,mapped,1,2,2,1,jmpr,0.0708102852,0,614.8821,662
-indoxacarb,black gram,0.09,2.541700145,False,0.03812550217,0,codex_group,mapped,1,2,2,0,jmpr,0.07067795256,0,616.921,663
-clothianidin,grape,0.7,3.224565944,False,0.03761993601,0,codex_commodity,mapped,1,2,2,0,jmpr,0.070660495,0,618.2568,664
-ethaboxam,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,2,2,0,ttc,0.07059970933,0,620.7805,665
-picarbutrazox,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,2,2,0,ttc,0.07059970933,0,620.7805,665
-cypermethrin,maize,0.3,1.428413934,False,0.03571034836,0,codex_group,mapped,1,2,2,0,jmpr,0.07059575895,0,622.3789,667
-thiamethoxam,grape,0.5,3.224565944,False,0.03358922858,0,codex_group,mapped,1,2,2,0,jmpr,0.07052609445,0,624.7503,668
-quinalphos,sesame,0.01,0.5944284452,False,0.03302380251,0,none,grouped,1,2,2,0,ttc,0.0705079246,0,626.1287,669
-trifloxystrobin,pea,1.5,4.91067758,False,0.3069173487,6,codex_group,mapped,1,1,1,6,jmpr,0.07041423106,0,582.5461,670
-pyraclostrobin,garlic,0.15,3.23317517,False,0.02694312642,0,codex_commodity,mapped,1,2,2,0,jmpr,0.07032328678,0,630.6812,671
-cyflufenamid,grape,0.2,3.224565944,False,0.02687138287,0,eu,mapped,1,2,2,0,eu,0.07032122675,0,631.7269,672
-dimethoate,maize,0.01,1.428413934,False,0.02380689891,0,none,mapped,1,2,2,0,jmpr,0.07023583888,0,634.3262,673
-diafenthiuron,okra,0.01,9.722848488,False,0.1080316499,11,none,mapped,1,1,1,11,ttc,0.07016451484,0,623.3536,674
-carbosulfan,cumin,0.1,1.106452022,False,0.01844086703,0,none,mapped,1,2,2,0,jmpr,0.0700986937,0,638.3272,675
-metalaxyl-m,sorghum,0.01,2.58173424,False,0.0005378613001,1,none,mapped,1,2,2,1,jmpr,0.07008212846,0,645.2333,676
-tolpyralate,maize,0.01,1.428413934,False,0.01587126594,0,none,mapped,1,2,2,0,ttc,0.07003866015,0,640.8263,677
-clodinafop-propargyl,black gram,0.01,2.541700145,False,0.01412055636,0,none,mapped,1,2,2,0,eu,0.06999987081,0,642.7655,678
-tetraconazole,tea,0.01,3.194515977,False,0.01331048324,0,none,mapped,1,2,2,0,eu,0.06998250482,0,644.2257,679
-iprobenfos,pomegranate,0.01,0.215896569,False,0.01199425383,0,none,grouped,1,2,2,0,ttc,0.06995507658,0,646.4308,680
-quinalphos,pomegranate,0.01,0.215896569,False,0.01199425383,0,none,grouped,1,2,2,0,ttc,0.06995507658,0,646.4308,680
-metalaxyl,black pepper,2,0.2640533173,False,0.01100222155,0,codex_commodity,mapped,1,2,2,0,jmpr,0.06993505117,0,648.5047,682
-lambda-cyhalothrin,black gram,0.05,2.541700145,False,0.01059041727,0,codex_group,mapped,1,2,2,0,jmpr,0.06992690216,0,649.7403,683
-acephate,cardamom,0.2,0.8091106757,False,0.008990118619,0,codex_group,grouped,1,2,2,0,jmpr,0.0698961493,0,651.7114,684
-valifenalate,grape,0.3,3.224565944,False,0.00806141486,0,codex_commodity,mapped,1,2,2,0,jmpr,0.06987897147,0,653.2997,685
-tebuconazole,kidney bean,0.3,0.3691444151,False,0.006152406918,0,eu,grouped,1,2,2,0,jmpr,0.06984521072,0,655.6133,686
-pyridaben,tea,0.01,3.194515977,False,0.005324193295,0,none,mapped,1,2,2,0,eu,0.06983121428,0,657.7761,687
-tebufenpyrad,tea,0.01,3.194515977,False,0.005324193295,0,none,mapped,1,2,2,0,eu,0.06983121428,0,657.7761,687
-hexaconazole,maize,0.01,1.428413934,False,0.004761379781,0,none,mapped,1,2,2,0,jmpr,0.06982192828,0,659.6888,689
-imidacloprid,cumin,0.1,1.106452022,False,0.003073477838,0,none,mapped,1,2,2,0,jmpr,0.06979517535,0,661.9273,690
-thiamethoxam,green gram,0.04,3.488812116,False,0.00290734343,0,codex_group,mapped,1,2,2,0,jmpr,0.06979263122,0,663.0403,691
-metaldehyde,tea,0.01,3.194515977,False,0.002662096647,0,none,mapped,1,2,2,0,eu,0.0697889048,0,664.7502,692
-phosalone,tea,0.01,3.194515977,False,0.002662096647,0,none,mapped,1,2,2,0,jmpr,0.0697889048,0,664.7502,692
-prochloraz,black gram,0.01,2.541700145,False,0.002118083454,0,none,mapped,1,2,2,0,jmpr,0.06978076325,0,666.6579,694
-imidacloprid,maize,0.05,1.428413934,False,0.001983908242,0,codex_group,mapped,1,2,2,0,jmpr,0.06977878162,0,667.7526,695
-penconazole,green gram,0.01,3.488812116,False,0.001938228954,0,none,mapped,1,2,2,0,jmpr,0.06977810937,0,668.7878,696
-pendimethalin,cumin,0.1,1.106452022,False,0.001844086703,0,none,mapped,1,2,2,0,jmpr,0.06977672772,0,669.8714,697
-tebuconazole,tea,0.01,3.194515977,False,0.001774731098,0,none,mapped,1,2,2,0,jmpr,0.06977571314,0,670.9103,698
-fluopicolide,cardamom,0.1,0.8091106757,False,0.001685647241,0,none,grouped,1,2,2,0,jmpr,0.06977441407,0,671.9605,699
-cyflufenamid,black gram,0.01,2.541700145,False,0.001059041727,0,none,mapped,1,2,2,0,eu,0.06976540686,0,673.4351,700
-acephate,maize,0.01,1.428413934,False,0.0007935632969,0,none,mapped,1,2,2,0,jmpr,0.06976165962,0,675.1092,701
-profenofos,maize,0.01,1.428413934,False,0.0007935632969,0,none,mapped,1,2,2,0,jmpr,0.06976165962,0,675.1092,701
-acetamiprid,tea,0.01,3.194515977,False,0.0007605990421,0,none,mapped,1,2,2,0,jmpr,0.06976119719,0,677.1321,703
-copper hydroxide,tea,0.01,3.194515977,False,0.0007605990421,0,none,mapped,1,2,2,0,eu,0.06976119719,0,677.1321,703
-hexaconazole,pomegranate,0.01,0.215896569,False,0.0007196552299,0,none,grouped,1,2,2,0,jmpr,0.0697606237,0,678.6533,705
-flupyradifurone,tea,0.01,3.194515977,False,0.0006655241618,0,none,mapped,1,2,2,0,jmpr,0.069759867,0,679.6841,706
-mepiquat chloride,cumin,0.1,1.106452022,False,0.0006146955677,0,none,mapped,1,2,2,0,jmpr,0.06975915803,0,680.7186,707
-hexaconazole,coffee,0.01,0.1228231514,False,0.0004094105048,0,none,mapped,1,2,2,0,jmpr,0.06975630995,0,682.3696,708
-paraquat,coffee,0.01,0.1228231514,False,0.0004094105048,0,none,mapped,1,2,2,0,jmpr,0.06975630995,0,682.3696,708
-picoxystrobin,maize,0.015,1.428413934,False,0.0003967816484,0,codex_commodity,mapped,1,2,2,0,jmpr,0.06975613554,0,683.8763,710
-fluensulfone,pomegranate,0.01,0.215896569,False,0.0003598276149,0,none,grouped,1,2,2,0,jmpr,0.06975562573,0,684.8988,711
-acetamiprid,maize,0.01,1.428413934,False,0.0003400985558,0,none,mapped,1,2,2,0,jmpr,0.06975535388,0,685.9176,712
-sedaxane,maize,0.01,1.428413934,False,0.0002380689891,0,codex_group,mapped,1,2,2,0,jmpr,0.06975395161,0,686.9476,713
-difenoconazole,coffee,0.01,0.1228231514,False,0.0002047052524,0,codex_commodity,mapped,1,2,2,0,jmpr,0.06975349438,0,687.9572,714
-copper oxychloride,cardamom,0.01,0.8091106757,False,0.000192645399,0,none,grouped,1,2,2,0,eu,0.06975332927,0,688.9613,715
-imidacloprid,cashew,0.01,0.4556722615,False,0.0001265756282,0,codex_group,mapped,1,2,2,0,jmpr,0.06975242621,0,689.9838,716
-dicamba,maize,0.01,1.428413934,False,7.935632969e-05,0,codex_commodity,mapped,1,2,2,0,jmpr,0.06975178236,0,690.9941,717
-copper oxychloride,pomegranate,0.01,0.215896569,False,5.140394499e-05,0,none,grouped,1,2,2,0,eu,0.06975140184,0,692.005,718
-metalaxyl-m,pomegranate,0.01,0.215896569,False,4.497845187e-05,0,none,grouped,1,2,2,0,jmpr,0.06975131443,0,693.0074,719
-paclobutrazol,pomegranate,0.01,0.215896569,False,3.598276149e-05,0,none,grouped,1,2,2,0,jmpr,0.0697511921,0,694.0127,720
-copper oxychloride,coffee,0.01,0.1228231514,False,2.924360748e-05,0,none,mapped,1,2,2,0,eu,0.06975110049,0,695.0152,721
-phosalone,barley,0.01,0.02953678037,False,2.461398364e-05,0,none,mapped,1,2,2,0,jmpr,0.06975103757,0,696.0153,722
-tetraniliprole,maize,0.015,1.428413934,False,1.785517418e-05,0,codex_group,mapped,1,2,2,0,jmpr,0.06975094573,0,697.0155,723
-imazamox,cluster bean,0.01,1.308266049,False,7.268144714e-06,0,none,grouped,1,2,2,0,jmpr,0.06975080193,0,698.0156,724
-copper oxychloride,betel leaf,0.01,0,False,0,0,none,no_diet_data,1,2,2,0,eu,0.06975070325,0,699.5157,725
-metamitron,sugar beet,0.01,0,False,0,0,none,no_diet_data,1,2,2,0,eu,0.06975070325,0,699.5157,725
-diclosulam,groundnut,0.01,6.154231119,False,0.06838034577,4,none,mapped,2,1,1,4,ttc,0.06622304916,0,581.7924,727
-fluopyram,okra,0.01,9.722848488,False,0.01620474748,11,none,mapped,1,1,1,11,jmpr,0.06574180402,0,658.0151,728
-flubendiamide,okra,0.01,9.722848488,False,0.00810237374,11,none,mapped,1,1,1,11,jmpr,0.06557522995,0,660.988,729
-spinetoram,okra,0.01,9.722848488,False,0.003240949496,11,none,mapped,1,1,1,11,jmpr,0.06549492016,0,662.9847,730
-gibberellic acid,okra,0.01,9.722848488,False,0.0007045542383,11,none,mapped,1,1,1,11,eu,0.06545894723,0,664.3083,731
-sulfur,okra,0.01,9.722848488,True,0,11,none,mapped,1,1,1,11,eu,0.06544968113,0,665.3758,732
-diafenthiuron,watermelon,0.01,9.074797929,False,0.1008310881,10,none,mapped,1,1,1,10,ttc,0.06422965383,0,637.7993,733
-propaquizafop,groundnut,0.01,6.154231119,False,0.006838034577,4,none,mapped,2,1,1,4,eu,0.06398449531,0,599.7244,734
-trifloxystrobin,groundnut,0.02,6.154231119,False,0.005128525933,4,codex_commodity,mapped,2,1,1,4,jmpr,0.06395570565,0,601.0103,735
-methoxyfenozide,groundnut,0.03,6.154231119,False,0.00307711556,4,codex_commodity,mapped,2,1,1,4,jmpr,0.06392370854,0,602.3377,736
-mefentrifluconazole,groundnut,0.01,6.154231119,False,0.002564262966,4,codex_commodity,mapped,2,1,1,4,jmpr,0.06391614561,0,603.4085,737
-trifloxystrobin,chickpea,0.2,6.421477268,False,0.05351231057,2,eu,mapped,2,1,1,2,jmpr,0.06206515408,0,603.5002,738
-zoxamide,grape,5,3.224565944,False,0.05374276573,0,codex_commodity,mapped,2,1,1,0,jmpr,0.06078064162,0,613.7582,739
-mandipropamid,watermelon,0.4,9.074797929,False,0.03024932643,10,codex_group,mapped,1,1,1,10,jmpr,0.06047312892,0,665.4835,740
-imazethapyr,pigeon pea,0.01,6.3139158,False,0.00017538655,2,none,mapped,2,1,1,2,jmpr,0.06044882027,0,620.771,741
-sulfur,sorghum,0.01,2.58173424,True,0,1,none,mapped,2,1,1,1,eu,0.05951574236,0,629.2667,742
-metolachlor,maize,0.01,1.428413934,False,0.01587126594,0,none,mapped,2,1,1,0,ttc,0.05942641757,0,628.3816,743
-aluminium phosphide,group:oil seeds,0.01,4.876567111,False,0.004277690448,0,none,grouped,2,1,1,0,eu,0.05920543864,0,632.7673,744
-propaquizafop,green gram,0.01,3.488812116,False,0.003876457907,0,none,mapped,2,1,1,0,eu,0.05919950473,0,633.8738,745
-flubendiamide,maize,0.02,1.428413934,False,0.002380689891,0,codex_commodity,mapped,2,1,1,0,jmpr,0.05917840634,0,635.8106,746
-novaluron,maize,0.01,1.428413934,False,0.002380689891,0,none,mapped,2,1,1,0,jmpr,0.05917840634,0,635.8106,746
-aluminium phosphide,group:dry fruits,0.01,1.965498314,False,0.001724121328,0,codex_commodity,grouped,2,1,1,0,eu,0.05916965571,0,637.4486,748
-propaquizafop,cluster bean,0.01,1.308266049,False,0.001453628943,0,none,grouped,2,1,1,0,eu,0.05916614141,0,638.4999,749
-aluminium phosphide,group:nuts,0.01,1.036232471,False,0.0009089758518,0,codex_commodity,grouped,2,1,1,0,eu,0.05915922607,0,639.6238,750
-chlorantraniliprole,green gram,0.3,3.488812116,False,0.0008722030291,0,codex_group,mapped,2,1,1,0,jmpr,0.05915876693,0,640.6323,751
-spinetoram,maize,0.01,1.428413934,False,0.0004761379781,0,codex_commodity,mapped,2,1,1,0,jmpr,0.05915388394,0,641.753,752
-azoxystrobin,pomegranate,0.01,0.215896569,False,0.0001199425383,0,none,grouped,2,1,1,0,jmpr,0.05914958982,0,642.8883,753
-imazethapyr,black gram,0.01,2.541700145,False,7.06027818e-05,0,none,mapped,2,1,1,0,jmpr,0.05914900227,0,643.9029,754
-imazethapyr,cluster bean,0.01,1.308266049,False,3.634072357e-05,0,none,grouped,2,1,1,0,jmpr,0.05914859532,0,644.9178,755
-aluminium phosphide,group:processed food,0.01,0,False,0,0,none,no_diet_data,2,1,1,0,eu,0.05914816461,0,646.9415,756
-sulfur,black gram,0.01,2.541700145,True,0,0,none,mapped,2,1,1,0,eu,0.05914816461,0,646.9415,756
-sulfur,green gram,0.01,3.488812116,True,0,0,none,mapped,2,1,1,0,eu,0.05914816461,0,646.9415,756
-fludioxonil,mango,7,7.809870123,False,0.2277878786,4,codex_commodity,mapped,1,1,1,4,jmpr,0.05225326477,0,628.5221,759
-meptyldinocap,pea,0.01,4.91067758,False,0.004092231317,6,none,mapped,1,1,1,6,jmpr,0.03663909646,0,704.8631,760
-propaquizafop,chickpea,0.2,6.421477268,False,0.1426994949,2,eu,mapped,1,1,1,2,eu,0.03242137281,0,685.0477,761
-fluxapyroxad,sorghum,0.7,2.58173424,False,0.150601164,1,codex_commodity,mapped,1,1,1,1,jmpr,0.03207508853,0,688.7784,762
-spinosad,grape,0.5,3.224565944,False,0.1343569143,0,codex_commodity,mapped,1,1,1,0,jmpr,0.02825286053,0,702.709,763
-tolfenpyrad,mango,0.01,7.809870123,False,0.02169408368,4,none,mapped,1,1,1,4,jmpr,0.02518854978,0,724.3248,764
-carboxin,groundnut,0.01,6.154231119,False,0.01282131483,4,none,mapped,1,1,1,4,eu,0.02486029877,0,728.4068,765
-novaluron,groundnut,0.01,6.154231119,False,0.01025705187,4,none,mapped,1,1,1,4,jmpr,0.02479181846,0,730.15,766
-meptyldinocap,mango,0.01,7.809870123,False,0.006508225103,4,none,mapped,1,1,1,4,jmpr,0.024713599,0,732.3769,767
-spinetoram,mango,0.01,7.809870123,False,0.002603290041,4,codex_commodity,mapped,1,1,1,4,jmpr,0.02466018985,0,734.4324,768
-triflumezopyrim,mango,0.01,7.809870123,False,0.0006508225103,4,none,mapped,1,1,1,4,jmpr,0.02464435142,0,735.8615,769
-gibberellic acid,groundnut,0.01,6.154231119,False,0.0004459587768,4,none,mapped,1,1,1,4,eu,0.02464311207,0,736.907,770
-ethephon,grape,0.8,3.224565944,False,0.08598842517,0,codex_commodity,mapped,1,1,1,0,jmpr,0.01850303117,0,730.7291,771
-methoxyfenozide,chickpea,0.5,6.421477268,False,0.05351231057,2,eu,mapped,1,1,1,2,jmpr,0.01711295674,0,733.7581,772
-cyantraniliprole,bitter gourd,0.3,3.880252427,False,0.06467087378,0,codex_group,grouped,1,1,1,0,jmpr,0.01406165424,0,743.8327,773
-cyantraniliprole,ridge gourd,0.3,3.880252427,False,0.06467087378,0,codex_group,grouped,1,1,1,0,jmpr,0.01406165424,0,743.8327,773
-carboxin,pigeon pea,0.01,6.3139158,False,0.01315399125,2,none,mapped,1,1,1,2,eu,0.01280681569,0,755.9322,775
-fludioxonil,chickpea,0.3,6.421477268,False,0.008026846586,2,codex_group,mapped,1,1,1,2,jmpr,0.01258719139,0,759.0446,776
-cyclaniliprole,chickpea,0.01,6.421477268,False,0.002675615529,2,none,mapped,1,1,1,2,jmpr,0.01246254722,0,761.8318,777
-spinetoram,chickpea,0.01,6.421477268,False,0.002140492423,2,none,mapped,1,1,1,2,jmpr,0.01245614565,0,763.013,778
-spinetoram,pigeon pea,0.01,6.3139158,False,0.0021046386,2,none,mapped,1,1,1,2,jmpr,0.01245575661,0,764.0232,779
-meptyldinocap,grape,0.2,3.224565944,False,0.05374276573,0,codex_commodity,mapped,1,1,1,0,jmpr,0.01174887668,0,751.6558,780
-indaziflam,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,1,1,0,ttc,0.007903128532,0,763.8897,781
-kasugamycin,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,1,1,0,ttc,0.007903128532,0,763.8897,781
-metolachlor,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,1,1,0,ttc,0.007903128532,0,763.8897,781
-indaziflam,tea,0.01,3.194515977,False,0.03549462197,0,none,mapped,1,1,1,0,ttc,0.007830796695,0,766.5848,784
-triasulfuron,tea,0.01,3.194515977,False,0.03549462197,0,none,mapped,1,1,1,0,ttc,0.007830796695,0,766.5848,784
-spinetoram,grape,0.3,3.224565944,False,0.03224565944,0,codex_commodity,mapped,1,1,1,0,jmpr,0.007125691357,0,769.9446,786
-tolfenpyrad,cumin,0.1,1.106452022,False,0.03073477838,0,none,mapped,1,1,1,0,jmpr,0.00679700718,0,771.6901,787
-pyroxasulfone,maize,0.01,1.428413934,False,0.01587126594,0,none,mapped,1,1,1,0,ttc,0.003536599562,0,780.9933,788
-fluopyram,kidney bean,0.15,0.3691444151,False,0.009228610377,0,codex_group,grouped,1,1,1,0,jmpr,0.002063442253,0,785.4777,789
-fluxapyroxad,cumin,0.1,1.106452022,False,0.009220433515,0,none,mapped,1,1,1,0,jmpr,0.002061622655,0,786.4821,790
-azoxystrobin,turmeric,0.1,1.642939363,False,0.009127440904,0,none,mapped,1,1,1,0,jmpr,0.00204092792,0,787.5297,791
-flubendiamide,cardamom,0.1,0.8091106757,False,0.006742588964,0,none,grouped,1,1,1,0,jmpr,0.001509521441,0,789.6012,792
-mandipropamid,bitter gourd,0.2,3.880252427,False,0.006467087378,0,codex_group,grouped,1,1,1,0,jmpr,0.001448048409,0,790.7182,793
-novaluron,black gram,0.01,2.541700145,False,0.004236166908,0,none,mapped,1,1,1,0,jmpr,0.0009496158873,0,792.5931,794
-chlorantraniliprole,grape,1,3.224565944,False,0.002687138287,0,codex_group,mapped,1,1,1,0,jmpr,0.0006028552176,0,794.2599,795
-lufenuron,tea,0.01,3.194515977,False,0.002662096647,0,none,mapped,1,1,1,0,jmpr,0.0005972449093,0,795.2777,796
-kasugamycin,pomegranate,0.01,0.215896569,False,0.002398850766,0,none,grouped,1,1,1,0,ttc,0.0005382587164,0,796.3874,797
-fluxapyroxad,coffee,0.15,0.1228231514,False,0.001535289393,0,codex_commodity,mapped,1,1,1,0,jmpr,0.0003446453222,0,797.6912,798
-trifloxystrobin,tea,0.01,3.194515977,False,0.001331048324,0,none,mapped,1,1,1,0,jmpr,0.0002988284454,0,798.7394,799
-fluxapyroxad,maize,0.01,1.428413934,False,0.001190344945,0,codex_commodity,mapped,1,1,1,0,jmpr,0.0002672591735,0,799.7739,800
-saflufenacil,tea,0.01,3.194515977,False,0.001064838659,0,none,mapped,1,1,1,0,jmpr,0.0002390957501,0,800.7972,801
-spinetoram,black gram,0.01,2.541700145,False,0.0008472333816,0,none,mapped,1,1,1,0,jmpr,0.0001902567646,0,801.8495,802
-pyridalyl,maize,0.01,1.428413934,False,0.0007935632969,0,none,mapped,1,1,1,0,eu,0.0001782094411,0,802.8704,803
-copper sulfate tribasic,grape,0.01,3.224565944,False,0.0007677537962,0,none,mapped,1,1,1,0,eu,0.000172415744,0,803.8756,804
-propaquizafop,sesame,0.01,0.5944284452,False,0.0006604760502,0,none,grouped,1,1,1,0,eu,0.0001483324548,0,804.901,805
-tolfenpyrad,pomegranate,0.01,0.215896569,False,0.0005997126916,0,none,grouped,1,1,1,0,jmpr,0.000134690212,0,805.9156,806
-cyclaniliprole,maize,0.01,1.428413934,False,0.0005951724727,0,none,mapped,1,1,1,0,jmpr,0.0001336708334,0,807.417,807
-mefentrifluconazole,maize,0.01,1.428413934,False,0.0005951724727,0,codex_commodity,mapped,1,1,1,0,jmpr,0.0001336708334,0,807.417,807
-pyriproxyfen,green gram,0.01,3.488812116,False,0.0005814686861,0,none,mapped,1,1,1,0,jmpr,0.0001305940041,0,808.9187,809
-saflufenacil,maize,0.01,1.428413934,False,0.0004761379781,0,codex_group,mapped,1,1,1,0,jmpr,0.0001069432693,0,809.9414,810
-methoxyfenozide,black gram,0.01,2.541700145,False,0.0004236166908,0,none,mapped,1,1,1,0,jmpr,9.514928486e-05,0,810.9476,811
-fluopyram,pomegranate,0.01,0.215896569,False,0.0003598276149,0,none,grouped,1,1,1,0,jmpr,8.082418357e-05,0,811.9603,812
-fludioxonil,maize,0.05,1.428413934,False,0.0002975862363,0,codex_group,mapped,1,1,1,0,jmpr,6.684573454e-05,0,812.9679,813
-gibberellic acid,tea,0.01,3.194515977,False,0.000231486665,0,none,mapped,1,1,1,0,eu,5.199980684e-05,0,813.9796,814
-azoxystrobin,coffee,0.03,0.1228231514,False,0.0002047052524,0,codex_commodity,mapped,1,1,1,0,jmpr,4.598442631e-05,0,814.9835,815
-methyl bromide,group:oil seeds,0.01,4.876567111,False,0.0002031902963,0,none,grouped,1,1,1,0,eu,4.56441466e-05,0,815.9835,816
-fluxapyroxad,pomegranate,0.01,0.215896569,False,0.0001799138075,0,none,grouped,1,1,1,0,jmpr,4.041586399e-05,0,816.9846,817
-gibberellic acid,maize,0.01,1.428413934,False,0.0001035082561,0,none,mapped,1,1,1,0,eu,2.325303158e-05,0,817.992,818
-imazethapyr,green gram,0.01,3.488812116,False,9.691144768e-05,0,none,mapped,1,1,1,0,jmpr,2.177113934e-05,0,818.9927,819
-methyl bromide,group:dry fruits,0.01,1.965498314,False,8.189576307e-05,0,none,grouped,1,1,1,0,eu,1.839801183e-05,0,819.9956,820
-trifloxystrobin,coffee,0.015,0.1228231514,False,7.676446964e-05,0,codex_commodity,mapped,1,1,1,0,jmpr,1.724530462e-05,0,820.9963,821
-chlorantraniliprole,pomegranate,0.4,0.215896569,False,7.196552299e-05,0,codex_commodity,grouped,1,1,1,0,jmpr,1.61672511e-05,0,821.9971,822
-carboxin,barley,0.01,0.02953678037,False,6.153495909e-05,0,none,mapped,1,1,1,0,eu,1.382407128e-05,0,822.9974,823
-methyl bromide,group:nuts,0.01,1.036232471,False,4.317635296e-05,0,none,grouped,1,1,1,0,eu,9.699830399e-06,0,823.9982,824
-gibberellic acid,cherry,0.01,0.215896569,False,1.564467891e-05,0,none,grouped,1,1,1,0,eu,3.514722519e-06,0,825.4994,825
-gibberellic acid,grapefruit,0.01,0.215896569,False,1.564467891e-05,0,none,grouped,1,1,1,0,eu,3.514722519e-06,0,825.4994,825
-oxathiapiprolin,black pepper,0.01,0.2640533173,False,1.100222155e-06,0,none,mapped,1,1,1,0,jmpr,2.471769982e-07,0,827,827
-lime sulfur,bean,0.01,1.308266049,True,0,0,none,grouped,1,1,1,0,eu,0,0,832.5,828
-lime sulfur,cherry,0.01,0.215896569,True,0,0,none,grouped,1,1,1,0,eu,0,0,832.5,828
-lime sulfur,grape,0.01,3.224565944,True,0,0,none,mapped,1,1,1,0,eu,0,0,832.5,828
-lime sulfur,peach,0.01,0.215896569,True,0,0,none,grouped,1,1,1,0,eu,0,0,832.5,828
-lime sulfur,pear,0.01,0.1157810115,True,0,0,none,mapped,1,1,1,0,eu,0,0,832.5,828
-lime sulfur,plum,0.01,0.215896569,True,0,0,none,grouped,1,1,1,0,eu,0,0,832.5,828
-sulfur,bean,0.01,1.308266049,True,0,0,none,grouped,1,1,1,0,eu,0,0,832.5,828
-sulfur,cluster bean,0.01,1.308266049,True,0,0,none,grouped,1,1,1,0,eu,0,0,832.5,828
-sulfur,coriander,0.01,2.425925608,True,0,0,none,mapped,1,1,1,0,eu,0,0,832.5,828
-sulfur,poppy,0.01,0.02454286654,True,0,0,none,mapped,1,1,1,0,eu,0,0,832.5,828
+trifloxystrobin,rice,5,242.6864916,False,50.55968574,36,codex_commodity,mapped,7,1,1,36,jmpr,0.8437778206,0.9037,22.2972,1
+flutriafol,rice,0.99,242.6864916,False,40.04327111,36,codex_commodity,mapped,2,2,2,36,jmpr,0.7706147117,0.8012,18.237,2
+ziram,tomato,2,25.96598978,False,57.93300832,36,codex_commodity,mapped,1,2,2,36,jmpr,0.7560745039,0.7698,31.4124,3
+haloxyfop-p-methyl,cottonseed,0.7,26.50848699,False,44.18081166,26,codex_commodity,grouped,1,3,3,26,jmpr,0.7413042664,0.7646,39.3209,4
+ziram,apple,5,7.702284466,False,42.96163113,12,codex_group,mapped,1,2,2,12,jmpr,0.7118474498,0.6577,93.475,5
+ethiprole,rice,0.264,242.6864916,False,21.35641126,36,codex_commodity,mapped,2,2,2,36,jmpr,0.6926074778,0.7807,22.2971,6
+chlorothalonil,chilli,7,26.58238878,False,15.50639346,34,codex_group,mapped,3,3,3,34,jmpr,0.667244307,0.9059,9.7279,7
+haloxyfop-p-methyl,onion,0.2,34.74989016,False,16.54756674,36,codex_commodity,mapped,1,3,3,36,jmpr,0.6344678015,0.7874,28.0183,8
+chlorothalonil,tomato,5,25.96598978,False,10.81916241,36,codex_commodity,mapped,4,3,3,36,jmpr,0.6165685306,0.9681,9.2843,9
+fluopyram,rice,0.33,242.6864916,False,13.34775704,36,codex_commodity,mapped,2,1,1,36,jmpr,0.6038639723,0.687,55.4624,10
+fluopyram,chilli,3,26.58238878,False,13.29119439,34,codex_group,mapped,2,1,1,34,jmpr,0.6014565832,0.6759,61.0407,11
+ziram,grape,5,3.224565944,False,17.98591226,0,codex_commodity,mapped,1,2,2,0,jmpr,0.592782076,0.5574,138.7537,12
+chlorpyrifos,sugarcane,0.01,225.2821437,False,12.51567465,36,none,mapped,1,2,2,36,ttc,0.5838262913,0.6903,47.6055,13
+emamectin benzoate,rice,0.01,242.6864916,False,8.089549719,36,none,mapped,6,2,2,36,jmpr,0.5698756163,0.9295,16.0548,14
+mefentrifluconazole,rice,0.99,242.6864916,False,10.01081778,36,codex_commodity,mapped,2,1,1,36,jmpr,0.5566784241,0.6496,61.851,15
+tembotrione,sugarcane,0.01,225.2821437,False,9.386755986,36,none,mapped,1,2,2,36,eu,0.5381687493,0.654,52.6612,16
+propargite,tomato,2,25.96598978,False,8.655329928,36,codex_commodity,mapped,1,3,3,36,jmpr,0.5342183723,0.734,36.5864,17
+mancozeb,tomato,2,25.96598978,False,5.123955317,36,codex_commodity,mapped,13,3,3,36,jmpr,0.5290409652,0.762,11.9394,18
+quinalphos,wheat,0.01,141.8839766,False,7.882443143,33,none,mapped,1,2,2,33,ttc,0.5066098438,0.5743,67.2818,19
+boscalid,onion,5,34.74989016,False,7.23956045,36,codex_group,mapped,1,2,2,36,jmpr,0.4967029804,0.5485,58.3711,20
+chlorothalonil,cauliflower,5,12.40497635,False,5.168740147,25,codex_group,mapped,2,3,3,25,jmpr,0.4531504409,0.1293,52.3964,21
+fluxapyroxad,banana,3,22.20745015,False,5.551862537,36,codex_commodity,mapped,1,1,1,36,jmpr,0.4462471215,0.075,104.3892,22
+phosmet,apple,3,7.702284466,False,6.418570388,12,codex_group,mapped,1,2,2,12,jmpr,0.4450102133,0.2039,149.9587,23
+profenofos,chilli,3,26.58238878,False,4.43039813,34,codex_commodity,mapped,3,2,2,34,jmpr,0.4421592927,0.1008,35.8423,24
+quinclorac,rice,5.28,242.6864916,False,5.339102815,36,codex_commodity,mapped,1,1,1,36,jmpr,0.4403116312,0.0203,106.7398,25
+ethylene dichloride,group:food grains,0.01,420.6897392,False,4.674330435,36,none,grouped,1,3,3,36,ttc,0.4402002496,0.1463,47.8033,26
+zineb,tomato,2,25.96598978,False,5.123955317,36,codex_commodity,mapped,1,1,1,36,jmpr,0.4341021929,0.0036,109.4141,27
+chlorothalonil,onion,1.5,34.74989016,False,4.34373627,36,codex_commodity,mapped,1,3,3,36,jmpr,0.4296719376,0.1153,51.201,28
+carbon tetrachloride,group:food grains,0.01,420.6897392,False,4.674330435,36,none,grouped,1,2,2,36,ttc,0.4289998018,0.0061,70.9319,29
+propineb,cottonseed,0.4,26.50848699,False,4.80434769,26,codex_commodity,grouped,1,3,3,26,jmpr,0.428984646,0.0691,78.5178,30
+flumioxazin,wheat,0.4,141.8839766,False,4.729465886,33,codex_commodity,mapped,1,2,2,33,jmpr,0.4257933253,0,83.723,31
+cypermethrin,chilli,2,26.58238878,False,4.43039813,34,codex_commodity,mapped,1,2,2,34,jmpr,0.4176127217,0,82.7676,32
+tolfenpyrad,chilli,0.5,26.58238878,False,3.691998442,34,codex_group,mapped,4,1,1,34,jmpr,0.4146251911,0.1633,68.7219,33
+novaluron,rice,0.099,242.6864916,False,4.004327111,36,codex_commodity,mapped,2,1,1,36,jmpr,0.4102237642,0.0055,88.2862,34
+aluminium phosphide,group:food grains,0.1,420.6897392,False,3.69026087,36,codex_group,grouped,3,1,1,36,eu,0.4089649099,0.0468,74.3419,35
+boscalid,chilli,3,26.58238878,False,3.322798598,34,codex_group,mapped,3,2,2,34,jmpr,0.3989914688,0.0243,45.4307,36
+cypermethrin,sugarcane,0.2,225.2821437,False,3.754702394,36,codex_commodity,mapped,1,2,2,36,jmpr,0.3971547773,0.0004,79.4626,37
+boscalid,tomato,3,25.96598978,False,3.245748723,36,codex_group,mapped,2,2,2,36,jmpr,0.3888744029,0.0019,57.2469,38
+topramezone,sugarcane,0.01,225.2821437,False,3.754702394,36,none,mapped,1,1,1,36,eu,0.3887591015,0,125.924,39
+emamectin benzoate,chilli,0.02,26.58238878,False,1.772159252,34,codex_group,mapped,13,2,2,34,jmpr,0.3876046511,0.3441,45.654,40
+tebufenpyrad,tomato,0.8,25.96598978,False,3.462131971,36,eu,mapped,1,2,2,36,eu,0.3858423451,0.0002,83.711,41
+oxydemeton-methyl,potato,0.01,57.24780798,False,3.180433777,35,codex_commodity,mapped,1,3,3,35,jmpr,0.3854693008,0.0662,64.2883,42
+imidacloprid,tea,50,3.194515977,False,4.436827746,0,codex_commodity,mapped,2,2,2,0,jmpr,0.3834499988,0,169.9429,43
+bromadiolone,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,2,3,3,36,ttc,0.3779522319,0.1344,43.0257,44
+fluxapyroxad,wheat,0.3,141.8839766,False,3.547099414,33,codex_commodity,mapped,1,1,1,33,jmpr,0.374846846,0,146.7407,45
+iprobenfos,potato,0.01,57.24780798,False,3.180433777,35,none,mapped,1,2,2,35,ttc,0.3722461814,0,93.7902,46
+bromadiolone,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,2,3,3,36,ttc,0.3689158288,0.1171,46.9593,47
+fluensulfone,tomato,0.7,25.96598978,False,3.029365475,36,codex_group,mapped,1,2,2,36,jmpr,0.3678686563,0,90.8133,48
+flocoumafen,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,3,3,36,ttc,0.3668443659,0.05245,67.8376,49
+nitrobenzene,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,3,3,36,ttc,0.3668443659,0.05245,67.8376,49
+nitenpyram,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,2,2,2,36,ttc,0.36405799,0.0002,65.153,51
+sulfentrazone,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,2,1,1,36,ttc,0.355478096,0,108.0244,52
+azoxystrobin,cauliflower,5,12.40497635,False,3.445826765,25,codex_group,mapped,1,1,1,25,jmpr,0.3551460062,0,186.1716,53
+cyproconazole,rice,0.1,242.6864916,False,2.02238743,36,eu,mapped,3,3,3,36,jmpr,0.3550280918,0.1666,43.2804,54
+abamectin,tomato,0.05,25.96598978,False,2.163832482,36,codex_commodity,mapped,2,3,3,36,jmpr,0.3521870584,0.0974,53.0097,55
+thiram,cottonseed,0.4,26.50848699,False,2.790460064,26,codex_commodity,grouped,2,2,2,26,jmpr,0.347060821,0,102.3705,56
+sulfentrazone,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,2,1,1,36,ttc,0.34606994,0,112.1238,57
+iprovalicarb,tomato,0.7,25.96598978,False,2.019576983,36,eu,mapped,2,3,3,36,eu,0.3447184491,0.0822,56.3675,58
+azoxystrobin,banana,2,22.20745015,False,2.467494461,36,codex_commodity,mapped,2,1,1,36,jmpr,0.3442927541,0,114.8132,59
+chlorimuron-ethyl,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,1,1,36,ttc,0.335415713,0,151.9725,60
+diclosulam,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,1,1,36,ttc,0.335415713,0,151.9725,60
+pyroxasulfone,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,1,1,36,ttc,0.335415713,0,151.9725,60
+trifloxysulfuron-sodium,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,1,1,36,ttc,0.335415713,0,151.9725,60
+oxydemeton-methyl,onion,0.01,34.74989016,False,1.930549453,36,none,mapped,1,3,3,36,jmpr,0.3298851311,0.0264,81.9196,64
+mepiquat chloride,wheat,3,141.8839766,False,2.364732943,33,eu,mapped,1,2,2,33,jmpr,0.3296876348,0,120.5643,65
+aluminium phosphide,rice,0.1,242.6864916,False,2.128828873,36,codex_group,mapped,2,1,1,36,eu,0.3266949195,0,123.8171,66
+bifenthrin,chilli,0.4,26.58238878,False,1.772159252,34,codex_group,mapped,3,2,2,34,jmpr,0.3208598505,0,70.9268,67
+fluopyram,tomato,0.5,25.96598978,False,2.163832482,36,codex_group,mapped,1,1,1,36,jmpr,0.3182792704,0,162.6792,68
+iprobenfos,onion,0.01,34.74989016,False,1.930549453,36,none,mapped,1,2,2,36,ttc,0.3141274498,0,113.8568,69
+emamectin benzoate,tomato,0.02,25.96598978,False,1.731065986,36,codex_group,mapped,2,2,2,36,jmpr,0.3129155415,0,86.0044,70
+bromadiolone,wheat,0.01,141.8839766,False,1.576488629,33,none,mapped,2,3,3,33,ttc,0.3128273078,0.0359,72.0028,71
+pyroxasulfone,wheat,0.01,141.8839766,False,1.576488629,33,none,mapped,4,1,1,33,ttc,0.3082989819,0.0285,112.5804,72
+oxydemeton-methyl,tomato,0.01,25.96598978,False,1.442554988,36,none,mapped,1,3,3,36,jmpr,0.3030905713,0.0113,95.2298,73
+dazomet,tomato,0.4,25.96598978,False,1.731065986,36,eu,mapped,1,2,2,36,eu,0.302900568,0,120.4636,74
+oxydemeton-methyl,mustard,0.01,34.19399497,False,1.899666387,24,none,mapped,1,3,3,24,jmpr,0.3006977973,0.0033,135.1863,75
+bifenthrin,tomato,0.3,25.96598978,False,1.298299489,36,codex_commodity,mapped,3,2,2,36,jmpr,0.2973595201,0.0084,80.9283,76
+quinalphos,tomato,0.01,25.96598978,False,1.442554988,36,none,mapped,2,2,2,36,ttc,0.2954974817,0,96.3173,77
+fluxapyroxad,onion,0.6,34.74989016,False,1.737494508,36,codex_commodity,mapped,1,1,1,36,jmpr,0.2947747525,0,177.6282,78
+spiropidion,tomato,0.8,25.96598978,False,1.731065986,36,codex_commodity,mapped,1,1,1,36,jmpr,0.2944025581,0,179.0672,79
+zineb,onion,0.5,34.74989016,False,1.714327915,36,codex_commodity,mapped,1,1,1,36,jmpr,0.2934309365,0,180.6572,80
+oxydemeton-methyl,banana,0.01,22.20745015,False,1.23374723,36,none,mapped,1,3,3,36,jmpr,0.2908392284,0.0084,102.1808,81
+difenoconazole,cottonseed,0.4,26.50848699,False,1.767232466,26,codex_commodity,grouped,2,2,2,26,jmpr,0.2885180141,0,132.7828,82
+iprobenfos,tomato,0.01,25.96598978,False,1.442554988,36,none,mapped,1,2,2,36,ttc,0.2857854915,0,132.8684,83
+dicamba,wheat,2,141.8839766,False,1.576488629,33,codex_commodity,mapped,1,2,2,33,jmpr,0.2852078959,0,146.3565,84
+fluxapyroxad,chilli,0.6,26.58238878,False,1.329119439,34,codex_group,mapped,3,1,1,34,jmpr,0.2847119257,0,134.2532,85
+mefentrifluconazole,chilli,1.5,26.58238878,False,1.661399299,34,codex_group,mapped,1,1,1,34,jmpr,0.2844629103,0,197.2831,86
+azoxystrobin,watermelon,5,9.074797929,False,2.520777203,10,codex_commodity,mapped,1,1,1,10,jmpr,0.2832847544,0,289.2024,87
+iprobenfos,chilli,0.01,26.58238878,False,1.476799377,34,none,mapped,1,2,2,34,ttc,0.2819487261,0,144.0921,88
+chlorpyrifos,mustard,0.01,34.19399497,False,1.899666387,24,none,mapped,1,2,2,24,ttc,0.2814389643,0,183.3735,89
+quinalphos,mustard,0.01,34.19399497,False,1.899666387,24,none,mapped,1,2,2,24,ttc,0.2814389643,0,183.3735,89
+fluxapyroxad,tomato,0.6,25.96598978,False,1.298299489,36,codex_group,mapped,2,1,1,36,jmpr,0.2776055819,0,155.3621,91
+thiophanate-methyl,tomato,1,25.96598978,False,0.4808516627,36,eu,mapped,4,3,3,36,jmpr,0.2732477095,0.1687,74.7763,92
+quinalphos,banana,0.01,22.20745015,False,1.23374723,36,none,mapped,1,2,2,36,ttc,0.2727660886,0,141.5786,93
+trifloxystrobin,cumin,50,1.106452022,False,2.305108379,0,eu,mapped,2,1,1,0,jmpr,0.2714669516,0,281.2745,94
+emamectin benzoate,brinjal,0.02,13.64509226,False,0.9096728173,23,codex_group,mapped,6,2,2,23,jmpr,0.2693160427,0.1772,126.1239,95
+fipronil,tomato,0.004,25.96598978,False,0.8655329928,36,codex_group,mapped,3,2,2,36,jmpr,0.2691768158,0.0029,96.1035,96
+cyproconazole,wheat,0.08,141.8839766,False,0.9458931772,33,codex_group,mapped,1,3,3,33,jmpr,0.2644671363,0.0002,126.7123,97
+chlorothalonil,cucumber,3,6.406510758,False,1.601627689,13,codex_commodity,grouped,1,3,3,13,jmpr,0.2609815225,0,193.6878,98
+novaluron,brinjal,0.7,13.64509226,False,1.59192743,23,codex_group,mapped,2,1,1,23,jmpr,0.2590465013,0,220.729,99
+fludioxonil,potato,5,57.24780798,False,1.192662666,35,codex_commodity,mapped,1,1,1,35,jmpr,0.2580003315,0,215.6363,100
+kresoxim-methyl,rice,0.01,242.6864916,False,0.01348258287,36,none,mapped,5,3,3,36,jmpr,0.2563912319,0.2309,94.8803,101
+clethodim,soybean,10,20.61771211,False,1.718142676,18,codex_commodity,grouped,2,1,1,18,jmpr,0.2557973087,0,239.9953,102
+mancozeb,cottonseed,0.4,26.50848699,False,1.04620162,26,codex_commodity,grouped,1,3,3,26,jmpr,0.2512870435,0,162.4563,103
+difenoconazole,onion,0.1,34.74989016,False,0.579164836,36,codex_commodity,mapped,3,2,2,36,jmpr,0.2501217553,0.0015,112.3408,104
+abamectin,brinjal,0.05,13.64509226,False,1.137091022,23,codex_commodity,mapped,1,3,3,23,jmpr,0.2497207743,0,174.1805,105
+imidacloprid,potato,0.5,57.24780798,False,0.7951084442,35,codex_group,mapped,2,2,2,35,jmpr,0.249707654,0,126.9492,106
+thiram,soybean,0.3,20.61771211,False,1.627768371,18,codex_commodity,grouped,1,2,2,18,jmpr,0.2490840944,0,228.7428,107
+lufenuron,tomato,0.4,25.96598978,False,0.8655329928,36,codex_commodity,mapped,2,1,1,36,jmpr,0.2488438136,0,179.611,108
+spirotetramat,tomato,1,25.96598978,False,0.8655329928,36,codex_group,mapped,1,2,2,36,jmpr,0.2487430198,0,159.3397,109
+thiophanate-methyl,rice,0.01,242.6864916,False,0.04494194288,36,none,mapped,4,3,3,36,jmpr,0.2486892838,0.1309,101.4655,110
+broflanilide,cabbage,2,8.15565038,False,1.359275063,14,codex_commodity,mapped,1,3,3,14,jmpr,0.2458974442,0,202.4194,111
+metiram,mango,2,7.809870123,False,1.541147704,4,codex_commodity,mapped,1,3,3,4,jmpr,0.2457517568,0,228.7548,112
+pydiflumetofen,wheat,0.4,141.8839766,False,0.9458931772,33,codex_group,mapped,1,2,2,33,jmpr,0.2438298479,0,178.5408,113
+sulfur,chilli,0.01,26.58238878,True,0,34,none,mapped,7,1,1,34,eu,0.2435995466,0.1816,204.0183,114
+fenpyroximate,brinjal,0.3,13.64509226,False,1.364509226,23,eu,mapped,1,2,2,23,jmpr,0.2424967421,0,218.7646,115
+triflumezopyrim,rice,0.0066,242.6864916,False,0.01334775704,36,codex_commodity,mapped,6,1,1,36,jmpr,0.2410554303,0.1631,192.4769,116
+kresoxim-methyl,tomato,0.6,25.96598978,False,0.08655329928,36,eu,mapped,3,3,3,36,jmpr,0.2407106188,0.0582,110.0631,117
+tolfenpyrad,onion,0.09,34.74989016,False,0.868747254,36,codex_group,mapped,1,1,1,36,jmpr,0.239872456,0,230.3223,118
+fluopicolide,onion,1,34.74989016,False,0.723956045,36,codex_commodity,mapped,1,2,2,36,jmpr,0.239309355,0,169.7715,119
+imidacloprid,wheat,0.05,141.8839766,False,0.1970610786,33,codex_group,mapped,5,2,2,33,jmpr,0.2392127186,0.1561,138.1934,120
+tetraniliprole,rice,0.0132,242.6864916,False,0.002669551407,36,codex_commodity,mapped,5,2,2,36,jmpr,0.2386865068,0.1598,139.7184,121
+prochloraz,rice,0.01,242.6864916,False,0.202238743,36,none,mapped,4,2,2,36,jmpr,0.2382209065,0.0563,126.2537,122
+fluxametamide,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,4,2,2,34,ttc,0.2369742765,0.0302,126.7306,123
+fluopicolide,tomato,1,25.96598978,False,0.5409581205,36,codex_group,mapped,2,2,2,36,jmpr,0.2361087959,0,140.675,124
+phosmet,rice,0.01,242.6864916,False,0.6741291433,36,none,mapped,1,2,2,36,jmpr,0.2359938211,0,173.9798,125
+mancozeb,soybean,0.3,20.61771211,False,0.6102842784,18,codex_commodity,grouped,4,3,3,18,jmpr,0.2355921853,0.0537,148.5726,126
+methoxyfenozide,chilli,2,26.58238878,False,0.886079626,34,codex_group,mapped,1,1,1,34,jmpr,0.2337409948,0,248.6777,127
+nitrobenzene,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,1,3,3,36,ttc,0.2331800924,0.0009,150.8554,128
+benzpyrimoxan,rice,0.01,242.6864916,False,0.0404477486,36,none,mapped,5,1,1,36,jmpr,0.2325675468,0.1217,201.5209,129
+mefentrifluconazole,tomato,0.7,25.96598978,False,0.7573413687,36,codex_group,mapped,1,1,1,36,jmpr,0.2323465873,0,241.4598,130
+fluxapyroxad,cottonseed,0.5,26.50848699,False,1.104520291,26,codex_commodity,grouped,2,1,1,26,jmpr,0.2317788992,0,234.0716,131
+thiophanate-methyl,chilli,0.01,26.58238878,False,0.004922664589,34,none,mapped,3,3,3,34,jmpr,0.2308795072,0.0403,137.9369,132
+florpyrauxifen-benzyl,rice,0.0066,242.6864916,True,0,36,codex_commodity,mapped,5,1,1,36,jmpr,0.2308155677,0.1077,209.3352,133
+ethaboxam,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,2,2,35,ttc,0.229772401,0,187.7135,134
+ethalfluralin,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,2,2,35,ttc,0.229772401,0,187.7135,134
+picarbutrazox,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,2,2,35,ttc,0.229772401,0,187.7135,134
+isopyrazam,rice,0.01,242.6864916,False,0.06741291433,36,none,mapped,2,3,3,36,jmpr,0.2296985732,0.0165,137.199,137
+kasugamycin,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,2,1,1,35,ttc,0.2294231941,0,207.5517,138
+thifluzamide,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,2,1,1,35,ttc,0.2294231941,0,207.5517,138
+mesotrione,sugarcane,0.01,225.2821437,False,0.007509404789,36,codex_commodity,mapped,4,2,2,36,jmpr,0.2285760631,0.0446,153.9114,140
+bifenthrin,soybean,0.3,20.61771211,False,1.030885605,18,codex_group,grouped,3,2,2,18,jmpr,0.2280444551,0,184.6246,141
+broflanilide,tomato,0.01,25.96598978,False,0.02163832482,36,none,mapped,2,3,3,36,jmpr,0.2276823022,0.0133,144.8866,142
+tolfenpyrad,rice,0.01,242.6864916,False,0.6741291433,36,none,mapped,1,1,1,36,jmpr,0.2267281579,0,250.9854,143
+iprovalicarb,potato,0.01,57.24780798,False,0.06360867554,35,none,mapped,2,3,3,35,eu,0.226268721,0.0098,149.3066,144
+azoxystrobin,cottonseed,0.7,26.50848699,False,1.030885605,26,codex_commodity,grouped,2,1,1,26,jmpr,0.2260984552,0,241.6248,145
+difenoconazole,banana,0.1,22.20745015,False,0.3701241691,36,codex_commodity,mapped,2,2,2,36,jmpr,0.2251124623,0,154.6901,146
+spinetoram,rice,0.0132,242.6864916,False,0.1067820563,36,codex_commodity,mapped,4,1,1,36,jmpr,0.22484525,0.0239,209.2237,147
+carboxin,wheat,0.01,141.8839766,False,0.2955916179,33,none,mapped,4,1,1,33,eu,0.2247036893,0,205.5643,148
+thiophanate-methyl,potato,0.01,57.24780798,False,0.01060144592,35,none,mapped,2,3,3,35,jmpr,0.2239804892,0.0086,159.0524,149
+azoxystrobin,sugarcane,0.05,225.2821437,False,0.6257837324,36,codex_commodity,mapped,1,1,1,36,jmpr,0.2234792573,0,257.9408,150
+azoxystrobin,okra,3,9.722848488,False,1.620474748,11,codex_group,mapped,1,1,1,11,jmpr,0.2234286672,0,337.0887,151
+picoxystrobin,cottonseed,2,26.50848699,False,0.9817958146,26,codex_commodity,grouped,1,2,2,26,jmpr,0.2228515172,0,227.2649,152
+beta-cyfluthrin,chilli,0.2,26.58238878,False,0.2215199065,34,codex_group,mapped,1,3,3,34,jmpr,0.2228452631,0,181.9694,153
+penflufen,rice,0.01,242.6864916,False,0.1011193715,36,none,mapped,3,2,2,36,eu,0.2215522492,0.0004,158.6502,154
+propiconazole,banana,0.1,22.20745015,False,0.0528748813,36,codex_commodity,mapped,1,3,3,36,jmpr,0.2214054483,0,186.0996,155
+broflanilide,chilli,0.01,26.58238878,False,0.02215199065,34,none,mapped,2,3,3,34,jmpr,0.2212117208,0.0056,167.2741,156
+epoxiconazole,banana,0.01,22.20745015,False,0.04626552114,36,none,mapped,1,3,3,36,eu,0.2211259261,0,188.3854,157
+hexaconazole,tomato,0.01,25.96598978,False,0.08655329928,36,none,mapped,3,2,2,36,jmpr,0.2208528665,0.0002,161.7456,158
+hexaconazole,wheat,0.01,141.8839766,False,0.4729465886,33,none,mapped,2,2,2,33,jmpr,0.2204288745,0,166.7627,159
+diafenthiuron,potato,0.01,57.24780798,False,0.6360867554,35,none,mapped,1,1,1,35,ttc,0.2202595788,0,269.3208,160
+fluxametamide,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,2,2,2,36,ttc,0.2201610122,0,163.7496,161
+cyproconazole,banana,0.01,22.20745015,False,0.01850620846,36,none,mapped,1,3,3,36,jmpr,0.2199913089,0,194.8307,162
+propiconazole,onion,0.01,34.74989016,False,0.008273783372,36,none,mapped,1,3,3,36,jmpr,0.2195898369,0,198.0427,163
+copper hydroxide,rice,0.01,242.6864916,False,0.05778249799,36,none,mapped,3,2,2,36,eu,0.2195211013,0.0002,166.7709,164
+propiconazole,cottonseed,0.01,26.50848699,False,0.006311544522,26,none,grouped,4,3,3,26,jmpr,0.219135641,0.051,165.8389,165
+clomazone,sugarcane,0.01,225.2821437,False,0.02823084507,36,none,mapped,3,2,2,36,eu,0.2182269989,0.0002,172.5665,166
+fluopyram,onion,0.07,34.74989016,False,0.4054153852,36,codex_commodity,mapped,2,1,1,36,jmpr,0.217967518,0,226.7009,167
+bifenthrin,brinjal,0.4,13.64509226,False,0.9096728173,23,codex_group,mapped,2,2,2,23,jmpr,0.2178784127,0,203.8158,168
+flonicamid,tomato,0.4,25.96598978,False,0.2472951408,36,codex_group,mapped,2,2,2,36,jmpr,0.2177686501,0,171.2716,169
+copper oxychloride,tomato,0.01,25.96598978,False,0.00618237852,36,none,mapped,3,2,2,36,eu,0.217314155,0,178.0681,170
+zineb,cottonseed,0.4,26.50848699,False,1.04620162,26,codex_commodity,grouped,1,1,1,26,jmpr,0.2170010099,0,294.8038,171
+difenoconazole,sugarcane,0.01,225.2821437,False,0.3754702394,36,none,mapped,1,2,2,36,jmpr,0.2167199839,0,203.564,172
+fluopicolide,potato,0.03,57.24780798,False,0.03577987999,35,eu,mapped,3,2,2,35,jmpr,0.2149672536,0,184.2312,173
+clodinafop-propargyl,onion,0.01,34.74989016,False,0.1930549453,36,none,mapped,2,2,2,36,eu,0.2147569615,0,180.7443,174
+copper oxychloride,potato,0.01,57.24780798,False,0.01363043047,35,none,mapped,3,2,2,35,eu,0.2140427108,0,189.6941,175
+cyproconazole,chilli,0.01,26.58238878,False,0.02215199065,34,none,mapped,1,3,3,34,jmpr,0.2134622392,0,223.0327,176
+metalaxyl,tomato,0.3,25.96598978,False,0.1622874361,36,codex_group,mapped,2,2,2,36,jmpr,0.2131282526,0,186.6966,177
+triflumizole,chilli,0.01,26.58238878,False,0.01107599533,34,none,mapped,1,3,3,34,jmpr,0.2130325289,0,226.1932,178
+chlorothalonil,grape,3,3.224565944,False,0.806141486,0,codex_commodity,mapped,3,3,3,0,jmpr,0.2121373743,0.0146,210.9775,179
+beta-cyfluthrin,wheat,0.01,141.8839766,False,0.05911832357,33,none,mapped,1,3,3,33,jmpr,0.2116241566,0,227.8948,180
+deltamethrin,onion,0.05,34.74989016,False,0.289582418,36,codex_commodity,mapped,1,2,2,36,jmpr,0.2115996799,0,216.1892,181
+picarbutrazox,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,1,2,2,36,ttc,0.2115377728,0,217.624,182
+acetamiprid,tomato,0.2,25.96598978,False,0.1236475704,36,codex_group,mapped,2,2,2,36,jmpr,0.2111762456,0,194.028,183
+azoxystrobin,soybean,0.5,20.61771211,False,0.5727142252,18,codex_commodity,grouped,5,1,1,18,jmpr,0.2109779363,0.069,243.77,184
+diafenthiuron,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,2,1,1,36,ttc,0.2107811029,0,246.3083,185
+thifluzamide,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,2,1,1,36,ttc,0.2107811029,0,246.3083,185
+acephate,chilli,0.01,26.58238878,False,0.01476799377,34,none,mapped,3,2,2,34,jmpr,0.2105002727,0,201.625,187
+flonicamid,chilli,0.4,26.58238878,False,0.2531656074,34,codex_group,mapped,2,2,2,34,jmpr,0.2103693124,0,190.4303,188
+clodinafop-propargyl,potato,0.01,57.24780798,False,0.3180433777,35,none,mapped,1,2,2,35,eu,0.2093091978,0,226.0735,189
+gibberellic acid,rice,0.01,242.6864916,False,0.01758597765,36,none,mapped,3,1,1,36,eu,0.2090907352,0,256.2549,190
+pydiflumetofen,tomato,0.5,25.96598978,False,0.2163832482,36,codex_group,mapped,1,2,2,36,jmpr,0.2075057141,0,231.402,191
+sedaxane,wheat,0.01,141.8839766,False,0.02364732943,33,codex_group,mapped,3,2,2,33,jmpr,0.2072587417,0,211.1883,192
+metaldehyde,rice,0.01,242.6864916,False,0.202238743,36,none,mapped,1,2,2,36,eu,0.2067497291,0,235.2872,193
+metaldehyde,group:vegetables,0.01,242.1063257,False,0.2017552715,36,none,grouped,1,2,2,36,eu,0.2067241107,0,236.4229,194
+mepiquat chloride,rice,0.01,242.6864916,False,0.01348258287,36,none,mapped,2,2,2,36,jmpr,0.2063011789,0,217.5747,195
+tetraniliprole,tomato,0.4,25.96598978,False,0.008655329928,36,codex_group,mapped,2,2,2,36,jmpr,0.2061147443,0,219.6875,196
+flumioxazin,sugarcane,0.01,225.2821437,False,0.1877351197,36,none,mapped,1,2,2,36,jmpr,0.2059877891,0,240.1531,197
+beflubutamid,rice,0.01,242.6864916,False,0.202238743,36,none,mapped,2,1,1,36,eu,0.205891723,0,265.5621,198
+oxathiapiprolin,potato,0.04,57.24780798,False,0.0009541301331,35,codex_group,mapped,3,1,1,35,jmpr,0.2046697628,0,274.4327,199
+pyraclostrobin,groundnut,0.02,6.154231119,False,0.006838034577,4,codex_commodity,mapped,8,2,2,4,jmpr,0.2044310825,0.152,278.7044,200
+thiophanate-methyl,soybean,0.3,20.61771211,False,0.114542845,18,eu,grouped,4,3,3,18,jmpr,0.2042540504,0.0365,195.1523,201
+metrafenone,chilli,2,26.58238878,False,0.2953598753,34,codex_commodity,mapped,1,2,2,34,jmpr,0.2039703466,0,246.3326,202
+clodinafop-propargyl,tomato,0.01,25.96598978,False,0.1442554988,36,none,mapped,1,2,2,36,eu,0.2037906397,0,249.0268,203
+carbendazim,soybean,0.2,20.61771211,False,0.3436285351,18,eu,grouped,3,3,3,18,eu,0.2035058792,0.0158,189.8008,204
+profenofos,rice,0.01,242.6864916,False,0.1348258287,36,none,mapped,1,2,2,36,jmpr,0.2033326534,0,252.0852,205
+tebuconazole,potato,0.01,57.24780798,False,0.03180433777,35,none,mapped,2,2,2,35,jmpr,0.2031638697,0,229.7223,206
+acephate,sugarcane,0.01,225.2821437,False,0.1251567465,36,none,mapped,1,2,2,36,jmpr,0.2028703609,0,255.6787,207
+profenofos,sugarcane,0.01,225.2821437,False,0.1251567465,36,none,mapped,1,2,2,36,jmpr,0.2028703609,0,255.6787,207
+metalaxyl,potato,0.02,57.24780798,False,0.02385325333,35,codex_commodity,mapped,2,2,2,35,jmpr,0.2028457175,0,232.4707,209
+amisulbrom,potato,0.01,57.24780798,False,0.009541301331,35,none,mapped,2,2,2,35,eu,0.2022906263,0,237.4014,210
+propamocarb hydrochloride,onion,2,34.74989016,False,0.289582418,36,codex_commodity,mapped,1,1,1,36,jmpr,0.2020685826,0,312.7286,211
+flazasulfuron,sugarcane,0.01,225.2821437,False,0.2888232611,36,none,mapped,1,1,1,36,eu,0.2020245499,0,314.0462,212
+chlorfluazuron,tomato,0.01,25.96598978,False,0.2885109976,36,none,mapped,1,1,1,36,ttc,0.2020064466,0,315.2899,213
+valifenalate,tomato,0.4,25.96598978,False,0.08655329928,36,codex_commodity,mapped,1,2,2,36,jmpr,0.2011031441,0,266.0007,214
+cyantraniliprole,rice,0.0066,242.6864916,False,0.08898504691,36,codex_commodity,mapped,2,1,1,36,jmpr,0.2002452355,0,292.9114,215
+copper oxychloride,rice,0.01,242.6864916,False,0.05778249799,36,none,mapped,1,2,2,36,eu,0.199874348,0,274.5343,216
+copper sulfate,rice,0.01,242.6864916,False,0.05778249799,36,none,mapped,1,2,2,36,eu,0.199874348,0,274.5343,216
+pyridaben,chilli,0.01,26.58238878,False,0.0443039813,34,none,mapped,2,2,2,34,eu,0.1997791427,0,241.6165,218
+pydiflumetofen,chilli,0.5,26.58238878,False,0.2215199065,34,codex_group,mapped,1,2,2,34,jmpr,0.1997478014,0,267.4702,219
+paclobutrazol,rice,0.01,242.6864916,False,0.0404477486,36,none,mapped,1,2,2,36,jmpr,0.1991735656,0,281.1299,220
+sedaxane,rice,0.01,242.6864916,False,0.0404477486,36,codex_group,mapped,1,2,2,36,jmpr,0.1991735656,0,281.1299,220
+prochloraz,chilli,0.01,26.58238878,False,0.02215199065,34,none,mapped,2,2,2,34,jmpr,0.1988881892,0,248.079,222
+ipflufenoquin,rice,0.01,242.6864916,False,0.05778249799,36,none,mapped,2,1,1,36,jmpr,0.1988858855,0,301.5346,223
+metalaxyl-m,onion,0.03,34.74989016,False,0.02171868135,36,codex_commodity,mapped,1,2,2,36,jmpr,0.1984520322,0,287.5818,224
+pendimethalin,tomato,0.05,25.96598978,False,0.02163832482,36,codex_group,mapped,1,2,2,36,jmpr,0.1984490189,0,288.6006,225
+metiram,soybean,0.3,20.61771211,False,0.6102842784,18,codex_commodity,grouped,1,3,3,18,jmpr,0.1984236871,0,238.4986,226
+profenofos,onion,0.01,34.74989016,False,0.01930549453,36,none,mapped,1,2,2,36,jmpr,0.1983618553,0,290.2405,227
+copper hydroxide,chilli,0.01,26.58238878,False,0.006329140186,34,none,mapped,2,2,2,34,eu,0.1982862116,0,253.2058,228
+copper sulfate,chilli,0.01,26.58238878,False,0.006329140186,34,none,mapped,2,2,2,34,eu,0.1982862116,0,253.2058,228
+methoxyfenozide,rice,0.01,242.6864916,False,0.0404477486,36,none,mapped,2,1,1,36,jmpr,0.198173659,0,307.3495,230
+fludioxonil,wheat,0.05,141.8839766,False,0.02955916179,33,codex_group,mapped,3,1,1,33,jmpr,0.1981438674,0,291.9179,231
+tricyclazole,tomato,0.01,25.96598978,False,0.008655329928,36,none,mapped,1,2,2,36,jmpr,0.1979717169,0,294.787,232
+propamocarb hydrochloride,tomato,2,25.96598978,False,0.2163832482,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1979710427,0,333.3931,233
+picoxystrobin,onion,0.01,34.74989016,False,0.006435164845,36,none,mapped,1,2,2,36,jmpr,0.1978920212,0,296.576,234
+copper hydroxide,tomato,0.01,25.96598978,False,0.00618237852,36,none,mapped,1,2,2,36,eu,0.1978829832,0,298.1774,235
+copper sulfate,tomato,0.01,25.96598978,False,0.00618237852,36,none,mapped,1,2,2,36,eu,0.1978829832,0,298.1774,235
+copper oxychloride,banana,0.01,22.20745015,False,0.00528748813,36,none,mapped,1,2,2,36,eu,0.1978510477,0,299.9782,237
+picoxystrobin,tomato,0.01,25.96598978,False,0.004808516627,36,none,mapped,1,2,2,36,jmpr,0.1978339931,0,301.163,238
+mepiquat chloride,onion,0.01,34.74989016,False,0.001930549453,36,none,mapped,1,2,2,36,jmpr,0.1977320822,0,303.3154,239
+tetraniliprole,sugarcane,0.01,225.2821437,False,0.001877351197,36,none,mapped,1,2,2,36,jmpr,0.1977302075,0,304.339,240
+lufenuron,rice,0.01,242.6864916,False,0.202238743,36,none,mapped,1,1,1,36,jmpr,0.1972175206,0,338.4835,241
+trifloxystrobin,onion,0.01,34.74989016,False,0.0144791209,36,none,mapped,2,1,1,36,jmpr,0.197168397,0,314.832,242
+oxathiapiprolin,tomato,0.4,25.96598978,False,0.004327664964,36,codex_group,mapped,2,1,1,36,jmpr,0.1967965876,0,318.1807,243
+gibberellic acid,tomato,0.01,25.96598978,False,0.001881593463,36,none,mapped,2,1,1,36,eu,0.1967088403,0,319.7537,244
+sulfur,rice,0.01,242.6864916,True,0,36,none,mapped,2,1,1,36,eu,0.1966418359,0,321.7682,245
+sulfur,tomato,0.01,25.96598978,True,0,36,none,mapped,2,1,1,36,eu,0.1966418359,0,321.7682,245
+flubendiamide,sugarcane,0.01,225.2821437,False,0.1877351197,36,none,mapped,1,1,1,36,jmpr,0.1964593052,0,343.2932,247
+phenthoate,chilli,0.01,26.58238878,False,0.1476799377,34,none,mapped,1,2,2,34,jmpr,0.1958833921,0,289.4951,248
+aclonifen,wheat,0.01,141.8839766,False,0.03378189918,33,none,mapped,2,2,2,33,eu,0.1954291768,0,258.9065,249
+quinalphos,brinjal,0.01,13.64509226,False,0.758060681,23,none,mapped,1,2,2,23,ttc,0.1950362147,0,271.6053,250
+penflufen,potato,0.01,57.24780798,False,0.02385325333,35,none,mapped,1,2,2,35,eu,0.1945268664,0,311.8111,251
+fluensulfone,okra,0.7,9.722848488,False,1.134332324,11,codex_group,mapped,1,2,2,11,jmpr,0.1945227145,0,303.0144,252
+flonicamid,potato,0.015,57.24780798,False,0.02044564571,35,codex_commodity,mapped,1,2,2,35,jmpr,0.1944003392,0,313.8687,253
+sedaxane,potato,0.02,57.24780798,False,0.01908260266,35,codex_commodity,mapped,1,2,2,35,jmpr,0.1943501071,0,315.2713,254
+clethodim,onion,0.5,34.74989016,False,0.144791209,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1943071559,0,355.3815,255
+propaquizafop,tomato,0.05,25.96598978,False,0.1442554988,36,eu,mapped,1,1,1,36,eu,0.1942812421,0,356.5626,256
+copper hydroxide,potato,0.01,57.24780798,False,0.01363043047,35,none,mapped,1,2,2,35,eu,0.1941513638,0,318.213,257
+copper sulfate,potato,0.01,57.24780798,False,0.01363043047,35,none,mapped,1,2,2,35,eu,0.1941513638,0,318.213,257
+picoxystrobin,potato,0.01,57.24780798,False,0.01060144592,35,none,mapped,1,2,2,35,jmpr,0.1940424756,0,320.5261,259
+pendimethalin,potato,0.01,57.24780798,False,0.009541301331,35,none,mapped,1,2,2,35,jmpr,0.1940046243,0,321.862,260
+chlorfluazuron,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,1,1,34,ttc,0.1939042482,0,348.0784,261
+kasugamycin,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,1,1,34,ttc,0.1939042482,0,348.0784,261
+valifenalate,potato,0.01,57.24780798,False,0.004770650665,35,none,mapped,1,2,2,35,jmpr,0.193835973,0,324.4189,263
+sulfur,grape,0.01,3.224565944,True,0,0,none,mapped,8,1,1,0,eu,0.1929611866,0.126,364.1312,264
+dinotefuran,chilli,0.5,26.58238878,False,0.1107599533,34,codex_group,mapped,2,1,1,34,jmpr,0.192941268,0,321.8783,265
+phosmet,chilli,0.01,26.58238878,False,0.07383996883,34,none,mapped,1,2,2,34,jmpr,0.1924759702,0,314.2858,266
+emamectin benzoate,maize,0.01,1.428413934,False,0.04761379781,0,none,mapped,7,2,2,0,jmpr,0.1923532094,0.1259,297.1661,267
+oxyfluorfen,cottonseed,0.01,26.50848699,False,0.1472693722,26,none,grouped,1,3,3,26,eu,0.1923275274,0,254.7725,268
+cyclaniliprole,rice,0.01,242.6864916,False,0.1011193715,36,none,mapped,1,1,1,36,jmpr,0.1922773871,0,370.933,269
+fluindapyr,rice,0.01,242.6864916,False,0.1011193715,36,none,mapped,1,1,1,36,jmpr,0.1922773871,0,370.933,269
+thiophanate-methyl,groundnut,0.01,6.154231119,False,0.001139672429,4,none,mapped,5,3,3,4,jmpr,0.1920734484,0.0979,245.0362,271
+cyclaniliprole,sugarcane,0.01,225.2821437,False,0.09386755986,36,none,mapped,1,1,1,36,jmpr,0.1919574325,0,375.0706,272
+ethoxysulfuron,sugarcane,0.01,225.2821437,False,0.09386755986,36,none,mapped,1,1,1,36,eu,0.1919574325,0,375.0706,272
+carbosulfan,cottonseed,0.1,26.50848699,False,0.4418081166,26,eu,grouped,2,2,2,26,jmpr,0.1916847633,0,234.7992,274
+imazethapyr,rice,0.1,242.6864916,False,0.06741291433,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1908348682,0,384.7187,275
+cyantraniliprole,potato,0.05,57.24780798,False,0.1590216888,35,codex_commodity,mapped,1,1,1,35,jmpr,0.190710743,0,375.2013,276
+copper sulfate tribasic,rice,0.01,242.6864916,False,0.05778249799,36,none,mapped,1,1,1,36,eu,0.1904443752,0,388.863,277
+clothianidin,chilli,0.05,26.58238878,False,0.02215199065,34,codex_group,mapped,1,2,2,34,jmpr,0.1904240574,0,331.7943,278
+methoxyfenozide,sugarcane,0.015,225.2821437,False,0.05632053592,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1903859748,0,390.2664,279
+metalaxyl-m,group:citrus,5,7.967085494,False,0.8299047389,16,codex_commodity,grouped,2,2,2,16,jmpr,0.1903106222,0,251.1586,280
+spinetoram,tomato,0.06,25.96598978,False,0.05193197957,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1902120797,0,392.5314,281
+cyflufenamid,chilli,0.01,26.58238878,False,0.01107599533,34,none,mapped,1,2,2,34,eu,0.1900250729,0,336.134,282
+iprovalicarb,grape,2,3.224565944,False,0.7165702098,0,eu,mapped,2,3,3,0,eu,0.1900066416,0,252.2127,283
+bupirimate,chilli,0.01,26.58238878,False,0.00886079626,34,none,mapped,1,2,2,34,eu,0.1899471077,0,338.254,284
+tetraniliprole,chilli,0.4,26.58238878,False,0.00886079626,34,codex_group,mapped,1,2,2,34,jmpr,0.1899471077,0,338.254,284
+inpyrfluxam,rice,0.0066,242.6864916,False,0.04449252345,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1899221986,0,395.7961,286
+copper oxychloride,chilli,0.01,26.58238878,False,0.006329140186,34,none,mapped,1,2,2,34,eu,0.1898587633,0,340.5365,287
+pyriofenone,chilli,0.01,26.58238878,False,0.004922664589,34,none,mapped,1,2,2,34,jmpr,0.1898100347,0,341.966,288
+zineb,cucurbits,0.01,41.82933306,False,0.04127160862,36,none,grouped,1,1,1,36,jmpr,0.1897986364,0,397.849,289
+imazapic,rice,0.05,242.6864916,False,0.028891249,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1893348617,0,402.4667,290
+triticonazole,wheat,0.01,141.8839766,False,0.09458931772,33,none,mapped,1,2,2,33,eu,0.1892903592,0,322.5784,291
+methyl bromide,group:food grains,0.01,420.6897392,False,0.01752873913,36,none,grouped,1,1,1,36,eu,0.1889252175,0,406.8696,292
+gibberellic acid,sugarcane,0.01,225.2821437,False,0.01632479302,36,none,mapped,1,1,1,36,eu,0.1888827311,0,408.1625,293
+carboxin,potato,0.01,57.24780798,False,0.1192662666,35,none,mapped,1,1,1,35,eu,0.1888001153,0,392.0313,294
+bixlozone,rice,0.01,242.6864916,False,0.01394749952,36,none,mapped,1,1,1,36,eu,0.1887993623,0,409.8036,295
+ethephon,banana,0.01,22.20745015,False,0.007402483382,36,none,mapped,1,1,1,36,jmpr,0.1885734659,0,412.5922,296
+imazosulfuron,rice,0.01,242.6864916,False,0.005393033146,36,none,mapped,1,1,1,36,eu,0.1885051904,0,414.2029,297
+imazapyr,rice,0.033,242.6864916,False,0.004449252345,36,codex_commodity,mapped,1,1,1,36,jmpr,0.1884732999,0,415.4495,298
+hexythiazox,brinjal,0.1,13.64509226,False,0.0758060681,23,codex_commodity,mapped,2,3,3,23,jmpr,0.1884412611,0,236.2481,299
+gibberellic acid,onion,0.01,34.74989016,False,0.002518107983,36,none,mapped,1,1,1,36,eu,0.1884083994,0,416.845,300
+gibberellic acid,banana,0.01,22.20745015,False,0.001609235518,36,none,mapped,1,1,1,36,eu,0.1883780195,0,418.0792,301
+fluroxypyr-meptyl,onion,0.01,34.74989016,False,0.000723956045,36,none,mapped,1,1,1,36,eu,0.18834853,0,419.2039,302
+ipconazole,cottonseed,0.01,26.50848699,False,0.02945387444,26,none,grouped,1,3,3,26,eu,0.1871586824,0,275.78,303
+broflanilide,cottonseed,0.01,26.50848699,False,0.02209040583,26,none,grouped,1,3,3,26,jmpr,0.1868872983,0,278.3458,304
+cyproconazole,cottonseed,0.01,26.50848699,False,0.02209040583,26,none,grouped,1,3,3,26,jmpr,0.1868872983,0,278.3458,304
+propamocarb hydrochloride,potato,0.3,57.24780798,False,0.07155975998,35,codex_commodity,mapped,1,1,1,35,jmpr,0.1867083009,0,411.524,306
+fluopyram,mango,1,7.809870123,False,1.301645021,4,codex_commodity,mapped,1,1,1,4,jmpr,0.1863389944,0,397.8261,307
+thiophanate-methyl,cottonseed,0.01,26.50848699,False,0.004908979073,26,none,grouped,1,3,3,26,jmpr,0.1862810798,0,282.4868,308
+pyraflufen-ethyl,cottonseed,0.01,26.50848699,False,0.002209040583,26,none,grouped,1,3,3,26,eu,0.1861893425,0,283.9687,309
+spinosad,brinjal,0.7,13.64509226,False,0.7959637151,23,eu,mapped,1,1,1,23,jmpr,0.1859113652,0,347.018,310
+broflanilide,brinjal,0.01,13.64509226,False,0.01137091022,23,none,mapped,2,3,3,23,jmpr,0.1858473111,0,246.3333,311
+trifloxystrobin,potato,0.02,57.24780798,False,0.04770650665,35,codex_commodity,mapped,1,1,1,35,jmpr,0.1857543581,0,420.2304,312
+halauxifen-methyl,wheat,0.01,141.8839766,False,0.04077125764,33,none,mapped,2,1,1,33,eu,0.1857001524,0,353.4495,313
+spirotetramat,cottonseed,0.4,26.50848699,False,0.3534464933,26,codex_commodity,grouped,2,2,2,26,jmpr,0.1853934187,0,248.4466,314
+diflufenican,wheat,0.02,141.8839766,False,0.02364732943,33,eu,mapped,2,1,1,33,eu,0.1850481661,0,357.8588,315
+metolachlor,cottonseed,0.01,26.50848699,False,0.2945387444,26,none,grouped,3,1,1,26,ttc,0.1849896357,0,289.7581,316
+aluminium phosphide,group:spices,0.01,15.58020584,False,0.01366684723,33,codex_commodity,grouped,2,1,1,33,eu,0.1846858317,0,360.312,317
+fluroxypyr-meptyl,wheat,0.01,141.8839766,False,0.002955916179,33,none,mapped,2,1,1,33,eu,0.1843119679,0,362.768,318
+sulfur,wheat,0.01,141.8839766,True,0,33,none,mapped,2,1,1,33,eu,0.1842115838,0,364.2014,319
+pencycuron,potato,0.01,57.24780798,False,0.004770650665,35,none,mapped,1,1,1,35,eu,0.1842099249,0,432.8305,320
+gibberellic acid,potato,0.01,57.24780798,False,0.004148391883,35,none,mapped,1,1,1,35,eu,0.1841892803,0,433.9025,321
+sulfur,potato,0.01,57.24780798,True,0,35,none,mapped,1,1,1,35,eu,0.1840529751,0,435.3362,322
+fluthiacet-methyl,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,2,3,3,18,ttc,0.181928255,0,239.6491,323
+quinalphos,safflower,0.01,15.46328408,False,0.8590713378,16,none,grouped,1,2,2,16,ttc,0.1814805057,0,301.4109,324
+nitenpyram,cottonseed,0.01,26.50848699,False,0.2945387444,26,none,grouped,2,2,2,26,ttc,0.1814185372,0,259.4318,325
+dimethoate,cottonseed,0.01,26.50848699,False,0.4418081166,26,none,grouped,1,2,2,26,jmpr,0.1813997533,0,292.4099,326
+propaquizafop,chilli,0.01,26.58238878,False,0.02953598753,34,none,mapped,1,1,1,34,eu,0.1807350671,0,439.4639,327
+meptyldinocap,chilli,0.01,26.58238878,False,0.02215199065,34,none,mapped,1,1,1,34,jmpr,0.180472811,0,442.3957,328
+copper sulfate tribasic,chilli,0.01,26.58238878,False,0.006329140186,34,none,mapped,1,1,1,34,eu,0.1799355385,0,446.8232,329
+fluxametamide,brinjal,0.01,13.64509226,False,0.1516121362,23,none,mapped,3,2,2,23,ttc,0.1771488121,0,258.4839,330
+emamectin benzoate,cauliflower,0.007,12.40497635,False,0.2894494482,25,codex_group,mapped,2,2,2,25,jmpr,0.17714205,0,268.7426,331
+florasulam,wheat,0.01,141.8839766,False,0.04729465886,33,none,mapped,1,1,1,33,eu,0.1769990635,0,445.3954,332
+oxydemeton-methyl,okra,0.01,9.722848488,False,0.5401582493,11,none,mapped,1,3,3,11,jmpr,0.1769922503,0,282.8096,333
+mesotrione,maize,0.01,1.428413934,False,4.761379781e-05,0,codex_commodity,mapped,6,2,2,0,jmpr,0.1768635575,0.0966,319.8711,334
+phosmet,cottonseed,0.05,26.50848699,False,0.3681734305,26,codex_commodity,grouped,1,2,2,26,jmpr,0.1761166778,0,305.5208,335
+gibberellic acid,wheat,0.01,141.8839766,False,0.01028144758,33,none,mapped,1,1,1,33,eu,0.1756863935,0,454.6299,336
+bixlozone,wheat,0.01,141.8839766,False,0.008154251527,33,none,mapped,1,1,1,33,eu,0.1756167992,0,455.9282,337
+imazethapyr,wheat,0.01,141.8839766,False,0.003941221571,33,none,mapped,1,1,1,33,jmpr,0.1754809152,0,457.4634,338
+methyl bromide,group:spices,0.01,15.58020584,False,0.0006491752434,33,none,grouped,1,1,1,33,eu,0.1753765568,0,458.7628,339
+pyridaben,brinjal,0.15,13.64509226,False,0.3411273065,23,eu,mapped,2,2,2,23,eu,0.1729073992,0,273.6003,340
+difenoconazole,soybean,0.1,20.61771211,False,0.3436285351,18,codex_commodity,grouped,3,2,2,18,jmpr,0.172643817,0,254.7424,341
+pendimethalin,soybean,0.05,20.61771211,False,0.01718142676,18,codex_commodity,grouped,4,2,2,18,jmpr,0.1719748256,0,276.8919,342
+flocoumafen,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,1,3,3,18,ttc,0.1719490461,0,289.1319,343
+broflanilide,soybean,0.01,20.61771211,False,0.01718142676,18,none,grouped,2,3,3,18,jmpr,0.1716173017,0,272.9277,344
+ethalfluralin,cottonseed,0.01,26.50848699,False,0.2945387444,26,none,grouped,1,2,2,26,ttc,0.1711152258,0,321.8463,345
+methoxyfenozide,cabbage,7,8.15565038,False,0.9514925443,14,codex_commodity,mapped,1,1,1,14,jmpr,0.1706856235,0,383.6918,346
+oxydemeton-methyl,apple,0.01,7.702284466,False,0.4279046926,12,none,mapped,1,3,3,12,jmpr,0.1703335854,0,291.0571,347
+pydiflumetofen,cottonseed,0.6,26.50848699,False,0.2650848699,26,codex_commodity,grouped,1,2,2,26,jmpr,0.1692160426,0,329.1875,348
+sedaxane,cottonseed,0.01,26.50848699,False,0.004418081166,26,none,grouped,2,2,2,26,jmpr,0.166457682,0,318.6523,349
+cyproconazole,soybean,0.07,20.61771211,False,0.1202699873,18,codex_commodity,grouped,1,3,3,18,jmpr,0.1661016324,0,310.2772,350
+fipronil,okra,0.01,9.722848488,False,0.810237374,11,none,mapped,1,2,2,11,jmpr,0.1638806762,0,339.4901,351
+zineb,cumin,10,1.106452022,False,1.091699328,0,codex_commodity,mapped,1,1,1,0,jmpr,0.1631437079,0,436.5469,352
+difenoconazole,groundnut,0.01,6.154231119,False,0.01025705187,4,codex_commodity,mapped,5,2,2,4,jmpr,0.1631388962,0.0523,323.8564,353
+clothianidin,groundnut,0.02,6.154231119,False,0.002051410373,4,codex_group,mapped,5,2,2,4,jmpr,0.1628744316,0.0372,325.8667,354
+bromadiolone,coconut,0.01,17.06385254,False,0.1895983616,11,none,mapped,2,3,3,11,ttc,0.1628707643,0,283.5189,355
+fluensulfone,cucumber,0.7,6.406510758,False,0.7474262551,13,codex_commodity,grouped,1,2,2,13,jmpr,0.1626768925,0,333.1672,356
+ipconazole,soybean,0.01,20.61771211,False,0.02290856901,18,none,grouped,1,3,3,18,eu,0.1621122934,0,328.981,357
+tetraconazole,cottonseed,0.01,26.50848699,False,0.1104520291,26,none,grouped,1,2,2,26,eu,0.1605794843,0,366.3434,358
+dinotefuran,brinjal,0.5,13.64509226,False,0.05685455108,23,codex_group,mapped,3,1,1,23,jmpr,0.1603167304,0,362.2582,359
+fenpyroximate,cottonseed,0.01,26.50848699,False,0.08836162331,26,none,grouped,1,2,2,26,jmpr,0.1595781201,0,373.6502,360
+hexaconazole,cottonseed,0.01,26.50848699,False,0.08836162331,26,none,grouped,1,2,2,26,jmpr,0.1595781201,0,373.6502,360
+metalaxyl,mustard,0.01,34.19399497,False,0.007123748951,24,none,mapped,2,2,2,24,jmpr,0.1585160431,0,335.0427,362
+spirotetramat,cabbage,2,8.15565038,False,0.5437100253,14,codex_commodity,mapped,2,2,2,14,jmpr,0.1584311695,0,296.9528,363
+oxydemeton-methyl,mango,0.01,7.809870123,False,0.4338816735,4,none,mapped,1,3,3,4,jmpr,0.1583525412,0,325.8198,364
+propaquizafop,cottonseed,0.1,26.50848699,False,0.2945387444,26,eu,grouped,1,1,1,26,eu,0.1581837096,0,420.9428,365
+afidopyropen,cottonseed,0.08,26.50848699,False,0.04418081166,26,codex_commodity,grouped,1,2,2,26,jmpr,0.1577946763,0,387.0559,366
+pyridaben,cottonseed,0.01,26.50848699,False,0.04418081166,26,none,grouped,1,2,2,26,eu,0.1577946763,0,387.0559,366
+pyrifluquinazon,cottonseed,0.01,26.50848699,False,0.08836162331,26,none,grouped,2,1,1,26,jmpr,0.1572120418,0,399.0484,368
+chlorfenapyr,cottonseed,0.01,26.50848699,False,0.01472693722,26,none,grouped,1,2,2,26,jmpr,0.1567841051,0,396.001,369
+fenazaquin,cottonseed,0.01,26.50848699,False,0.008836162331,26,none,grouped,1,2,2,26,jmpr,0.1566004304,0,398.4334,370
+chlorothalonil,apple,0.01,7.702284466,False,0.006418570388,12,none,mapped,2,3,3,12,jmpr,0.1565967435,0,308.3152,371
+tolfenpyrad,cottonseed,0.01,26.50848699,False,0.07363468609,26,none,grouped,2,1,1,26,jmpr,0.156572079,0,403.4741,372
+metalaxyl,cottonseed,0.01,26.50848699,False,0.005522601457,26,none,grouped,1,2,2,26,jmpr,0.1564999103,0,400.2824,373
+paclobutrazol,cottonseed,0.01,26.50848699,False,0.004418081166,26,none,grouped,1,2,2,26,jmpr,0.1564668551,0,401.6611,374
+emamectin benzoate,soybean,0.001,20.61771211,False,0.06872570702,18,codex_commodity,grouped,3,2,2,18,jmpr,0.1560537879,0,305.023,375
+chlorothalonil,group:citrus,0.01,7.967085494,False,0.006639237912,16,none,grouped,1,3,3,16,jmpr,0.1560227329,0,345.8152,376
+carboxin,cottonseed,0.01,26.50848699,False,0.05522601457,26,none,grouped,2,1,1,26,eu,0.1558212588,0,408.5532,377
+fludioxonil,cottonseed,0.05,26.50848699,False,0.005522601457,26,codex_commodity,grouped,2,1,1,26,jmpr,0.1540895922,0,418.5422,378
+gibberellic acid,cottonseed,0.01,26.50848699,False,0.001920904855,26,none,grouped,2,1,1,26,eu,0.1539820188,0,419.9711,379
+mefentrifluconazole,cottonseed,0.2,26.50848699,False,0.2209040583,26,codex_commodity,grouped,1,1,1,26,jmpr,0.1534109157,0,442.0257,380
+chlorothalonil,watermelon,0.01,9.074797929,False,0.007562331608,10,none,mapped,2,3,3,10,jmpr,0.1526514835,0,322.936,381
+fluxapyroxad,soybean,0.15,20.61771211,False,0.2577214013,18,codex_commodity,grouped,3,1,1,18,jmpr,0.1526285683,0,352.2085,382
+trifloxystrobin,brinjal,0.7,13.64509226,False,0.3979818575,23,codex_commodity,mapped,1,1,1,23,jmpr,0.152164075,0,418.7518,383
+sulfur,pea,0.01,4.91067758,True,0,6,none,mapped,5,1,1,6,eu,0.1520835016,0.01,399.7557,384
+flocoumafen,coconut,0.01,17.06385254,False,0.1895983616,11,none,mapped,1,3,3,11,ttc,0.1519948889,0,340.8416,385
+thiophanate-methyl,okra,1,9.722848488,False,0.1800527498,11,eu,mapped,1,3,3,11,jmpr,0.15144893,0,343.703,386
+oxydemeton-methyl,groundnut,0.01,6.154231119,False,0.3419017288,4,none,mapped,1,3,3,4,jmpr,0.1512932668,0,341.76,387
+abamectin,apple,0.01,7.702284466,False,0.1283714078,12,codex_group,mapped,1,3,3,12,jmpr,0.1508959538,0,347.2202,388
+thiram,groundnut,0.1,6.154231119,False,0.161958849,4,codex_commodity,mapped,4,2,2,4,jmpr,0.1506972996,0,325.0924,389
+iprovalicarb,cucumber,0.1,6.406510758,False,0.07118345286,13,eu,grouped,1,3,3,13,eu,0.1506430872,0,351.6231,390
+abamectin,okra,0.01,9.722848488,False,0.1620474748,11,none,mapped,1,3,3,11,jmpr,0.1504498094,0,348.4791,391
+difenoconazole,turmeric,3,1.642939363,False,0.8214696813,0,eu,mapped,1,2,2,0,jmpr,0.1504369769,0,384.0297,392
+imazethapyr,groundnut,0.1,6.154231119,False,0.001709508644,4,codex_commodity,mapped,5,1,1,4,jmpr,0.1500467935,0.001,410.0729,393
+sulfur,mango,0.01,7.809870123,True,0,4,none,mapped,5,1,1,4,eu,0.1499976248,0,411.2805,394
+quinalphos,okra,0.01,9.722848488,False,0.5401582493,11,none,mapped,2,2,2,11,ttc,0.1499063975,0,316.8163,395
+boscalid,apple,2,7.702284466,False,0.6418570388,12,codex_group,mapped,1,2,2,12,jmpr,0.1495314777,0,356.7811,396
+imidacloprid,mustard,0.05,34.19399497,False,0.04749165968,24,codex_commodity,mapped,1,2,2,24,jmpr,0.1493250751,0,404.1119,397
+flonicamid,brinjal,0.4,13.64509226,False,0.1299532596,23,codex_group,mapped,1,2,2,23,jmpr,0.1486359303,0,388.2812,398
+beta-cyfluthrin,cucumber,0.01,6.406510758,False,0.002669379482,13,none,grouped,1,3,3,13,jmpr,0.1482795703,0,366.21,399
+cyanamide,apple,0.01,7.702284466,False,0.06418570388,12,none,mapped,1,3,3,12,eu,0.1480327383,0,362.3593,400
+pendimethalin,mustard,0.01,34.19399497,False,0.005698999161,24,none,mapped,1,2,2,24,jmpr,0.147948981,0,416.0446,401
+lufenuron,brinjal,0.3,13.64509226,False,0.3411273065,23,eu,mapped,1,1,1,23,jmpr,0.1477064652,0,434.0407,402
+clethodim,cottonseed,0.5,26.50848699,False,0.1104520291,26,codex_commodity,grouped,1,1,1,26,jmpr,0.1473829145,0,476.316,403
+bromadiolone,groundnut,0.01,6.154231119,False,0.06838034577,4,none,mapped,2,3,3,4,ttc,0.1463912718,0,335.0922,404
+fluopyram,apple,0.5,7.702284466,False,0.6418570388,12,codex_group,mapped,2,1,1,12,jmpr,0.1461791234,0,379.605,405
+tebuconazole,brinjal,0.1,13.64509226,False,0.0758060681,23,codex_commodity,mapped,1,2,2,23,jmpr,0.1461251702,0,404.547,406
+kresoxim-methyl,apple,0.15,7.702284466,False,0.006418570388,12,codex_group,mapped,1,3,3,12,jmpr,0.1460691752,0,374.8593,407
+cyclanilide,cottonseed,0.01,26.50848699,False,0.05890774888,26,none,grouped,1,1,1,26,eu,0.1451818339,0,493.7196,408
+bromadiolone,chickpea,0.01,6.421477268,False,0.07134974743,2,none,mapped,2,3,3,2,ttc,0.1450441477,0,342.3563,409
+afidopyropen,brinjal,0.15,13.64509226,False,0.04264091331,23,codex_group,mapped,1,2,2,23,jmpr,0.1448369484,0,414.5794,410
+glufosinate-ammonium,grape,0.15,3.224565944,False,0.0806141486,0,codex_commodity,mapped,2,3,3,0,jmpr,0.1446836152,0,344.8207,411
+carbosulfan,brinjal,0.01,13.64509226,False,0.02274182043,23,none,mapped,1,2,2,23,jmpr,0.144165198,0,420.6686,412
+propargite,okra,0.01,9.722848488,False,0.01620474748,11,none,mapped,1,3,3,11,jmpr,0.1441650362,0,381.3743,413
+broflanilide,okra,0.01,9.722848488,False,0.00810237374,11,none,mapped,1,3,3,11,jmpr,0.1439285698,0,383.8764,414
+spiropidion,cottonseed,0.01,26.50848699,False,0.02209040583,26,none,grouped,1,1,1,26,jmpr,0.1439026881,0,504.3954,415
+haloxyfop-p-methyl,black gram,0.01,2.541700145,False,0.06051667011,0,none,mapped,2,3,3,0,jmpr,0.1438663717,0,350.5361,416
+hexythiazox,okra,0.01,9.722848488,False,0.005401582493,11,none,mapped,1,3,3,11,jmpr,0.1438527942,0,385.522,417
+clothianidin,brinjal,0.05,13.64509226,False,0.01137091022,23,codex_group,mapped,1,2,2,23,jmpr,0.1438175283,0,424.4693,418
+chlorfenapyr,brinjal,0.01,13.64509226,False,0.00758060681,23,none,mapped,1,2,2,23,jmpr,0.1437076751,0,426.912,419
+profenofos,brinjal,0.01,13.64509226,False,0.00758060681,23,none,mapped,1,2,2,23,jmpr,0.1437076751,0,426.912,419
+tetraniliprole,brinjal,0.4,13.64509226,False,0.004548364086,23,codex_group,mapped,1,2,2,23,jmpr,0.1436220012,0,429.1983,421
+mepiquat chloride,brinjal,0.01,13.64509226,False,0.000758060681,23,none,mapped,1,2,2,23,jmpr,0.1435176954,0,431.2746,422
+spinetoram,cauliflower,0.3,12.40497635,False,0.1240497635,25,codex_group,mapped,1,1,1,25,jmpr,0.1432271503,0,482.557,423
+kresoxim-methyl,grape,1.5,3.224565944,False,0.02687138287,0,codex_commodity,mapped,2,3,3,0,jmpr,0.1426690998,0,358.1972,424
+fipronil,soybean,0.002,20.61771211,False,0.3436285351,18,codex_commodity,grouped,1,2,2,18,jmpr,0.1420154883,0,366.3339,425
+cyproconazole,black gram,0.02,2.541700145,False,0.004236166908,0,codex_group,mapped,2,3,3,0,jmpr,0.1419930839,0,363.6624,426
+glyphosate,grape,0.5,3.224565944,False,0.002687138287,0,eu,mapped,2,3,3,0,jmpr,0.1419508329,0,364.9399,427
+copper oxychloride,grape,0.01,3.224565944,False,0.0007677537962,0,none,mapped,4,2,2,0,eu,0.1414170533,0,371.4771,428
+quinalphos,groundnut,0.01,6.154231119,False,0.3419017288,4,none,mapped,3,2,2,4,ttc,0.1408771714,0,326.4816,429
+imidacloprid,pea,5,4.91067758,False,0.6820385528,6,codex_commodity,mapped,1,2,2,6,jmpr,0.1407209312,0,384.4357,430
+gibberellic acid,brinjal,0.01,13.64509226,False,0.0009887748014,23,none,mapped,2,1,1,23,eu,0.1405279536,0,445.8337,431
+tolfenpyrad,cauliflower,0.01,12.40497635,False,0.03445826765,25,none,mapped,1,1,1,25,jmpr,0.1394850993,0,509.8486,432
+zineb,cauliflower,0.01,12.40497635,False,0.01223957667,25,none,mapped,1,1,1,25,jmpr,0.1387987191,0,515.154,433
+haloxyfop-p-methyl,groundnut,0.01,6.154231119,False,0.1465293124,4,none,mapped,1,3,3,4,jmpr,0.1385914788,0,384.3537,434
+methoxyfenozide,cauliflower,0.01,12.40497635,False,0.002067496059,25,none,mapped,1,1,1,25,jmpr,0.1385204031,0,517.3364,435
+mefentrifluconazole,soybean,0.4,20.61771211,False,0.3436285351,18,codex_commodity,grouped,2,1,1,18,jmpr,0.1385160362,0,395.1979,436
+gibberellic acid,cauliflower,0.01,12.40497635,False,0.00089891133,25,none,mapped,1,1,1,25,eu,0.1384899182,0,518.4183,437
+hexythiazox,grape,1,3.224565944,False,0.1791425524,0,codex_commodity,mapped,1,3,3,0,jmpr,0.1381013698,0,390.3053,438
+metribuzin,soybean,0.01,20.61771211,False,0.2643296424,18,none,grouped,1,2,2,18,eu,0.1358928669,0,386.1737,439
+emamectin benzoate,cabbage,0.01,8.15565038,False,0.2718550127,14,none,mapped,2,2,2,14,jmpr,0.1347804455,0,345.6731,440
+imazamox,soybean,0.01,20.61771211,False,0.000114542845,18,codex_commodity,grouped,2,2,2,18,jmpr,0.1346417563,0,378.261,441
+fipronil,groundnut,0.01,6.154231119,False,0.5128525933,4,none,mapped,2,2,2,4,jmpr,0.1339058416,0,353.0247,442
+imazapic,mustard,0.05,34.19399497,False,0.004070713686,24,codex_commodity,mapped,1,1,1,24,jmpr,0.1337169639,0,526.3581,443
+imazapyr,mustard,0.05,34.19399497,False,0.0009498331935,24,codex_commodity,mapped,1,1,1,24,jmpr,0.1336371726,0,527.6567,444
+ethalfluralin,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,1,2,2,18,ttc,0.1333766691,0,395.9186,445
+haloxyfop-p-methyl,green gram,0.01,3.488812116,False,0.08306695515,0,none,mapped,1,3,3,0,jmpr,0.1332667186,0,417.089,446
+epoxiconazole,groundnut,0.01,6.154231119,False,0.01282131483,4,none,mapped,1,3,3,4,eu,0.1330772385,0,417.0076,447
+ipconazole,groundnut,0.01,6.154231119,False,0.006838034577,4,none,mapped,1,3,3,4,eu,0.1329166919,0,419.5128,448
+cyproconazole,groundnut,0.01,6.154231119,False,0.005128525933,4,none,mapped,1,3,3,4,jmpr,0.1328723677,0,420.9858,449
+pymetrozine,mango,0.01,7.809870123,False,0.004338816735,4,none,mapped,1,3,3,4,jmpr,0.1328521259,0,422.177,450
+propiconazole,mango,0.01,7.809870123,False,0.001859492886,4,none,mapped,1,3,3,4,jmpr,0.1327895404,0,423.7069,451
+kresoxim-methyl,groundnut,0.01,6.154231119,False,0.0003419017288,4,none,mapped,1,3,3,4,jmpr,0.1327519565,0,425.2774,452
+abamectin,tea,0.01,3.194515977,False,0.05324193295,0,none,mapped,1,3,3,0,jmpr,0.132102436,0,427.18,453
+carbofuran,tea,0.01,3.194515977,False,0.05324193295,0,none,mapped,1,3,3,0,jmpr,0.132102436,0,427.18,453
+oxydemeton-methyl,sesame,0.01,0.5944284452,False,0.03302380251,0,none,grouped,1,3,3,0,jmpr,0.1314187194,0,433.9977,455
+broflanilide,pigeon pea,0.01,6.3139158,False,0.0052615965,2,none,mapped,1,3,3,2,jmpr,0.1313583031,0,434.9331,456
+benalaxyl-m,grape,0.3,3.224565944,False,0.02303261389,0,codex_commodity,mapped,1,3,3,0,jmpr,0.1311142196,0,438.0394,457
+chlorothalonil,ginger,0.1,2.682823805,False,0.02235686504,0,none,mapped,1,3,3,0,jmpr,0.1310944452,0,439.2477,458
+oxydemeton-methyl,peach,0.01,0.215896569,False,0.01199425383,0,none,grouped,1,3,3,0,jmpr,0.1308044773,0,443.0905,459
+cyproconazole,maize,0.1,1.428413934,False,0.01190344945,0,eu,mapped,1,3,3,0,jmpr,0.1308020477,0,444.1166,460
+chlorothalonil,cumin,0.1,1.106452022,False,0.009220433515,0,none,mapped,1,3,3,0,jmpr,0.1307311406,0,445.8422,461
+oxydemeton-methyl,coffee,0.01,0.1228231514,False,0.006823508413,0,none,mapped,1,3,3,0,jmpr,0.1306692449,0,447.664,462
+azoxystrobin,groundnut,0.2,6.154231119,False,0.06838034577,4,codex_commodity,mapped,4,1,1,4,jmpr,0.1306396947,0,434.6702,463
+metiram,bitter gourd,0.01,3.880252427,False,0.003828515728,0,none,grouped,1,3,3,0,jmpr,0.1305938429,0,449.6355,464
+propiconazole,maize,0.05,1.428413934,False,0.001700492779,0,codex_commodity,mapped,1,3,3,0,jmpr,0.1305415842,0,451.0207,465
+ipconazole,maize,0.01,1.428413934,False,0.001587126594,0,none,mapped,1,3,3,0,eu,0.1305388311,0,452.0338,466
+beta-cyfluthrin,tea,0.01,3.194515977,False,0.001331048324,0,none,mapped,1,3,3,0,jmpr,0.1305326236,0,453.0587,467
+captan,cumin,0.1,1.106452022,False,0.0006146955677,0,none,mapped,1,3,3,0,jmpr,0.1305153437,0,454.6405,468
+kresoxim-methyl,cumin,0.1,1.106452022,False,0.0006146955677,0,none,mapped,1,3,3,0,jmpr,0.1305153437,0,454.6405,468
+propiconazole,black gram,0.01,2.541700145,False,0.0006051667011,0,none,mapped,1,3,3,0,jmpr,0.1305151146,0,456.1423,470
+thiophanate-methyl,garlic,0.01,3.23317517,False,0.0005987361427,0,none,mapped,1,3,3,0,jmpr,0.1305149601,0,457.143,471
+thiophanate-methyl,maize,0.01,1.428413934,False,0.000264521099,0,none,mapped,1,3,3,0,jmpr,0.1305069422,0,458.2075,472
+iprovalicarb,pomegranate,0.01,0.215896569,False,0.0002398850766,0,none,grouped,1,3,3,0,eu,0.1305063522,0,459.2096,473
+beta-cyfluthrin,cashew,0.01,0.4556722615,False,0.0001898634423,0,none,mapped,1,3,3,0,jmpr,0.1305051549,0,460.2125,474
+broflanilide,pomegranate,0.01,0.215896569,False,0.0001799138075,0,none,grouped,1,3,3,0,jmpr,0.1305049168,0,461.2129,475
+kresoxim-methyl,tea,0.01,3.194515977,False,0.0001774731098,0,none,mapped,1,3,3,0,jmpr,0.1305048584,0,462.2129,476
+broflanilide,maize,0.001,1.428413934,False,0.0001190344945,0,codex_group,mapped,1,3,3,0,jmpr,0.1305034604,0,463.217,477
+haloxyfop-p-methyl,mint,0.1,0,False,0,0,none,no_diet_data,1,3,3,0,jmpr,0.1305006156,0,464.2229,478
+lambda-cyhalothrin,cabbage,0.3,8.15565038,False,0.2038912595,14,codex_commodity,mapped,2,2,2,14,jmpr,0.1298031506,0,361.5173,479
+tolfenpyrad,brinjal,0.01,13.64509226,False,0.03790303405,23,none,mapped,1,1,1,23,jmpr,0.1297985415,0,529.4816,480
+metolachlor,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,2,1,1,18,ttc,0.1295054037,0,425.4095,481
+pyroxasulfone,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,2,1,1,18,ttc,0.1295054037,0,425.4095,481
+spinetoram,brinjal,0.05,13.64509226,False,0.02274182043,23,eu,mapped,1,1,1,23,jmpr,0.1293193743,0,534.3811,483
+emamectin benzoate,chickpea,0.01,6.421477268,False,0.2140492423,2,none,mapped,3,2,2,2,jmpr,0.1292439491,0,359.6171,484
+zineb,brinjal,0.01,13.64509226,False,0.0134631577,23,none,mapped,1,1,1,23,jmpr,0.1290532792,0,537.3221,485
+tetraconazole,cucumber,0.15,6.406510758,False,0.4004069224,13,eu,grouped,1,2,2,13,eu,0.1286933245,0,391.0445,486
+sulfur,groundnut,0.01,6.154231119,True,0,4,none,mapped,4,1,1,4,eu,0.1283546405,0,446.4584,487
+quinalphos,apple,0.01,7.702284466,False,0.4279046926,12,none,mapped,1,2,2,12,ttc,0.1281062949,0,394.4994,488
+pydiflumetofen,soybean,0.4,20.61771211,False,0.137451414,18,codex_group,grouped,1,2,2,18,jmpr,0.1276363267,0,420.9918,489
+dimethoate,safflower,0.01,15.46328408,False,0.2577214013,16,none,grouped,1,2,2,16,jmpr,0.127393537,0,406.3896,490
+azoxystrobin,black gram,0.07,2.541700145,False,0.009884389452,0,codex_group,mapped,4,1,1,0,jmpr,0.1261975874,0,463.0145,491
+oxathiapiprolin,grape,0.9,3.224565944,False,0.001209212229,0,codex_commodity,mapped,4,1,1,0,jmpr,0.1259748446,0,464.9646,492
+chlorfenapyr,soybean,0.08,20.61771211,False,0.09163427603,18,codex_commodity,grouped,1,2,2,18,jmpr,0.1253120881,0,435.1583,493
+fluopyram,cucumber,0.5,6.406510758,False,0.5338758965,13,codex_commodity,grouped,1,1,1,13,jmpr,0.1233764965,0,463.1997,494
+flumioxazin,soybean,0.02,20.61771211,False,0.03436285351,18,codex_commodity,grouped,1,2,2,18,jmpr,0.1230490792,0,453.121,495
+tebuconazole,chickpea,0.3,6.421477268,False,0.1070246211,2,eu,mapped,3,2,2,2,jmpr,0.1227052801,0,384.5797,496
+penflufen,soybean,0.01,20.61771211,False,0.008590713378,18,none,grouped,1,2,2,18,eu,0.1222966802,0,461.3493,497
+acetamiprid,soybean,0.01,20.61771211,False,0.004908979073,18,codex_commodity,grouped,1,2,2,18,jmpr,0.1222038102,0,463.8976,498
+flonicamid,soybean,0.01,20.61771211,False,0.004908979073,18,none,grouped,1,2,2,18,jmpr,0.1222038102,0,463.8976,498
+metalaxyl,soybean,0.01,20.61771211,False,0.004295356689,18,none,grouped,1,2,2,18,jmpr,0.1221886966,0,465.5629,500
+cartap hydrochloride,soybean,0.01,20.61771211,False,0.003436285351,18,none,grouped,1,2,2,18,jmpr,0.1221677136,0,468.2527,501
+paclobutrazol,soybean,0.01,20.61771211,False,0.003436285351,18,none,grouped,1,2,2,18,jmpr,0.1221677136,0,468.2527,501
+sedaxane,soybean,0.01,20.61771211,False,0.003436285351,18,codex_group,grouped,1,2,2,18,jmpr,0.1221677136,0,468.2527,501
+tetraniliprole,soybean,0.2,20.61771211,False,0.003436285351,18,codex_commodity,grouped,1,2,2,18,jmpr,0.1221677136,0,468.2535,501
+mepiquat chloride,soybean,0.01,20.61771211,False,0.00114542845,18,none,grouped,1,2,2,18,jmpr,0.1221127651,0,471.5335,505
+trifloxystrobin,soybean,0.05,20.61771211,False,0.04295356689,18,codex_commodity,grouped,2,1,1,18,jmpr,0.1191095797,0,475.8339,506
+sulfur,apple,0.01,7.702284466,True,0,12,none,mapped,3,1,1,12,eu,0.1190528636,0,448.9108,507
+lambda-cyhalothrin,group:citrus,0.2,7.967085494,False,0.1327847582,16,codex_commodity,grouped,1,2,2,16,jmpr,0.1190194393,0,442.66075,508
+spirotetramat,group:citrus,0.5,7.967085494,False,0.1327847582,16,codex_commodity,grouped,1,2,2,16,jmpr,0.1190194393,0,442.75565,508
+fomesafen,green gram,0.01,3.488812116,False,0.03876457907,0,none,mapped,3,2,2,0,ttc,0.1189673309,0,408.0713,510
+fluopicolide,cucumber,0.5,6.406510758,False,0.06673448706,13,codex_group,grouped,2,2,2,13,jmpr,0.1185986521,0,400.8337,511
+amisulbrom,grape,0.5,3.224565944,False,0.02687138287,0,eu,mapped,3,2,2,0,eu,0.1185817632,0,412.2837,512
+clodinafop-propargyl,green gram,0.01,3.488812116,False,0.01938228954,0,none,mapped,3,2,2,0,eu,0.1183592263,0,415.1558,513
+copper sulfate,grape,0.01,3.224565944,False,0.0007677537962,0,none,mapped,3,2,2,0,eu,0.1178762926,0,420.4538,514
+trifloxystrobin,okra,0.01,9.722848488,False,0.00405118687,11,none,mapped,3,1,1,11,jmpr,0.116163425,0,457.4613,515
+chlorfluazuron,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,1,1,1,18,ttc,0.1152694904,0,505.8741,516
+diafenthiuron,soybean,0.01,20.61771211,False,0.2290856901,18,none,grouped,1,1,1,18,ttc,0.1152694904,0,505.8741,516
+bifenthrin,okra,0.2,9.722848488,False,0.3240949496,11,eu,mapped,1,2,2,11,jmpr,0.1149333878,0,428.3742,518
+fludioxonil,group:citrus,10,7.967085494,False,0.3319618956,16,codex_commodity,grouped,1,1,1,16,jmpr,0.1145518203,0,491.0417,519
+metaldehyde,group:citrus,0.01,7.967085494,False,0.006639237912,16,none,grouped,1,2,2,16,eu,0.1138319024,0,484.5817,520
+copper oxychloride,group:citrus,0.01,7.967085494,False,0.001896925118,16,none,grouped,1,2,2,16,eu,0.1137218813,0,487.6921,521
+copper sulfate,group:citrus,0.01,7.967085494,False,0.001896925118,16,none,grouped,1,2,2,16,eu,0.1137218813,0,487.6921,521
+thiamethoxam,sunflower,0.02,10.30885605,False,0.004295356689,12,codex_group,grouped,2,2,2,12,jmpr,0.1131753524,0,424.5497,523
+copper sulfate,apple,0.01,7.702284466,False,0.001833877254,12,none,mapped,2,2,2,12,eu,0.1131178228,0,426.1064,524
+cyantraniliprole,group:citrus,0.7,7.967085494,False,0.3098311025,16,codex_commodity,grouped,1,1,1,16,jmpr,0.112481187,0,498.8285,525
+deltamethrin,cucumber,0.2,6.406510758,False,0.2135503586,13,codex_group,grouped,1,2,2,13,jmpr,0.1124774479,0,441.2293,526
+difenoconazole,cucumber,0.2,6.406510758,False,0.2135503586,13,codex_commodity,grouped,1,2,2,13,jmpr,0.1124774479,0,441.2293,526
+fenpyroximate,coconut,0.05,17.06385254,False,0.2843975424,11,codex_group,mapped,1,2,2,11,jmpr,0.1112860103,0,440.8259,528
+tebuconazole,okra,0.01,9.722848488,False,0.005401582493,11,none,mapped,2,2,2,11,jmpr,0.1100062136,0,434.7742,529
+fluxametamide,cabbage,0.01,8.15565038,False,0.09061833756,14,none,mapped,1,2,2,14,ttc,0.1086533359,0,471.1865,530
+pyridaben,apple,0.15,7.702284466,False,0.1925571116,12,eu,mapped,1,2,2,12,eu,0.1072086156,0,458.5747,531
+oxadiargyl,cabbage,0.01,8.15565038,False,0.01699093829,14,none,mapped,1,2,2,14,eu,0.1058873445,0,497.3297,532
+tetraniliprole,cabbage,2,8.15565038,False,0.01359275063,14,codex_commodity,mapped,1,2,2,14,jmpr,0.1058002873,0,499.4246,533
+afidopyropen,cucumber,0.7,6.406510758,False,0.09342828189,13,codex_commodity,grouped,1,2,2,13,jmpr,0.1048215439,0,480.0093,534
+carboxin,soybean,0.01,20.61771211,False,0.04295356689,18,none,grouped,1,1,1,18,eu,0.1044954987,0,569.0477,535
+cyantraniliprole,capsicum,0.5,6.406510758,False,0.1779586322,13,codex_group,grouped,2,1,1,13,jmpr,0.104360323,0,477.8937,536
+novaluron,soybean,0.01,20.61771211,False,0.03436285351,18,none,grouped,1,1,1,18,jmpr,0.1042136094,0,572.4919,537
+tebuconazole,cucumber,0.2,6.406510758,False,0.07118345286,13,codex_commodity,grouped,1,2,2,13,jmpr,0.1037869725,0,489.5869,538
+fludioxonil,soybean,0.2,20.61771211,False,0.01718142676,18,codex_commodity,grouped,1,1,1,18,jmpr,0.1037216798,0,578.13375,539
+lufenuron,soybean,0.01,20.61771211,False,0.01718142676,18,codex_commodity,grouped,1,1,1,18,jmpr,0.1037216798,0,577.87165,539
+cyclaniliprole,soybean,0.01,20.61771211,False,0.008590713378,18,none,grouped,1,1,1,18,jmpr,0.1035128279,0,581.2435,541
+pyriproxyfen,soybean,0.01,20.61771211,False,0.003436285351,18,none,grouped,1,1,1,18,jmpr,0.1033997296,0,583.2727,542
+sulfur,soybean,0.01,20.61771211,True,0,18,none,grouped,1,1,1,18,eu,0.103329496,0,584.5699,543
+emamectin benzoate,pigeon pea,0.01,6.3139158,False,0.21046386,2,none,mapped,2,2,2,2,jmpr,0.1024576611,0,427.2268,544
+metrafenone,cucumber,0.5,6.406510758,False,0.01779586322,13,codex_group,grouped,1,2,2,13,jmpr,0.1019228993,0,508.5134,545
+spirotetramat,grape,2,3.224565944,False,0.2149710629,0,codex_commodity,mapped,2,2,2,0,jmpr,0.1018967706,0,431.7731,546
+copper hydroxide,cucumber,0.01,6.406510758,False,0.001525359704,13,none,grouped,1,2,2,13,eu,0.1015457765,0,516.2447,547
+copper oxychloride,cucumber,0.01,6.406510758,False,0.001525359704,13,none,grouped,1,2,2,13,eu,0.1015457765,0,516.2447,547
+copper sulfate,cucumber,0.01,6.406510758,False,0.001525359704,13,none,grouped,1,2,2,13,eu,0.1015457765,0,516.2447,547
+valifenalate,cucumber,0.01,6.406510758,False,0.0005338758965,13,none,grouped,1,2,2,13,jmpr,0.101525874,0,518.7291,550
+flubendiamide,groundnut,0.04,6.154231119,False,0.02051410373,4,codex_group,mapped,3,1,1,4,jmpr,0.1011914939,0,498.5641,551
+fluxapyroxad,groundnut,0.01,6.154231119,False,0.005128525933,4,codex_commodity,mapped,3,1,1,4,jmpr,0.1008127878,0,501.7687,552
+bupirimate,apple,0.3,7.702284466,False,0.07702284466,12,eu,mapped,1,2,2,12,eu,0.1001724048,0,499.4476,553
+chlorpyrifos,groundnut,0.01,6.154231119,False,0.3419017288,4,none,mapped,1,2,2,4,ttc,0.09973261481,0,461.9601,554
+fluxapyroxad,cucumber,0.2,6.406510758,False,0.1067751793,13,codex_group,grouped,2,1,1,13,jmpr,0.09971868398,0,499.1883,555
+imidacloprid,chickpea,2,6.421477268,False,0.3567487371,2,codex_group,mapped,1,2,2,2,jmpr,0.09907936087,0,468.279,556
+novaluron,pigeon pea,0.01,6.3139158,False,0.010523193,2,none,mapped,3,1,1,2,jmpr,0.09884163759,0,513.8481,557
+metrafenone,apple,1,7.702284466,False,0.04279046926,12,codex_group,mapped,1,2,2,12,jmpr,0.09879562749,0,512.4617,558
+fluxametamide,okra,0.01,9.722848488,False,0.1080316499,11,none,mapped,1,2,2,11,ttc,0.09801433788,0,497.5996,559
+paclobutrazol,apple,0.05,7.702284466,False,0.006418570388,12,eu,mapped,1,2,2,12,jmpr,0.09777270365,0,526.9587,560
+lufenuron,maize,0.01,1.428413934,False,0.001190344945,0,codex_commodity,mapped,3,1,1,0,jmpr,0.09775846646,0,523.8007,561
+cyantraniliprole,maize,0.01,1.428413934,False,0.0007935632969,0,codex_commodity,mapped,3,1,1,0,jmpr,0.09775072109,0,524.848,562
+gibberellic acid,grape,0.01,3.224565944,False,0.0002336641988,0,none,mapped,3,1,1,0,eu,0.09773989528,0,525.8982,563
+sulfur,cowpea,0.01,1.677410464,True,0,0,none,grouped,3,1,1,0,eu,0.09773541325,0,527.4187,564
+sulfur,cumin,0.01,1.106452022,True,0,0,none,mapped,3,1,1,0,eu,0.09773541325,0,527.4187,564
+metalaxyl,sunflower,0.01,10.30885605,False,0.002147678344,12,codex_commodity,grouped,1,2,2,12,jmpr,0.09768458242,0,530.3461,566
+metalaxyl-m,sunflower,0.01,10.30885605,False,0.002147678344,12,codex_commodity,grouped,1,2,2,12,jmpr,0.09768458242,0,530.3461,566
+flonicamid,okra,0.4,9.722848488,False,0.09259855703,11,codex_group,mapped,1,2,2,11,jmpr,0.09718871532,0,504.6407,568
+mandipropamid,cucumber,0.2,6.406510758,False,0.01067751793,13,codex_group,grouped,2,1,1,13,jmpr,0.09582658257,0,524.5651,569
+bifenthrin,groundnut,0.05,6.154231119,False,0.05128525933,4,codex_commodity,mapped,2,2,2,4,jmpr,0.09474777965,0,461.9024,570
+emamectin benzoate,grape,0.03,3.224565944,False,0.3224565944,0,codex_commodity,mapped,1,2,2,0,jmpr,0.0942794492,0,487.2712,571
+clothianidin,okra,0.05,9.722848488,False,0.00810237374,11,codex_group,mapped,1,2,2,11,jmpr,0.09405698351,0,537.9392,572
+acephate,okra,0.01,9.722848488,False,0.005401582493,11,none,mapped,1,2,2,11,jmpr,0.09400021103,0,540.0768,573
+copper oxychloride,coconut,0.01,17.06385254,False,0.004062822034,11,none,mapped,1,2,2,11,eu,0.0939731519,0,541.6253,574
+tetraniliprole,okra,0.4,9.722848488,False,0.003240949496,11,codex_group,mapped,1,2,2,11,jmpr,0.0939568971,0,542.9334,575
+mepiquat chloride,okra,0.01,9.722848488,False,0.0005401582493,11,none,mapped,1,2,2,11,jmpr,0.09390540184,0,545.2378,576
+bupirimate,watermelon,0.3,9.074797929,False,0.09074797929,10,eu,mapped,1,2,2,10,eu,0.09351555967,0,515.8533,577
+prochloraz,groundnut,0.01,6.154231119,False,0.005128525933,4,none,mapped,2,2,2,4,jmpr,0.09337346501,0,475.7805,578
+pendimethalin,groundnut,0.01,6.154231119,False,0.001025705187,4,none,mapped,2,2,2,4,jmpr,0.09329222535,0,478.1613,579
+oxathiapiprolin,group:citrus,0.05,7.967085494,False,0.0001659809478,16,codex_commodity,grouped,1,1,1,16,jmpr,0.09278721234,0,601.0661,580
+sulfur,group:citrus,0.01,7.967085494,True,0,16,none,grouped,1,1,1,16,eu,0.09278422526,0,602.0746,581
+quinalphos,french bean,0.01,1.308266049,False,0.07268144714,0,none,grouped,2,2,2,0,ttc,0.092433955,0,476.1969,582
+tebuconazole,cumin,0.9,1.106452022,False,0.05532260109,0,codex_commodity,mapped,2,2,2,0,jmpr,0.09168638637,0,483.0418,583
+pyriofenone,grape,0.8,3.224565944,False,0.04777134732,0,codex_group,mapped,2,2,2,0,jmpr,0.09139537219,0,486.7826,584
+gibberellic acid,apple,0.01,7.702284466,False,0.0005581365555,12,none,mapped,2,1,1,12,eu,0.09134061156,0,537.3537,585
+imidacloprid,pearl millet,0.05,4.259876332,False,0.005916494905,2,codex_group,mapped,2,2,2,2,jmpr,0.09111866809,0,490.6726,586
+pyraclostrobin,mango,0.6,7.809870123,False,0.2603290041,4,codex_commodity,mapped,1,2,2,4,jmpr,0.09109457285,0,487.4068,587
+hexaconazole,cumin,0.1,1.106452022,False,0.03688173406,0,none,mapped,2,2,2,0,jmpr,0.09101369707,0,491.3625,588
+fomesafen,black gram,0.01,2.541700145,False,0.02824111272,0,none,mapped,2,2,2,0,ttc,0.0907437131,0,495.7632,589
+difenoconazole,black gram,0.05,2.541700145,False,0.02118083454,0,codex_group,mapped,2,2,2,0,jmpr,0.09054529046,0,499.2822,590
+imidacloprid,sorghum,0.05,2.58173424,False,0.003585742001,1,codex_group,mapped,2,2,2,1,jmpr,0.09043505193,0,499.4245,591
+cyantraniliprole,watermelon,0.3,9.074797929,False,0.1512466322,10,codex_group,mapped,2,1,1,10,jmpr,0.09041261706,0,514.2614,592
+phosalone,sorghum,0.01,2.58173424,False,0.0021514452,1,none,mapped,2,2,2,1,jmpr,0.09040767503,0,501.0058,593
+metalaxyl-m,ginger,0.1,2.682823805,False,0.005589216259,0,none,mapped,2,2,2,0,jmpr,0.09017993692,0,506.2549,594
+tebuconazole,coffee,0.4,0.1228231514,False,0.002729403365,0,codex_commodity,mapped,2,2,2,0,jmpr,0.09012406193,0,508.6745,595
+copper hydroxide,grape,0.01,3.224565944,False,0.0007677537962,0,none,mapped,2,2,2,0,eu,0.09008776742,0,510.6786,596
+dimethenamid-p,maize,0.01,1.428413934,False,0.0003400985558,0,codex_commodity,mapped,2,2,2,0,jmpr,0.09008007545,0,511.9191,597
+metalaxyl-m,maize,0.01,1.428413934,False,0.0002975862363,0,none,mapped,2,2,2,0,jmpr,0.09007931513,0,512.9459,598
+lambda-cyhalothrin,pomegranate,0.01,0.215896569,False,0.0001799138075,0,none,grouped,2,2,2,0,jmpr,0.09007721467,0,514.0231,599
+tebuconazole,pomegranate,0.01,0.215896569,False,0.0001199425383,0,none,grouped,2,2,2,0,jmpr,0.09007614648,0,515.059,600
+copper sulfate,pomegranate,0.01,0.215896569,False,5.140394499e-05,0,none,grouped,2,2,2,0,eu,0.09007492761,0,516.1121,601
+kasugamycin,cabbage,0.01,8.15565038,False,0.09061833756,14,none,mapped,1,1,1,14,ttc,0.0852745677,0,592.3322,602
+spinetoram,cabbage,0.3,8.15565038,False,0.0815565038,14,codex_group,mapped,1,1,1,14,jmpr,0.08479902015,0,596.7024,603
+gibberellic acid,cabbage,0.01,8.15565038,False,0.000590989158,14,none,mapped,1,1,1,14,eu,0.08201932722,0,620.7873,604
+cyantraniliprole,cucumber,0.3,6.406510758,False,0.1067751793,13,codex_group,grouped,1,1,1,13,jmpr,0.08083374627,0,598.1765,605
+flubendiamide,cucumber,0.2,6.406510758,False,0.1067751793,13,codex_group,grouped,1,1,1,13,jmpr,0.08083374627,0,598.1765,605
+flubendiamide,gherkin,0.2,6.406510758,False,0.1067751793,13,codex_group,grouped,1,1,1,13,jmpr,0.08083374627,0,598.1765,605
+iprobenfos,grape,0.01,3.224565944,False,0.1791425524,0,none,mapped,1,2,2,0,ttc,0.07970706571,0,537.4393,608
+tebuconazole,pea,0.2,4.91067758,False,0.05456308422,6,eu,mapped,1,2,2,6,jmpr,0.07956028127,0,552.1293,609
+fludioxonil,apple,5,7.702284466,False,0.1604642597,12,codex_group,mapped,1,1,1,12,jmpr,0.07947637949,0,588.2732,610
+bifenthrin,green gram,0.3,3.488812116,False,0.1744406058,0,codex_group,mapped,1,2,2,0,jmpr,0.07929298036,0,540.0838,611
+bupirimate,grape,1.5,3.224565944,False,0.1612282972,0,eu,mapped,1,2,2,0,eu,0.07816048237,0,545.862,612
+fluxapyroxad,mango,0.6,7.809870123,False,0.3904935062,4,codex_commodity,mapped,1,1,1,4,jmpr,0.07782799499,0,564.6162,613
+difenoconazole,mango,0.07,7.809870123,False,0.09111515144,4,codex_commodity,mapped,1,2,2,4,jmpr,0.07699677866,0,549.1834,614
+benalaxyl,cucumber,0.01,6.406510758,False,0.001525359704,13,none,grouped,1,1,1,13,jmpr,0.07655943107,0,634.9656,615
+copper sulfate tribasic,cucumber,0.01,6.406510758,False,0.001525359704,13,none,grouped,1,1,1,13,eu,0.07655943107,0,634.9656,615
+oxathiapiprolin,cucumber,0.2,6.406510758,False,0.0005338758965,13,codex_group,grouped,1,1,1,13,jmpr,0.07654401914,0,636.5781,617
+imidacloprid,black gram,2,2.541700145,False,0.1412055636,0,codex_group,mapped,1,2,2,0,jmpr,0.07653896095,0,555.2882,618
+quinalphos,black gram,0.01,2.541700145,False,0.1412055636,0,none,mapped,1,2,2,0,ttc,0.07653896095,0,555.2882,618
+spirotetramat,mango,0.3,7.809870123,False,0.07809870123,4,codex_commodity,mapped,1,2,2,4,jmpr,0.07627643042,0,555.7076,620
+lambda-cyhalothrin,cardamom,2,0.8091106757,False,0.1348517793,0,codex_commodity,grouped,1,2,2,0,jmpr,0.07605027741,0,559.492,621
+emamectin benzoate,green gram,0.01,3.488812116,False,0.1162937372,0,none,mapped,1,2,2,0,jmpr,0.07470087437,0,568.5606,622
+clodinafop-propargyl,groundnut,0.01,6.154231119,False,0.03419017288,4,none,mapped,1,2,2,4,eu,0.07439605437,0,574.9684,623
+tetraconazole,mango,0.01,7.809870123,False,0.03254112551,4,none,mapped,1,2,2,4,eu,0.07434326809,0,576.847,624
+pyraclostrobin,bitter gourd,0.5,3.880252427,False,0.1077847896,0,codex_group,grouped,1,2,2,0,jmpr,0.0741235024,0,573.3849,625
+indoxacarb,groundnut,0.02,6.154231119,False,0.02051410373,4,codex_commodity,mapped,1,2,2,4,jmpr,0.0740000326,0,583.5775,626
+flumioxazin,groundnut,0.02,6.154231119,False,0.01025705187,4,codex_commodity,mapped,1,2,2,4,jmpr,0.07376678812,0,589.3968,627
+pydiflumetofen,groundnut,0.05,6.154231119,False,0.005128525933,4,codex_commodity,mapped,1,2,2,4,jmpr,0.07367125302,0,593.067,628
+metalaxyl,grape,1.5,3.224565944,False,0.1007676857,0,codex_commodity,mapped,1,2,2,0,jmpr,0.07366814531,0,577.5597,629
+penflufen,groundnut,0.01,6.154231119,False,0.002564262966,4,none,mapped,1,2,2,4,eu,0.07362884378,0,595.4746,630
+copper oxychloride,mango,0.01,7.809870123,False,0.001859492886,4,none,mapped,1,2,2,4,eu,0.07361781828,0,597.4783,631
+flonicamid,mango,0.01,7.809870123,False,0.001859492886,4,none,mapped,1,2,2,4,jmpr,0.07361781828,0,597.4783,631
+metalaxyl,groundnut,0.01,6.154231119,False,0.001282131483,4,none,mapped,1,2,2,4,jmpr,0.07360898918,0,599.4002,633
+paclobutrazol,groundnut,0.01,6.154231119,False,0.001025705187,4,none,mapped,1,2,2,4,jmpr,0.07360512664,0,600.5706,634
+metrafenone,mango,0.01,7.809870123,False,0.0004338816735,4,none,mapped,1,2,2,4,jmpr,0.07359635017,0,602.1321,635
+mepiquat chloride,groundnut,0.01,6.154231119,False,0.0003419017288,4,none,mapped,1,2,2,4,jmpr,0.07359500347,0,603.2536,636
+metribuzin,pigeon pea,0.01,6.3139158,False,0.08094763846,2,none,mapped,1,2,2,2,eu,0.0735925189,0,572.4205,637
+permethrin,maize,2,1.428413934,False,0.09522759563,0,codex_group,mapped,1,2,2,0,jmpr,0.07332240117,0,581.3621,638
+tetraconazole,grape,0.07,3.224565944,False,0.09404984003,0,eu,mapped,1,2,2,0,eu,0.07325050252,0,582.9859,639
+dimethoate,pearl millet,0.01,4.259876332,False,0.07099793886,2,none,mapped,1,2,2,2,jmpr,0.07306719611,0,578.3522,640
+fluxametamide,pigeon pea,0.01,6.3139158,False,0.07015462,2,none,mapped,1,2,2,2,ttc,0.07302469928,0,579.6976,641
+pydiflumetofen,grape,1.5,3.224565944,False,0.0806141486,0,codex_group,mapped,1,2,2,0,jmpr,0.07247139683,0,591.3127,642
+flumioxazin,chickpea,0.07,6.421477268,False,0.0374586174,2,codex_commodity,mapped,1,2,2,2,jmpr,0.07163698064,0,595.6039,643
+etoxazole,apple,0.07,7.702284466,False,0.01797199709,12,codex_group,mapped,1,1,1,12,jmpr,0.07134705309,0,643.96,644
+bifenazate,grape,0.7,3.224565944,False,0.3761993601,0,codex_commodity,mapped,1,1,1,0,jmpr,0.07129842917,0,591.0354,645
+difenoconazole,cumin,0.3,1.106452022,False,0.05532260109,0,eu,mapped,1,2,2,0,jmpr,0.07122308836,0,605.4286,646
+azoxystrobin,apple,0.01,7.702284466,False,0.004279046926,12,none,mapped,1,1,1,12,jmpr,0.07106905742,0,648.1051,647
+dimethoate,sorghum,0.01,2.58173424,False,0.04302890401,1,none,mapped,1,2,2,1,jmpr,0.07105379863,0,604.6839,648
+pendimethalin,chickpea,0.15,6.421477268,False,0.01605369317,2,eu,mapped,1,2,2,2,jmpr,0.07102285415,0,610.2518,649
+lime sulfur,apple,0.01,7.702284466,True,0,12,none,mapped,1,1,1,12,eu,0.07100398314,0,649.785,650
+prochloraz,chickpea,0.01,6.421477268,False,0.005351231057,2,none,mapped,1,2,2,2,jmpr,0.07080967781,0,618.5917,651
+chlorfenapyr,chickpea,0.01,6.421477268,False,0.003567487371,2,none,mapped,1,2,2,2,jmpr,0.07078043622,0,620.9131,652
+chlorfenapyr,pigeon pea,0.01,6.3139158,False,0.003507731,2,none,mapped,1,2,2,2,jmpr,0.07077948806,0,621.9455,653
+penflufen,chickpea,0.01,6.421477268,False,0.002675615529,2,none,mapped,1,2,2,2,eu,0.07076649716,0,623.5176,654
+forchlorfenuron,pigeon pea,0.01,6.3139158,False,0.0021046386,2,none,mapped,1,2,2,2,eu,0.07075781265,0,625.0515,655
+sedaxane,chickpea,0.01,6.421477268,False,0.001070246211,2,codex_group,mapped,1,2,2,2,jmpr,0.07074255636,0,627.1393,656
+paclobutrazol,pigeon pea,0.01,6.3139158,False,0.0010523193,2,none,mapped,1,2,2,2,jmpr,0.07074229738,0,628.1581,657
+metalaxyl-m,pearl millet,0.01,4.259876332,False,0.0008874742357,2,none,mapped,1,2,2,2,jmpr,0.07073992462,0,629.2926,658
+mepiquat chloride,chickpea,0.01,6.421477268,False,0.0003567487371,2,none,mapped,1,2,2,2,jmpr,0.0707323917,0,631.0778,659
+imazamox,pigeon pea,0.01,6.3139158,False,3.507731e-05,2,none,mapped,1,2,2,2,jmpr,0.07072790503,0,632.655,660
+thiamethoxam,sorghum,0.6,2.58173424,False,0.032271678,1,codex_commodity,mapped,1,2,2,1,jmpr,0.07068284386,0,614.0131,661
+indoxacarb,black gram,0.09,2.541700145,False,0.03812550217,0,codex_group,mapped,1,2,2,0,jmpr,0.07055077098,0,616.0323,662
+clothianidin,grape,0.7,3.224565944,False,0.03761993601,0,codex_commodity,mapped,1,2,2,0,jmpr,0.07053329242,0,617.3731,663
+ethaboxam,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,2,2,0,ttc,0.07047243523,0,619.9005,664
+picarbutrazox,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,2,2,0,ttc,0.07047243523,0,619.9005,664
+cypermethrin,maize,0.3,1.428413934,False,0.03571034836,0,codex_group,mapped,1,2,2,0,jmpr,0.0704684803,0,621.498,666
+trifloxystrobin,pea,1.5,4.91067758,False,0.3069173487,6,codex_group,mapped,1,1,1,6,jmpr,0.07041788596,0,581.3255,667
+thiamethoxam,grape,0.5,3.224565944,False,0.03358922858,0,codex_group,mapped,1,2,2,0,jmpr,0.07039873743,0,623.8718,668
+quinalphos,sesame,0.01,0.5944284452,False,0.03302380251,0,none,grouped,1,2,2,0,ttc,0.07038054778,0,625.2509,669
+pyraclostrobin,garlic,0.15,3.23317517,False,0.02694312642,0,codex_commodity,mapped,1,2,2,0,jmpr,0.07019572661,0,629.8082,670
+cyflufenamid,grape,0.2,3.224565944,False,0.02687138287,0,eu,mapped,1,2,2,0,eu,0.07019366474,0,630.854,671
+diafenthiuron,okra,0.01,9.722848488,False,0.1080316499,11,none,mapped,1,1,1,11,ttc,0.0701323658,0,622.2585,672
+dimethoate,maize,0.01,1.428413934,False,0.02380689891,0,none,mapped,1,2,2,0,jmpr,0.07010820559,0,633.458,673
+carbosulfan,cumin,0.1,1.106452022,False,0.01844086703,0,none,mapped,1,2,2,0,jmpr,0.06997096984,0,637.459,674
+metalaxyl-m,sorghum,0.01,2.58173424,False,0.0005378613001,1,none,mapped,1,2,2,1,jmpr,0.06995439653,0,644.3762,675
+tolpyralate,maize,0.01,1.428413934,False,0.01587126594,0,none,mapped,1,2,2,0,ttc,0.06991090858,0,639.9587,676
+clodinafop-propargyl,black gram,0.01,2.541700145,False,0.01412055636,0,none,mapped,1,2,2,0,eu,0.06987210625,0,641.9017,677
+tetraconazole,tea,0.01,3.194515977,False,0.01331048324,0,none,mapped,1,2,2,0,eu,0.06985473587,0,643.3603,678
+iprobenfos,pomegranate,0.01,0.215896569,False,0.01199425383,0,none,grouped,1,2,2,0,ttc,0.06982730269,0,645.5632,679
+quinalphos,pomegranate,0.01,0.215896569,False,0.01199425383,0,none,grouped,1,2,2,0,ttc,0.06982730269,0,645.5632,679
+metalaxyl,black pepper,2,0.2640533173,False,0.01100222155,0,codex_commodity,mapped,1,2,2,0,jmpr,0.06980727536,0,647.6372,681
+lambda-cyhalothrin,black gram,0.05,2.541700145,False,0.01059041727,0,codex_group,mapped,1,2,2,0,jmpr,0.069799126,0,648.8766,682
+acephate,cardamom,0.2,0.8091106757,False,0.008990118619,0,codex_group,grouped,1,2,2,0,jmpr,0.06976837438,0,650.8451,683
+valifenalate,grape,0.3,3.224565944,False,0.00806141486,0,codex_commodity,mapped,1,2,2,0,jmpr,0.06975119914,0,652.432,684
+tebuconazole,kidney bean,0.3,0.3691444151,False,0.006152406918,0,eu,grouped,1,2,2,0,jmpr,0.06971744802,0,654.7488,685
+pyridaben,tea,0.01,3.194515977,False,0.005324193295,0,none,mapped,1,2,2,0,eu,0.06970345757,0,656.9107,686
+tebufenpyrad,tea,0.01,3.194515977,False,0.005324193295,0,none,mapped,1,2,2,0,eu,0.06970345757,0,656.9107,686
+hexaconazole,maize,0.01,1.428413934,False,0.004761379781,0,none,mapped,1,2,2,0,jmpr,0.06969417628,0,658.8259,688
+imidacloprid,cumin,0.1,1.106452022,False,0.003073477838,0,none,mapped,1,2,2,0,jmpr,0.06966744052,0,661.0647,689
+thiamethoxam,green gram,0.04,3.488812116,False,0.00290734343,0,codex_group,mapped,1,2,2,0,jmpr,0.06966489833,0,662.178,690
+metaldehyde,tea,0.01,3.194515977,False,0.002662096647,0,none,mapped,1,2,2,0,eu,0.06966117486,0,663.8867,691
+phosalone,tea,0.01,3.194515977,False,0.002662096647,0,none,mapped,1,2,2,0,jmpr,0.06966117486,0,663.8867,691
+prochloraz,black gram,0.01,2.541700145,False,0.002118083454,0,none,mapped,1,2,2,0,jmpr,0.06965304018,0,665.7936,693
+imidacloprid,maize,0.05,1.428413934,False,0.001983908242,0,codex_group,mapped,1,2,2,0,jmpr,0.06965106032,0,666.8883,694
+penconazole,green gram,0.01,3.488812116,False,0.001938228954,0,none,mapped,1,2,2,0,jmpr,0.06965038868,0,667.9227,695
+pendimethalin,cumin,0.1,1.106452022,False,0.001844086703,0,none,mapped,1,2,2,0,jmpr,0.0696490083,0,669.0063,696
+tebuconazole,tea,0.01,3.194515977,False,0.001774731098,0,none,mapped,1,2,2,0,jmpr,0.06964799466,0,670.0457,697
+fluopicolide,cardamom,0.1,0.8091106757,False,0.001685647241,0,none,grouped,1,2,2,0,jmpr,0.0696466968,0,671.0959,698
+cyflufenamid,black gram,0.01,2.541700145,False,0.001059041727,0,none,mapped,1,2,2,0,eu,0.06963769856,0,672.5695,699
+acephate,maize,0.01,1.428413934,False,0.0007935632969,0,none,mapped,1,2,2,0,jmpr,0.06963395529,0,674.245,700
+profenofos,maize,0.01,1.428413934,False,0.0007935632969,0,none,mapped,1,2,2,0,jmpr,0.06963395529,0,674.245,700
+acetamiprid,tea,0.01,3.194515977,False,0.0007605990421,0,none,mapped,1,2,2,0,jmpr,0.06963349337,0,676.2679,702
+copper hydroxide,tea,0.01,3.194515977,False,0.0007605990421,0,none,mapped,1,2,2,0,eu,0.06963349337,0,676.2679,702
+hexaconazole,pomegranate,0.01,0.215896569,False,0.0007196552299,0,none,grouped,1,2,2,0,jmpr,0.06963292051,0,677.7893,704
+flupyradifurone,tea,0.01,3.194515977,False,0.0006655241618,0,none,mapped,1,2,2,0,jmpr,0.06963216465,0,678.8197,705
+mepiquat chloride,cumin,0.1,1.106452022,False,0.0006146955677,0,none,mapped,1,2,2,0,jmpr,0.06963145646,0,679.8546,706
+hexaconazole,coffee,0.01,0.1228231514,False,0.0004094105048,0,none,mapped,1,2,2,0,jmpr,0.0696286116,0,681.5059,707
+paraquat,coffee,0.01,0.1228231514,False,0.0004094105048,0,none,mapped,1,2,2,0,jmpr,0.0696286116,0,681.5059,707
+picoxystrobin,maize,0.015,1.428413934,False,0.0003967816484,0,codex_commodity,mapped,1,2,2,0,jmpr,0.06962843739,0,683.0126,709
+fluensulfone,pomegranate,0.01,0.215896569,False,0.0003598276149,0,none,grouped,1,2,2,0,jmpr,0.06962792817,0,684.035,710
+acetamiprid,maize,0.01,1.428413934,False,0.0003400985558,0,none,mapped,1,2,2,0,jmpr,0.06962765663,0,685.0533,711
+sedaxane,maize,0.01,1.428413934,False,0.0002380689891,0,codex_group,mapped,1,2,2,0,jmpr,0.069626256,0,686.0833,712
+difenoconazole,coffee,0.01,0.1228231514,False,0.0002047052524,0,codex_commodity,mapped,1,2,2,0,jmpr,0.06962579931,0,687.0931,713
+copper oxychloride,cardamom,0.01,0.8091106757,False,0.000192645399,0,none,grouped,1,2,2,0,eu,0.0696256344,0,688.0967,714
+imidacloprid,cashew,0.01,0.4556722615,False,0.0001265756282,0,codex_group,mapped,1,2,2,0,jmpr,0.06962473241,0,689.1197,715
+dicamba,maize,0.01,1.428413934,False,7.935632969e-05,0,codex_commodity,mapped,1,2,2,0,jmpr,0.06962408934,0,690.1301,716
+copper oxychloride,pomegranate,0.01,0.215896569,False,5.140394499e-05,0,none,grouped,1,2,2,0,eu,0.06962370927,0,691.1412,717
+metalaxyl-m,pomegranate,0.01,0.215896569,False,4.497845187e-05,0,none,grouped,1,2,2,0,jmpr,0.06962362197,0,692.1433,718
+paclobutrazol,pomegranate,0.01,0.215896569,False,3.598276149e-05,0,none,grouped,1,2,2,0,jmpr,0.06962349979,0,693.1487,719
+copper oxychloride,coffee,0.01,0.1228231514,False,2.924360748e-05,0,none,mapped,1,2,2,0,eu,0.06962340828,0,694.1512,720
+phosalone,barley,0.01,0.02953678037,False,2.461398364e-05,0,none,mapped,1,2,2,0,jmpr,0.06962334544,0,695.1514,721
+tetraniliprole,maize,0.015,1.428413934,False,1.785517418e-05,0,codex_group,mapped,1,2,2,0,jmpr,0.06962325372,0,696.1516,722
+imazamox,cluster bean,0.01,1.308266049,False,7.268144714e-06,0,none,grouped,1,2,2,0,jmpr,0.06962311009,0,697.1518,723
+copper oxychloride,betel leaf,0.01,0,False,0,0,none,no_diet_data,1,2,2,0,eu,0.06962301153,0,698.6519,724
+metamitron,sugar beet,0.01,0,False,0,0,none,no_diet_data,1,2,2,0,eu,0.06962301153,0,698.6519,724
+diclosulam,groundnut,0.01,6.154231119,False,0.06838034577,4,none,mapped,2,1,1,4,ttc,0.06612593139,0,580.8839,726
+fluopyram,okra,0.01,9.722848488,False,0.01620474748,11,none,mapped,1,1,1,11,jmpr,0.0657058909,0,656.9511,727
+flubendiamide,okra,0.01,9.722848488,False,0.00810237374,11,none,mapped,1,1,1,11,jmpr,0.06553924268,0,659.9488,728
+spinetoram,okra,0.01,9.722848488,False,0.003240949496,11,none,mapped,1,1,1,11,jmpr,0.06545891197,0,661.9422,729
+gibberellic acid,okra,0.01,9.722848488,False,0.0007045542383,11,none,mapped,1,1,1,11,eu,0.06542293524,0,663.2567,730
+sulfur,okra,0.01,9.722848488,True,0,11,none,mapped,1,1,1,11,eu,0.06541366896,0,664.3204,731
+diafenthiuron,watermelon,0.01,9.074797929,False,0.1008310881,10,none,mapped,1,1,1,10,ttc,0.06420034371,0,636.6863,732
+propaquizafop,groundnut,0.01,6.154231119,False,0.006838034577,4,none,mapped,2,1,1,4,eu,0.06388488332,0,598.8366,733
+trifloxystrobin,groundnut,0.02,6.154231119,False,0.005128525933,4,codex_commodity,mapped,2,1,1,4,jmpr,0.06385610076,0,600.122,734
+methoxyfenozide,groundnut,0.03,6.154231119,False,0.00307711556,4,codex_commodity,mapped,2,1,1,4,jmpr,0.06382411812,0,601.4471,735
+mefentrifluconazole,groundnut,0.01,6.154231119,False,0.002564262966,4,codex_commodity,mapped,2,1,1,4,jmpr,0.06381655983,0,602.5196,736
+trifloxystrobin,chickpea,0.2,6.421477268,False,0.05351231057,2,eu,mapped,2,1,1,2,jmpr,0.06196547955,0,602.5975,737
+zoxamide,grape,5,3.224565944,False,0.05374276573,0,codex_commodity,mapped,2,1,1,0,jmpr,0.06068068105,0,612.8621,738
+mandipropamid,watermelon,0.4,9.074797929,False,0.03024932643,10,codex_group,mapped,1,1,1,10,jmpr,0.0604404709,0,664.4126,739
+imazethapyr,pigeon pea,0.01,6.3139158,False,0.00017538655,2,none,mapped,2,1,1,2,jmpr,0.06034753782,0,619.8936,740
+sulfur,sorghum,0.01,2.58173424,True,0,1,none,mapped,2,1,1,1,eu,0.05941405532,0,628.3983,741
+metolachlor,maize,0.01,1.428413934,False,0.01587126594,0,none,mapped,2,1,1,0,ttc,0.05932474534,0,627.5132,742
+aluminium phosphide,group:oil seeds,0.01,4.876567111,False,0.004277690448,0,none,grouped,2,1,1,0,eu,0.05910371942,0,631.9045,743
+propaquizafop,green gram,0.01,3.488812116,False,0.003876457907,0,none,mapped,2,1,1,0,eu,0.05909778819,0,633.0129,744
+flubendiamide,maize,0.02,1.428413934,False,0.002380689891,0,codex_commodity,mapped,2,1,1,0,jmpr,0.05907670234,0,634.9506,745
+novaluron,maize,0.01,1.428413934,False,0.002380689891,0,none,mapped,2,1,1,0,jmpr,0.05907670234,0,634.9506,745
+aluminium phosphide,group:dry fruits,0.01,1.965498314,False,0.001724121328,0,codex_commodity,grouped,2,1,1,0,eu,0.0590679585,0,636.59,747
+propaquizafop,cluster bean,0.01,1.308266049,False,0.001453628943,0,none,grouped,2,1,1,0,eu,0.05906444722,0,637.64,748
+aluminium phosphide,group:nuts,0.01,1.036232471,False,0.0009089758518,0,codex_commodity,grouped,2,1,1,0,eu,0.05905753838,0,638.7643,749
+chlorantraniliprole,green gram,0.3,3.488812116,False,0.0008722030291,0,codex_group,mapped,2,1,1,0,jmpr,0.05905707969,0,639.7729,750
+spinetoram,maize,0.01,1.428413934,False,0.0004761379781,0,codex_commodity,mapped,2,1,1,0,jmpr,0.05905220179,0,640.8934,751
+azoxystrobin,pomegranate,0.01,0.215896569,False,0.0001199425383,0,none,grouped,2,1,1,0,jmpr,0.05904791249,0,642.0294,752
+imazethapyr,black gram,0.01,2.541700145,False,7.06027818e-05,0,none,mapped,2,1,1,0,jmpr,0.05904732564,0,643.0443,753
+imazethapyr,cluster bean,0.01,1.308266049,False,3.634072357e-05,0,none,grouped,2,1,1,0,jmpr,0.05904691916,0,644.0589,754
+aluminium phosphide,group:processed food,0.01,0,False,0,0,none,no_diet_data,2,1,1,0,eu,0.05904648896,0,646.0826,755
+sulfur,black gram,0.01,2.541700145,True,0,0,none,mapped,2,1,1,0,eu,0.05904648896,0,646.0826,755
+sulfur,green gram,0.01,3.488812116,True,0,0,none,mapped,2,1,1,0,eu,0.05904648896,0,646.0826,755
+fludioxonil,mango,7,7.809870123,False,0.2277878786,4,codex_commodity,mapped,1,1,1,4,jmpr,0.05225800526,0,627.3513,758
+meptyldinocap,pea,0.01,4.91067758,False,0.004092231317,6,none,mapped,1,1,1,6,jmpr,0.03661857787,0,703.8222,759
+propaquizafop,chickpea,0.2,6.421477268,False,0.1426994949,2,eu,mapped,1,1,1,2,eu,0.0324263051,0,683.9376,760
+fluxapyroxad,sorghum,0.7,2.58173424,False,0.150601164,1,codex_commodity,mapped,1,1,1,1,jmpr,0.03208296186,0,687.6397,761
+spinosad,grape,0.5,3.224565944,False,0.1343569143,0,codex_commodity,mapped,1,1,1,0,jmpr,0.02826070687,0,701.5984,762
+tolfenpyrad,mango,0.01,7.809870123,False,0.02169408368,4,none,mapped,1,1,1,4,jmpr,0.02517511856,0,723.2851,763
+carboxin,groundnut,0.01,6.154231119,False,0.01282131483,4,none,mapped,1,1,1,4,eu,0.02484654962,0,727.3592,764
+novaluron,groundnut,0.01,6.154231119,False,0.01025705187,4,none,mapped,1,1,1,4,jmpr,0.02477800646,0,729.1048,765
+meptyldinocap,mango,0.01,7.809870123,False,0.006508225103,4,none,mapped,1,1,1,4,jmpr,0.02469971971,0,731.3431,766
+spinetoram,mango,0.01,7.809870123,False,0.002603290041,4,codex_commodity,mapped,1,1,1,4,jmpr,0.02464627233,0,733.4006,767
+triflumezopyrim,mango,0.01,7.809870123,False,0.0006508225103,4,none,mapped,1,1,1,4,jmpr,0.02463042716,0,734.8332,768
+gibberellic acid,groundnut,0.01,6.154231119,False,0.0004459587768,4,none,mapped,1,1,1,4,eu,0.02462918759,0,735.8789,769
+ethephon,grape,0.8,3.224565944,False,0.08598842517,0,codex_commodity,mapped,1,1,1,0,jmpr,0.0185081275,0,729.6582,770
+methoxyfenozide,chickpea,0.5,6.421477268,False,0.05351231057,2,eu,mapped,1,1,1,2,jmpr,0.01710996591,0,732.7146,771
+cyantraniliprole,bitter gourd,0.3,3.880252427,False,0.06467087378,0,codex_group,grouped,1,1,1,0,jmpr,0.0140655128,0,742.7848,772
+cyantraniliprole,ridge gourd,0.3,3.880252427,False,0.06467087378,0,codex_group,grouped,1,1,1,0,jmpr,0.0140655128,0,742.7848,772
+carboxin,pigeon pea,0.01,6.3139158,False,0.01315399125,2,none,mapped,1,1,1,2,eu,0.01280010041,0,754.9096,774
+fludioxonil,chickpea,0.3,6.421477268,False,0.008026846586,2,codex_group,mapped,1,1,1,2,jmpr,0.01258024942,0,758.0146,775
+cyclaniliprole,chickpea,0.01,6.421477268,False,0.002675615529,2,none,mapped,1,1,1,2,jmpr,0.0124554813,0,760.8144,776
+spinetoram,chickpea,0.01,6.421477268,False,0.002140492423,2,none,mapped,1,1,1,2,jmpr,0.01244907408,0,762.0014,777
+spinetoram,pigeon pea,0.01,6.3139158,False,0.0021046386,2,none,mapped,1,1,1,2,jmpr,0.01244868471,0,763.0117,778
+meptyldinocap,grape,0.2,3.224565944,False,0.05374276573,0,codex_commodity,mapped,1,1,1,0,jmpr,0.01175209434,0,750.6137,779
+indaziflam,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,1,1,0,ttc,0.00790528599,0,762.8638,780
+kasugamycin,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,1,1,0,ttc,0.00790528599,0,762.8638,780
+metolachlor,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,1,1,0,ttc,0.00790528599,0,762.8638,780
+indaziflam,tea,0.01,3.194515977,False,0.03549462197,0,none,mapped,1,1,1,0,ttc,0.007832934278,0,765.5563,783
+triasulfuron,tea,0.01,3.194515977,False,0.03549462197,0,none,mapped,1,1,1,0,ttc,0.007832934278,0,765.5563,783
+spinetoram,grape,0.3,3.224565944,False,0.03224565944,0,codex_commodity,mapped,1,1,1,0,jmpr,0.007127635319,0,768.927,785
+tolfenpyrad,cumin,0.1,1.106452022,False,0.03073477838,0,none,mapped,1,1,1,0,jmpr,0.006798860964,0,770.6701,786
+pyroxasulfone,maize,0.01,1.428413934,False,0.01587126594,0,none,mapped,1,1,1,0,ttc,0.003537561493,0,779.9784,787
+fluopyram,kidney bean,0.15,0.3691444151,False,0.009228610377,0,codex_group,grouped,1,1,1,0,jmpr,0.002064002806,0,784.4726,788
+fluxapyroxad,cumin,0.1,1.106452022,False,0.009220433515,0,none,mapped,1,1,1,0,jmpr,0.002062182713,0,785.4769,789
+azoxystrobin,turmeric,0.1,1.642939363,False,0.009127440904,0,none,mapped,1,1,1,0,jmpr,0.002041482346,0,786.5241,790
+flubendiamide,cardamom,0.1,0.8091106757,False,0.006742588964,0,none,grouped,1,1,1,0,jmpr,0.001509931327,0,788.5976,791
+mandipropamid,bitter gourd,0.2,3.880252427,False,0.006467087378,0,codex_group,grouped,1,1,1,0,jmpr,0.001448441583,0,789.7155,792
+novaluron,black gram,0.01,2.541700145,False,0.004236166908,0,none,mapped,1,1,1,0,jmpr,0.00094987362,0,791.5911,793
+chlorantraniliprole,grape,1,3.224565944,False,0.002687138287,0,codex_group,mapped,1,1,1,0,jmpr,0.0006030187897,0,793.2596,794
+lufenuron,tea,0.01,3.194515977,False,0.002662096647,0,none,mapped,1,1,1,0,jmpr,0.0005974069584,0,794.2767,795
+kasugamycin,pomegranate,0.01,0.215896569,False,0.002398850766,0,none,grouped,1,1,1,0,ttc,0.0005384047537,0,795.3867,796
+fluxapyroxad,coffee,0.15,0.1228231514,False,0.001535289393,0,codex_commodity,mapped,1,1,1,0,jmpr,0.0003447388144,0,796.691,797
+trifloxystrobin,tea,0.01,3.194515977,False,0.001331048324,0,none,mapped,1,1,1,0,jmpr,0.0002989095057,0,797.7391,798
+fluxapyroxad,maize,0.01,1.428413934,False,0.001190344945,0,codex_commodity,mapped,1,1,1,0,jmpr,0.0002673316684,0,798.7738,799
+saflufenacil,tea,0.01,3.194515977,False,0.001064838659,0,none,mapped,1,1,1,0,jmpr,0.0002391606041,0,799.7967,800
+spinetoram,black gram,0.01,2.541700145,False,0.0008472333816,0,none,mapped,1,1,1,0,jmpr,0.0001903083691,0,800.8493,801
+pyridalyl,maize,0.01,1.428413934,False,0.0007935632969,0,none,mapped,1,1,1,0,eu,0.0001782577774,0,801.8701,802
+copper sulfate tribasic,grape,0.01,3.224565944,False,0.0007677537962,0,none,mapped,1,1,1,0,eu,0.0001724625086,0,802.8754,803
+propaquizafop,sesame,0.01,0.5944284452,False,0.0006604760502,0,none,grouped,1,1,1,0,eu,0.0001483726865,0,803.9009,804
+tolfenpyrad,pomegranate,0.01,0.215896569,False,0.0005997126916,0,none,grouped,1,1,1,0,jmpr,0.0001347267431,0,804.9153,805
+cyclaniliprole,maize,0.01,1.428413934,False,0.0005951724727,0,none,mapped,1,1,1,0,jmpr,0.000133707088,0,806.4167,806
+mefentrifluconazole,maize,0.01,1.428413934,False,0.0005951724727,0,codex_commodity,mapped,1,1,1,0,jmpr,0.000133707088,0,806.4167,806
+pyriproxyfen,green gram,0.01,3.488812116,False,0.0005814686861,0,none,mapped,1,1,1,0,jmpr,0.0001306294241,0,807.9186,808
+saflufenacil,maize,0.01,1.428413934,False,0.0004761379781,0,codex_group,mapped,1,1,1,0,jmpr,0.0001069722742,0,808.9414,809
+methoxyfenozide,black gram,0.01,2.541700145,False,0.0004236166908,0,none,mapped,1,1,1,0,jmpr,9.517509071e-05,0,809.9476,810
+fluopyram,pomegranate,0.01,0.215896569,False,0.0003598276149,0,none,grouped,1,1,1,0,jmpr,8.084610399e-05,0,810.9603,811
+fludioxonil,maize,0.05,1.428413934,False,0.0002975862363,0,codex_group,mapped,1,1,1,0,jmpr,6.686386364e-05,0,811.9679,812
+gibberellic acid,tea,0.01,3.194515977,False,0.000231486665,0,none,mapped,1,1,1,0,eu,5.201390943e-05,0,812.9796,813
+azoxystrobin,coffee,0.03,0.1228231514,False,0.0002047052524,0,codex_commodity,mapped,1,1,1,0,jmpr,4.599689744e-05,0,813.9834,814
+methyl bromide,group:oil seeds,0.01,4.876567111,False,0.0002031902963,0,none,grouped,1,1,1,0,eu,4.565652544e-05,0,814.9835,815
+fluxapyroxad,pomegranate,0.01,0.215896569,False,0.0001799138075,0,none,grouped,1,1,1,0,jmpr,4.042682485e-05,0,815.9846,816
+gibberellic acid,maize,0.01,1.428413934,False,0.0001035082561,0,none,mapped,1,1,1,0,eu,2.325933776e-05,0,816.9919,817
+imazethapyr,green gram,0.01,3.488812116,False,9.691144768e-05,0,none,mapped,1,1,1,0,jmpr,2.177704363e-05,0,817.9926,818
+methyl bromide,group:dry fruits,0.01,1.965498314,False,8.189576307e-05,0,none,grouped,1,1,1,0,eu,1.840300132e-05,0,818.9956,819
+trifloxystrobin,coffee,0.015,0.1228231514,False,7.676446964e-05,0,codex_commodity,mapped,1,1,1,0,jmpr,1.724998149e-05,0,819.9963,820
+chlorantraniliprole,pomegranate,0.4,0.215896569,False,7.196552299e-05,0,codex_commodity,grouped,1,1,1,0,jmpr,1.61716356e-05,0,820.9971,821
+carboxin,barley,0.01,0.02953678037,False,6.153495909e-05,0,none,mapped,1,1,1,0,eu,1.382782031e-05,0,821.9974,822
+methyl bromide,group:nuts,0.01,1.036232471,False,4.317635296e-05,0,none,grouped,1,1,1,0,eu,9.702460946e-06,0,822.9982,823
+gibberellic acid,cherry,0.01,0.215896569,False,1.564467891e-05,0,none,grouped,1,1,1,0,eu,3.51567569e-06,0,824.4994,824
+gibberellic acid,grapefruit,0.01,0.215896569,False,1.564467891e-05,0,none,grouped,1,1,1,0,eu,3.51567569e-06,0,824.4994,824
+oxathiapiprolin,black pepper,0.01,0.2640533173,False,1.100222155e-06,0,none,mapped,1,1,1,0,jmpr,2.472440308e-07,0,826,826
+lime sulfur,bean,0.01,1.308266049,True,0,0,none,grouped,1,1,1,0,eu,0,0,831.5,827
+lime sulfur,cherry,0.01,0.215896569,True,0,0,none,grouped,1,1,1,0,eu,0,0,831.5,827
+lime sulfur,grape,0.01,3.224565944,True,0,0,none,mapped,1,1,1,0,eu,0,0,831.5,827
+lime sulfur,peach,0.01,0.215896569,True,0,0,none,grouped,1,1,1,0,eu,0,0,831.5,827
+lime sulfur,pear,0.01,0.1157810115,True,0,0,none,mapped,1,1,1,0,eu,0,0,831.5,827
+lime sulfur,plum,0.01,0.215896569,True,0,0,none,grouped,1,1,1,0,eu,0,0,831.5,827
+sulfur,bean,0.01,1.308266049,True,0,0,none,grouped,1,1,1,0,eu,0,0,831.5,827
+sulfur,cluster bean,0.01,1.308266049,True,0,0,none,grouped,1,1,1,0,eu,0,0,831.5,827
+sulfur,coriander,0.01,2.425925608,True,0,0,none,mapped,1,1,1,0,eu,0,0,831.5,827
+sulfur,poppy,0.01,0.02454286654,True,0,0,none,mapped,1,1,1,0,eu,0,0,831.5,827

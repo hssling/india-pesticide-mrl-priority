@@ -1,0 +1,12 @@
+pesticide_key,source_id,action,value,reason
+fluthiacet-methyl,who_hazard_2019,not_same_substance,,"WHO entry is for the free acid (CAS 149253-65-6), not the registered ester"
+chlorimuron-ethyl,who_hazard_2019,not_same_substance,,"WHO entry is for the free acid (CAS 99283-00-8), not the registered ester"
+fluroxypyr-meptyl,who_hazard_2019,not_same_substance,,"WHO entry is for the free acid (CAS 69377-81-7), not the registered ester"
+pyrazosulfuron-ethyl,who_hazard_2019,not_same_substance,,"WHO entry is for the free acid (CAS 98389-04-9), not the registered ester"
+haloxyfop-p-methyl,who_hazard_2019,not_same_substance,,"WHO entry is for the free acid (CAS 69806-34-4), not the registered ester"
+beta-cyfluthrin,epa_carc,note,"EPA reviews cyfluthrin and beta-cyfluthrin together (interim decision, case 7405, September 2020)",the table row is named for cyfluthrin
+copper hydroxide,epa_carc,note,"entry is for the group 'Copper Compounds', not this salt",group entry kept apart from exact matches
+copper oxychloride,epa_carc,note,"entry is for the group 'Copper Compounds', not this salt",group entry kept apart from exact matches
+copper sulfate,epa_carc,note,"entry is for the group 'Copper Compounds', not this salt",group entry kept apart from exact matches
+copper sulfate tribasic,epa_carc,note,"entry is for the group 'Copper Compounds', not this salt",group entry kept apart from exact matches
+triflumizole,identity_cas,cas,68694-11-1,JMPR 2013 evaluation; 99387-89-0 is the former registry number

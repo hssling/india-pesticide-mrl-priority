@@ -84,3 +84,13 @@ seen. Before and after values are national screening results with an ADI; the ea
 | 11 Dec 2026 | Set cover | Added a weighting that does not depend on the size of a foreign limit (hazard weight x consumption), at the reviewer's request. Post hoc. |
 | 11 Dec 2026 | Author check | The crop sheet showed whole survey baskets, not each crop's share (19 rows marked N for this reason only). The author confirmed the mappings and factors; the display is fixed. 23 of 23 sampled pesticide matches were confirmed before the matching correction; rows that changed went back to the author. |
 | 11 Dec 2026 | Headline effect | Above the ADI with Codex or EU limits adopted: 10 before, 7 after (current law: 5 before, 5 after). Decisions covering half the hazard-weighted gap: 5 before, 13 after. |
+
+## Author check and the corrections it led to (11 December 2026, after results had been seen)
+
+| Date | Item | Change and effect |
+|---|---|---|
+| 11 Dec 2026 | Author check | Crop-to-survey matches (72), sampled pesticide-to-source matches (23) and the limits behind the top 20 uses (20) were checked; counts are in `data/author_check_summary.csv`. All crop mappings and source limits were confirmed. Two faults were in the check sheets only: whole survey baskets shown for shared items, and published rice limits under a heading that said the screen used them. |
+| 11 Dec 2026 | Free acid and ester | A WHO class listed for a free acid was applied to the registered ester in five cases. Removed (`data/author_corrections.csv`). The author raised fluthiacet-methyl; the same rule was applied to the other four. Pyrazosulfuron-ethyl, whose only hazard entry this was, moved from tier 1 to data-poor; no other tier changed. |
+| 11 Dec 2026 | Related-form entries | EPA entries for cyfluthrin (a combined review with beta-cyfluthrin) and copper compounds are now labelled as such; they carry no hazard flag. Triflumizole takes CAS 68694-11-1 (99387-89-0 is the former number). |
+
+In `outputs/p6_topsis.csv` and `outputs/p6_datapoor.csv` the column `limit` is the value applied to paddy-equivalent weight, so a Codex polished or husked rice limit appears multiplied by 0.66; the published values are in `data/benchmarks.csv` (`s1_limit`).

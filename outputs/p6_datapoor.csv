@@ -49,6 +49,7 @@ polyoxorim-zinc,chilli,0.01,26.58238878,False,0.2953598753,34,none,mapped,1,data
 polyoxorim-zinc,grape,0.01,3.224565944,False,0.03582851049,0,none,mapped,1,data_poor,0,ttc
 polyoxorim-zinc,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
 propyrisulfuron,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
+pyrazosulfuron-ethyl,sugarcane,0.01,225.2821437,False,2.50313493,36,none,mapped,1,data_poor,36,ttc
 pyribenzoxim,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
 pyriftalid,rice,0.01,242.6864916,False,2.696516573,36,none,mapped,1,data_poor,36,ttc
 streptomycin,apple,0.01,7.702284466,False,0.08558093851,12,none,mapped,2,data_poor,12,ttc
