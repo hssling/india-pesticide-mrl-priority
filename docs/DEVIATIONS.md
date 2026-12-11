@@ -94,3 +94,18 @@ seen. Before and after values are national screening results with an ADI; the ea
 | 11 Dec 2026 | Related-form entries | EPA entries for cyfluthrin (a combined review with beta-cyfluthrin) and copper compounds are now labelled as such; they carry no hazard flag. Triflumizole takes CAS 68694-11-1 (99387-89-0 is the former number). |
 
 In `outputs/p6_topsis.csv` and `outputs/p6_datapoor.csv` the column `limit` is the value applied to paddy-equivalent weight, so a Codex polished or husked rice limit appears multiplied by 0.66; the published values are in `data/benchmarks.csv` (`s1_limit`).
+
+## Analyses added after a pre-submission review (11 December 2026, after results had been seen)
+
+A blind review by an AI agent asked for these; each was checked against the primary source before it was added. None
+replaces a registered analysis.
+
+- **Body weight 50 kg** (`X_bw50`), the value in the FSSAI draft guidance on fixing maximum residue limits (2021). The
+  same guidance says screening intake should not exceed 80% of the ADI; counts at that threshold are reported.
+- **Dried-chilli factor 7** (`X_chilli7`). The 2007 JMPR meeting recommends 7 where residues are measured on fresh
+  chilli and 10 where they come from sweet peppers. The registered factor of 10, which the FSSAI draft guidance also
+  uses for fresh chilli, is kept as the primary.
+- **Ranking without surrogate-threshold uses** (`X_no_surrogate`), because later guidance does not use a threshold of
+  toxicological concern where toxicity data are legally required.
+- Figures redrawn to the target journal's artwork rules; no data changed.
+

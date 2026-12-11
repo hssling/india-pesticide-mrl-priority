@@ -92,6 +92,17 @@ def milled_rice_map(crop_map: pd.DataFrame) -> pd.DataFrame:
     return result
 
 
+def chilli_factor_map(crop_map: pd.DataFrame, factor: float) -> pd.DataFrame:
+    """Convert dry chillies (item 256) to fresh equivalent with another factor, in the chilli row only."""
+    result = crop_map.copy()
+    for index, row in result[result["crop_key"].eq("chilli")].iterrows():
+        codes = str(row["hces_item_codes"]).split(";")
+        factors = str(row["raw_factor"]).split(";")
+        result.loc[index, "raw_factor"] = ";".join(
+            f"{factor:g}" if code == "256" else old for code, old in zip(codes, factors))
+    return result
+
+
 def p90_means(hces: pd.DataFrame) -> pd.DataFrame:
     """Use consumers' 90th percentile in place of the mean where it is published."""
     result = hces.copy()

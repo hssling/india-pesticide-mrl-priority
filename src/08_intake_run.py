@@ -97,6 +97,8 @@ def build(root: Path = ROOT) -> dict[str, pd.DataFrame]:
 
     variants = {
         "X_bw55": {"bw": 55.0},
+        "X_bw50": {"bw": 50.0},
+        "X_chilli7": {"run_cons": build_crop_consumption(hces, runs.chilli_factor_map(crop_map, 7))},
         "X_adi_eu_first": {"run_adi": runs.eu_first_adi(adi, eu_adi)},
         "X_fill_maxfssai": {"adjust": lambda limits: runs.fill_max_fssai(limits, census)},
         "X_crop_specific": {"run_pairs": specific, "run_defaults": specific_defaults},

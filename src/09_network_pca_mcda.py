@@ -127,11 +127,14 @@ def build(root: Path = ROOT) -> dict[str, pd.DataFrame]:
     for method in ("vikor", "saw", "entropy", "rank_norm"):
         compare(method, assessed, _score(assessed, method), primary, assessed)
     compare("D_datapoor_tier2", precaution, _score(precaution), primary, assessed)
+    with_adi = assessed[assessed["adi_source"].ne("ttc")].reset_index(drop=True)
+    compare("X_no_surrogate", with_adi, _score(with_adi), primary, assessed)
     variants = {
         "X_grouped_upper": build_crop_consumption(hces, crop_map, grouped="upper"),
         "X_grouped_zero": build_crop_consumption(hces, crop_map, grouped="zero"),
         "X_rice_milled": build_crop_consumption(hces, runs.milled_rice_map(crop_map)),
         "X_p90": build_crop_consumption(runs.p90_means(hces), crop_map),
+        "X_chilli7": build_crop_consumption(hces, runs.chilli_factor_map(crop_map, 7)),
     }
     def s1_limits(run_bench):
         return scenario_limits(pairs, run_bench, defaults, "S1_codex_eu")

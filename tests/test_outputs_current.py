@@ -62,3 +62,15 @@ def test_rice_paddy_basis_and_consumption_weighting_are_reported():
     assert "X_rice_paddy" in set(pd.read_csv(out / "p3_sensitivity.csv")["sensitivity"])
     assert "X_rice_paddy" in set(pd.read_csv(out / "p6_methods_agreement.csv")["comparison"])
     assert "hazard_consumption" in set(pd.read_csv(out / "p4_cover.csv")["measure"])
+
+
+def test_review_sensitivities_are_reported():
+    from pathlib import Path
+
+    import pandas as pd
+
+    out = Path(__file__).resolve().parents[1] / "outputs"
+    assert {"X_bw50", "X_chilli7"} <= set(pd.read_csv(out / "p3_sensitivity.csv")["sensitivity"])
+    agreement = pd.read_csv(out / "p6_methods_agreement.csv").set_index("comparison")
+    assert {"X_chilli7", "X_no_surrogate"} <= set(agreement.index)
+    assert agreement.at["X_no_surrogate", "n_pairs"] < agreement.at["vikor", "n_pairs"]

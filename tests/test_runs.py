@@ -125,3 +125,15 @@ def test_unrecorded_coarse_grain_is_shared_over_the_named_grains():
     got = allocate_coarse_grains(hces).set_index(["domain", "item_code"])["g_day"].astype(float)
     assert got["all_india", "115"] == pytest.approx(6.0) and got["all_india", "116"] == pytest.approx(4.0)
     assert got["all_india", "101"] == 50.0 and got["state", "002"] == 4.0
+
+
+def test_chilli_factor_map_changes_only_dry_chillies():
+    """JMPR 2007: 7 where residues are on fresh chilli; 10 (registered, and the FSSAI draft guidance) otherwise."""
+    from mgp import runs
+
+    crop_map = pd.DataFrame([{"crop_key": "chilli", "hces_item_codes": "207;256", "raw_factor": "1;10"},
+                             {"crop_key": "group:spices", "hces_item_codes": "250;256", "raw_factor": "1;1"},
+                             {"crop_key": "tomato", "hces_item_codes": "203", "raw_factor": "1"}])
+    changed = runs.chilli_factor_map(crop_map, 7)
+    assert changed["raw_factor"].tolist() == ["1;7", "1;1", "1"]
+    assert crop_map["raw_factor"].tolist() == ["1;10", "1;1", "1"]
